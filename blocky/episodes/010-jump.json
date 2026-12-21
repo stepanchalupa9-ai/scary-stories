@@ -1,0 +1,148 @@
+{
+ "title": "In This World, You Can Only JUMP ONCE... #shorts",
+ "mood": "blocky",
+ "description": "In this world, you can only jump once in your whole life.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, you can only jump once in your whole life.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, you can only JUMP ONCE in your whole life.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So everybody saves it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So everybody SAVES it."
+  },
+  {
+   "t": "My grandpa is eighty, and he never used his.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My grandpa is EIGHTY, and he never used his."
+  },
+  {
+   "t": "I wasted mine on a balloon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wasted mine on a BALLOON.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the lava came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the LAVA came.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ],
+    [
+     "riser",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Everybody jumped.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody JUMPED.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.6
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everybody, except me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Everybody, except ME.",
+   "quiet": 1
+  },
+  {
+   "t": "Grandpa looked at the platform. Then he looked at me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Grandpa looked at the platform. Then he looked at ME."
+  },
+  {
+   "t": "This is what I was saving it for.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He threw me up. But he slipped.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He threw me up. But he SLIPPED.",
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ],
+    [
+     "boom",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "So I did something impossible. I jumped again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I did something IMPOSSIBLE. I jumped AGAIN.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "You get one jump for yourself.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You get ONE jump for yourself."
+  },
+  {
+   "t": "And as many as you need, for someone you love.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And as many as you need, for someone you LOVE."
+  }
+ ]
+}

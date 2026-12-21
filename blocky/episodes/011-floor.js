@@ -1,0 +1,22 @@
+import { HERO, person, put, cam, ease, lerp } from '../engine.js';
+import { film, rest, lift } from '../kit.js';
+export const KEY = new Set(['ZERO', "DON'T", 'BUTTON', 'FIVE', 'DOWN', 'MY', 'MOM', 'ALONE', 'CLOSE', 'RUNNING', 'SAFE', 'BEHIND']);
+export const UI = {};
+export default L => {
+  const { S, f, at } = film(L), s = lift(), h = put(s, person({ ...HERO, shirt: 0x4b8fe0, pants: 0x27304a, pack: 0xf2a71b }), 0, .2), m = put(s, person({ skin: 0xf5cd30, shirt: 0xff66cc, pants: 0x27466f, hair: 0x6b3d1e, style: 1 }), 0, -12), x = put(s, person({ skin: 0x08080c, shirt: 0x08080c, pants: 0x08080c, hair: 0x08080c, style: 1 }), 0, 1.5);
+  const base = (t, o = 0, n = 5, out = 1) => { s.open(o); s.num(n); for (const p of [h, m, x]) rest(p, t); m.visible = x.visible = false; s.hall.visible = o > 0 || !out; s.back.visible = !out; s.dr.forEach(d => d.visible = !!out); h.position.set(0, 0, .2); h.rotation.y = out ? Math.PI : Math.PI; s.l.intensity = 26; s.hl.intensity = 34; };
+  const back = (c, u, z = 0) => cam(c, [.7, 3.2, 7.4 - z], [.4, 3.1, 6.4 - z], [.1, 2.7, -2], [.1, 2.8, -2], u), faceOn = (c, u, z = 0) => cam(c, [.4, 2.7, -7.4 + z], [.2, 2.6, -6.2 + z], [0, 2.2, 0], [0, 2.25, 0], u);
+  at(0, s, (t, u, c) => { base(t, ease((t - f(0, .5)) / .8), 0); h.face('wide'); back(c, u); });
+  at(1, s, (t, u, c) => { base(t); h.visible = false; cam(c, [.3, 2.8, .7], [.7, 2.6, -.2], [2.05, 2.5, -1.1], [2.05, 2.5, -1.1], u); });
+  at(2, s, (t, u, c) => { base(t, 0, u < .5 ? 2 : 3); h.position.set(.75, 0, -.5); h.rotation.y = Math.PI * .72; h.part.armL.rotation.x = u < .45 ? -1.5 : 0; back(c, u); });
+  at(3, s, (t, u, c) => { base(t, 0, Math.max(1, 4 - Math.floor(u * 4))); h.position.set(-.5, 0, .5); h.part.head.rotation.x = -.35; cam(c, [.5, 3.3, 5.4], [.2, 3.8, 3], [0, 3.4, -2], [0, 4.4, -2], u); });
+  at(4, s, (t, u, c) => { base(t, 0, 0); h.visible = false; s.l.intensity = Math.sin(t * 40) > 0 ? 26 : 9; cam(c, [0, 4.5, 1.6], [0, 4.7, .3], [0, 4.9, -2], [0, 5, -2], u); }, 1480);
+  at(5, s, (t, u, c) => { base(t, ease(u * 1.6), 0); h.position.x = -.5; back(c, u, .6); });
+  at(6, s, (t, u, c) => { base(t, 1, 0); m.visible = u > .5; m.position.set(0, 0, -13.2); m.face('smile'); h.visible = false; cam(c, [0, 2.8, .5], [0, 2.6, -5], [0, 1.9, -14], [0, 1.9, -14], u); });
+  at(7, s, (t, u, c) => { base(t, 1, 0); h.visible = false; m.visible = true; m.position.set(0, 0, -9); m.face(u > .6 ? 'evil' : 'smile'); m.part.head.rotation.z = .3 * ease((u - .4) * 2); s.hl.position.z = -7; cam(c, [0, 2.6, -3.4], [0, 2.5, -5], [0, 2.1, -9], [0, 2.2, -9], u); }, 1500);
+  at(8, s, (t, u, c) => { base(t, 1, 0, 0); s.hl.position.z = -5; h.face('scared'); cam(c, [.2, 2.5, -5], [0, 2.4, -3.6], [0, 2.2, 0], [0, 2.3, 0], u); }, 1480);
+  at(9, s, (t, u, c) => { base(t, 1 - ease((u - .55) * 2.1), 0); s.hl.position.z = -7; h.position.set(.95, 0, -.6); h.rotation.y = Math.PI * .75; h.part.armL.rotation.x = -1.5 + Math.sin(t * 25) * .25; m.visible = true; m.position.set(-.25, 0, lerp(-13, -3.4, ease(u * .95))); m.walk(t, 18, 1.2); m.face('evil'); back(c, u, .4); });
+  at(10, s, (t, u, c) => { base(t, 0, u < .5 ? 1 : 2, 0); s.hl.position.z = -6; h.face(u > .4 ? 'smile' : 'scared'); faceOn(c, u); });
+  at(11, s, (t, u, c) => { base(t, 0, 3, 0); s.hl.position.z = -6; s.hl.intensity = 18; s.l.intensity = Math.sin(t * 34) > -.3 ? 16 : 3; x.visible = u > .3; x.position.set(.85, 0, 1.55); x.rotation.y = Math.PI; x.face('evil'); h.position.x = -.45; h.face('wide', u > .5 ? 1 : 0); faceOn(c, u, .6); });
+  at(12, s, (t, u, c) => { base(t, 0, 4, 0); s.hl.position.z = -5.4; s.hl.intensity = 16; s.l.intensity = 9; m.visible = true; m.position.set(.85, 0, 1.2); m.rotation.y = Math.PI; m.face('evil'); m.part.head.rotation.z = -.25; h.position.x = -.5; h.face('scared', 1); cam(c, [.3, 2.6, -5.6], [.2, 2.5, -4.6], [.1, 2.2, 0], [.15, 2.3, 0], u); }, 1500);
+  return S; };

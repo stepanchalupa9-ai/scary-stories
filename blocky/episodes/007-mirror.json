@@ -1,0 +1,117 @@
+{
+ "title": "If Your REFLECTION Smiles First, RUN... #shorts",
+ "mood": "blocky",
+ "description": "In this town, your reflection should never smile first.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if your reflection smiles first, run.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, if your REFLECTION smiles first, RUN."
+  },
+  {
+   "t": "That's why every mirror has a curtain.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "That's why every mirror has a CURTAIN."
+  },
+  {
+   "t": "I only open mine to brush my teeth.",
+   "shot": "-",
+   "gap": 0.35,
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I wave. It waves.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wave. It WAVES."
+  },
+  {
+   "t": "I jump. It jumps.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I jump. It JUMPS.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "But this morning, it was late.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But this morning, it was LATE.",
+   "quiet": 1
+  },
+  {
+   "t": "I stopped moving. It didn't.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I stopped moving. It DIDN'T."
+  },
+  {
+   "t": "It leaned in, and smiled.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It leaned in, and SMILED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Thanks for opening it.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "I ran. But my hands hit glass.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I ran. But my hands hit GLASS.",
+   "hit": 1,
+   "sfx": [
+    [
+     "knock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Now I brush my teeth when he does.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now I brush my teeth when HE does."
+  },
+  {
+   "t": "And I wait for him to look away.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I wait for him to LOOK AWAY."
+  }
+ ]
+}

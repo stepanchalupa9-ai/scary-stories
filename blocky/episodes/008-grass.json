@@ -1,0 +1,133 @@
+{
+ "title": "In This Town, GRASS Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if you step on the grass, it eats you.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if you step on the grass, it eats you.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, if you step on the GRASS, it EATS you.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So nobody ever leaves the path.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So nobody ever leaves the PATH."
+  },
+  {
+   "t": "One day, my little brother ran after his ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, my little brother ran after his BALL.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "And the grass closed over him, like water.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And the grass closed over him, like WATER.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Everyone told me to forget him.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Everyone told me to FORGET him.",
+   "quiet": 1
+  },
+  {
+   "t": "But at night, I heard him laughing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But at night, I heard him LAUGHING."
+  },
+  {
+   "t": "So I put my ear to the grass.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I put my ear to the GRASS."
+  },
+  {
+   "t": "It's safe down here. Hurry.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "That's when I saw what was walking on the path.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "That's when I saw what was WALKING on the path.",
+   "sfx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "boom",
+     0.7
+    ],
+    [
+     "boom",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "The grass was never eating people.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "The grass was never EATING people.",
+   "quiet": 1
+  },
+  {
+   "t": "It was hiding them.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was HIDING them.",
+   "hit": 1
+  },
+  {
+   "t": "So when you hear footsteps, jump.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So when you hear footsteps, JUMP.",
+   "sfx": [
+    [
+     "whoosh",
+     0.95
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "title": "NEVER Get Out At FLOOR ZERO... #shorts",
+ "mood": "blocky",
+ "description": "In this building, if the elevator stops at floor zero, don't get out.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this building, if the elevator stops at floor zero, don't get out.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this building, if the elevator stops at floor ZERO, DON'T get out."
+  },
+  {
+   "t": "There isn't even a button for zero.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There isn't even a BUTTON for zero."
+  },
+  {
+   "t": "Last night, I was going up to five.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Last night, I was going up to FIVE.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "But the numbers went down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But the numbers went DOWN.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Zero.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "ZERO.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "The doors opened. It was my floor.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The doors opened. It was MY floor.",
+   "sfx": [
+    [
+     "creak",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "My door. My mat. My mom.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "My door. My mat. My MOM."
+  },
+  {
+   "t": "You're late. Dinner is getting cold.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "But I live alone.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "But I live ALONE.",
+   "hit": 1
+  },
+  {
+   "t": "I pressed close, and she started running.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed CLOSE, and she started RUNNING.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.7
+    ],
+    [
+     "step",
+     0.8
+    ],
+    [
+     "step",
+     0.9
+    ],
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "The doors shut. I was safe.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The doors shut. I was SAFE.",
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Then, right behind me.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Then, right BEHIND me.",
+   "quiet": 1
+  },
+  {
+   "t": "Which floor?",
+   "shot": "-",
+   "gap": 0.6,
+   "fx": "radio"
+  }
+ ]
+}
