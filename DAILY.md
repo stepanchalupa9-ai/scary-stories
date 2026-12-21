@@ -4,8 +4,10 @@ Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approve
 
 | Post time | Kind | Engine |
 |---|---|---|
-| 11:20 | Blocky "one deadly rule" story | `blocky/` (three.js, about 5 minutes to render) |
-| 16:20 | Scary story | `short/` (Blender, about 20 minutes to render) |
+| 11:20 | Roblox-style "In this town / in this world" story | `blocky/` (three.js, about 5 minutes to render) |
+| 16:20 | Another Roblox-style story | `blocky/` |
+
+The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `short/` (Blender) stories.
 
 ## Make an episode
 1. If the work folder is missing: `./setup.sh WORK`. Read `LOG.md` and never repeat a premise, twist or title.
@@ -18,8 +20,8 @@ Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approve
 6. LOOK at a contact sheet of the finished video. Fix hidden faces, clipped text, dark frames, empty shots. Check 1080x1920, audio present, under 60 seconds.
 
 ## Blocky look (the owner wants it to look recorded inside the game)
-- Always use the classic figures, studded ground, name tags, chat, player list and joystick from `engine.js` / `index.html`. All art is self-drawn: no Roblox logo, files or claim of being official.
-- An episode is `blocky/episodes/NAME.json` (lines, title, description) plus `NAME.js`, which exports `KEY` (yellow caption words), `UI` (chat, player list) and a default function returning shots `[startTime, scene, (t,u,camera)=>{...}, {y}]`. Parts render in parallel, so each shot must set all visibility, poses and faces itself.
+- Classic figures with printed faces, smooth roads, clean bright light. NO overlay: no player list, chat, buttons, joystick, name tags or bubbles; the owner rejected them. Only the captions are on screen. All art is self-drawn: no Roblox logo, files or claim of being official.
+- An episode is `blocky/episodes/NAME.json` (lines, title, description) plus `NAME.js`, which exports `KEY` (yellow caption words), `UI` (unused now) and a default function returning shots `[startTime, scene, (t,u,camera)=>{...}, {y}]`. Parts render in parallel, so each shot must set all visibility, poses and faces itself.
 - Sets: `town(night)`, `classroom({desks,rule})`, `park()`, `hallway()`, `room()`. Hero: `HERO`; others: `LOOKS`. Keep the camera 5+ units away when two figures share a frame, or they are cropped. Captions cover small figures: move them with `{y}`.
 - `blocky/sheet.sh NAME OUTDIR sheet.jpg` shows one frame per spoken line. Check it before the full render.
 

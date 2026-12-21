@@ -20,7 +20,7 @@ function face(kind, look = 0) {
     for (const s of [-1, 1]) { const x = 256 + s * 74, y = 200; g.lineWidth = 15;
       if (kind.startsWith('blink')) { g.beginPath(); g.moveTo(x - 27, y + 6); g.quadraticCurveTo(x, y + 26, x + 27, y + 6); g.stroke(); continue; }
       if (kind === 'sneeze') { g.beginPath(); g.moveTo(x + s * 26, y - 24); g.lineTo(x - s * 20, y); g.lineTo(x + s * 26, y + 24); g.stroke(); continue; }
-      if (big) { g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x, y, 40, 54, 0, 0, 7); g.fill(); g.lineWidth = 9; g.stroke(); g.fillStyle = '#0b0b0d'; g.beginPath(); g.ellipse(x + look * 15, y + 2, 15, 21, 0, 0, 7); g.fill(); g.lineWidth = 13; g.beginPath(); if (kind === 'scared') { g.moveTo(x + s * 42, y - 72); g.lineTo(x - s * 34, y - 96); } else { g.moveTo(x - 34, y - 84); g.lineTo(x + 34, y - 84); } g.stroke(); }
+      if (big) { const e = kind === 'scared' ? 1.12 : 1; g.beginPath(); g.ellipse(x + look * 15, y, 23 * e, 42 * e, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x + look * 15 + 7, y - 19, 8, 11, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; g.lineWidth = 13; g.beginPath(); if (kind === 'scared') { g.moveTo(x + s * 38, y - 66); g.lineTo(x - s * 28, y - 92); } else { g.moveTo(x - 30, y - 74); g.quadraticCurveTo(x, y - 90, x + 30, y - 74); } g.stroke(); }
       else { g.beginPath(); g.ellipse(x + look * 13, y, 19, 37, 0, 0, 7); g.fill(); g.fillStyle = kind === 'evil' ? '#ff1f1f' : '#fff'; g.beginPath(); g.ellipse(x + look * 13 + (kind === 'evil' ? 0 : 6), y - (kind === 'evil' ? 0 : 16), kind === 'evil' ? 8 : 6, kind === 'evil' ? 13 : 9, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; } }
     g.lineWidth = 15; g.beginPath();
     if (kind === 'scared') { g.ellipse(256, 350, 34, 26, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
@@ -77,13 +77,13 @@ export function tree(s = 1, c = 0x46a758) { const g = new T.Group(); g.add(box(.
 export function world({ night = 0 } = {}) {
   const s = new T.Scene(); const top = night ? 0x070b22 : 0x3f9bf0, bot = night ? 0x2a2a5c : 0xcdeeff;
   s.background = tex(16, 512, (g, w, h) => { const q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, '#' + top.toString(16).padStart(6, 0)); q.addColorStop(.62, '#' + bot.toString(16).padStart(6, 0)); g.fillStyle = q; g.fillRect(0, 0, w, h); }); s.fog = new T.Fog(bot, night ? 26 : 34, night ? 95 : 95);
-  s.add(new T.HemisphereLight(night ? 0x5566cc : 0xcfe8ff, night ? 0x10122a : 0x7fa86a, night ? 1.5 : 1.35));
-  const sun = new T.DirectionalLight(night ? 0x90a4ff : 0xfff0d2, night ? 1.1 : 3.1); sun.position.set(-11, 17, 13); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 70 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; sun.shadow.radius = 4; s.add(sun, sun.target); s.sun = sun; return s;
+  s.add(new T.HemisphereLight(night ? 0x5566cc : 0xcfe8ff, night ? 0x10122a : 0xa9b4a0, night ? 2.1 : 2.15));
+  const sun = new T.DirectionalLight(night ? 0x90a4ff : 0xfff0d2, night ? 1.3 : 2.5); sun.position.set(-11, 17, 13); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 70 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; sun.shadow.radius = 5; s.add(sun, sun.target); s.sun = sun; return s;
 }
 export function ground(s, c = '#67bd5c', d = '#5cae52') { const m = new T.Mesh(new T.PlaneGeometry(200, 200), M(0xffffff, { map: studTex(c, [100, 100]), roughness: .95 })); m.rotation.x = -Math.PI / 2; m.receiveShadow = true; s.add(m); return m; }
 export function town(night = 0) {
   const s = world({ night }); ground(s, night ? '#2c5a35' : '#4b974b', night ? '#29523f' : '#5cae52'); const r = rng(7);
-  const rd = box(7, .06, 160, M(0xffffff, { map: studTex('#5b5d69', [3.5, 80]), roughness: .8 }), 0, .03, -40); s.add(rd); for (const x of [-4.6, 4.6]) s.add(box(2.2, .22, 160, M(0xcfd2d6, { map: studTex('#a3a2a5', [1, 80]), roughness: .9 }), x, .11, -40)); for (let z = 20; z > -110; z -= 5) s.add(box(.26, .02, 2.4, 0xfff3c4, 0, .075, z));
+  const rd = box(7, .06, 160, M(0xffffff, { map: grain('#5b5d69', [3.5, 80]), roughness: .8 }), 0, .03, -40); s.add(rd); for (const x of [-4.6, 4.6]) s.add(box(2.2, .22, 160, M(0xcfd2d6, { map: grain('#a3a2a5', [1, 80]), roughness: .9 }), x, .11, -40)); for (let z = 20; z > -110; z -= 5) s.add(box(.26, .02, 2.4, 0xfff3c4, 0, .075, z));
   const C = [0xffa69e, 0xfaf3dd, 0x8ecae6, 0xffd166, 0xb8e0d2, 0xcdb4db, 0xf4a261], R = [0xb23a48, 0x34507a, 0x7a3b69, 0x2d6a4f]; s.houses = [];
   for (let i = 0; i < 9; i++) for (const q of [-1, 1]) { const h = house(C[(i * 2 + (q > 0)) % 7], R[(i + (q > 0)) % 4], 6, i % 3 ? 5 : 4.2, 5, night); h.position.set(q * 8.3, 0, 1 - i * 8); h.rotation.y = -q * Math.PI / 2; s.add(h); s.houses.push(h); const t = tree(.75 + r() * .4, r() > .5 ? 0x46a758 : 0x5dbb63); t.position.set(q * (5.9 + r() * .5), 0, -3 - i * 8); s.add(t); s.houses.push(t); }
   for (let i = 0; i < 5; i++) for (const q of [-1, 1]) { const p = new T.Group(); p.add(box(.16, 4.2, .16, 0x2f3440, 0, 2.1, 0)); p.add(box(.9, .14, .3, 0x2f3440, -q * .35, 4.2, 0)); p.add(box(.5, .1, .24, M(0xfff1c0, { emissive: 0xffd98a, emissiveIntensity: night ? 5 : .4 }), -q * .5, 4.1, 0)); p.position.set(q * 3.8, .2, 1 - i * 12); s.add(p); if (night && i < 2) { const l = new T.PointLight(0xffc874, 26, 13, 1.7); l.position.set(q * 3.2, 3.8, 1 - i * 12); s.add(l); } }
@@ -104,7 +104,7 @@ export function vanish(p, b, a) { if (a < 0) { b.at(-1); p.visible = true; retur
 export function captions(g, J, t, KEY, y0) {
   const ch = []; let cur = []; for (const w of J.words) { if (cur.length && (w.line !== cur[0].line || w.s !== cur[0].s || cur.length >= 3 || cur.concat(w).map(x => x.w).join(' ').length > 15)) { ch.push(cur); cur = []; } cur.push(w); } ch.push(cur);
   for (let i = 0; i < ch.length; i++) { const c = ch[i], nx = ch[i + 1] ? ch[i + 1][0].a - .03 : J.T + 1, end = Math.min(nx, c.at(-1).b + .3); if (t < c[0].a - .03 || t >= end) continue;
-    const ws = c.map(w => w.r ? w.w : w.w.toUpperCase().replace(/[.,]$/, '')), key = c.map(w => !w.r && KEY.has(w.w.replace(/[.,]/g, ''))); let sz = c[0].r ? 104 : key.some(Boolean) ? 158 : 136; const F = () => g.font = `${sz}px ${c[0].r ? 'Typew' : 'Cap'}`; F(); const sp = () => sz * .24; let tw = () => ws.reduce((a, w) => a + g.measureText(w).width, 0) + sp() * (ws.length - 1); while (tw() > 900) { sz -= 4; F(); }
+    const ws = c.map(w => w.r ? w.w : w.w.toUpperCase().replace(/[.,]$/, '')), key = c.map(w => !w.r && KEY.has(w.w.replace(/[.,]/g, ''))); let sz = c[0].r ? 88 : 108; const F = () => g.font = `${sz}px ${c[0].r ? 'Typew' : 'Cap'}`; F(); const sp = () => sz * .24; let tw = () => ws.reduce((a, w) => a + g.measureText(w).width, 0) + sp() * (ws.length - 1); while (tw() > 860) { sz -= 4; F(); }
     const q = Math.min(1, (t - c[0].a + .03) / .14), k = 1 + .22 * (1 - q) ** 2 * Math.cos(q * 5); g.save(); g.translate(540, y0); g.scale(k, k); g.rotate((i % 2 ? 1 : -1) * .012); let x = -tw() / 2; g.textBaseline = 'middle'; g.lineJoin = 'round';
     ws.forEach((w, j) => { const on = c[j].a - .04 <= t, L = g.measureText(w).width; if (on || !(key[j] || c[0].r)) { g.shadowColor = c[0].r ? '#5effa0' : 'rgba(0,0,0,.55)'; g.shadowBlur = 22; g.shadowOffsetY = c[0].r ? 0 : 8; g.lineWidth = sz * .17; g.strokeStyle = '#0c0d14'; g.strokeText(w, x, 0); g.shadowColor = 'transparent'; g.fillStyle = c[0].r ? '#a9ffc8' : key[j] ? '#ffd61f' : on ? '#fff' : '#a9adbb'; g.fillText(w, x, 0); } x += L + sp(); }); g.restore(); return; }
 }
@@ -130,7 +130,7 @@ export const face2 = (p, x, z) => { p.rotation.y = Math.atan2(x - p.position.x, 
 export const HERO = { skin: 0xf5cd30, shirt: 0xc4281c, pants: 0x0d69ac, hair: 0x6b3d1e, style: 0, art: 2, tag: 'bacon_ben12' };
 
 export function park(night = 0) {
-  const s = world({ night }); ground(s, night ? '#2c5a35' : '#4b974b'); const path = box(5, .06, 60, M(0xffffff, { map: studTex('#d7c59a', [2.5, 30]), roughness: .85 }), 0, .03, -18); s.add(path);
+  const s = world({ night }); ground(s, night ? '#2c5a35' : '#4b974b'); const path = box(5, .06, 60, M(0xffffff, { map: grain('#d7c59a', [2.5, 30]), roughness: .85 }), 0, .03, -18); s.add(path);
   for (let i = 0; i < 16; i++) { const t = tree(.9 + (i * 37 % 10) / 14, i % 3 ? 0x4b974b : 0x6fae3d); put(s, t, (i % 2 ? 1 : -1) * (7 + (i * 53 % 40) / 10), 2 - i * 3.2); }
   for (const q of [-1, 1]) for (let i = 0; i < 3; i++) { const b = new T.Group(); b.add(box(.5, .16, 2.2, 0xa05f35, 0, .75, 0)); b.add(box(.12, .8, 2.2, 0xa05f35, q * .3, 1.25, 0)); for (const z of [-.9, .9]) b.add(box(.45, .7, .14, 0x55575e, 0, .35, z)); put(s, b, q * 3.4, -3.5 - i * 8); }
   return s;
@@ -144,7 +144,7 @@ export function hallway(sign = 'LINE STARTS HERE') {
 }
 export function room() { // dark living room: door in the back wall, window on the left, closet on the right
   const s = world({ night: 1 }); s.background = new T.Color(0x0a0d22); s.fog = null; s.sun.intensity = .35; const w = M(0x8d9bb5, { roughness: .9 }), wd = 0x7a4a2b;
-  s.add(box(12, .1, 14, M(0xffffff, { map: studTex('#7c5c46', [12, 14]), roughness: .7 }), 0, -.05, 0)); s.add(box(.3, 7, 14, w, -6, 3.5, 0), box(.3, 7, 14, w, 6, 3.5, 0));
+  s.add(box(12, .1, 14, M(0xffffff, { map: grain('#7c5c46', [12, 14]), roughness: .7 }), 0, -.05, 0)); s.add(box(.3, 7, 14, w, -6, 3.5, 0), box(.3, 7, 14, w, 6, 3.5, 0));
   s.add(box(1.1, 7, .3, w, -5.45, 3.5, -5), box(8.8, 7, .3, w, 1.65, 3.5, -5));
   s.add(box(2.2, 1.7, .3, w, -3.8, .85, -5), box(2.2, 2.4, .3, w, -3.8, 5.8, -5)); for (const x of [-4.85, -2.75]) s.add(box(.12, 2.9, .2, 0xf2f3f3, x, 3.15, -4.95)); for (const y of [1.7, 3.75, 4.6]) s.add(box(2.2, .12, .2, 0xf2f3f3, -3.8, y, -4.95));
   s.add(box(2.5, 4.2, .12, 0xf2f3f3, 0, 2.1, -4.84)); s.door = box(2, 3.9, .16, 0xa3341f, 0, 1.95, -4.78); s.add(s.door); for (const y of [1.05, 2.85]) s.add(box(1.4, 1.35, .06, 0x842816, 0, y, -4.69)); const k = new T.Mesh(new T.SphereGeometry(.11), M(0xffd45e, { metalness: .6, roughness: .3 })); k.position.set(.75, 1.9, -4.6); s.add(k);
@@ -154,3 +154,5 @@ export function room() { // dark living room: door in the back wall, window on t
 }
 export const balloon = (c = 0xff2d3a) => { const g = new T.Group(), b = new T.Mesh(new T.SphereGeometry(.46, 28, 20), M(c, { roughness: .2 })); b.scale.y = 1.18; b.position.y = 2; b.castShadow = true; g.add(b); g.add(box(.02, 1.6, .02, 0xffffff, 0, .7, 0)); return g; };
 export const flat = o => { const g = new T.Group(); for (const c of [...o.children]) if (!c.isLight && !(c.isObject3D && c.type === 'Object3D')) g.add(c); return g; };
+
+export function grain(c, rep) { return tex(256, 256, (g, w, h) => { g.fillStyle = c; g.fillRect(0, 0, w, h); const r = rng(5); for (let i = 0; i < 5200; i++) { g.fillStyle = r() > .5 ? 'rgba(255,255,255,.07)' : 'rgba(0,0,0,.09)'; g.fillRect(r() * w, r() * h, 2.4, 2.4); } }, rep); }
