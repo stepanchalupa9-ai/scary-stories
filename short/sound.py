@@ -3,7 +3,7 @@ import sys, json, numpy as np, re
 from scipy.signal import butter, sosfilt, fftconvolve, resample_poly, stft, istft
 from scipy.io import wavfile
 from piper_tts import PiperVoice, SynthesisConfig
-story = json.load(open(sys.argv[1])); out = sys.argv[3]; SR = 44100; rng = np.random.default_rng(3)
+story = json.load(open(sys.argv[1])); out = sys.argv[3]; __import__("os").makedirs(out, exist_ok=True); SR = 44100; rng = np.random.default_rng(3)
 V = PiperVoice.load(sys.argv[2])
 def bp(x, lo, hi, o=2):
     return sosfilt(butter(o, [lo, hi], 'band', fs=SR, output='sos'), x)
