@@ -46,6 +46,10 @@ def scream(d=1.0):  # distant, broken up by the speaker: synthetic wail
     y = sum(tone(f * k, d) / k for k in (1, 2, 3)) ; return np.tanh(3 * bp(y + .5 * rng.normal(size=n), 700, 3600)) * np.sin(np.pi * u) ** .5
 def pop(): d = .28; return (tone(260 + 900 * np.linspace(0, 1, int(d * SR)) ** .5, d) * E(d, 16) + .5 * bp(rng.normal(size=int(d * SR)), 1500, 7000) * E(d, 34)) * .8
 def sneeze(): d = .42; e = np.sin(np.linspace(0, np.pi, int(d * SR))) ** .6; return (bp(rng.normal(size=int(d * SR)), 900, 6500) * 1.4 + .25 * tone(420 - 200 * np.linspace(0, 1, int(d * SR)), d)) * e * E(d, 5)
+def knock(): d = .22; return (tone(150 + 60 * E(d, 40), d) * E(d, 26) + .9 * bp(rng.normal(size=int(d * SR)), 250, 1600) * E(d, 60)) * 1.3
+def whoosh(): d = .9; u = np.linspace(0, 1, int(d * SR)); return bp(rng.normal(size=int(d * SR)), 300, 2600) * np.sin(np.pi * u) ** 2 * .9
+def grow(): d = .7; u = np.linspace(0, 1, int(d * SR)); return tone(120 + 380 * u ** 1.5 + 14 * np.sin(2 * np.pi * 13 * u), d) * np.sin(np.pi * u) ** .5 * .5
+def stone(): d = .8; return bp(rng.normal(size=int(d * SR)), 90, 900) * (np.repeat(rng.random(int(d * 30) + 2), SR // 30)[:int(d * SR)] > .4) * E(d, 2.5) * 1.6
 MOOD = story.get('mood', 'horror')
 # music box: Brahms' lullaby (public domain), slow and slightly flat
 beat = .62; tune = [(64,.5),(64,.5),(67,2),(64,.5),(64,.5),(67,2),(64,.5),(67,.5),(72,1),(71,1),(69,1),(69,.5),(67,1.5),(62,.5),(64,.5),(65,1),(62,1),(62,.5),(64,.5),(65,2)]; m = 0
@@ -71,7 +75,7 @@ for i, L in enumerate(lines):
     if L.get('quiet'): s = b - .1; duck[int((s - 1.6) * SR):int((s + .6) * SR)] = .12
     if L.get('creak'): add(wet, b - .1, creak(.75), .3)
     if L.get('slam'): add(wet, b - .5, step(), 1.); add(fx, b - .5, boom(), .4); hits.append(b - .5)
-    for k, at in L.get('sfx', []): add(fx if k == 'sneeze' else wet, a + (b - a) * at, {'pop': pop, 'sneeze': sneeze, 'step': step, 'boom': boom, 'creak': creak}[k](), {'sneeze': .5}.get(k, .55))
+    for k, at in L.get('sfx', []): add(fx if k == 'sneeze' else wet, a + (b - a) * at, {'pop': pop, 'sneeze': sneeze, 'step': step, 'boom': boom, 'creak': creak, 'knock': knock, 'whoosh': whoosh, 'grow': grow, 'stone': stone, 'riser': lambda: riser(1.2)}[k](), {'sneeze': .5}.get(k, .55))
     if L.get('steps'): [add(wet, a + .3 + k * .46, step(), .28 + .07 * k) for k in range(6)]
 for k in np.arange(0, T if MOOD == 'horror' else 0, .92): add(fx, k, step(), .10 * (.4 + k / T)); add(fx, k + .24, step(), .07 * (.4 + k / T))
 duck = np.convolve(duck, np.ones(6000) / 6000, 'same')

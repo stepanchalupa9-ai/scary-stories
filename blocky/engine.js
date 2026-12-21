@@ -12,46 +12,58 @@ function rbox(w, h, d, r = .06) { // box with softened edges
 }
 export function box(w, h, d, m, x = 0, y = 0, z = 0, round = 0) { const o = new T.Mesh(round ? rbox(w, h, d, round) : new T.BoxGeometry(w, h, d), typeof m === 'object' ? m : M(m)); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; }
 export function tex(w, h, f, rep) { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; if (rep) { t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(...rep); } return t; }
-const FACES = {}; // open, wide, blink, scared, sneeze, smile
+const FACES = {}; // open smile wide blink blinkflat scared sneeze
 function face(kind, look = 0) {
   const k = kind + look; if (FACES[k]) return FACES[k];
   return FACES[k] = tex(512, 512, (g) => {
-    g.clearRect(0, 0, 512, 512); g.lineCap = 'round'; g.strokeStyle = g.fillStyle = '#17171c';
-    for (const s of [-1, 1]) {
-      const x = 256 + s * 92, y = 215;
-      if (kind.startsWith('blink') || kind === 'sneeze') { g.lineWidth = 17; g.beginPath(); if (kind === 'sneeze') { g.moveTo(x - s * 38, y - 26); g.lineTo(x + s * -(-26), y); g.moveTo(x + s * 26, y); g.lineTo(x - s * 38, y + 26); g.moveTo(x + s * 26, y); } else g.arc(x, y - 8, 38, .25, Math.PI - .25); g.stroke(); continue; }
-      const R = kind === 'wide' || kind === 'scared' ? 62 : 46; g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x, y, R * .86, R * 1.1, 0, 0, 7); g.fill(); g.lineWidth = 9; g.stroke();
-      g.fillStyle = '#17171c'; const p = kind === 'scared' ? 17 : kind === 'wide' ? 24 : 30; g.beginPath(); g.ellipse(x + look * 20, y + 2, p, p * 1.15, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(x + look * 20 + p * .35, y - p * .4, p * .32, 0, 7); g.fill();
-      g.lineWidth = 15; g.beginPath(); const by = y - R * 1.1 - 26; kind === 'scared' ? (g.moveTo(x - s * 42, by - 20), g.lineTo(x + s * 38, by + 8)) : (g.moveTo(x - 36, by), g.quadraticCurveTo(x, by - 16, x + 36, by)); g.stroke();
-    }
-    g.lineWidth = 15; g.fillStyle = '#7a1f27'; g.beginPath();
-    if (kind === 'scared') { for (let i = 0; i <= 6; i++) g[i ? 'lineTo' : 'moveTo'](196 + i * 20, 368 + (i % 2 ? -11 : 11)); g.stroke(); }
-    else if (kind === 'sneeze') { g.ellipse(256, 372, 46, 58, 0, 0, 7); g.fill(); g.stroke(); }
-    else if (kind === 'wide' || kind === 'blinkflat') { g.moveTo(216, 368); g.lineTo(296, 368); g.stroke(); }
-    else { g.arc(256, 322, 66, .35, Math.PI - .35); g.stroke(); }
+    g.lineCap = g.lineJoin = 'round'; g.strokeStyle = g.fillStyle = '#0b0b0d'; const big = kind === 'wide' || kind === 'scared'; if (kind === 'evil') { g.lineWidth = 20; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(256 + s * 122, 122); g.lineTo(256 + s * 40, 164); g.stroke(); } }
+    for (const s of [-1, 1]) { const x = 256 + s * 74, y = 200; g.lineWidth = 15;
+      if (kind.startsWith('blink')) { g.beginPath(); g.moveTo(x - 27, y + 6); g.quadraticCurveTo(x, y + 26, x + 27, y + 6); g.stroke(); continue; }
+      if (kind === 'sneeze') { g.beginPath(); g.moveTo(x + s * 26, y - 24); g.lineTo(x - s * 20, y); g.lineTo(x + s * 26, y + 24); g.stroke(); continue; }
+      if (big) { g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x, y, 40, 54, 0, 0, 7); g.fill(); g.lineWidth = 9; g.stroke(); g.fillStyle = '#0b0b0d'; g.beginPath(); g.ellipse(x + look * 15, y + 2, 15, 21, 0, 0, 7); g.fill(); g.lineWidth = 13; g.beginPath(); if (kind === 'scared') { g.moveTo(x + s * 42, y - 72); g.lineTo(x - s * 34, y - 96); } else { g.moveTo(x - 34, y - 84); g.lineTo(x + 34, y - 84); } g.stroke(); }
+      else { g.beginPath(); g.ellipse(x + look * 13, y, 19, 37, 0, 0, 7); g.fill(); g.fillStyle = kind === 'evil' ? '#ff1f1f' : '#fff'; g.beginPath(); g.ellipse(x + look * 13 + (kind === 'evil' ? 0 : 6), y - (kind === 'evil' ? 0 : 16), kind === 'evil' ? 8 : 6, kind === 'evil' ? 13 : 9, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; } }
+    g.lineWidth = 15; g.beginPath();
+    if (kind === 'scared') { g.ellipse(256, 350, 34, 26, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
+    else if (kind === 'sneeze') { g.ellipse(256, 345, 40, 48, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
+    else if (kind === 'wide' || kind === 'blinkflat') { g.moveTo(212, 345); g.lineTo(300, 345); g.stroke(); }
+    else if (kind === 'evil') { g.moveTo(150, 300); g.quadraticCurveTo(256, 440, 362, 300); g.quadraticCurveTo(256, 356, 150, 300); g.fill(); g.stroke(); }
+    else { g.moveTo(166, 306); g.quadraticCurveTo(256, 398, 346, 306); g.stroke(); g.lineWidth = 11; g.beginPath(); g.moveTo(152, 312); g.lineTo(176, 296); g.moveTo(360, 312); g.lineTo(336, 296); g.stroke(); }
   });
 }
-export function person({ skin = 0xffcf9e, shirt = 0x2f7df6, pants = 0x2c3350, hair = 0x4a2a17, style = 0, glasses = 0, pack = 0, s = 1, mood = 'open' } = {}) {
-  const g = new T.Group(), rig = new T.Group(); g.add(rig); const sk = M(skin), sh = M(shirt), pa = M(pants), ha = M(hair, { roughness: .8 }), part = {};
-  const limb = (n, w, h, m, x, y, m2) => { const p = new T.Group(); p.position.set(x, y, 0); const u = box(w, h * (m2 ? .55 : 1), .48, m, 0, -h * (m2 ? .275 : .5), 0, .07); p.add(u); if (m2) p.add(box(w * .97, h * .47, .46, m2, 0, -h * .765, 0, .07)); rig.add(p); part[n] = p; };
-  limb('legL', .49, 1, pa, -.25, 1, null); limb('legR', .49, 1, pa, .25, 1, null); part.legL.add(box(.5, .16, .56, 0x22232b, 0, -.92, .03)); part.legR.add(box(.5, .16, .56, 0x22232b, 0, -.92, .03));
-  part.body = box(1, 1.02, .5, sh, 0, 1.5, 0, .08); rig.add(part.body); limb('armL', .46, 1, sh, -.74, 1.98, sk); limb('armR', .46, 1, sh, .74, 1.98, sk);
-  const head = new T.Group(); head.position.y = 2.02; rig.add(head); part.head = head; head.add(box(.84, .78, .78, sk, 0, .42, 0, .2));
-  const f = new T.Mesh(new T.PlaneGeometry(.74, .74), new T.MeshStandardMaterial({ transparent: true, roughness: .5, map: face(mood), polygonOffset: true, polygonOffsetFactor: -2 })); f.position.set(0, .4, .396); head.add(f);
-  const h = (...a) => head.add(box(...a)); 
-  if (style === 0) { h(.94, .24, .9, ha, 0, .84, -.02, .1); h(.94, .5, .24, ha, 0, .58, -.36, .08); for (let i = 0; i < 4; i++) h(.2, .16, .16, ha, -.33 + i * .22, .76 - (i % 2) * .04, .4, .05); }
-  if (style === 1) { h(.98, .26, .92, ha, 0, .84, -.02, .1); h(.98, 1.1, .24, ha, 0, .3, -.38, .08); h(.14, .95, .5, ha, -.47, .36, -.12, .05); h(.14, .95, .5, ha, .47, .36, -.12, .05); h(.8, .14, .14, ha, 0, .78, .4, .05); }
-  if (style === 2) { h(.96, .2, .9, ha, 0, .83, 0, .08); for (let i = 0; i < 5; i++) { const q = box(.2, .42, .5, ha, -.36 + i * .18, 1.02, 0, .06); q.rotation.z = .35 - i * .175; head.add(q); } }
-  if (style === 3) { h(.98, .3, .94, ha, 0, .84, 0, .1); h(.7, .08, .46, ha, 0, .74, .56, .03); }
-  if (style === 4) { h(.96, .22, .9, ha, 0, .83, -.02, .1); h(.96, .4, .2, ha, 0, .6, -.38, .08); const b = new T.Mesh(new T.SphereGeometry(.24, 20, 16), ha); b.position.set(0, 1.06, -.22); b.castShadow = true; head.add(b); }
-  if (glasses) for (const q of [-1, 1]) { const r = new T.Mesh(new T.TorusGeometry(.118, .02, 8, 24), M(0x111111)); r.position.set(q * .135, .49, .43); head.add(r); }
-  if (pack) rig.add(box(.78, .84, .34, pack, 0, 1.52, -.42, .1));
+const shirtTex = (c, art) => tex(256, 256, g => { const h = '#' + new T.Color(c).getHexString(); g.fillStyle = h; g.fillRect(0, 0, 256, 256); g.fillStyle = 'rgba(0,0,0,.16)'; g.fillRect(0, 232, 256, 24);
+  if (art === 1) { g.fillStyle = 'rgba(255,255,255,.9)'; g.fillRect(0, 96, 256, 26); g.fillRect(0, 140, 256, 26); }
+  if (art === 2) { g.fillStyle = 'rgba(0,0,0,.35)'; g.beginPath(); g.moveTo(88, 0); g.lineTo(128, 58); g.lineTo(168, 0); g.fill(); g.fillRect(124, 58, 8, 198); g.fillStyle = 'rgba(0,0,0,.2)'; g.fillRect(56, 168, 144, 50); }
+  if (art === 3) { g.fillStyle = '#fff'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, r = i % 2 ? 26 : 62; g.lineTo(128 + r * Math.cos(a), 128 + r * Math.sin(a)); } g.fill(); }
+  if (art === 4) { g.fillStyle = '#fff'; g.beginPath(); g.moveTo(84, 0); g.lineTo(128, 74); g.lineTo(172, 0); g.fill(); g.fillStyle = '#b3202c'; g.beginPath(); g.moveTo(114, 14); g.lineTo(142, 14); g.lineTo(150, 150); g.lineTo(128, 176); g.lineTo(106, 150); g.fill(); } });
+const headGeo = new T.LatheGeometry([[0, 0], [.2, 0], [.27, .03], [.305, .1], [.31, .16], [.31, .46], [.305, .52], [.27, .59], [.2, .62], [0, .62]].map(v => new T.Vector2(...v)), 40);
+const faceGeo = new T.CylinderGeometry(.3135, .3135, .58, 24, 1, true, -.93, 1.86);
+export function person({ skin = 0xf5cd30, shirt = 0x0d69ac, pants = 0x287f47, hair = 0x4a2a17, style = 0, glasses = 0, pack = 0, s = 1, mood = 'open', art = 0, tag = '' } = {}) {
+  const g = new T.Group(), rig = new T.Group(); g.add(rig); const o = { roughness: .42 }, sk = M(skin, o), sh = M(shirt, o), pa = M(pants, o), ha = M(hair, { roughness: .5 }), part = {};
+  const limb = (n, m, x, y, sl) => { const p = new T.Group(); p.position.set(x, y, 0); if (sl) { p.add(box(.498, .5, .498, sl, 0, -.25, 0)); p.add(box(.496, .5, .496, m, 0, -.75, 0)); } else p.add(box(.498, 1, .498, m, 0, -.5, 0)); rig.add(p); part[n] = p; };
+  limb('legL', pa, -.25, 1); limb('legR', pa, .25, 1); limb('armL', sk, -.75, 2, art === 3 ? null : sh); limb('armR', sk, .75, 2, art === 3 ? null : sh);
+  const front = M(0xffffff, { map: shirtTex(shirt, art), ...o }); part.body = box(1, 1, .5, sh, 0, 1.5, 0); part.body.material = [sh, sh, sh, sh, front, sh]; rig.add(part.body);
+  const head = new T.Group(); head.position.y = 2; rig.add(head); part.head = head; const hd = new T.Mesh(headGeo, sk); hd.castShadow = hd.receiveShadow = true; head.add(hd);
+  const f = new T.Mesh(faceGeo, new T.MeshStandardMaterial({ transparent: true, roughness: .42, map: face(mood) })); f.position.y = .31; head.add(f);
+  const h = (w, H, d, x, y, z, rx = 0, rz = 0, ry = 0) => { const q = box(w, H, d, ha, x, y, z, Math.min(w, H) * .28); q.rotation.set(rx, ry, rz); head.add(q); return q; };
+  const ring = (n, r, y, w, H, a0, a1, tilt = 0) => { for (let i = 0; i < n; i++) { const a = a0 + (a1 - a0) * i / (n - 1); h(w, H * (1 + .16 * Math.sin(i * 7)), .1, Math.sin(a) * r, y - (i % 2) * .03, Math.cos(a) * r, 0, 0, a).rotateX(tilt); } };
+  if (style !== 3 && style !== 5) h(.56, .16, .56, 0, .64, -.01);
+  if (style === 0) { ring(15, .32, .47, .15, .36, 1.05, 5.23, .08); for (let i = 0; i < 6; i++) h(.13, .2, .1, -.27 + i * .108, .61 - (i % 2) * .03, .3 - Math.abs(i - 2.5) * .035, -.3, .25 - i * .1); for (let i = 0; i < 5; i++) h(.13, .12, .5, -.22 + i * .11, .72, 0, .08, 0); }
+  if (style === 1) { ring(17, .325, .22, .15, .92, 1.0, 5.28, .03); for (let i = 0; i < 5; i++) h(.15, .16, .1, -.25 + i * .125, .62, .29 - Math.abs(i - 2) * .03, -.25, .12 - i * .06); }
+  if (style === 2) { ring(13, .315, .5, .15, .26, 1.1, 5.18, .1); for (let i = 0; i < 7; i++) for (let k = 0; k < 3; k++) h(.12, .3, .12, -.24 + i * .08, .76 + (k === 1) * .05, .2 - k * .2, .5 - k * .35, .5 - i * .17); }
+  if (style === 3) { const c = new T.Mesh(new T.CylinderGeometry(.33, .345, .22, 32), ha); c.position.y = .62; c.castShadow = true; head.add(c); h(.46, .05, .36, 0, .54, .42, .1); }
+  if (style === 4) { ring(15, .32, .47, .15, .34, 1.05, 5.23, .06); const b = new T.Mesh(new T.SphereGeometry(.19, 20, 16), ha); b.position.set(0, .84, -.12); b.castShadow = true; head.add(b); for (let i = 0; i < 4; i++) h(.16, .13, .1, -.22 + i * .145, .63, .28 - Math.abs(i - 1.5) * .03, -.3); }
+  if (glasses) { const b = M(0x111111, { roughness: .3 }); for (const q of [-1, 1]) { const r = new T.Mesh(new T.TorusGeometry(.085, .016, 8, 24), b); r.position.set(q * .1, .39, .32); r.rotation.y = q * .28; head.add(r); } head.add(box(.05, .02, .02, b, 0, .4, .33)); }
+  if (pack) { rig.add(box(.72, .78, .3, pack, 0, 1.52, -.4, .08)); rig.add(box(.5, .34, .12, new T.Color(pack).multiplyScalar(.7).getHex(), 0, 1.38, -.58, .05)); }
   g.scale.setScalar(s);
-  return Object.assign(g, { part, rig, face: (k, l = 0) => { f.material.map = face(k, l); }, 
-    walk(t, sp = 7, a = .7) { const q = Math.sin(t * sp) * a; part.legL.rotation.x = q; part.legR.rotation.x = -q; part.armL.rotation.x = -q; part.armR.rotation.x = q; rig.position.y = Math.abs(Math.cos(t * sp)) * .06; },
-    idle(t, p = 0) { part.head.rotation.z = Math.sin(t * 1.7 + p) * .035; part.body.scale.y = 1 + Math.sin(t * 2.4 + p) * .008; part.armL.rotation.z = -.05 - Math.sin(t * 2 + p) * .03; part.armR.rotation.z = .05 + Math.sin(t * 2 + p) * .03; part.armL.rotation.x = part.armR.rotation.x = part.legL.rotation.x = part.legR.rotation.x = 0; } });
+  const P = Object.assign(g, { part, rig, tag, face: (k, l = 0) => { const q = face(k, Math.sign(l)); if (f.material.map !== q) f.material.map = q; },
+    walk(t, sp = 9, a = .85) { const q = Math.sin(t * sp) * a; part.legL.rotation.x = q; part.legR.rotation.x = -q; part.armL.rotation.x = -q; part.armR.rotation.x = q; part.armL.rotation.z = part.armR.rotation.z = 0; rig.position.y = 0; rig.rotation.x = 0; },
+    jump() { part.armL.rotation.x = part.armR.rotation.x = -Math.PI * .97; part.legL.rotation.x = .25; part.legR.rotation.x = -.25; },
+    idle(t, p = 0) { const q = Math.sin(t * 1.9 + p); part.head.rotation.z = q * .012; part.armL.rotation.z = -.02 - Math.abs(q) * .035; part.armR.rotation.z = .02 + Math.abs(q) * .035; part.armL.rotation.x = q * .04; part.armR.rotation.x = -q * .04; part.legL.rotation.x = part.legR.rotation.x = 0; rig.position.y = 0; },
+    tint(c, k) { g.traverse(o => { if (!o.isMesh || o === f) return; for (const m of [].concat(o.material)) { m.c0 ??= m.color.clone(); if (m.m0 === undefined) m.m0 = m.map; m.color.copy(m.c0).lerp(new T.Color(c), k); const w = k > .55 ? null : m.m0; if (m.map !== w) { m.map = w; m.needsUpdate = true; } } }); } });
+  return P;
 }
-export const LOOKS = [{ skin: 0xf3c19a, shirt: 0xff5a5f, pants: 0x27406b, hair: 0x2a1a12, style: 1 }, { skin: 0x8d5a3a, shirt: 0xffb400, pants: 0x3a3a45, hair: 0x17110f, style: 2 }, { skin: 0xffd9b3, shirt: 0x22b573, pants: 0x5b4636, hair: 0xd98e32, style: 0 }, { skin: 0xc98a5e, shirt: 0x9b5de5, pants: 0x22304f, hair: 0x3b2314, style: 4 }, { skin: 0xf5cba7, shirt: 0x00b4d8, pants: 0x444b5e, hair: 0xc0392b, style: 3 }, { skin: 0x6f452c, shirt: 0xff7bac, pants: 0x2f3e46, hair: 0x120d0b, style: 1 }, { skin: 0xffd1a8, shirt: 0xf4f1de, pants: 0x3d5a80, hair: 0x7f5539, style: 2 }];
+export const LOOKS = [{ skin: 0xffcc99, shirt: 0xc4281c, pants: 0x1b2a35, hair: 0x2a1a12, style: 1, art: 1, tag: 'mika_plays' }, { skin: 0x7c5c46, shirt: 0xf5cd30, pants: 0x635f62, hair: 0x17110f, style: 2, art: 3, tag: 'turbo_zed44' }, { skin: 0xf5cd30, shirt: 0x0d69ac, pants: 0x4b974b, hair: 0x6b3d1e, style: 0, tag: 'noodle_king' }, { skin: 0xcc8e69, shirt: 0x6b327c, pants: 0x1b2a35, hair: 0x3b2314, style: 4, art: 2, tag: 'lunaberry09' }, { skin: 0xffcc99, shirt: 0x12eed4, pants: 0x27466f, hair: 0xc4281c, style: 3, art: 1, tag: 'CaptainWaffle' }, { skin: 0x694028, shirt: 0xff66cc, pants: 0x2b2b33, hair: 0x120d0b, style: 1, art: 3, tag: 'ivy_blox3' }, { skin: 0xf5cd30, shirt: 0xf2f3f3, pants: 0x0d69ac, hair: 0xd7a94b, style: 2, art: 2, tag: 'pixelpeet' }];
+export const studTex = (c, rep, n = 4) => tex(256, 256, g => { g.fillStyle = c; g.fillRect(0, 0, 256, 256); const q = 256 / n; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const x = (i + .5) * q, y = (j + .5) * q, r = q * .29; g.fillStyle = 'rgba(0,0,0,.26)'; g.beginPath(); g.arc(x + q * .05, y + q * .07, r, 0, 7); g.fill(); g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.strokeStyle = 'rgba(255,255,255,.3)'; g.lineWidth = q * .035; g.beginPath(); g.arc(x, y, r * .95, 2.6, 5.2); g.stroke(); } }, rep);
 const studs = (c, d) => tex(128, 128, (g) => { g.fillStyle = c; g.fillRect(0, 0, 128, 128); g.fillStyle = d; g.fillRect(0, 0, 128, 3); g.fillRect(0, 0, 3, 128); });
 export function house(c, roof, w = 6, h = 5, d = 5, lit = 0) {
   const g = new T.Group(); g.add(box(w, h, d, c, 0, h / 2, 0)); g.add(box(w + .3, .35, d + .3, 0xf5f0e6, 0, .17, 0));
@@ -61,26 +73,26 @@ export function house(c, roof, w = 6, h = 5, d = 5, lit = 0) {
   for (const x of [-w / 3.1, w / 3.1]) for (const y of h > 4.5 ? [1.7, 3.9] : [1.9]) { g.add(box(1.3, 1.3, .1, 0xffffff, x, y, d / 2 + .02)); g.add(box(1.06, 1.06, .1, gl, x, y, d / 2 + .06)); g.add(box(.07, 1.06, .05, 0xffffff, x, y, d / 2 + .12)); g.add(box(1.06, .07, .05, 0xffffff, x, y, d / 2 + .12)); }
   g.add(box(.7, 1.8, .7, 0xa3543c, w / 4, h + 1.9, -.6)); return g;
 }
-export function tree(s = 1, c = 0x46a758) { const g = new T.Group(); g.add(box(.5, 2, .5, 0x7a4a2b, 0, 1, 0)); g.add(box(2.4, 1.3, 2.4, c, 0, 2.5, 0, .2)); g.add(box(1.8, 1.1, 1.8, c, .1, 3.5, 0, .2)); g.add(box(1, .8, 1, c, 0, 4.3, 0, .2)); g.scale.setScalar(s); return g; }
+export function tree(s = 1, c = 0x46a758) { const g = new T.Group(); g.add(box(.5, 2, .5, 0x7a4a2b, 0, 1, 0)); g.add(box(2.4, 1.2, 2.4, c, 0, 2.6, 0)); g.add(box(1.7, 1, 1.7, c, 0, 3.7, 0)); g.add(box(.9, .8, .9, c, 0, 4.6, 0)); g.scale.setScalar(s); return g; }
 export function world({ night = 0 } = {}) {
   const s = new T.Scene(); const top = night ? 0x070b22 : 0x3f9bf0, bot = night ? 0x2a2a5c : 0xcdeeff;
   s.background = tex(16, 512, (g, w, h) => { const q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, '#' + top.toString(16).padStart(6, 0)); q.addColorStop(.62, '#' + bot.toString(16).padStart(6, 0)); g.fillStyle = q; g.fillRect(0, 0, w, h); }); s.fog = new T.Fog(bot, night ? 26 : 34, night ? 95 : 95);
   s.add(new T.HemisphereLight(night ? 0x5566cc : 0xcfe8ff, night ? 0x10122a : 0x7fa86a, night ? 1.5 : 1.35));
   const sun = new T.DirectionalLight(night ? 0x90a4ff : 0xfff0d2, night ? 1.1 : 3.1); sun.position.set(-11, 17, 13); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 70 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; sun.shadow.radius = 4; s.add(sun, sun.target); s.sun = sun; return s;
 }
-export function ground(s, c = '#67bd5c', d = '#5cae52') { const m = new T.Mesh(new T.PlaneGeometry(200, 200), M(0xffffff, { map: tex(128, 128, g => { g.fillStyle = c; g.fillRect(0, 0, 128, 128); g.fillStyle = d; g.fillRect(0, 0, 64, 64); g.fillRect(64, 64, 64, 64); }, [50, 50]), roughness: .95 })); m.rotation.x = -Math.PI / 2; m.receiveShadow = true; s.add(m); return m; }
+export function ground(s, c = '#67bd5c', d = '#5cae52') { const m = new T.Mesh(new T.PlaneGeometry(200, 200), M(0xffffff, { map: studTex(c, [100, 100]), roughness: .95 })); m.rotation.x = -Math.PI / 2; m.receiveShadow = true; s.add(m); return m; }
 export function town(night = 0) {
-  const s = world({ night }); ground(s, night ? '#2e5a45' : '#67bd5c', night ? '#29523f' : '#5cae52'); const r = rng(7);
-  const rd = box(7, .06, 160, M(0x4a4d57, { roughness: .95 }), 0, .03, -40); s.add(rd); for (const x of [-4.6, 4.6]) s.add(box(2.2, .22, 160, M(0xcfd2d6, { map: studs('#d5d8dc', '#b9bdc3'), roughness: .9 }), x, .11, -40)); for (let z = 20; z > -110; z -= 5) s.add(box(.26, .02, 2.4, 0xfff3c4, 0, .075, z));
+  const s = world({ night }); ground(s, night ? '#2c5a35' : '#4b974b', night ? '#29523f' : '#5cae52'); const r = rng(7);
+  const rd = box(7, .06, 160, M(0xffffff, { map: studTex('#5b5d69', [3.5, 80]), roughness: .8 }), 0, .03, -40); s.add(rd); for (const x of [-4.6, 4.6]) s.add(box(2.2, .22, 160, M(0xcfd2d6, { map: studTex('#a3a2a5', [1, 80]), roughness: .9 }), x, .11, -40)); for (let z = 20; z > -110; z -= 5) s.add(box(.26, .02, 2.4, 0xfff3c4, 0, .075, z));
   const C = [0xffa69e, 0xfaf3dd, 0x8ecae6, 0xffd166, 0xb8e0d2, 0xcdb4db, 0xf4a261], R = [0xb23a48, 0x34507a, 0x7a3b69, 0x2d6a4f]; s.houses = [];
   for (let i = 0; i < 9; i++) for (const q of [-1, 1]) { const h = house(C[(i * 2 + (q > 0)) % 7], R[(i + (q > 0)) % 4], 6, i % 3 ? 5 : 4.2, 5, night); h.position.set(q * 8.3, 0, 1 - i * 8); h.rotation.y = -q * Math.PI / 2; s.add(h); s.houses.push(h); const t = tree(.75 + r() * .4, r() > .5 ? 0x46a758 : 0x5dbb63); t.position.set(q * (5.9 + r() * .5), 0, -3 - i * 8); s.add(t); s.houses.push(t); }
   for (let i = 0; i < 5; i++) for (const q of [-1, 1]) { const p = new T.Group(); p.add(box(.16, 4.2, .16, 0x2f3440, 0, 2.1, 0)); p.add(box(.9, .14, .3, 0x2f3440, -q * .35, 4.2, 0)); p.add(box(.5, .1, .24, M(0xfff1c0, { emissive: 0xffd98a, emissiveIntensity: night ? 5 : .4 }), -q * .5, 4.1, 0)); p.position.set(q * 3.8, .2, 1 - i * 12); s.add(p); if (night && i < 2) { const l = new T.PointLight(0xffc874, 26, 13, 1.7); l.position.set(q * 3.2, 3.8, 1 - i * 12); s.add(l); } }
   if (!night) for (let i = 0; i < 9; i++) { const c = new T.Group(); for (let k = 0; k < 4; k++) c.add(box(3 + r() * 3, 1.3 + r(), 2, M(0xffffff, { emissive: 0xffffff, emissiveIntensity: .35, fog: false }), k * 2 - 3, r() * 1.2, 0, .3)); c.traverse(o => o.castShadow = false); c.position.set(-34 + r() * 68, 19 + r() * 17, -55 - r() * 20); s.add(c); }
   return s;
 }
-export function classroom({ desks = 1 } = {}) {
+export function classroom({ desks = 1, rule = "DON'T BLINK" } = {}) {
   const s = world(); s.background = new T.Color(0xbfe3ff); s.fog = null; const w = M(0xf6e7c1, { roughness: .9 }); const fl = box(16, .1, 18, M(0xffffff, { map: tex(256, 256, g => { for (let i = 0; i < 8; i++) { g.fillStyle = ['#c98f56', '#d29a61', '#c2864d'][i % 3]; g.fillRect(0, i * 32, 256, 31); } }, [3, 4]), roughness: .7 }), 0, -.05, 0); s.add(fl);
-  s.add(box(16, 8, .3, w, 0, 4, -7)); s.add(box(.3, 8, 18, w, 7, 4, 0)); s.add(box(16, 1.3, .34, 0x6fb7c9, 0, .65, -6.98)); s.add(box(9, 4, .16, 0x8a5a34, 0, 4, -6.8)); s.add(box(8.6, 3.6, .1, M(0xffffff, { map: tex(1024, 430, (g, W, H) => { g.fillStyle = '#23624a'; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(255,255,255,.05)'; for (let i = 0; i < 9; i++) g.fillRect(i * 130, 40 + i * 25, 200, 26); g.fillStyle = '#f5f7f0'; g.font = 'bold 104px Marker'; g.textAlign = 'center'; g.fillText('RULE #1', W / 2, 170); g.font = '86px Marker'; g.fillText("DON'T BLINK", W / 2, 315); }), roughness: .9 }), 0, 4, -6.7));
+  s.add(box(16, 8, .3, w, 0, 4, -7)); s.add(box(.3, 8, 18, w, 7, 4, 0)); s.add(box(16, 1.3, .34, 0x6fb7c9, 0, .65, -6.98)); s.add(box(9, 4, .16, 0x8a5a34, 0, 4, -6.8)); s.add(box(8.6, 3.6, .1, M(0xffffff, { map: tex(1024, 430, (g, W, H) => { g.fillStyle = '#23624a'; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(255,255,255,.05)'; for (let i = 0; i < 9; i++) g.fillRect(i * 130, 40 + i * 25, 200, 26); g.fillStyle = '#f5f7f0'; g.font = 'bold 104px Marker'; g.textAlign = 'center'; g.fillText('RULE #1', W / 2, 170); g.font = '86px Marker'; g.fillText(rule, W / 2, 315); }), roughness: .9 }), 0, 4, -6.7));
   s.add(box(3.4, 1.3, 1.3, 0xa96b3c, 3.4, .65, -4.6, .05)); s.add(box(.5, .5, .5, 0xe63946, 2.6, 1.55, -4.6, .2));
   s.desks = []; if (desks) for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { const d = new T.Group(); d.add(box(1.7, .12, 1, 0xe0a868, 0, 1.25, 0, .04)); for (const x of [-.72, .72]) d.add(box(.1, 1.2, .8, 0x5c6370, x, .6, 0)); d.position.set(-4.6 + c * 3, 0, -1.6 + r * 2.9); s.add(d); s.desks.push(d.position); }
   s.sun.position.set(-9, 13, 9); return s;
@@ -96,3 +108,49 @@ export function captions(g, J, t, KEY, y0) {
     const q = Math.min(1, (t - c[0].a + .03) / .14), k = 1 + .22 * (1 - q) ** 2 * Math.cos(q * 5); g.save(); g.translate(540, y0); g.scale(k, k); g.rotate((i % 2 ? 1 : -1) * .012); let x = -tw() / 2; g.textBaseline = 'middle'; g.lineJoin = 'round';
     ws.forEach((w, j) => { const on = c[j].a - .04 <= t, L = g.measureText(w).width; if (on || !(key[j] || c[0].r)) { g.shadowColor = c[0].r ? '#5effa0' : 'rgba(0,0,0,.55)'; g.shadowBlur = 22; g.shadowOffsetY = c[0].r ? 0 : 8; g.lineWidth = sz * .17; g.strokeStyle = '#0c0d14'; g.strokeText(w, x, 0); g.shadowColor = 'transparent'; g.fillStyle = c[0].r ? '#a9ffc8' : key[j] ? '#ffd61f' : on ? '#fff' : '#a9adbb'; g.fillText(w, x, 0); } x += L + sp(); }); g.restore(); return; }
 }
+
+// --- game-style overlay: name tags, chat bubbles, player list, controls (own drawings)
+export function overlay(g, scene, cam, t, U = {}) {
+  const v = new T.Vector3(), rr = (x, y, w, h, r, f) => { g.fillStyle = f; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill(); }; g.textBaseline = 'middle';
+  scene.updateMatrixWorld(); scene.traverse(p => { if (!p.part || !p.visible || p.scale.y < .3) return; let q = p.parent, ok = 1; while (q) { if (!q.visible) ok = 0; q = q.parent; } if (!ok) return; v.set(0, 2.98, 0).applyMatrix4(p.matrixWorld); const d = v.distanceTo(cam.position); v.project(cam); if (v.z > 1 || d > 24 || d < 2.4) return; const x = (v.x + 1) * 540, y = (1 - v.y) * 960; g.textAlign = 'center';
+    if (p.tag && !p.say) { g.font = `600 ${Math.max(20, Math.min(36, 230 / d + 8))}px Inter`; g.lineWidth = 5; g.lineJoin = 'round'; g.strokeStyle = 'rgba(0,0,0,.55)'; g.strokeText(p.tag, x, y); g.fillStyle = '#fff'; g.fillText(p.tag, x, y); }
+    if (p.say) { g.font = '600 40px Inter'; const w = Math.min(640, g.measureText(p.say).width + 56), X = Math.max(20 + w / 2, Math.min(1060 - w / 2, x)); rr(X - w / 2, y - 92, w, 80, 24, 'rgba(250,250,252,.96)'); g.beginPath(); g.moveTo(x - 16, y - 13); g.lineTo(x + 16, y - 13); g.lineTo(x, y + 10); g.fill(); g.fillStyle = '#23252b'; g.fillText(p.say, X, y - 51); } });
+  if (U.clean) return; g.textAlign = 'left'; const B = 'rgba(18,18,21,.62)';
+  rr(36, 176, 84, 84, 42, B); g.fillStyle = '#fff'; for (let i = 0; i < 3; i++) g.fillRect(60, 201 + i * 15, 36, 5); rr(134, 176, 84, 84, 42, B); rr(154, 200, 44, 30, 9, '#fff'); g.beginPath(); g.moveTo(164, 228); g.lineTo(180, 228); g.lineTo(164, 242); g.fillStyle = '#fff'; g.fill();
+  const P = U.players || [], y0 = 176; rr(716, y0, 330, 58 + P.length * 50, 16, B); g.font = '700 26px Inter'; g.fillStyle = '#fff'; g.fillText('Players', 738, y0 + 30); g.textAlign = 'right'; g.fillText(U.stat || 'Days', 1024, y0 + 30);
+  P.forEach((p, i) => { const y = y0 + 82 + i * 50, off = p[2] && t > p[2]; g.globalAlpha = off ? .35 : 1; if (i === 0) rr(724, y - 23, 314, 46, 10, 'rgba(255,255,255,.14)'); g.font = '500 26px Inter'; g.fillStyle = '#fff'; g.textAlign = 'left'; g.fillText(p[0], 738, y); g.textAlign = 'right'; g.fillText(off ? '-' : p[1], 1024, y); g.globalAlpha = 1; });
+  g.textAlign = 'left'; const C = (U.chat || []).filter(c => t >= c[0]).slice(-3); C.forEach((c, i) => { g.font = '600 27px Inter'; const n = c[1] + ': ', w = g.measureText(n + c[2]).width + 30, y = 300 + i * 48; rr(36, y - 21, Math.min(w, 660), 43, 9, 'rgba(18,18,21,.5)'); g.fillStyle = c[3] || '#7fd0ff'; g.fillText(n, 50, y); g.fillStyle = '#fff'; g.fillText(c[2], 50 + g.measureText(n).width, y); });
+  g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,.4)'; g.fillStyle = 'rgba(18,18,21,.25)'; g.beginPath(); g.arc(190, 1640, 112, 0, 7); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,.45)'; g.beginPath(); g.arc(190 + Math.sin(t * 2.3) * 20, 1612 + Math.cos(t * 1.7) * 12, 46, 0, 7); g.fill(); g.textAlign = 'left';
+}
+// --- short helpers for episodes
+export const V = (...a) => new T.Vector3(...a);
+export const put = (s, o, x = 0, z = 0, r = 0, y = 0) => { o.position.set(x, y, z); o.rotation.y = r; s.add(o); return o; };
+export const cam = (c, a, b, la, lb, k) => { k = ease(k); c.position.set(...a.map((v, i) => lerp(v, b[i], k))); c.lookAt(...la.map((v, i) => lerp(v, lb[i], k))); };
+export const face2 = (p, x, z) => { p.rotation.y = Math.atan2(x - p.position.x, z - p.position.z); };
+export const HERO = { skin: 0xf5cd30, shirt: 0xc4281c, pants: 0x0d69ac, hair: 0x6b3d1e, style: 0, art: 2, tag: 'bacon_ben12' };
+
+export function park(night = 0) {
+  const s = world({ night }); ground(s, night ? '#2c5a35' : '#4b974b'); const path = box(5, .06, 60, M(0xffffff, { map: studTex('#d7c59a', [2.5, 30]), roughness: .85 }), 0, .03, -18); s.add(path);
+  for (let i = 0; i < 16; i++) { const t = tree(.9 + (i * 37 % 10) / 14, i % 3 ? 0x4b974b : 0x6fae3d); put(s, t, (i % 2 ? 1 : -1) * (7 + (i * 53 % 40) / 10), 2 - i * 3.2); }
+  for (const q of [-1, 1]) for (let i = 0; i < 3; i++) { const b = new T.Group(); b.add(box(.5, .16, 2.2, 0xa05f35, 0, .75, 0)); b.add(box(.12, .8, 2.2, 0xa05f35, q * .3, 1.25, 0)); for (const z of [-.9, .9]) b.add(box(.45, .7, .14, 0x55575e, 0, .35, z)); put(s, b, q * 3.4, -3.5 - i * 8); }
+  return s;
+}
+export const plinth = () => box(1.9, .8, 1.5, M(0xffffff, { map: studTex('#a3a2a5', [2, 1]), roughness: .8 }), 0, .4, 0);
+export function hallway(sign = 'LINE STARTS HERE') {
+  const s = world(); s.background = new T.Color(0xdfe9ee); s.fog = new T.Fog(0xdfe9ee, 22, 60); s.sun.position.set(-4, 16, 12); s.add(box(9, .1, 80, M(0xffffff, { map: tex(128, 128, g => { g.fillStyle = '#e9e4d8'; g.fillRect(0, 0, 128, 128); g.fillStyle = '#c9d6dc'; g.fillRect(0, 0, 64, 64); g.fillRect(64, 64, 64, 64); }, [3, 26]), roughness: .35 }), 0, -.05, -24));
+  for (const q of [-1, 1]) { const w = box(.3, 7, 80, M(0xf3ead2, { roughness: .9 }), q * 4.6, 3.5, -24); w.castShadow = false; s.add(w); for (let i = 0; i < 34; i++) { const l = box(.5, 3.6, 1.12, i % 5 === 4 ? 0xf2f3f3 : 0x0d69ac, q * 4.25, 1.85, 9 - i * 1.18); l.castShadow = false; s.add(l); s.add(box(.06, .5, .1, 0xc8ccd2, q * 3.97, 1.9, 8.7 - i * 1.18)); for (let k = 0; k < 3; k++) s.add(box(.04, .06, .6, 0x0a4c80, q * 3.98, 3 + k * .16, 9 - i * 1.18)); } }
+  for (let i = 0; i < 7; i++) { const l = box(2.2, .1, .8, M(0xffffff, { emissive: 0xffffff, emissiveIntensity: 1.2 }), 0, 6.9, 4 - i * 7); l.castShadow = false; s.add(l); }
+  s.add(box(9.4, 7, .3, 0xf3ead2, 0, 3.5, -30)); return s;
+}
+export function room() { // dark living room: door in the back wall, window on the left, closet on the right
+  const s = world({ night: 1 }); s.background = new T.Color(0x0a0d22); s.fog = null; s.sun.intensity = .35; const w = M(0x8d9bb5, { roughness: .9 }), wd = 0x7a4a2b;
+  s.add(box(12, .1, 14, M(0xffffff, { map: studTex('#7c5c46', [12, 14]), roughness: .7 }), 0, -.05, 0)); s.add(box(.3, 7, 14, w, -6, 3.5, 0), box(.3, 7, 14, w, 6, 3.5, 0));
+  s.add(box(1.1, 7, .3, w, -5.45, 3.5, -5), box(8.8, 7, .3, w, 1.65, 3.5, -5));
+  s.add(box(2.2, 1.7, .3, w, -3.8, .85, -5), box(2.2, 2.4, .3, w, -3.8, 5.8, -5)); for (const x of [-4.85, -2.75]) s.add(box(.12, 2.9, .2, 0xf2f3f3, x, 3.15, -4.95)); for (const y of [1.7, 3.75, 4.6]) s.add(box(2.2, .12, .2, 0xf2f3f3, -3.8, y, -4.95));
+  s.add(box(2.5, 4.2, .12, 0xf2f3f3, 0, 2.1, -4.84)); s.door = box(2, 3.9, .16, 0xa3341f, 0, 1.95, -4.78); s.add(s.door); for (const y of [1.05, 2.85]) s.add(box(1.4, 1.35, .06, 0x842816, 0, y, -4.69)); const k = new T.Mesh(new T.SphereGeometry(.11), M(0xffd45e, { metalness: .6, roughness: .3 })); k.position.set(.75, 1.9, -4.6); s.add(k);
+  const c = new T.Group(); c.add(box(2.6, 4.6, 1.2, wd, 0, 2.3, 0)); s.cl = []; for (const q of [-1, 1]) { const h = new T.Group(); h.position.set(q * 1.2, 2.3, .62); h.add(box(1.18, 4.3, .1, 0x9a6238, -q * .6, 0, 0)); h.add(box(.08, .5, .1, 0xffd45e, -q * 1.08, 0, .08)); for (let i = 0; i < 5; i++) h.add(box(.9, .1, .04, 0x6b4122, -q * .6, 1.6 - i * .28, .07)); c.add(h); s.cl.push(h); } c.add(box(2.36, 4.3, .02, M(0x000000, { roughness: 1 }), 0, 2.3, .6)); put(s, c, 4.1, -4.1); 
+  s.add(box(3.4, .5, 1.3, 0x2f6f8f, -3.6, .6, 1.2), box(3.4, 1.2, .4, 0x2f6f8f, -3.6, 1.2, 1.9)); s.add(box(4.6, .03, 3.4, 0xb23b3b, 0, .02, -1.6)); s.add(box(.12, 2.6, .12, 0x222222, 2, 1.3, -4.3)); s.add(box(.8, .7, .8, M(0xffe2a0, { emissive: 0xffb84d, emissiveIntensity: 1.3 }), 2, 2.8, -4.3));
+  const l = new T.PointLight(0xffdcae, 24, 14, 1.5); l.position.set(1.9, 3.1, -3.2); l.castShadow = true; l.shadow.bias = -.004; s.add(l); s.lamp = l; const m = new T.PointLight(0xe3e8ff, 46, 18, 1.4); m.position.set(-1.6, 4.8, 5); s.add(m); return s;
+}
+export const balloon = (c = 0xff2d3a) => { const g = new T.Group(), b = new T.Mesh(new T.SphereGeometry(.46, 28, 20), M(c, { roughness: .2 })); b.scale.y = 1.18; b.position.y = 2; b.castShadow = true; g.add(b); g.add(box(.02, 1.6, .02, 0xffffff, 0, .7, 0)); return g; };
+export const flat = o => { const g = new T.Group(); for (const c of [...o.children]) if (!c.isLight && !(c.isObject3D && c.type === 'Object3D')) g.add(c); return g; };

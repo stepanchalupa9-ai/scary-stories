@@ -1,0 +1,101 @@
+{
+ "title": "In This Town, STANDING STILL Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if you stop moving, you turn to stone.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if you stop moving, you turn to stone.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "In this town, if you STOP moving, you turn to STONE.",
+   "sfx": [
+    [
+     "stone",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So everybody walks. Even in their sleep.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So everybody walks. Even in their SLEEP."
+  },
+  {
+   "t": "I thought the statues in the park were just decorations.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "I thought the STATUES in the park were just decorations."
+  },
+  {
+   "t": "Then I saw my best friend's face.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then I saw my BEST FRIEND'S face.",
+   "hit": 1
+  },
+  {
+   "t": "I stopped to look. Only for a second.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "I STOPPED to look. Only for a second.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And my feet went grey.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And my feet went GREY.",
+   "sfx": [
+    [
+     "stone",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Then the statue whispered.",
+   "shot": "-",
+   "gap": 0.25,
+   "quiet": 1
+  },
+  {
+   "t": "Run. It isn't the town that does this.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I looked behind me.",
+   "shot": "-",
+   "gap": 0.35,
+   "quiet": 1
+  },
+  {
+   "t": "Every statue in the park had turned around.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every STATUE in the park had TURNED AROUND.",
+   "hit": 1
+  },
+  {
+   "t": "So I started running. And I can never, ever stop.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So I started RUNNING. And I can never, ever STOP."
+  }
+ ]
+}

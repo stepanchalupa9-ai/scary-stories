@@ -1,0 +1,139 @@
+{
+ "title": "NEVER Open The Door After TWO Knocks... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if somebody knocks twice, never open the door.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if you hear two knocks, never open the door.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "In this town, if you hear TWO KNOCKS, NEVER open the door.",
+   "sfx": [
+    [
+     "knock",
+     0.48
+    ],
+    [
+     "knock",
+     0.56
+    ]
+   ]
+  },
+  {
+   "t": "Friends always knock three times.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Friends always knock THREE times.",
+   "sfx": [
+    [
+     "knock",
+     0.7
+    ],
+    [
+     "knock",
+     0.82
+    ],
+    [
+     "knock",
+     0.94
+    ]
+   ]
+  },
+  {
+   "t": "Last night, I heard one.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Last night, I heard ONE.",
+   "quiet": 1,
+   "sfx": [
+    [
+     "knock",
+     1.05
+    ]
+   ]
+  },
+  {
+   "t": "Two.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "TWO.",
+   "sfx": [
+    [
+     "knock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And then, nothing.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And then, NOTHING.",
+   "quiet": 1
+  },
+  {
+   "t": "I looked outside. It was my mom.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I looked outside. It was MY MOM."
+  },
+  {
+   "t": "Let me in, sweetie. It's cold.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "But my mom was standing right behind me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But my mom was standing right BEHIND ME.",
+   "hit": 1
+  },
+  {
+   "t": "She said, don't open it. I heard it too.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She said, DON'T open it. I heard it too."
+  },
+  {
+   "t": "Then came the third knock.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "Then came the THIRD knock.",
+   "sfx": [
+    [
+     "knock",
+     1.1
+    ]
+   ]
+  },
+  {
+   "t": "From inside the closet.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "From INSIDE the closet.",
+   "hit": 1,
+   "sfx": [
+    [
+     "creak",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "So please. Count the knocks.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So please. COUNT the KNOCKS."
+  }
+ ]
+}

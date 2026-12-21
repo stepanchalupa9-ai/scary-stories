@@ -1,0 +1,109 @@
+{
+ "title": "In This School, Being LAST Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this school, the last person in line disappears.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this school, the last person in line disappears.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "In this school, the LAST person in line DISAPPEARS.",
+   "sfx": [
+    [
+     "pop",
+     0.84
+    ]
+   ]
+  },
+  {
+   "t": "So every morning, we run.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So every morning, we RUN."
+  },
+  {
+   "t": "Today, I tripped.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Today, I TRIPPED.",
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I was last.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I was LAST.",
+   "hit": 1
+  },
+  {
+   "t": "I closed my eyes, and waited.",
+   "shot": "-",
+   "gap": 0.6,
+   "quiet": 1
+  },
+  {
+   "t": "But nothing happened.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But NOTHING happened."
+  },
+  {
+   "t": "Then I heard footsteps. Behind me.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Then I heard FOOTSTEPS. BEHIND me.",
+   "sfx": [
+    [
+     "step",
+     0.7
+    ],
+    [
+     "step",
+     0.85
+    ],
+    [
+     "step",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "Don't turn around. You're not last anymore.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "There were seven of us this morning. Now there were eight.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "There were SEVEN of us this morning. Now there were EIGHT."
+  },
+  {
+   "t": "And the new one had my face.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the new one had MY FACE.",
+   "hit": 1
+  },
+  {
+   "t": "So tomorrow, I have to run faster than me.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So tomorrow, I have to run faster than ME."
+  }
+ ]
+}

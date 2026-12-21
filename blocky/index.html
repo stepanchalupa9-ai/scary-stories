@@ -1,13 +1,13 @@
 <!doctype html><style>@font-face{font-family:Cap;src:url(/fonts/Anton-Regular.ttf)}@font-face{font-family:Typew;src:url(/fonts/SpecialElite-Regular.ttf)}body{margin:0}</style><canvas id=o></canvas>
 <script type=module>
-import { T, W, H, captions } from './engine.js';
+import { T, W, H, captions, overlay } from './engine.js';
 const q = new URLSearchParams(location.search), J = await (await fetch('/timing.json')).json(), ep = await import('./episodes/' + q.get('ep') + '.js'), SC = +q.get('scale') || 1;
 await Promise.all([document.fonts.load('80px Cap'), document.fonts.load('80px Typew')]);
 const R = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setPixelRatio(1); R.setSize(W * SC, H * SC); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap; R.toneMapping = T.NeutralToneMapping; R.toneMappingExposure = 1.04;
-const cam = new T.PerspectiveCamera(46, W / H, .1, 200), S = ep.default(J.lines), o = document.getElementById('o'); o.width = W * SC; o.height = H * SC; const g = o.getContext('2d');
+const cam = new T.PerspectiveCamera(46, W / H, .1, 200), S = ep.default(J.lines, ep.UI), o = document.getElementById('o'); o.width = W * SC; o.height = H * SC; const g = o.getContext('2d');
 window.shoot = t => { let i = S.length - 1; while (S[i][0] > t && i) i--; const t1 = S[i + 1] ? S[i + 1][0] : J.T, u = (t - S[i][0]) / (t1 - S[i][0]); S[i][2](t, u, cam);
   let hit = 0; for (const h of J.hits) if (t >= h) hit = Math.max(hit, Math.exp(-(t - h) * 7)); cam.rotateZ(Math.sin(t * 70) * .012 * hit); cam.rotateX(Math.cos(t * 83) * .01 * hit); cam.zoom = 1 + .07 * hit; cam.updateProjectionMatrix(); R.render(S[i][1], cam);
-  g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(R.domElement, 0, 0); g.setTransform(SC, 0, 0, SC, 0, 0); const v = g.createRadialGradient(540, 900, 700, 540, 960, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,10,.42)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
-  const dt = t - S[i][0]; if (i && dt < .1) { g.fillStyle = `rgba(255,255,255,${.35 * (1 - dt / .1)})`; g.fillRect(0, 0, W, H); } captions(g, J, t, ep.KEY, 1370); return o.toDataURL('image/jpeg', .94).slice(23); };
+  g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(R.domElement, 0, 0); g.setTransform(SC, 0, 0, SC, 0, 0); 
+  const dt = t - S[i][0]; if (i && dt < .1) { g.fillStyle = `rgba(255,255,255,${.35 * (1 - dt / .1)})`; g.fillRect(0, 0, W, H); } g.shadowColor = 'transparent'; overlay(g, S[i][1], cam, t, { ...ep.UI, ...S[i][3] }); captions(g, J, t, ep.KEY, S[i][3]?.y ?? 1370); return o.toDataURL('image/jpeg', .94).slice(23); };
 window.ready = 1;
 </script>

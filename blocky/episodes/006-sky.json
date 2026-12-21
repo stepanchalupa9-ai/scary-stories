@@ -1,0 +1,118 @@
+{
+ "title": "In This Town, LOOKING UP Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if you look up, you fall into the sky.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if you look up, you fall into the sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, if you LOOK UP, you FALL into the SKY.",
+   "sfx": [
+    [
+     "whoosh",
+     0.72
+    ]
+   ]
+  },
+  {
+   "t": "So everybody stares at the ground.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So everybody stares at the GROUND."
+  },
+  {
+   "t": "But one day, I let go of my balloon.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "But one day, I let go of my BALLOON.",
+   "sfx": [
+    [
+     "pop",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "And I looked.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I LOOKED.",
+   "hit": 1
+  },
+  {
+   "t": "I fell past the rooftops. Past the clouds.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "I FELL past the rooftops. Past the CLOUDS.",
+   "sfx": [
+    [
+     "whoosh",
+     0.05
+    ],
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And then, I landed.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And then, I LANDED.",
+   "sfx": [
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "In another town. Exactly like mine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In ANOTHER town. EXACTLY like mine."
+  },
+  {
+   "t": "Everybody there was staring at me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody there was staring at ME."
+  },
+  {
+   "t": "You came back. Nobody ever comes back.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio",
+   "quiet": 1
+  },
+  {
+   "t": "Then I looked up, and saw my own house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I looked up, and saw MY OWN house.",
+   "hit": 1
+  },
+  {
+   "t": "And me. Still holding the balloon.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And ME. Still holding the BALLOON."
+  },
+  {
+   "t": "So if you see me up there, please, don't wave.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So if you see me up there, please, DON'T WAVE."
+  }
+ ]
+}

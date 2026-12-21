@@ -1,7 +1,8 @@
-import { T, person, LOOKS, town, classroom, shadowMan, burst, vanish, ease, lerp } from '../engine.js';
+import { T, HERO as H0, person, LOOKS, town, classroom, shadowMan, burst, vanish, ease, lerp } from '../engine.js';
 export const KEY = new Set(['BLINK', 'DISAPPEARS', 'EVER', 'SNEEZED', 'GONE', 'BLINKED', 'WHOLE', 'CLASS', 'SHADOWS', 'ME', 'NEVER', 'WAKE']);
-const HERO = { skin: 0xffd3a6, shirt: 0xffd400, pants: 0x2457c5, hair: 0x5b3216, style: 0, pack: 0xe63946 }, TEACH = { skin: 0xe0ac7e, shirt: 0x6c4ab6, pants: 0x30343f, hair: 0x8d99ae, style: 4, glasses: 1, s: 1.15 };
+const HERO = { ...H0, pack: 0xf5cd30 }, TEACH = { skin: 0xe0ac7e, shirt: 0x6c4ab6, pants: 0x30343f, hair: 0x8d99ae, style: 4, glasses: 1, s: 1.15, art: 4, tag: 'Teacher' };
 const at = (p, x, z, r = 0, y = 0) => { p.position.set(x, y, z); p.rotation.y = r; return p; };
+export const UI = { stat: 'Blinks', players: [['bacon_ben12', 2], ['mika_plays', 0], ['turbo_zed44', 0], ['noodle_king', 0]], chat: [[.3, 'noodle_king', 'DONT BLINK'], [5.8, 'Teacher', 'welcome!!', '#ffd36b'], [12, 'mika_plays', 'bro what', '#ff8f8f']] };
 export default function (L) {
   const a = i => L[i].a, b = i => L[i].b, f = (i, k) => lerp(a(i), b(i), k), S = [];
   const cast = (s, n, fn) => Array.from({ length: n }, (_, i) => { const p = person(LOOKS[i % 7]); fn(p, i); s.add(p); return p; });
@@ -29,8 +30,8 @@ export default function (L) {
     S.push([a(5) - .1, s, (t, u, c) => { P.forEach((p, i) => { p.idle(t, i); p.face('scared'); p.rotation.y = 0; vanish(p, B[i], t - tv[i]); }); SH.forEach(m => m.visible = false); h.visible = false; cam(c, lerp(-1, .6, u), 4.6, lerp(12.6, 11, u), 0, 1.5, 0); }]);
     const eyes = (m, o) => m.traverse(x => { if (x.name === 'eye') x.material.opacity = o; });
     S.push([a(6) - .1, s, (t, u, c) => { P.forEach((p, i) => { p.visible = false; B[i].at(-1); }); h.visible = false; SH.forEach((m, i) => { m.visible = true; m.rotation.y = Math.sin(i * 5) * .5 + 2.4; eyes(m, 0); }); cam(c, lerp(.5, -.4, u), lerp(8.6, 7, u), lerp(9, 7.4, u), 0, 0, .6); }]);
-    S.push([a(7) - .1, s, (t, u, c) => { P.forEach(p => p.visible = false); h.visible = true; h.idle(t); h.face('scared', Math.sin(t * 9) > 0 ? 1 : -1); SH.forEach((m, i) => { const k = ease((t - f(7, .35) - i * .035) / .35), g = Math.atan2(-(h.position.x - m.position.x), -(h.position.z - m.position.z)); m.visible = true; m.rotation.y = lerp(Math.sin(i * 5) * .5 + 2.4, g, k); eyes(m, k > .95 ? 1 : 0); }); cam(c, 0, lerp(8.6, 7.4, ease(u)), lerp(8.4, 6.8, ease(u)), 0, .4, -1.6); }]);
-    S.push([a(8) - .1, s, (t, u, c) => { P.forEach(p => p.visible = false); h.visible = true; h.idle(t); h.face('wide'); s.sun.intensity = 3.1 - 2.3 * ease(u * 3); SH.forEach((m, i) => { m.visible = i < 12; const x = lerp(pos[i].x, ((i % 6) - 2.5) * .95, ease(u * 1.6)), z = lerp(pos[i].z + .95, i < 6 ? -1.2 : .6, ease(u * 1.6)); m.position.set(x, .02 + i * .002, z); m.rotation.y = Math.atan2(-(h.position.x - x), -(h.position.z - z)); eyes(m, 1); }); cam(c, Math.sin(t * 40) * .01, lerp(5, 3.4, ease(u)), lerp(3.6, .4, ease(u)), 0, 1.3, -5); }]);
+    S.push([a(7) - .1, s, (t, u, c) => { P.forEach(p => p.visible = false); h.visible = true; h.idle(t); h.face('scared', Math.sin(t * 9) > 0 ? 1 : -1); B.forEach(q => q.at(-1)); SH.forEach((m, i) => { const k = ease((t - f(7, .35) - i * .035) / .35), g = Math.atan2(-(h.position.x - m.position.x), -(h.position.z - m.position.z)); m.visible = true; m.rotation.y = lerp(Math.sin(i * 5) * .5 + 2.4, g, k); eyes(m, k > .95 ? 1 : 0); }); cam(c, 0, lerp(8.6, 7.4, ease(u)), lerp(8.4, 6.8, ease(u)), 0, .4, -1.6); }]);
+    S.push([a(8) - .1, s, (t, u, c) => { P.forEach(p => p.visible = false); h.visible = true; h.idle(t); h.face('wide'); B.forEach(q => q.at(-1)); s.sun.intensity = 3.1 - 2.3 * ease(u * 3); SH.forEach((m, i) => { m.visible = i < 12; const x = lerp(pos[i].x, ((i % 6) - 2.5) * .95, ease(u * 1.6)), z = lerp(pos[i].z + .95, i < 6 ? -1.2 : .6, ease(u * 1.6)); m.position.set(x, .02 + i * .002, z); m.rotation.y = Math.atan2(-(h.position.x - x), -(h.position.z - z)); eyes(m, 1); }); cam(c, Math.sin(t * 40) * .01, lerp(5, 3.4, ease(u)), lerp(3.6, .4, ease(u)), 0, 1.3, -5); }]);
   }
   { // night town
     const s = town(1), h = at(person(HERO), 0, 2, 0); s.add(h); const k = new T.PointLight(0xbfd0ff, 14, 9, 1.6); k.position.set(1.4, 3.6, 5.2); s.add(k);

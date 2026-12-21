@@ -1,0 +1,129 @@
+{
+ "title": "In This Town, LYING Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, every time you lie, you grow.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, every time you lie, you grow.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "In this town, every time you LIE, you GROW.",
+   "sfx": [
+    [
+     "grow",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I told my teacher I did my homework.",
+   "shot": "-",
+   "gap": 0.2,
+   "sfx": [
+    [
+     "grow",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "I hit the ceiling.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I hit the CEILING.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So only tiny people can be trusted.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So only TINY people can be trusted."
+  },
+  {
+   "t": "Then the smallest person in the world moved in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the SMALLEST person in the world moved in.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Everybody loved him.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Everybody LOVED him."
+  },
+  {
+   "t": "One night, he smiled at me and whispered.",
+   "shot": "-",
+   "gap": 0.25,
+   "quiet": 1
+  },
+  {
+   "t": "I have never told a lie.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He didn't grow.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He DIDN'T grow."
+  },
+  {
+   "t": "But his shadow did.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But his SHADOW did.",
+   "hit": 1,
+   "sfx": [
+    [
+     "grow",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It covered the whole town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It covered the WHOLE TOWN.",
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "So now it's always night here. And everyone says they're fine.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So now it's ALWAYS NIGHT here. And everyone says they're FINE.",
+   "sfx": [
+    [
+     "grow",
+     0.95
+    ]
+   ]
+  }
+ ]
+}
