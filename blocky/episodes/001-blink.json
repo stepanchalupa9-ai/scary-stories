@@ -1,0 +1,155 @@
+{
+ "title": "In This Town, BLINKING Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if you blink, someone disappears.\n\nAn original animated short story with blocky characters. Narrated with a synthetic voice. Not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, if you blink, someone disappears.",
+   "cap": "In this town, if you BLINK, someone DISAPPEARS.",
+   "shot": "hook",
+   "gap": 0.3,
+   "sfx": [
+    [
+     "pop",
+     0.86
+    ]
+   ]
+  },
+  {
+   "t": "So nobody blinks. Ever.",
+   "cap": "So nobody blinks. EVER.",
+   "shot": "stare",
+   "gap": 0.3
+  },
+  {
+   "t": "But on my first day of school, I sneezed.",
+   "cap": "But on my first day of school, I SNEEZED.",
+   "shot": "sneeze",
+   "gap": 0.35,
+   "sfx": [
+    [
+     "sneeze",
+     0.93
+    ],
+    [
+     "pop",
+     1.02
+    ]
+   ]
+  },
+  {
+   "t": "My teacher was gone.",
+   "cap": "My teacher was GONE.",
+   "shot": "gone",
+   "gap": 0.3,
+   "hit": 1
+  },
+  {
+   "t": "I panicked, and blinked again.",
+   "cap": "I panicked, and BLINKED again.",
+   "shot": "panic",
+   "gap": 0.15
+  },
+  {
+   "t": "There went my whole class.",
+   "cap": "There went my WHOLE CLASS.",
+   "shot": "class",
+   "gap": 0.45,
+   "sfx": [
+    [
+     "pop",
+     0.38
+    ],
+    [
+     "pop",
+     0.49
+    ],
+    [
+     "pop",
+     0.6
+    ],
+    [
+     "pop",
+     0.71
+    ],
+    [
+     "pop",
+     0.82
+    ],
+    [
+     "pop",
+     0.93
+    ]
+   ]
+  },
+  {
+   "t": "But their shadows were still there.",
+   "cap": "But their SHADOWS were still there.",
+   "shot": "shadows",
+   "gap": 0.35,
+   "quiet": 1
+  },
+  {
+   "t": "And every single one turned to face me.",
+   "cap": "And every single one turned to face ME.",
+   "shot": "turn",
+   "gap": 0.4,
+   "hit": 1
+  },
+  {
+   "t": "Then they whispered.",
+   "shot": "close",
+   "gap": 0.3
+  },
+  {
+   "t": "You're not blinking. You're waking up.",
+   "fx": "radio",
+   "shot": "close",
+   "gap": 0.6
+  },
+  {
+   "t": "So now, I never close my eyes.",
+   "cap": "So now, I NEVER close my eyes.",
+   "shot": "night",
+   "gap": 0.25
+  },
+  {
+   "t": "Because if I wake up, this whole town is gone.",
+   "cap": "Because if I WAKE UP, this whole town is GONE.",
+   "shot": "vanish",
+   "gap": 0.45,
+   "sfx": [
+    [
+     "pop",
+     0.55
+    ],
+    [
+     "pop",
+     0.68
+    ],
+    [
+     "pop",
+     0.8
+    ],
+    [
+     "pop",
+     0.92
+    ]
+   ]
+  },
+  {
+   "t": "And I really need to blink.",
+   "cap": "And I really need to BLINK.",
+   "shot": "end",
+   "gap": 0.25
+  }
+ ]
+}

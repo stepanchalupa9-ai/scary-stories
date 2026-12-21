@@ -44,12 +44,24 @@ def riser(d): n = int(d * SR); u = np.linspace(0, 1, n); return (bp(rng.normal(s
 def scream(d=1.0):  # distant, broken up by the speaker: synthetic wail
     n = int(d * SR); u = np.linspace(0, 1, n); f = 820 + 260 * np.sin(np.pi * u) + 25 * np.sin(2 * np.pi * 7 * u * d) + 30 * np.interp(np.arange(n), np.linspace(0, n, 60), rng.normal(size=60))
     y = sum(tone(f * k, d) / k for k in (1, 2, 3)) ; return np.tanh(3 * bp(y + .5 * rng.normal(size=n), 700, 3600)) * np.sin(np.pi * u) ** .5
+def pop(): d = .28; return (tone(260 + 900 * np.linspace(0, 1, int(d * SR)) ** .5, d) * E(d, 16) + .5 * bp(rng.normal(size=int(d * SR)), 1500, 7000) * E(d, 34)) * .8
+def sneeze(): d = .42; e = np.sin(np.linspace(0, np.pi, int(d * SR))) ** .6; return (bp(rng.normal(size=int(d * SR)), 900, 6500) * 1.4 + .25 * tone(420 - 200 * np.linspace(0, 1, int(d * SR)), d)) * e * E(d, 5)
+MOOD = story.get('mood', 'horror')
 # music box: Brahms' lullaby (public domain), slow and slightly flat
 beat = .62; tune = [(64,.5),(64,.5),(67,2),(64,.5),(64,.5),(67,2),(64,.5),(67,.5),(72,1),(71,1),(69,1),(69,.5),(67,1.5),(62,.5),(64,.5),(65,1),(62,1),(62,.5),(64,.5),(65,2)]; m = 0
-while m < T:
+while m < T and MOOD == 'horror':
     for n, d in tune:
         f = 440 * 2 ** ((n + 12 - 69) / 12) * (1 + rng.normal() * .0025) * .985; k = 1.6; y = (tone(f, k) + .35 * tone(f * 2.76, k) * E(k, 9) + .15 * tone(f * 5.4, k) * E(k, 18)) * E(k, 3.2); add(wet, m + rng.normal() * .012, y, .07); m += d * beat
 drone = (np.sin(2*np.pi*41*tt) + .8*np.sin(2*np.pi*43.3*tt) + .45*np.sin(2*np.pi*82.6*tt)*(1+np.sin(.9*tt)) + .25*np.sin(2*np.pi*116*tt)*(1+np.sin(.53*tt))) * .05 * (.7 + .5 * tt / T)
+if MOOD == 'blocky':  # original plucked loop, A minor, 104 bpm
+    drone *= .12; bt = 60 / 104; hz = lambda n: 440 * 2 ** ((n - 69) / 12)
+    ch = [(57, 60, 64), (53, 57, 60), (60, 64, 67), (52, 56, 59)]; pat = [0, 1, 2, 1, 0, 2, 1, 2]
+    for k in range(int(T / (bt / 2)) + 1):
+        c = ch[(k // 8) % 4]; a0 = k * bt / 2; f = hz(c[pat[k % 8]] + 12); d = .55
+        add(wet, a0, (tone(f, d) + .3 * tone(f * 3.93, d) * E(d, 22)) * E(d, 8), .13)
+        if k % 4 in (0, 3): d = .5; f = hz(c[0] - 12); add(fx, a0, np.tanh(2 * tone(f, d)) * E(d, 6), .08)
+        if k % 4 == 0: add(fx, a0, step(), .16)
+        if k % 2: add(fx, a0, bp(rng.normal(size=int(.05 * SR)), 6000, 14000) * E(.05, 90), .05)
 room = lp(rng.normal(size=N), 260) * .05; duck = np.ones(N); hits = []
 for i, L in enumerate(lines):
     a, b = L['a'], L['b']; nxt = lines[i + 1]['a'] if i + 1 < len(lines) else T
@@ -59,8 +71,9 @@ for i, L in enumerate(lines):
     if L.get('quiet'): s = b - .1; duck[int((s - 1.6) * SR):int((s + .6) * SR)] = .12
     if L.get('creak'): add(wet, b - .1, creak(.75), .3)
     if L.get('slam'): add(wet, b - .5, step(), 1.); add(fx, b - .5, boom(), .4); hits.append(b - .5)
+    for k, at in L.get('sfx', []): add(fx if k == 'sneeze' else wet, a + (b - a) * at, {'pop': pop, 'sneeze': sneeze, 'step': step, 'boom': boom, 'creak': creak}[k](), {'sneeze': .5}.get(k, .55))
     if L.get('steps'): [add(wet, a + .3 + k * .46, step(), .28 + .07 * k) for k in range(6)]
-for k in np.arange(0, T, .92): add(fx, k, step(), .10 * (.4 + k / T)); add(fx, k + .24, step(), .07 * (.4 + k / T))
+for k in np.arange(0, T if MOOD == 'horror' else 0, .92): add(fx, k, step(), .10 * (.4 + k / T)); add(fx, k + .24, step(), .07 * (.4 + k / T))
 duck = np.convolve(duck, np.ones(6000) / 6000, 'same')
 ir = rng.normal(size=int(1.9 * SR)) * E(1.9, 3.4); ir = lp(ir, 3800); ir /= np.sqrt((ir ** 2).sum()); rv = lambda x: fftconvolve(x, ir)[:N]
 voice = vo + .10 * rv(vo) + rad + .16 * rv(rad); env = np.convolve(np.abs(vo + rad), np.ones(5000) / 5000, 'same'); side = 1 - .45 * np.clip(env / .08, 0, 1)
