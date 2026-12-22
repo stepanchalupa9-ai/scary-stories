@@ -1,13 +1,13 @@
 """Builds the "Shorts to check" page from order.txt (posting order, three a day).
 Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as rendering)
 Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
-import sys, json, html, os, subprocess, datetime as d; from plan import row, SKIP, voiced
+import sys, json, html, os, subprocess, datetime as d; from plan import row, SKIP, voiced, CREDIT
 out, vid, ready = sys.argv[1], sys.argv[2], set(sys.argv[3:]); here = os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-%s.mp4'
 SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8/edit'
 os.makedirs(out + '/posters', exist_ok=True); rows, cards, wait = [], [], []
 for i, n in enumerate(open(here + '/order.txt').read().split()):
-    t = json.load(open(f'{here}/episodes/{n}.json'))['title'].replace(' #shorts', ''); A, hr = row(n); ok = n in ready and n not in SKIP; day = d.date.fromisoformat(A) if A != '-' else None
+    t = json.load(open(f'{here}/episodes/{n}.json'))['title'].replace(CREDIT, '').replace(' #shorts', ''); A, hr = row(n); ok = n in ready and n not in SKIP; day = d.date.fromisoformat(A) if A != '-' else None
     if n in SKIP: continue
     rows.append([A, hr, 'Roblox-style', t, '', 'new voice ready' if n in voiced else 'waiting for the new voice', RAW % n if ok else '', ''])
     if not ok: wait.append(f'<li>{html.escape(t)}</li>'); continue

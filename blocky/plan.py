@@ -3,6 +3,7 @@ voiced.txt lists the videos whose hosted file already has the new voice. Prints 
 import os, re, sys, json, datetime as d
 H = os.path.dirname(os.path.abspath(__file__)); START = d.date(2026, 12, 23); HOURS = ('10:00', '13:00', '17:00')
 SKIP = {'007-mirror', '008-grass', '011-floor', '014-stairs'}; OLD = {'002-stone'}  # not planned (scary); posted before the plan
+CREDIT = ' (voice: elevenlabs.io)'  # ElevenLabs free plan: the title of every published video must name elevenlabs.io or 11.ai
 order = open(H + '/order.txt').read().split(); voiced = set(open(H + '/voiced.txt').read().split()); plan = [n for n in order if n not in SKIP | OLD]
 slot = {n: ((START + d.timedelta(i // 3)).isoformat(), HOURS[i % 3]) for i, n in enumerate(plan)}
 def row(n): return ('2026-12-22', '18:03') if n in OLD else ('-', '-') if n in SKIP else slot[n]

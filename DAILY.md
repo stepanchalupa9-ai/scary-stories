@@ -35,6 +35,7 @@ Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns D
 ## Post
 1. `./publish-file.sh FILE.mp4` prints the link. Use a new, unique file name. Keep files under 45 MB.
 2. At the post time, use Zapier YouTube `upload_video`: public, made_for_kids false, language en. The description says it is original, narrated with a synthetic voice and, for blocky episodes, not affiliated with Roblox.
+   ElevenLabs credit: the voices were made on the free plan, so every title must end with `(voice: elevenlabs.io)` (already in the episode JSON; the sheet shows titles without it) and the videos may not be used commercially. Upgrading later does not change that for these recordings: they would have to be recorded again on the paid plan.
 3. Confirm `uploadStatus` and `privacyStatus` in the result. Never upload the same file twice: check `LOG.md` first.
 4. Add a row to `LOG.md` (and the Google Sheet "Shorts log" if Sheets is connected), commit and push `main`.
 5. If a video is not good enough or a step fails, do not post it. Tell the owner what happened.

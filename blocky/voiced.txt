@@ -5,3 +5,7 @@
 006-sky
 009-ten
 010-jump
+012-shadow
+013-color
+015-freeze
+016-photo
