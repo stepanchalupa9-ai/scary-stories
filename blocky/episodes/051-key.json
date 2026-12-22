@@ -1,0 +1,160 @@
+{
+ "title": "This Key Opens EVERY Door... #shorts",
+ "mood": "blocky",
+ "description": "I found a key that opens every door.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I found a key that opens every door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I found a key that opens EVERY door.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The school. The castle.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The SCHOOL. The CASTLE.",
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ],
+    [
+     "creak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Even the candy shop.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Even the CANDY shop.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "No door could stop me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "No door could STOP me.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then my best friend stopped talking to me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then my best friend stopped TALKING to me.",
+   "quiet": 1
+  },
+  {
+   "t": "So I went to her door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I went to her DOOR.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The key didn't fit.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The key didn't FIT.",
+   "hit": 1
+  },
+  {
+   "t": "I tried it again. And again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I tried it AGAIN. And AGAIN.",
+   "sfx": [
+    [
+     "knock",
+     0.3
+    ],
+    [
+     "knock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then I put the key down.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I put the key DOWN.",
+   "quiet": 1
+  },
+  {
+   "t": "And I knocked.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I KNOCKED.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I'm sorry.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  },
+  {
+   "t": "Click.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "CLICK.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Some doors only open from the inside.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Some doors only open from the INSIDE."
+  }
+ ]
+}

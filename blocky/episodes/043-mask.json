@@ -1,0 +1,139 @@
+{
+ "title": "In This Town, Everyone Wears A SMILE... #shorts",
+ "mood": "blocky",
+ "description": "In this town, everybody wears the same smile.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, everybody wears the same smile.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, everybody wears the same SMILE.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It's a mask.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It's a MASK.",
+   "hit": 1
+  },
+  {
+   "t": "You put it on in the morning.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You put it on in the MORNING.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And you take it off when nobody is looking.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And you take it off when nobody is LOOKING.",
+   "quiet": 1
+  },
+  {
+   "t": "How are you?",
+   "shot": "-",
+   "gap": 0.3,
+   "fx": "radio"
+  },
+  {
+   "t": "Fine. Fine. Fine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "FINE. FINE. FINE.",
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "But today, my mask broke.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But today, my mask BROKE.",
+   "hit": 1
+  },
+  {
+   "t": "Everybody could see I was sad.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Everybody could see I was SAD.",
+   "quiet": 1
+  },
+  {
+   "t": "It got very silent.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It got very SILENT."
+  },
+  {
+   "t": "Then the teacher took hers off.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then the TEACHER took hers off.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the mayor. Then everyone.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the MAYOR. Then EVERYONE.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "How are you?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "And this time, they waited for the answer.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And this time, they waited for the ANSWER."
+  }
+ ]
+}

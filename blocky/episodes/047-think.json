@@ -1,0 +1,138 @@
+{
+ "title": "I Could Hear What Everyone THINKS... #shorts",
+ "mood": "blocky",
+ "description": "One morning, I could see what everybody thinks.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "One morning, I could see what people think.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One morning, I could SEE what people think.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I was scared to go to school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was SCARED to go to school.",
+   "quiet": 1
+  },
+  {
+   "t": "They all think I'm weird.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "They all think I'm WEIRD."
+  },
+  {
+   "t": "So I opened the door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I opened the DOOR.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The cool kid was thinking: is my hair silly?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The cool kid was thinking: is my hair SILLY?",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The tall girl was thinking: am I too tall?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The tall girl was thinking: am I too TALL?",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The teacher was thinking about soup.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The teacher was thinking about SOUP.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I looked for my name.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I looked for MY name.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Nowhere.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "NOWHERE.",
+   "hit": 1
+  },
+  {
+   "t": "Nobody was thinking about me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody was thinking about ME."
+  },
+  {
+   "t": "It was the best news ever.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was the best NEWS ever.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Except for one thought. In the back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Except for ONE thought. In the back.",
+   "quiet": 1
+  },
+  {
+   "t": "I hope he sits with me.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  }
+ ]
+}

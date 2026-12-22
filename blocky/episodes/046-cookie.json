@@ -1,0 +1,122 @@
+{
+ "title": "NEVER Eat The LAST COOKIE... #shorts",
+ "mood": "blocky",
+ "description": "In our town, nobody eats the last cookie.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In our town, nobody eats the last cookie.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In our town, nobody eats the LAST cookie.",
+   "hit": 1
+  },
+  {
+   "t": "It's not polite.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It's not POLITE."
+  },
+  {
+   "t": "So it has been there for sixty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So it has been there for sixty YEARS.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It has its own house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It has its own HOUSE.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It has a birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It has a BIRTHDAY.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One year, it was almost mayor.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One year, it was almost MAYOR.",
+   "hit": 1
+  },
+  {
+   "t": "But I was new.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But I was NEW.",
+   "quiet": 1
+  },
+  {
+   "t": "And I was hungry.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I was HUNGRY."
+  },
+  {
+   "t": "Crunch.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "CRUNCH.",
+   "hit": 1
+  },
+  {
+   "t": "Nobody moved.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Nobody MOVED.",
+   "quiet": 1
+  },
+  {
+   "t": "Then the oldest lady stood up.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then the oldest lady stood UP.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Finally! Now I can bake more.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "It tasted terrible.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It tasted TERRIBLE."
+  }
+ ]
+}

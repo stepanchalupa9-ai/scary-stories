@@ -1,0 +1,131 @@
+{
+ "title": "In This World, Everyone Has A LIGHT... #shorts",
+ "mood": "blocky",
+ "description": "In this world, everyone has a light above their head.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, everyone has a light above their head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, everyone has a LIGHT above their head.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "When you're happy, it shines.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When you're HAPPY, it shines.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "When you're sad, it goes dim.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When you're SAD, it goes dim.",
+   "quiet": 1
+  },
+  {
+   "t": "One night, I met a boy whose light was out.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "One night, I met a boy whose light was OUT.",
+   "hit": 1
+  },
+  {
+   "t": "I wanted to share mine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wanted to SHARE mine."
+  },
+  {
+   "t": "Don't. You will lose yours.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "Everybody says that.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody SAYS that.",
+   "quiet": 1
+  },
+  {
+   "t": "But I leaned in anyway.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But I leaned IN anyway.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Click.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "CLICK.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "His light came on.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "His light came ON.",
+   "hit": 1
+  },
+  {
+   "t": "And mine was still there.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And mine was still THERE."
+  },
+  {
+   "t": "So he told somebody. And they told somebody.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So he told SOMEBODY. And THEY told somebody.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "We don't need street lamps anymore.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We don't need STREET LAMPS anymore."
+  }
+ ]
+}

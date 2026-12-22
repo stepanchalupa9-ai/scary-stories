@@ -1,0 +1,147 @@
+{
+ "title": "They LAUGHED At My PET ROCK... #shorts",
+ "mood": "blocky",
+ "description": "Everybody had a pet. I had a rock.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everybody in my class had a pet.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody in my class had a PET.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "A dog. A cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A DOG. A CAT.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I had a rock.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I had a ROCK.",
+   "hit": 1
+  },
+  {
+   "t": "I named him Kevin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I named him KEVIN."
+  },
+  {
+   "t": "They laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They LAUGHED.",
+   "quiet": 1
+  },
+  {
+   "t": "But I walked him. Every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But I WALKED him. Every day.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I read him stories.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I read him STORIES.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I kept him warm.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I kept him WARM.",
+   "quiet": 1
+  },
+  {
+   "t": "And then, one night. Crack.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "And then, one night. CRACK.",
+   "hit": 1
+  },
+  {
+   "t": "It was not a rock.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was not a ROCK.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Kevin is bigger now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Kevin is BIGGER now.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody is laughing.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody is LAUGHING.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He still likes the stories.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He still likes the STORIES."
+  }
+ ]
+}

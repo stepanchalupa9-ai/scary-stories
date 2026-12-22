@@ -1,0 +1,28 @@
+import { T, HERO, LOOKS, put, cam, town, box, M, ease, lerp } from '../engine.js';
+import { film } from '../kit.js';
+import { bedroom } from '../kit4.js';
+import { cast, mask, hold } from '../kit8.js';
+export const KEY = new Set(['SMILE', 'MASK', 'MORNING', 'LOOKING', 'FINE', 'BROKE', 'SAD', 'SILENT', 'TEACHER', 'MAYOR', 'EVERYONE', 'ANSWER']);
+export const UI = {};
+const K = { ...HERO, shirt: 0xff8c1a, pants: 0x27466f, s: .92 }, TE = { skin: 0xffcc99, shirt: 0x6fae9a, pants: 0x3a3f55, hair: 0x8a5a34, style: 4, glasses: 1 }, MY = { skin: 0xcc8e69, shirt: 0x15161a, pants: 0x15161a, hair: 0x8f959e, style: 2, art: 2 }, PI = Math.PI;
+export default L => {
+  const { S, f, at } = film(L), Q = { h: K, a: LOOKS[0], b: LOOKS[1], d: LOOKS[4], e: LOOKS[5], te: TE, my: MY }, s = town(), c = cast(s, Q), wear = o => o.L.forEach(p => { p.m = mask(); p.m.position.set(0, .31, .37); p.part.head.add(p.m); }); wear(c);
+  const hm = put(s, mask(), 0, 0), h1 = put(s, mask(), 0, 0), h2 = put(s, mask(), 0, 0), base = (t, on = 1) => { c.reset(t); c.L.forEach(p => { p.m.visible = !!on; }); hm.visible = h1.visible = h2.visible = false; [hm, h1, h2].forEach(q => { q.rotation.set(0, 0, 0); q.scale.setScalar(1); }); };
+  const half = q => { const m = mask(), g = new T.Group(); q === 0; return m; }; void half;
+  const five = t => { c.at(c.a, -.95, .6); c.at(c.b, .95, .6); c.at(c.d, -1.9, -.9); c.at(c.e, 1.9, -.9); c.at(c.te, 0, -1.3); };
+  at(0, s, (t, u, m) => { base(t); five(t); cam(m, [.3, 2.9, 9], [.1, 2.7, 7.4], [0, 2, 0], [0, 2, 0], u); });
+  at(1, s, (t, u, m) => { base(t); c.at(c.a, 0, 0); const k = ease((u - .35) * 3); c.a.m.visible = k <= 0; c.a.face('blinkflat'); if (k > 0) { hm.visible = true; hm.position.set(k * .55, 2.42 - k * .5, .5 + k * .8); hm.rotation.y = -k * .4; c.a.part.armR.rotation.x = -1.5; } cam(m, [.2, 2.5, 4.4], [.1, 2.4, 3.6], [0, 2.2, 0], [0, 2.2, 0], u); });
+  const b = bedroom(), d = cast(b, { h: K }); wear(d); const bm = put(b, mask(), 0, 0);
+  at(2, b, (t, u, m) => { d.reset(t); d.at(d.h, 0, .6); const k = ease(u * 1.7); d.h.m.visible = k >= 1; bm.visible = k < 1; bm.position.set(0, lerp(1.3, 2.26, k), lerp(1.7, 1.02, k)); d.h.face('blinkflat'); hold(d.h, lerp(-1.1, k >= 1 ? 0 : -1.9, k)); cam(m, [.3, 2.4, 5.4], [0, 2.3, 4.6], [0, 1.9, .6], [0, 2, .6], u); });
+  at(3, b, (t, u, m) => { d.reset(t); d.at(d.h, 0, .4, .1); d.h.m.visible = false; d.h.face('scared'); d.h.part.head.rotation.x = .25; bm.visible = true; bm.position.set(.65, 1.2, 1.35); bm.rotation.x = -.6; d.h.part.armR.rotation.x = -.9; cam(m, [.4, 2.5, 5.2], [.3, 2.7, 6.4], [.1, 1.8, .5], [.1, 1.8, .5], u); bm.rotation.y = 0; });
+  at(4, s, (t, u, m) => { base(t); c.at(c.te, 0, 0); cam(m, [.3, 2.4, 4.4], [0, 2.3, 3.6], [0, 2.1, 0], [0, 2.1, 0], u); }, 1500);
+  at(5, s, (t, u, m) => { base(t); const i = u < .33 ? 0 : u < .66 ? 1 : 2, p = [c.a, c.b, c.d][i]; c.at(p, 0, 0); p.part.head.rotation.z = Math.sin(t * 9) * .06; cam(m, [.2, 2.4, 4], [.1, 2.4, 3.8], [0, 2.15, 0], [0, 2.15, 0], u); });
+  at(6, s, (t, u, m) => { base(t); c.at(c.h, 0, .6); const k = ease((u - .4) * 2.6); c.h.m.visible = k <= 0; c.h.face('scared'); if (k > 0) { h1.visible = h2.visible = true; h1.scale.set(.5, 1, 1); h2.scale.set(.5, 1, 1); h1.position.set(-.2 - k * .5, 2.3 - k * k * 2.1, 1.05 + k * .5); h2.position.set(.2 + k * .55, 2.3 - k * k * 2.15, 1.05 + k * .4); h1.rotation.set(-k * 1.3, 0, k * 1.2); h2.rotation.set(-k * 1.3, 0, -k * 1.1); } cam(m, [.2, 2.5, 5.2], [0, 2.3, 5.4], [0, 2.1, .6], [0, 1.8, .6], u); });
+  const ring = t => { c.at(c.h, 0, 1.6); c.h.m.visible = false; c.at(c.a, -1.35, .2, .5); c.at(c.b, 1.35, .2, -.5); c.at(c.te, -.75, -1.2, .2); c.at(c.my, .8, -1.2, -.2); c.at(c.d, -2.3, -1.6, .4); c.at(c.e, 2.3, -1.6, -.4); };
+  at(7, s, (t, u, m) => { base(t); ring(t); c.h.face('scared', Math.sin(t * 4) > 0 ? 1 : -1); cam(m, [.2, 2.6, 7.4], [.1, 2.8, 9], [0, 1.9, 1], [0, 1.9, .5], u); });
+  at(8, s, (t, u, m) => { base(t); ring(t); c.h.face('blinkflat'); c.h.part.head.rotation.x = .28; cam(m, [.1, 2.5, 5.6], [0, 2.4, 4.8], [0, 1.9, 1.6], [0, 1.9, 1.6], u); });
+  at(9, s, (t, u, m) => { base(t); c.at(c.te, 0, 0); const k = ease((t - f(9, .55)) * 3); c.te.m.visible = k <= 0; c.te.face('scared'); if (k > 0) { hm.visible = true; hm.position.set(k * .6, 2.42 - k * .8, .5 + k * .5); hm.rotation.set(-k * .4, 0, -k * .3); } c.te.part.armR.rotation.x = -1.3; cam(m, [.2, 2.5, 4.6], [.1, 2.4, 3.8], [0, 2.1, 0], [0, 2.1, 0], u); });
+  at(10, s, (t, u, m) => { base(t); ring(t); c.h.face('wide'); const k = [[c.my, .28], [c.te, 0], [c.a, .55], [c.b, .68], [c.d, .75], [c.e, .8]]; k.forEach(([p, q]) => { const on = u < q; p.m.visible = on; p.face(p === c.a || p === c.e ? 'scared' : 'blinkflat'); }); cam(m, [.2, 2.9, 9], [.1, 2.7, 8.2], [0, 2, 0], [0, 2, 0], u); });
+  at(11, s, (t, u, m) => { base(t, 0); c.at(c.te, .85, .5, -.5); c.at(c.h, -.85, .6, .5); c.te.face('open', -1); c.h.face('scared', 1); c.te.part.armR.rotation.x = 0; c.te.part.armL.rotation.x = -1; cam(m, [.1, 2.6, 6.6], [0, 2.5, 5.8], [0, 1.9, .5], [0, 1.95, .5], u); }, 1500);
+  at(12, s, (t, u, m) => { base(t, 0); ring(t); c.at(c.a, -1.05, .9, .7); c.at(c.b, 1.05, .9, -.7); c.h.face(u > .5 ? 'smile' : 'open'); [c.a, c.b, c.te, c.my, c.d, c.e].forEach(p => p.face('smile')); c.a.part.armR.rotation.x = -1; c.b.part.armL.rotation.x = -1; cam(m, [0, 2.5, 6.4], [0, 3.1, 9.6], [0, 1.9, 1], [0, 1.9, .4], u); });
+  return S; };

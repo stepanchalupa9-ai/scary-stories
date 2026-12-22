@@ -1,0 +1,147 @@
+{
+ "title": "This Bridge Only Lets FRIENDS Cross... #shorts",
+ "mood": "blocky",
+ "description": "You can't cross this bridge alone.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "You can't cross this bridge alone.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You can't cross this bridge ALONE.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The rule says: only with a friend.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The rule says: only with a FRIEND.",
+   "hit": 1
+  },
+  {
+   "t": "And the guard never lets you cheat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And the GUARD never lets you cheat.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Everybody crossed. Two by two.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody CROSSED. Two by TWO.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But I was new here.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But I was NEW here.",
+   "quiet": 1
+  },
+  {
+   "t": "I brought a rock. No.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I brought a ROCK. NO.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I brought a mirror. No.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I brought a MIRROR. NO.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "So I sat down next to the guard.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I sat down next to the GUARD.",
+   "quiet": 1
+  },
+  {
+   "t": "Have you ever crossed it?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He looked at his shoes.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He looked at his SHOES."
+  },
+  {
+   "t": "Nobody ever asked him.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody ever asked HIM."
+  },
+  {
+   "t": "So I took his hand.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I took his HAND.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "The other side has ice cream.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The other side has ICE CREAM.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

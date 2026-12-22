@@ -1,4 +1,4 @@
-"""Builds the "Shorts to check" page and the sheet rows from order.txt (posting order, two a day).
+"""Builds the "Shorts to check" page and the sheet rows from order.txt (posting order, three a day).
 Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as rendering)
 Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
 import sys, json, html, os, subprocess, datetime as d
@@ -8,7 +8,7 @@ SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1
 START = d.date(2026, 12, 22); os.makedirs(out + '/posters', exist_ok=True); rows, cards, wait = [], [], []
 CREEPY = {'007-mirror', '008-grass', '011-floor', '014-stairs'}  # kept last in order.txt; the owner asked for no scary videos
 for i, n in enumerate(open(here + '/order.txt').read().split()):
-    t = json.load(open(f'{here}/episodes/{n}.json'))['title'].replace(' #shorts', ''); day = START + d.timedelta(i // 2); hr = ('11:20', '16:20')[i % 2]; ok = n in ready
+    t = json.load(open(f'{here}/episodes/{n}.json'))['title'].replace(' #shorts', ''); day = START + d.timedelta(i // 3); hr = ('11:20', '16:20', '19:20')[i % 3]; ok = n in ready
     rows.append([day.isoformat(), hr, 'Roblox-style', t, '', ('ready to check (a bit creepy)' if n in CREEPY else 'ready to check') if ok else 'rendering', RAW % n if ok else '', ''])
     if not ok: wait.append(f'<li>{html.escape(t)}</li>'); continue
     p = f'{out}/posters/{n}.jpg'

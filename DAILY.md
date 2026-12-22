@@ -6,6 +6,7 @@ Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approve
 |---|---|---|
 | 11:20 | Roblox-style "In this town / in this world" story | `blocky/` (three.js, about 5 minutes to render) |
 | 16:20 | Another Roblox-style story | `blocky/` |
+| 19:20 | Another Roblox-style story | `blocky/` |
 
 The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `short/` (Blender) stories.
 
@@ -38,4 +39,4 @@ Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns D
 4. Add a row to `LOG.md` (and the Google Sheet "Shorts log" if Sheets is connected), commit and push `main`.
 5. If a video is not good enough or a step fails, do not post it. Tell the owner what happened.
 
-`kit5.js`: fade (make a figure see-through), doorway, dog, crown, castle, moonTop. `kit6.js`: white room, bus, pencil, cat, brick wall, slide, book. `kit7.js`: string, market stall, soup pot, letter, mail cap and bag.
+`kit5.js`: fade (make a figure see-through), doorway, dog, crown, castle, moonTop. `kit6.js`: white room, bus, pencil, cat, brick wall, slide, book. `kit7.js`: string, market stall, soup pot, letter, mail cap and bag. `kit8.js`: cast (many figures in one scene), hold, lie, thought bubble, mask, sandwich, cookie, ice cream, river. `kit9.js`: race track, light over the head, dinosaur, rock, key, shop front with a door, sun with a face, shovel. `kit10.js`: hill, big soup, cape, horns, toy garden, lantern, TV.

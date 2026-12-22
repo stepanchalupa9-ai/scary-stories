@@ -1,0 +1,27 @@
+import { T, HERO, LOOKS, put, cam, town, ease, lerp } from '../engine.js';
+import { film, lamp } from '../kit.js';
+import { cast } from '../kit8.js';
+import { halo } from '../kit9.js';
+export const KEY = new Set(['LIGHT', 'HAPPY', 'SAD', 'OUT', 'SHARE', 'SAYS', 'IN', 'CLICK', 'ON', 'THERE', 'SOMEBODY', 'THEY', 'STREET', 'LAMPS']);
+export const UI = {};
+const K = { ...HERO, shirt: 0x2fa35c, pants: 0x27304a, s: .95 }, B = { skin: 0xffcc99, shirt: 0x7a8494, pants: 0x3a3f55, hair: 0x2a1a12, style: 2, s: .92 }, PI = Math.PI;
+export default L => {
+  const { S, f, at } = film(L), s = town(1), c = cast(s, { h: K, b: B, w0: LOOKS[0], w1: LOOKS[1], w2: LOOKS[4], w3: LOOKS[5], w4: LOOKS[6], w5: LOOKS[3] }), W = [c.w0, c.w1, c.w2, c.w3, c.w4, c.w5]; c.L.forEach(p => { p.hb = halo(); p.add(p.hb); }); const l1 = lamp(s, 0xffdf94, 0, 0, 3.4, 1.4, 12), l2 = lamp(s, 0xffdf94, 0, 0, 3.4, 1.4, 12), fill = lamp(s, 0x9fb6ff, 34, 0, 4.4, 8, 18);
+  const glow = (l, p, k) => { p.hb.on(k); l.intensity = 17 * k; l.position.set(p.position.x, 3.2, p.position.z + 1); }, base = t => { c.reset(t); c.L.forEach((p, i) => { p.hb.on(1); p.hb.position.y = 3.35 + Math.sin(t * 2 + i) * .05; }); l1.intensity = l2.intensity = 0; };
+  const crowd = (t, k = 1) => W.forEach((p, i) => { c.at(p, [-1.1, 1.1, -2.1, 2.1, -.2, .9][i], [.4, .4, -1.4, -1.4, -2.8, -4.4][i]); p.face('smile'); p.hb.on(k); });
+  at(0, s, (t, u, m) => { base(t); crowd(t); l1.position.set(0, 3.4, 2); l1.intensity = 40; cam(m, [.3, 3, 10], [.1, 2.9, 8.6], [0, 2.4, 0], [0, 2.4, 0], u); });
+  at(1, s, (t, u, m) => { base(t); c.at(c.h, 0, .4); c.h.face('smile'); c.h.jump(); c.h.position.y = Math.abs(Math.sin(t * 7)) * .4; glow(l1, c.h, lerp(.5, 1.5, ease(u * 1.4))); cam(m, [.2, 2.7, 7], [.1, 2.7, 6.4], [0, 2.4, .4], [0, 2.4, .4], u); });
+  at(2, s, (t, u, m) => { base(t); c.at(c.w0, 0, .4); c.w0.face(u > .4 ? 'scared' : 'blinkflat'); c.w0.part.head.rotation.x = .2; glow(l1, c.w0, lerp(1, .12, ease(u * 1.5))); cam(m, [.2, 2.7, 6.8], [.1, 2.6, 5.8], [0, 2.3, .4], [0, 2.3, .4], u); });
+  at(3, s, (t, u, m) => { base(t); c.at(c.b, 0, 0); c.b.face('blinkflat'); c.b.part.head.rotation.x = .25; glow(l1, c.b, 0); cam(m, [.4, 3.2, 9.6], [.1, 2.6, 6], [0, 2.2, 0], [0, 2.2, 0], u); });
+  const two = (t, b = 0, h = 1, x = .85) => { base(t); c.at(c.h, -x, .4, .45); c.at(c.b, x, .4, -.45); glow(l1, c.h, h); glow(l2, c.b, b); };
+  at(4, s, (t, u, m) => { two(t); c.h.face('open', 1); c.b.face('blinkflat', -1); c.h.part.armR.rotation.x = 0; cam(m, [.1, 2.8, 8], [0, 2.7, 7.2], [0, 2.3, .4], [0, 2.3, .4], u); });
+  at(5, s, (t, u, m) => { two(t); c.b.face('scared', -1); c.b.part.armR.rotation.x = -1.4; c.b.part.head.rotation.y = -.25 + Math.sin(t * 9) * .2; cam(m, [.4, 2.6, 6], [.6, 2.6, 5], [.4, 2.3, .4], [.7, 2.3, .4], u); }, 1500);
+  at(6, s, (t, u, m) => { base(t); crowd(t, .55); W.forEach((p, i) => { p.face('wide', i % 2 ? 1 : -1); p.part.head.rotation.y = Math.sin(t * 6 + i) * .3; p.part.armL.rotation.z = -.25; }); l1.position.set(0, 3.4, 2); l1.intensity = 22; cam(m, [.2, 3, 9.4], [.1, 2.9, 8.8], [0, 2.3, 0], [0, 2.3, 0], u); });
+  const lean = (t, k, b) => { two(t, b, 1); c.h.rotation.z = -.2 * k; c.h.position.x = -.85 + .18 * k; c.b.rotation.z = .2 * k; c.b.position.x = .85 - .18 * k; };
+  at(7, s, (t, u, m) => { lean(t, ease(u * 1.1), 0); c.h.face('smile', 1); c.b.face('wide', -1); cam(m, [.1, 2.8, 7.4], [0, 3, 6], [0, 2.4, .4], [0, 2.7, .4], u); });
+  at(8, s, (t, u, m) => { const k = t > f(8, .3) ? 1 : 0, z = Math.max(0, t - f(8, .3)); lean(t, 1, k * (1 + .8 * Math.exp(-z * 6))); c.h.face('blink'); c.b.face(k ? 'wide' : 'blink'); cam(m, [0, 3.3, 4.6], [0, 3.3, 4], [0, 2.9, .4], [0, 2.95, .4], u); }, 1720);
+  at(9, s, (t, u, m) => { two(t, 1, 1); c.b.face(u > .25 ? 'smile' : 'wide'); c.b.rotation.y = -.1; c.b.part.head.rotation.x = -.15; cam(m, [.5, 2.6, 6.2], [.7, 2.6, 5], [.6, 2.3, .4], [.8, 2.35, .4], u); });
+  at(10, s, (t, u, m) => { two(t, 1, 1.15); c.h.face('smile', 1); c.b.face('smile', -1); c.h.part.head.rotation.x = -.12; cam(m, [0, 2.8, 7.4], [-.1, 2.7, 6.4], [0, 2.3, .4], [-.1, 2.35, .4], u); });
+  at(11, s, (t, u, m) => { base(t); W.concat(c.h, c.b).forEach((p, i) => { const x = i % 2 ? 1.05 : -1.05, z = .8 - Math.floor(i / 2) * 2.3; c.at(p, x, z, -x * .35); const on = u > i * .11; p.hb.on(on ? 1 : 0); p.face(on ? 'smile' : 'blinkflat'); }); l1.position.set(0, 3.4, 2); l1.intensity = 12 + 30 * u; l2.position.set(0, 3.4, -4); l2.intensity = 30 * ease(u * 1.5 - .4); cam(m, [.3, 3.4, 9.6], [.2, 3.6, 9], [0, 2.1, -1], [0, 2.2, -2], u); });
+  at(12, s, (t, u, m) => { base(t); W.forEach((p, i) => { c.at(p, [-1.6, 1.6, -2.4, 2.4, -.9, .9][i], [-1, -1, -3.6, -3.6, -6, -6][i]); p.face('smile'); }); c.at(c.h, -.65, 1); c.at(c.b, .65, 1); c.h.face('smile'); c.b.face('smile'); glow(l1, c.h, 1.2); l2.position.set(0, 4, -4); l2.intensity = 50; cam(m, [.1, 2.7, 7.4], [0, 4.4, 12], [0, 2.2, .5], [0, 2.3, -1.5], u); });
+  return S; };

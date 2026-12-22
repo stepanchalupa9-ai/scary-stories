@@ -1,0 +1,156 @@
+{
+ "title": "This Shop Sells TIME... #shorts",
+ "mood": "blocky",
+ "description": "There is a shop that sells time.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a shop that sells time.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a shop that sells TIME.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One minute costs one toy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One MINUTE costs one TOY.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "One hour costs your bike.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One HOUR costs your BIKE.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Rich people buy whole years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rich people buy whole YEARS.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I sold everything I had.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I sold EVERYTHING I had.",
+   "quiet": 1
+  },
+  {
+   "t": "My ball. My car. My bear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My BALL. My CAR. My BEAR.",
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And I bought ten minutes.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I bought TEN minutes.",
+   "hit": 1
+  },
+  {
+   "t": "The shopkeeper laughed.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The shopkeeper LAUGHED."
+  },
+  {
+   "t": "What can you do with ten minutes?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "I ran to my grandpa.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I ran to my GRANDPA.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And we sat on his bench.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And we sat on his BENCH.",
+   "quiet": 1
+  },
+  {
+   "t": "We didn't even talk.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "We didn't even TALK."
+  },
+  {
+   "t": "Best ten minutes I ever bought.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Best ten minutes I ever BOUGHT."
+  }
+ ]
+}

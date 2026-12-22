@@ -1,0 +1,26 @@
+import { T, HERO, LOOKS, put, cam, box, M, ease, lerp } from '../engine.js';
+import { film } from '../kit.js';
+import { note } from '../kit2.js';
+import { cast, hold, river, icecream, sitOn } from '../kit8.js';
+export const KEY = new Set(['ALONE', 'FRIEND', 'GUARD', 'CROSSED', 'TWO', 'NEW', 'ROCK', 'MIRROR', 'NO', 'SHOES', 'HIM', 'HAND', 'ICE', 'CREAM']);
+export const UI = {};
+const K = { ...HERO, shirt: 0xe63946, pants: 0x27466f, s: .9 }, GD = { skin: 0x7c5c46, shirt: 0x24406e, pants: 0x1c2438, hair: 0x1c2f55, style: 3 }, PI = Math.PI;
+export default L => {
+  const { S, f, at } = film(L), s = river(), c = cast(s, { h: K, g: GD, a: LOOKS[0], b: LOOKS[1], d: LOOKS[4], e: LOOKS[6] }), sg = put(s, new T.Group(), 1.9, -1), rk = put(s, box(.7, .55, .6, 0x8a8f98, 0, 0, 0, .12), 0, 0), mr = put(s, new T.Group(), 0, 0), i1 = put(s, icecream(), 0, 0), i2 = put(s, icecream(), 0, 0), bi = put(s, icecream(), 2.6, -13);
+  const nt = note(['ONLY WITH', 'A FRIEND'], 1.7, 1, '#ffd61f', 'Cap', 170); nt.position.set(0, 2.2, .1); sg.add(box(.16, 2.4, .16, 0x7a4a2b, 0, 1.2, 0), box(1.86, 1.16, .1, 0x7a4a2b, 0, 2.2, 0), nt); bi.scale.setScalar(2.2); rk.add(box(.08, .1, .04, 0xffffff, -.14, .06, .3), box(.08, .1, .04, 0xffffff, .14, .06, .3), box(.04, .05, .05, 0x111111, -.14, .05, .31), box(.04, .05, .05, 0x111111, .14, .05, .31)); mr.add(box(.8, 1.1, .08, 0xb98a52), box(.66, .96, .1, M(0xcfe9f7, { roughness: .05, metalness: .5 }))); c.g.rig.add(box(.18, .2, .05, 0xffd61f, .24, 1.75, .3));
+  const base = t => { c.reset(t); s.flow(t); sg.visible = bi.visible = true; rk.visible = mr.visible = i1.visible = i2.visible = false; }, gd = (t, x = -1.2) => { c.at(c.g, x, -.9, x < 0 ? .15 : 0); }, by = z => z < -1.9 && z > -9.6 ? .44 : 0, wk = (p, x, z, t, r = PI) => { c.at(p, x, z, r, by(z)); p.walk(t, 9, .7); };
+  at(0, s, (t, u, m) => { base(t); c.at(c.h, 0, 2.6, PI); sg.visible = false; cam(m, [.6, 3.6, 10.4], [.4, 3.2, 9], [0, 1.8, -3], [0, 1.8, -3], u); });
+  at(1, s, (t, u, m) => { base(t); cam(m, [1.6, 2.6, 4.8], [1.8, 2.4, 3.4], [1.8, 2.1, -1], [1.9, 2.15, -1], u); });
+  at(2, s, (t, u, m) => { base(t); gd(t, 0); sg.visible = false; c.g.face('blinkflat', Math.sin(t * 2.4) > 0 ? 1 : -1); c.g.part.armR.rotation.x = -1.5; cam(m, [.4, 2.6, 6], [.1, 2.4, 4.2], [0, 1.9, -1], [0, 2, -1], u); });
+  at(3, s, (t, u, m) => { base(t); gd(t, -2.1); sg.visible = false; const z = lerp(1.6, -5, u); wk(c.a, -.6, z, t); wk(c.b, .6, z, t); wk(c.d, -.6, z + 3.4, t); wk(c.e, .6, z + 3.4, t); cam(m, [.7, 3.6, 10.6], [.5, 3.4, 9.6], [0, 1.6, -2], [0, 1.6, -3], u); });
+  at(4, s, (t, u, m) => { base(t); c.at(c.h, 0, 3); c.h.face('blinkflat'); c.h.part.head.rotation.x = .18; cam(m, [.3, 2.5, 7], [.2, 2.9, 9.4], [0, 1.8, 3], [0, 1.8, 2], u); });
+  const tryIt = (i, o) => at(i, s, (t, u, m) => { base(t); gd(t); sg.visible = false; c.g.rotation.y = .5; c.at(c.h, .75, .5, -.6); hold(c.h); o.visible = true; o.position.set(.2, 1.5, 1.35); o.rotation.y = -.25; c.h.face(u > .6 ? 'scared' : 'smile', -1); c.g.face('blinkflat', 1); c.g.part.head.rotation.y = u > .55 ? Math.sin(t * 13) * .35 : .2; cam(m, [.1, 2.7, 7.4], [0, 2.6, 6.6], [-.1, 1.8, 0], [-.1, 1.8, 0], u); });
+  tryIt(5, rk); tryIt(6, mr);
+  const st = t => { base(t); sg.visible = false; for (const [p, x] of [[c.g, -.75], [c.h, .75]]) { c.at(p, x, 1); p.position.y = p === c.g ? -.72 : -.65; p.part.legL.rotation.x = p.part.legR.rotation.x = -1.5; } };
+  at(7, s, (t, u, m) => { st(t); c.g.face('wide', 1); c.h.face('blinkflat'); cam(m, [.3, 2.4, 8.4], [.1, 2, 7], [0, 1.2, 1], [0, 1.2, 1], u); });
+  at(8, s, (t, u, m) => { st(t); c.h.face('wide', -1); c.g.face('blinkflat', 1); c.h.part.head.rotation.y = -.4; cam(m, [.6, 1.9, 5.2], [.5, 1.8, 4.6], [.3, 1.3, 1], [.3, 1.35, 1], u); }, 1520);
+  at(9, s, (t, u, m) => { st(t); c.g.face('scared'); c.g.part.head.rotation.x = .4 * ease(u * 2); c.h.visible = false; cam(m, [-.6, 2, 4.8], [-.7, 1.8, 4], [-.75, 1.3, 1], [-.75, 1.35, 1], u); });
+  at(10, s, (t, u, m) => { st(t); c.h.face('smile', -1); c.g.face('scared', 1); c.h.part.head.rotation.y = -.35; c.g.part.head.rotation.y = .3; cam(m, [0, 2.1, 6], [0, 1.9, 5.4], [0, 1.25, 1], [0, 1.25, 1], u); });
+  at(11, s, (t, u, m) => { base(t); sg.visible = false; const z = lerp(.4, -5.5, u); wk(c.g, -.62, z, t); wk(c.h, .62, z, t); c.g.part.armR.rotation.set(-.2, 0, .25); c.h.part.armL.rotation.set(-.2, 0, -.3); cam(m, [.5, 3.2, 7.4], [.3, 3.2, 3], [0, 1.8, -2], [0, 2, -7], u); });
+  at(12, s, (t, u, m) => { base(t); sg.visible = false; c.at(c.g, -.85, -11, .2); c.at(c.h, .85, -11, -.2); hold(c.g); hold(c.h); i1.visible = i2.visible = true; i1.position.set(-.65, .75, -9.85); i2.position.set(.62, .66, -9.95); i1.scale.setScalar(.56); i2.scale.setScalar(.56); c.g.face(Math.sin(t * 8) > 0 ? 'open' : 'smile', 1); c.h.face('smile', -1); cam(m, [0, 2.5, -5], [0, 2.9, -2.4], [0, 1.9, -11], [0, 2, -11], u); }, 1500);
+  return S; };
