@@ -10,10 +10,10 @@
 | 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | - | new voice ready, posts automatically (006-sky) |
 | 2026-12-24 | 17:00 | Roblox-style | In This World, Turning TEN Is Dangerous... | Turning ten / everyone gets a second self | - | new voice ready, posts automatically (009-ten) |
 | 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | new voice ready, posts automatically (010-jump) |
-| 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | waiting for the new voice (012-shadow) |
-| 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | waiting for the new voice (013-color) |
-| 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | waiting for the new voice (015-freeze) |
-| 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | waiting for the new voice (016-photo) |
+| 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | new voice ready, posts automatically (012-shadow) |
+| 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | new voice ready, posts automatically (013-color) |
+| 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | new voice ready, posts automatically (015-freeze) |
+| 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | new voice ready, posts automatically (016-photo) |
 | 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | - | waiting for the new voice (017-music) |
 | 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | waiting for the new voice (018-rain) |
 | 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | waiting for the new voice (019-edge) |
