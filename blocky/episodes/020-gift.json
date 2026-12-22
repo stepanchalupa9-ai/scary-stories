@@ -1,0 +1,127 @@
+{
+ "title": "NEVER Open A GIFT With NO NAME... #shorts",
+ "mood": "blocky",
+ "description": "Never open a gift that has no name on it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never open a gift that has no name on it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never open a GIFT that has no NAME on it."
+  },
+  {
+   "t": "Every year, there's one under our tree.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every year, there's ONE under our tree."
+  },
+  {
+   "t": "And every year, my dad throws it away.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And every year, my dad throws it AWAY.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "This year, he forgot.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "This year, he FORGOT.",
+   "quiet": 1
+  },
+  {
+   "t": "So I opened it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So I OPENED it.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Inside, there was a tiny room.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Inside, there was a tiny ROOM.",
+   "hit": 1
+  },
+  {
+   "t": "A tiny tree. And a tiny me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "A tiny TREE. And a tiny ME."
+  },
+  {
+   "t": "He was opening a gift.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was opening a GIFT.",
+   "quiet": 1
+  },
+  {
+   "t": "I reached in, and touched him.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I reached in, and TOUCHED him.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then something touched me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then something touched ME.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Dad, there's a little boy in here.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So I closed my box, very gently.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So I closed my box, very GENTLY.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And I hoped that he would too.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I hoped that HE would too."
+  }
+ ]
+}

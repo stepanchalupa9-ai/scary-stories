@@ -1,0 +1,115 @@
+{
+ "title": "In This Town, RAIN Is Dangerous... #shorts",
+ "mood": "blocky",
+ "description": "In this town, the rain washes everything away.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, the rain washes everything away.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, the RAIN washes EVERYTHING away.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "First your clothes. Then your colors.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "First your CLOTHES. Then your COLORS."
+  },
+  {
+   "t": "And if you stay out too long, your face.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And if you stay out too long, your FACE.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So everybody carries an umbrella.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So everybody carries an UMBRELLA."
+  },
+  {
+   "t": "Yesterday, mine broke.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Yesterday, mine BROKE.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My mom didn't even think.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My mom didn't even THINK.",
+   "quiet": 1
+  },
+  {
+   "t": "She gave me hers.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She gave me HERS."
+  },
+  {
+   "t": "Run home. Don't look back.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "But I did.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "But I DID.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Now, she can't smile at me anymore.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Now, she can't SMILE at me anymore.",
+   "quiet": 1
+  },
+  {
+   "t": "So every morning, I take a marker.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So every morning, I take a MARKER."
+  },
+  {
+   "t": "And I draw it back on.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I DRAW it back on."
+  }
+ ]
+}

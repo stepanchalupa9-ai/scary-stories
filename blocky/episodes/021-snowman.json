@@ -1,0 +1,135 @@
+{
+ "title": "NEVER Build A SNOWMAN After Dark... #shorts",
+ "mood": "blocky",
+ "description": "Never build a snowman after dark.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never build a snowman after dark.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never build a SNOWMAN after dark."
+  },
+  {
+   "t": "I built one at midnight.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I built one at MIDNIGHT.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "In the morning, he was closer to the house.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "In the morning, he was CLOSER to the house."
+  },
+  {
+   "t": "The next day, even closer.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The next day, even CLOSER.",
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "By Friday, he was at my window.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "By Friday, he was at my WINDOW.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I wanted to melt him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wanted to MELT him.",
+   "quiet": 1
+  },
+  {
+   "t": "But then I saw the footprints.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But then I saw the FOOTPRINTS."
+  },
+  {
+   "t": "They came from the forest. Every single night.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They came from the FOREST. Every single night.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And every night, they stopped at him.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And every night, they stopped at HIM.",
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Go back to sleep. I've got this.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "This morning, he was just a puddle.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "This morning, he was just a PUDDLE.",
+   "quiet": 1
+  },
+  {
+   "t": "But the door was still locked.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But the door was still LOCKED.",
+   "hit": 1
+  },
+  {
+   "t": "So tonight, I'm building ten.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So tonight, I'm building TEN."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+import { T, HERO, box, M, room, person, put, cam, ease, lerp } from '../engine.js';
+import { film, rest, lamp } from '../kit.js';
+import { snowyard, snowman, fall, pine } from '../kit3.js';
+export const KEY = new Set(['SNOWMAN', 'MIDNIGHT', 'CLOSER', 'WINDOW', 'MELT', 'FOOTPRINTS', 'FOREST', 'HIM', 'PUDDLE', 'LOCKED', 'TEN']);
+export const UI = {};
+const K = { ...HERO, shirt: 0x2f7fd6, pants: 0x27304a, hair: 0x6b3d1e, art: 2, s: .9 };
+export default L => {
+  const { S, f, at } = film(L), mk = n => { const s = snowyard(n), sn = fall(s, 420, [.07, .07, .07], 0xffffff, 1.6, [18, 12, 20], .5), m = put(s, snowman(), 0, 0), h = put(s, person(K), 0, 0); const P = [...Array(16)].map((_, i) => { const b = box(.5, .03, 1.05, M(n ? 0x3b4a7d : 0x9fb2d6), 0, .02, 0); b.castShadow = false; s.add(b); return b; }); lamp(s, n ? 0xcfdcff : 0xffffff, n ? 30 : 0, -3, 5, 8, 16); return { s, sn, m, h, P }; }, N = mk(1), D = mk(0);
+  const base = (o, t) => { o.sn(t); rest(o.h, t); o.h.visible = o.m.visible = true; o.m.position.set(.8, 0, 0); o.m.rotation.set(0, 0, 0); o.m.scale.set(1, 1, 1); o.P.forEach(b => b.visible = false); }, prints = (o, n, z0 = 1.6) => o.P.forEach((b, i) => { b.visible = i < n; b.position.set((i % 2 ? .42 : -.42) + .5, .02, z0 + (15 - i) * .62); });
+  at(0, N.s, (t, u, c) => { base(N, t); N.h.position.set(-1, 0, .3); N.h.rotation.y = .5; N.h.face('smile', 1); cam(c, [.3, 3, 9.6], [.1, 2.8, 8.6], [0, 2, 0], [0, 2.1, 0], u); });
+  at(1, N.s, (t, u, c) => { base(N, t); N.h.position.set(-1, 0, .3); N.h.rotation.y = .9; N.h.part.armL.rotation.x = N.h.part.armR.rotation.x = -1.5 + Math.sin(t * 9) * .3; N.h.face('smile', 1); cam(c, [-.6, 2.5, 7], [.2, 2.5, 6], [.1, 1.9, 0], [.3, 2.1, 0], u); });
+  const day = (i, z, a, b, la, lb) => at(i, D.s, (t, u, c) => { base(D, t); D.h.visible = false; D.m.position.set(.2, 0, z); D.m.rotation.y = Math.PI * (i === 2 ? .93 : 1); cam(c, a, b, la, lb, u); });
+  day(2, -.4, [.9, 3.2, 8], [.6, 3.1, 7], [0, 2.1, -3], [0, 2.1, -3]); day(3, -3, [-.5, 3.2, 6], [-.2, 3, 4.6], [0, 2.1, -5], [0, 2.1, -5]);
+  const r = room(), rm = put(r, snowman(), -3.8, -6.2), rh = put(r, person(K), 0, 0); r.children.forEach(o => { if (o.isHemisphereLight) o.intensity = 2.3; }); lamp(r, 0xdfe6ff, 18, -3.5, 3.4, -4.4, 7);
+  const ins = t => { rest(rh, t); rm.visible = rh.visible = true; rm.position.set(-3.8, 0, -6.1); };
+  at(4, r, (t, u, c) => { ins(t); rh.visible = u < .5; rh.position.set(-2.6, 0, -1.6); rh.rotation.y = Math.PI * 1.1; cam(c, [-2.9, 2.9, 3], [-3.6, 2.9, -1.4], [-3.4, 2.5, -5], [-3.8, 2.9, -5.6], u); }, 1540);
+  at(5, r, (t, u, c) => { ins(t); rh.position.set(-1.6, 0, -1.8); rh.face('evil'); rh.rotation.y = 0; const hd = 0; rh.face('wide'); rh.part.armR.rotation.x = -1.4; dry.visible = true; dry.position.set(-1.6 + .68, 1.42, -.75); cam(c, [-1.3, 2.6, 3.4], [-1.4, 2.5, 2.4], [-1.5, 1.9, -1.8], [-1.5, 1.9, -1.8], u); });
+  const dry = new T.Group(); dry.add(box(.3, .3, .8, 0xff66cc, 0, 0, .1), box(.2, .5, .22, 0xd9488f, 0, -.35, -.2), box(.34, .34, .1, 0x33363d, 0, 0, .55)); r.add(dry); dry.visible = false;
+  at(6, D.s, (t, u, c) => { base(D, t); prints(D, 16); D.h.position.set(-1.1, 0, 3.6); D.h.face('scared', 1); D.h.part.head.rotation.x = .4; D.h.part.head.rotation.y = .5; D.m.position.set(.5, 0, .2); cam(c, [.6, 5.4, 11.6], [.4, 5.6, 10.6], [0, .9, 2.6], [0, .7, 3], u); });
+  at(7, N.s, (t, u, c) => { base(N, t); N.h.visible = false; prints(N, Math.floor(u * 17), 1.2); N.m.position.set(.5, 0, -.4); c.position.set(.8, 4.6, lerp(12.6, 9.4, ease(u))); c.lookAt(.4, .9, lerp(6, 1, ease(u))); });
+  at(8, N.s, (t, u, c) => { base(N, t); N.h.visible = false; prints(N, 16, 1.2); N.m.position.set(.5, 0, -.4); cam(c, [.5, 3.4, 7.6], [.5, 2.9, 4.8], [.5, 1.6, -.4], [.5, 2.3, -.4], u); });
+  at(9, N.s, (t, u, c) => { base(N, t); N.h.visible = false; N.m.position.set(0, 0, -.4); N.m.rotation.y = .3 * Math.sin(t); N.m.rotation.z = .05 * Math.sin(t * 2); cam(c, [.4, 3.2, 4], [.1, 3.2, 2.9], [0, 2.9, -.4], [0, 2.95, -.4], u); }, 1500);
+  at(10, D.s, (t, u, c) => { base(D, t); D.m.position.set(.4, -.1, -2.8); D.m.scale.set(1.5, .12, 1.5); D.h.position.set(-1.2, 0, -1.6); D.h.rotation.y = .7; D.h.part.head.rotation.x = .4; D.h.face('scared', 1); prints(D, 9, -.6); cam(c, [.3, 4.2, 6], [.2, 3.6, 4.6], [-.1, 1.1, -2.4], [-.1, 1, -2.4], u); });
+  at(11, r, (t, u, c) => { ins(t); rm.visible = false; dry.visible = false; rh.position.set(-.9, 0, -2.6); rh.rotation.y = Math.PI * .85; cam(c, [.7, 2.7, 2.6], [.7, 2.4, .6], [.2, 2, -4.8], [.45, 1.95, -4.8], u); });
+  const T10 = mk(1), A = [...Array(10)].map((_, i) => put(T10.s, snowman([0x23252b, 0x6b327c, 0x2f7fd6, 0x2fa35c, 0xb23a48][i % 5], [0xe63946, 0xffd61f, 0x12b5a5, 0xff66cc][i % 4]), (i % 5 - 2) * 2.3, -.6 - Math.floor(i / 5) * 2.6, 0));
+  at(12, T10.s, (t, u, c) => { base(T10, t); T10.m.visible = false; T10.h.position.set(0, 0, 2.2); T10.h.face('smile'); T10.h.part.armR.rotation.x = -.3; cam(c, [0, 2.4, 7], [0, 5, 14.6], [0, 1.9, 1], [0, 1.9, -1], u * 1.15); });
+  return S; };

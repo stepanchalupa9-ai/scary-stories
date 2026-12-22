@@ -1,0 +1,144 @@
+{
+ "title": "When The MUSIC Stops, SIT DOWN... #shorts",
+ "mood": "blocky",
+ "description": "In this town, when the music stops, sit down.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, when the music stops, sit down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, when the MUSIC stops, sit DOWN.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "There is always one chair too few.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is always one chair too FEW."
+  },
+  {
+   "t": "And whoever is left standing, is gone by morning.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And whoever is left STANDING, is gone by morning.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I was always fast.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was always FAST.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But last night, the music stopped early.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But last night, the music stopped EARLY.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I ran to the last chair.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I ran to the last CHAIR.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So did my best friend.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So did my best FRIEND."
+  },
+  {
+   "t": "He smiled, and let me have it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He SMILED, and let me have it.",
+   "quiet": 1
+  },
+  {
+   "t": "In the morning, he was gone.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "In the morning, he was GONE."
+  },
+  {
+   "t": "But there was a new chair.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But there was a NEW chair."
+  },
+  {
+   "t": "In his favorite color.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "In his favorite COLOR.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Go on. Sit down.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So now, I always stay standing.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So now, I always stay STANDING."
+  }
+ ]
+}
