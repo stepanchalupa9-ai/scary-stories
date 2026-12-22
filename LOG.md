@@ -3,7 +3,7 @@
 | Date (Prague) | Time | Kind | Title | Premise / twist | YouTube | Status |
 |---|---|---|---|---|---|---|
 | 2026-12-22 | 11:20 | Roblox-style | In This Town, BLINKING Is Dangerous... | Blinking makes people vanish / blinking is waking up | - | ready, waiting for the owner OK (001-blink) |
-| 2026-12-22 | 16:20 | Roblox-style | In This Town, STANDING STILL Is Dangerous... | Stop and turn to stone / the statues do it | - | ready, waiting for the owner OK (002-stone) |
+| 2026-12-22 | 16:20 | Roblox-style | In This Town, STANDING STILL Is Dangerous... | Stop and turn to stone / the statues do it | https://youtube.com/shorts/gEOxB1oTkbg | posted 18:03, approved in chat (002-stone) |
 | 2026-12-22 | 19:20 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | - | ready, waiting for the owner OK (003-last) |
 | 2026-12-23 | 11:20 | Roblox-style | NEVER Open The Door After TWO Knocks... | Two knocks, never open / third knock is inside the closet | - | ready, waiting for the owner OK (005-knock) |
 | 2026-12-23 | 16:20 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | - | ready, waiting for the owner OK (004-lie) |
