@@ -4,14 +4,10 @@
 005-knock
 004-lie
 006-sky
-007-mirror
-008-grass
 009-ten
 010-jump
-011-floor
 012-shadow
 013-color
-014-stairs
 015-freeze
 016-photo
 017-music
@@ -34,3 +30,7 @@
 035-wall
 033-bus
 036-sleep
+007-mirror
+008-grass
+011-floor
+014-stairs
