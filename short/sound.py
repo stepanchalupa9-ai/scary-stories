@@ -1,10 +1,20 @@
-"""Narration, word timing, sound design. python sound.py story.json voice.onnx OUTDIR"""
+"""Narration, word timing, sound design. python sound.py story.json voice.onnx OUTDIR
+With a recorded voice: python sound.py story.json CLIP.json OUTDIR (CLIP.json: ElevenLabs words with start and end, next to CLIP.mp3)"""
 import sys, json, numpy as np, re
 from scipy.signal import butter, sosfilt, fftconvolve, resample_poly, stft, istft
 from scipy.io import wavfile
-from piper_tts import PiperVoice, SynthesisConfig
 story = json.load(open(sys.argv[1])); out = sys.argv[3]; __import__("os").makedirs(out, exist_ok=True); SR = 44100; rng = np.random.default_rng(3)
-V = PiperVoice.load(sys.argv[2])
+CL = json.load(open(sys.argv[2])) if sys.argv[2].endswith('.json') else None
+if CL:
+    import subprocess; W = [w for w in CL['words'] if w['type'] == 'word']; wi = 0; SP = round(min(1.15, max(1, CL['dur'] / 24)), 3)  # slow readings are sped up a little
+    for w in W: w['start'] /= SP; w['end'] /= SP
+    CX = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', sys.argv[2][:-4] + 'mp3', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-af', f'atempo={SP}', '-'], capture_output=True, check=True).stdout, 'float32').astype(float); CX = CX / np.percentile(np.abs(CX), 99.95)
+else: from piper_tts import PiperVoice, SynthesisConfig; V = PiperVoice.load(sys.argv[2])
+norm = lambda s: re.sub(r"[^a-z0-9]", '', s.lower())
+def cut(p):  # next sentence of the recorded voice: samples and word times
+    global wi; ws = p.split(); q = W[wi:wi + len(ws)]; assert [norm(w['text']) for w in q] == [norm(w) for w in ws], (p, [w['text'] for w in q])
+    a, b = q[0]['start'], q[-1]['end']; pa = W[wi - 1]['end'] if wi else 0; wi += len(ws); nb = W[wi]['start'] if wi < len(W) else len(CX) / SR
+    a0 = max(a - .07, (a + pa) / 2, 0); b0 = min(b + .16, b + (nb - b) * .6); x = CX[int(a0 * SR):int(b0 * SR)].copy(); f = 260; x[:f] *= np.linspace(0, 1, f); x[-f * 3:] *= np.linspace(1, 0, f * 3); return np.clip(x, -1, 1), [(w['start'] - a0, w['end'] - a0) for w in q]
 def bp(x, lo, hi, o=2):
     return sosfilt(butter(o, [lo, hi], 'band', fs=SR, output='sos'), x)
 def lp(x, f, o=2): return sosfilt(butter(o, f, fs=SR, output='sos'), x)
@@ -23,7 +33,12 @@ for L in story['lines']:
     caps = [p.replace('\0', 'A.M.').strip() for p in re.findall(r"[^.!?]+[.!?]+", L.get('cap', L['t']).replace('A.M.', '\0'))]
     start = t; r = L.get('fx') == 'radio'
     for i, (p, c) in enumerate(zip(parts, caps, strict=True)):
-        x = say(p, 1.16 if r else .98); d = len(x) / SR; clips.append((t, whisper(x) if r else x, r))
+        if CL: x, wt = cut(p); d = len(x) / SR; y = .85 * bp(x, 220, 5200) + .15 * x; clips.append((t, y * np.sqrt((x ** 2).mean() / (y ** 2).mean()) if r else x, r))
+        else: x = say(p, 1.16 if r else .98); d = len(x) / SR; clips.append((t, whisper(x) if r else x, r))
+        if CL:
+            cw = c.split(); assert len(cw) == len(wt), (c, p)
+            for k, w in enumerate(cw): words.append(dict(w=w, a=t + wt[k][0], b=t + (wt[k + 1][0] if k + 1 < len(cw) else wt[k][1]), line=len(lines), s=i, r=r))
+            t += d + (.12 if i < len(parts) - 1 else 0); continue
         ws = c.split(); wt = [len(re.sub(r'\W', '', w)) + 1.6 + (1.5 if w[-1] in ',' else 0) for w in ws]; a = t
         for w, k in zip(ws, wt): b = a + (d - .06) * k / sum(wt); words.append(dict(w=w, a=a, b=b, line=len(lines), s=i, r=r)); a = b
         t += d + (.2 if i < len(parts) - 1 else 0)
@@ -31,7 +46,7 @@ for L in story['lines']:
 T = t + .25; N = int(T * SR); tt = np.arange(N) / SR; vo = np.zeros(N); rad = np.zeros(N); fx = np.zeros(N); wet = np.zeros(N)
 def add(buf, at, x, g=1):
     i = max(0, int(at * SR)); x = x[:max(0, N - i)]; buf[i:i + len(x)] += g * x
-for at, x, r in clips: add(rad if r else vo, at, x, .5 if r else .8)
+for at, x, r in clips: add(rad if r else vo, at, x, .8 if CL or not r else .5)
 E = lambda d, k: np.exp(-np.arange(int(d * SR)) / SR * k)
 def tone(f, d): return np.sin(2 * np.pi * np.cumsum(np.broadcast_to(f, int(d * SR))) / SR)
 def boom(): d = 1.8; return tone(34 + 60 * E(d, 9), d) * E(d, 2.6) + .5 * lp(rng.normal(size=int(d * SR)), 220) * E(d, 7)
@@ -69,9 +84,9 @@ if MOOD == 'blocky':  # original plucked loop, A minor, 104 bpm
 room = lp(rng.normal(size=N), 260) * .05; duck = np.ones(N); hits = []
 for i, L in enumerate(lines):
     a, b = L['a'], L['b']; nxt = lines[i + 1]['a'] if i + 1 < len(lines) else T
-    if L.get('fx') == 'radio': add(fx, a - .2, stat(b - a + .4), .055); add(fx, a - .2, stat(.09), .25); add(fx, b + .08, stat(.07), .2)
+    if L.get('fx') == 'radio' and not CL: add(fx, a - .2, stat(b - a + .4), .055); add(fx, a - .2, stat(.09), .25); add(fx, b + .08, stat(.07), .2)
     if L.get('hit'): add(fx, a - .03, boom(), .55); hits.append(a); add(fx, a - 1.0, riser(.97), .3)
-    if L['t'].startswith('Then'): add(fx, b - .45, scream(1.15), .17); add(fx, b - .45, stat(1.15), .07)
+    if L['t'].startswith('Then') and MOOD == 'horror': add(fx, b - .45, scream(1.15), .17); add(fx, b - .45, stat(1.15), .07)
     if L.get('quiet'): s = b - .1; duck[int((s - 1.6) * SR):int((s + .6) * SR)] = .12
     if L.get('creak'): add(wet, b - .1, creak(.75), .3)
     if L.get('slam'): add(wet, b - .5, step(), 1.); add(fx, b - .5, boom(), .4); hits.append(b - .5)
