@@ -1,12 +1,12 @@
 # Daily production guide
 
-Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approved by the owner, but **only videos the owner has checked**: post a row only if its "OK?" cell in the Google Sheet says yes (yes / ok / ano) or the owner approved it in chat. Otherwise post nothing and say so.
+Channel: Cartoon_miniMovies. Times are Europe/Prague. On 22 Dec 2026 the owner approved posting **all new-voice videos automatically, three a day**. Skip a row only if its "OK?" cell says no / ne, it is marked not planned, or it is still waiting for the new voice.
 
 | Post time | Kind | Engine |
 |---|---|---|
-| 11:20 | Roblox-style "In this town / in this world" story | `blocky/` (three.js, about 5 minutes to render) |
-| 16:20 | Another Roblox-style story | `blocky/` |
-| 19:20 | Another Roblox-style story | `blocky/` |
+| 10:00 | Roblox-style "In this town / in this world" story | `blocky/` (three.js, about 5 minutes to render) |
+| 13:00 | Another Roblox-style story | `blocky/` |
+| 17:00 | Another Roblox-style story | `blocky/` |
 
 The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `short/` (Blender) stories.
 
@@ -14,7 +14,7 @@ The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `sho
 1. If the work folder is missing: `./setup.sh WORK`. Read `LOG.md` and never repeat a premise, twist or title.
 2. Write an ORIGINAL story: hook in the first 2 seconds, 25-45 seconds, short spoken sentences, one twist, last line leads back to the first. No gore, no sexual content, no real people, no copied stories, no Roblox logos or assets.
 3. Vary the look. Build new scenes, camera moves, props or characters for each story; do not just reuse the last episode's shots.
-4. Narration, timing, sound: `WORK/venv/bin/python short/sound.py EPISODE.json WORK/voice/en_US-ljspeech-high.onnx OUTDIR`
+4. Narration, timing, sound: `WORK/venv/bin/python short/sound.py EPISODE.json blocky/voices/NAME.json OUTDIR`. The voices are recorded with ElevenLabs (connector, model `eleven_flash_v2_5`, one take, lines joined by a blank line): Dan `XA3P1cj7XJexe6Zq0ATX` and Mike `cBTYF7NiJbR8Bvmdeuse`, alternating in posting order. Save `NAME.mp3` and `NAME.json` (voice, words, dur, prompt) in `blocky/voices/`. The owner wants NO echo on the voice. Then level to -14 LUFS with peaks under -1.5 dBFS.
 5. Picture:
    - Blocky: `cd blocky && node render.mjs NAME OUTDIR out.mp4` (add `stills t1 t2 ...` for a contact sheet).
    - Scary: `scene.py` renders sets, `comp.py RENDERS OUTDIR FONTS out.mp4` assembles. The shot list `C` in `comp.py` belongs to episode 001: write a new list (and new sets in `scene.py`) per story. Do low-resolution previews first.
@@ -26,11 +26,11 @@ The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `sho
 - Sets: `town(night)`, `classroom({desks,rule})`, `park()`, `hallway()`, `room()`. Hero: `HERO`; others: `LOOKS`. Keep the camera 5+ units away when two figures share a frame, or they are cropped. Captions cover small figures: move them with `{y}`.
 - More sets and props: `kit.js` (film/at/rest/crowd helpers, bath, yard, kitchen, lava, lift), `kit2.js` (note, chair, camera, photo, stairs), `kit3.js` (rain/snow, umbrella, snowyard, snowman, gift, Christmas room, map edge), `kit4.js` (coin, jar, button, bedroom, robot, giant tabletop, crossing). Put new sets in a new file while a render is running: pages load these files at the start of each part.
 - `tools-story.py stories.txt` turns plain text stories into episode JSON files. `st.sh NAME OUTDIR out.jpg LINE...` previews chosen lines. `check.sh VIDEO OUTDIR out.jpg` checks size, length, loudness and frames of a finished video.
-- `order.txt` is the posting order. `gallery.py OUT VIDEO_DIR NAME...` builds the owner's viewing page (artifact "Shorts to check") and the sheet rows.
+- `order.txt` is the posting order, `voiced.txt` lists videos hosted with the new voice, `plan.py` sets dates and statuses in `LOG.md` and prints the sheet columns. `gallery.py OUT VIDEO_DIR NAME...` builds the owner's viewing page (artifact "Shorts to check") and the sheet rows.
 - `blocky/sheet.sh NAME OUTDIR sheet.jpg` shows one frame per spoken line. Check it before the full render.
 
 ## Google Sheet log
-Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns Date | Time (Prague) | Kind | Title | YouTube link | Status | Video file | OK? (write yes). Use the Zapier Google Sheets connection (list connections and pass its id). After posting, update that video's row; add one only if it is missing.
+Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns Date | Time (Prague) | Kind | Title | YouTube link | Status | Video file | OK? (write no to skip). Use the Zapier Google Sheets connection (list connections and pass its id). After posting, update that video's row; add one only if it is missing.
 
 ## Post
 1. `./publish-file.sh FILE.mp4` prints the link. Use a new, unique file name. Keep files under 45 MB.
