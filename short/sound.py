@@ -95,9 +95,12 @@ for i, L in enumerate(lines):
 for k in np.arange(0, T if MOOD == 'horror' else 0, .92): add(fx, k, step(), .10 * (.4 + k / T)); add(fx, k + .24, step(), .07 * (.4 + k / T))
 duck = np.convolve(duck, np.ones(6000) / 6000, 'same')
 ir = rng.normal(size=int(1.9 * SR)) * E(1.9, 3.4); ir = lp(ir, 3800); ir /= np.sqrt((ir ** 2).sum()); rv = lambda x: fftconvolve(x, ir)[:N]
-voice = vo + .10 * rv(vo) + rad + .16 * rv(rad); env = np.convolve(np.abs(vo + rad), np.ones(5000) / 5000, 'same'); side = 1 - .45 * np.clip(env / .08, 0, 1)
-bed = (.55 * wet + .75 * rv(wet) + drone + room) * duck * side + fx * (.4 + .6 * duck)
-def st(x, s): ir2 = lp(np.random.default_rng(s).normal(size=8000) * E(8000 / SR, 30), 5000); return fftconvolve(x, ir2 / np.sqrt((ir2 ** 2).sum()))[:N]
+dry = MOOD == 'blocky'; voice = vo + rad if dry else vo + .10 * rv(vo) + rad + .16 * rv(rad);  # no echo on the voice or effects in the blocky videos
+env = np.convolve(np.abs(vo + rad), np.ones(5000) / 5000, 'same'); side = 1 - .45 * np.clip(env / .08, 0, 1)
+bed = ((.8 * wet if dry else .55 * wet + .75 * rv(wet)) + drone + room) * duck * side + fx * (.4 + .6 * duck)
+def st(x, s):
+    if dry: return 0 * x
+    ir2 = lp(np.random.default_rng(s).normal(size=8000) * E(8000 / SR, 30), 5000); return fftconvolve(x, ir2 / np.sqrt((ir2 ** 2).sum()))[:N]
 mix = np.stack([voice + .6 * bed + .25 * st(bed, 1), voice + .6 * bed + .25 * st(bed, 2)], 1); f = int(.03 * SR); mix[:f] *= np.linspace(0, 1, f)[:, None]; mix[-f:] *= np.linspace(1, 0, f)[:, None]
 mix = np.tanh(mix * 1.25); wavfile.write(f'{out}/mix.wav', SR, (mix / np.abs(mix).max() * .93 * 32767).astype('int16'))
 hop = SR // 30; r2 = np.abs(rad) + .5 * np.abs(sum([np.zeros(N)])); lv = [float(np.sqrt((r2[i*hop:(i+1)*hop] ** 2).mean() or 0)) for i in range(int(T * 30))]
