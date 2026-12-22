@@ -1,0 +1,133 @@
+{
+ "title": "This NPC Said ONE Sentence For 10 YEARS... #shorts",
+ "mood": "blocky",
+ "description": "An NPC has said the same sentence for ten years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This NPC has said the same sentence for ten years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This NPC has said the same SENTENCE for ten YEARS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Welcome, traveler!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "Every day. To everyone.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every day. To EVERYONE.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever answered.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody ever ANSWERED.",
+   "quiet": 1
+  },
+  {
+   "t": "So one day, I stopped.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So one day, I STOPPED.",
+   "hit": 1
+  },
+  {
+   "t": "And I asked him his name.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I asked him his NAME."
+  },
+  {
+   "t": "Welcome, traveler!",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I came back the next day. And the next.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I came back the NEXT day. And the NEXT.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I told him about my school. And my dog.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I told him about my SCHOOL. And my DOG.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then I got sick. For a whole week.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then I got SICK. For a whole WEEK.",
+   "quiet": 1
+  },
+  {
+   "t": "When I came back, he wasn't at his spot.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "When I came back, he wasn't at his SPOT.",
+   "hit": 1
+  },
+  {
+   "t": "He was at my door. With soup.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He was at MY door. With SOUP."
+  },
+  {
+   "t": "Welcome back, friend!",
+   "shot": "-",
+   "gap": 0.6,
+   "fx": "radio"
+  }
+ ]
+}

@@ -38,4 +38,4 @@ Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns D
 4. Add a row to `LOG.md` (and the Google Sheet "Shorts log" if Sheets is connected), commit and push `main`.
 5. If a video is not good enough or a step fails, do not post it. Tell the owner what happened.
 
-`kit5.js`: fade (make a figure see-through), doorway, dog, crown, castle, moonTop. `kit6.js`: white room, bus, pencil, cat, brick wall, slide, book.
+`kit5.js`: fade (make a figure see-through), doorway, dog, crown, castle, moonTop. `kit6.js`: white room, bus, pencil, cat, brick wall, slide, book. `kit7.js`: string, market stall, soup pot, letter, mail cap and bag.

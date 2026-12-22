@@ -30,6 +30,11 @@
 035-wall
 033-bus
 036-sleep
+037-npc
+038-float
+040-guard
+039-tall
+041-mail
 007-mirror
 008-grass
 011-floor

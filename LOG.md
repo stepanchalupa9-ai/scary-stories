@@ -12,8 +12,8 @@
 | 2026-12-25 | 16:20 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | ready, waiting for the owner OK (010-jump) |
 | 2026-12-26 | 11:20 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | ready, waiting for the owner OK (012-shadow) |
 | 2026-12-26 | 16:20 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | ready, waiting for the owner OK (013-color) |
-| 2026-12-27 | 11:20 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | rendering (015-freeze) |
-| 2026-12-27 | 16:20 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | rendering (016-photo) |
+| 2026-12-27 | 11:20 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | ready, waiting for the owner OK (015-freeze) |
+| 2026-12-27 | 16:20 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | ready, waiting for the owner OK (016-photo) |
 | 2026-12-28 | 11:20 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | - | rendering (017-music) |
 | 2026-12-28 | 16:20 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | rendering (018-rain) |
 | 2026-12-29 | 11:20 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | rendering (019-edge) |
@@ -34,9 +34,14 @@
 | 2027-01-05 | 16:20 | Roblox-style | There's A WALL Around Our Town... | Wall around the town / the monster is a girl who asks the same | - | rendering (035-wall) |
 | 2027-01-06 | 11:20 | Roblox-style | NEVER Sleep On The LAST BUS... | Asleep on the last bus / sister waited sixty years | - | rendering (033-bus) |
 | 2027-01-06 | 16:20 | Roblox-style | In This World, SLEEP Costs A MEMORY... | Each sleep costs a memory / the book for a brother | - | rendering (036-sleep) |
-| 2027-01-07 | 11:20 | Roblox-style | If Your REFLECTION Smiles First, RUN... | Reflection smiles first / he is the one in the mirror | - | ready, waiting for the owner OK (007-mirror) |
-| 2027-01-07 | 16:20 | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | ready, waiting for the owner OK (008-grass) |
-| 2027-01-08 | 11:20 | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | ready, waiting for the owner OK (011-floor) |
-| 2027-01-08 | 16:20 | Roblox-style | NEVER Count The STAIRS Twice... | Counting stairs twice | - | ready, waiting for the owner OK (014-stairs) |
+| 2027-01-07 | 11:20 | Roblox-style | This NPC Said ONE Sentence For 10 YEARS... | NPC repeats one sentence / becomes a friend | - | rendering (037-npc) |
+| 2027-01-07 | 16:20 | Roblox-style | In This World, HAPPY People FLOAT... | Happy people float / one boy holds the strings | - | rendering (038-float) |
+| 2027-01-08 | 11:20 | Roblox-style | NEVER Press The RED BUTTON... | Guard of the red button / it ends his shift | - | rendering (040-guard) |
+| 2027-01-08 | 16:20 | Roblox-style | In This World, KINDNESS Makes You TALL... | Kindness makes you tall / giant shelters the town | - | rendering (039-tall) |
+| 2027-01-09 | 11:20 | Roblox-style | This Mailman Brings Letters From THE FUTURE... | Letters from the future / the mailman is me | - | rendering (041-mail) |
+| 2027-01-09 | 16:20 | Roblox-style | If Your REFLECTION Smiles First, RUN... | Reflection smiles first / he is the one in the mirror | - | ready, waiting for the owner OK (007-mirror) |
+| 2027-01-10 | 11:20 | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | ready, waiting for the owner OK (008-grass) |
+| 2027-01-10 | 16:20 | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | ready, waiting for the owner OK (011-floor) |
+| 2027-01-11 | 11:20 | Roblox-style | NEVER Count The STAIRS Twice... | Counting stairs twice | - | ready, waiting for the owner OK (014-stairs) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.

@@ -1,0 +1,136 @@
+{
+ "title": "NEVER Press The RED BUTTON... #shorts",
+ "mood": "blocky",
+ "description": "One guard has watched a red button for thirty years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In our town, there is a red button.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In our town, there is a red BUTTON.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And one guard.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And one GUARD.",
+   "hit": 1
+  },
+  {
+   "t": "He has watched it for thirty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He has watched it for thirty YEARS.",
+   "quiet": 1
+  },
+  {
+   "t": "In the rain. In the snow.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the RAIN. In the SNOW.",
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ],
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody knows what it does.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody knows what it DOES."
+  },
+  {
+   "t": "Some say it ends the world.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Some say it ends the WORLD.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I asked him if he ever wanted to press it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I asked him if he ever wanted to PRESS it."
+  },
+  {
+   "t": "Every single day.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "Then I tripped over my shoe.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I tripped over my SHOE.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Oops.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "OOPS.",
+   "hit": 1
+  },
+  {
+   "t": "A little note came out.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "A little NOTE came out.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Thank you. Your shift is over. Go home.",
+   "shot": "-",
+   "gap": 0.6,
+   "fx": "radio"
+  },
+  {
+   "t": "He's my neighbor now.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He's my NEIGHBOR now."
+  },
+  {
+   "t": "And he never gets up before ten.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And he NEVER gets up before TEN."
+  }
+ ]
+}
