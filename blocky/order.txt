@@ -29,3 +29,8 @@
 029-name
 027-elder
 028-moon
+032-lost
+034-draw
+035-wall
+033-bus
+036-sleep
