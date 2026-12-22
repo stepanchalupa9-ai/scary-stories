@@ -1,0 +1,148 @@
+{
+ "title": "There's A WALL Around Our Town... #shorts",
+ "mood": "blocky",
+ "description": "Nobody knows who built the wall around our town.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There's a wall around our town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There's a WALL around our town.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody knows who built it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody knows who BUILT it."
+  },
+  {
+   "t": "They say there are monsters on the other side.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They say there are MONSTERS on the other side.",
+   "hit": 1
+  },
+  {
+   "t": "One day, my ball went over.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One day, my ball went OVER.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And the next morning, it came back.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And the next morning, it came BACK.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So I wrote a note. And I threw it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I wrote a NOTE. And I THREW it.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Are you a monster?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "The answer took one minute.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The answer took one MINUTE.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "No. Are you?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So every day, I took out one brick.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So every day, I took out one BRICK.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And so did she.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And so did SHE.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Now it's not a wall anymore.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now it's not a WALL anymore.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "It's a playground.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It's a PLAYGROUND.",
+   "hit": 1
+  }
+ ]
+}

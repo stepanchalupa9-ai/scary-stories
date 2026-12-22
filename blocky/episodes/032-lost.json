@@ -1,0 +1,152 @@
+{
+ "title": "Lost Things Go To THE WHITE ROOM... #shorts",
+ "mood": "blocky",
+ "description": "Lost things end up in the white room.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "When you lose something, it goes here.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When you LOSE something, it goes HERE.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Every sock. Every key.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every SOCK. Every KEY.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I came to find my ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I came to find my BALL.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But I found a boy.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But I found a BOY.",
+   "hit": 1
+  },
+  {
+   "t": "He was sitting on a mountain of toys.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was sitting on a mountain of TOYS.",
+   "quiet": 1
+  },
+  {
+   "t": "How did you get lost?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "How did you get LOST?"
+  },
+  {
+   "t": "Nobody was looking for me.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So I left my ball.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I left my BALL.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And I took his hand.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I took his HAND."
+  },
+  {
+   "t": "We walked for hours.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We walked for HOURS.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then we heard someone calling.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then we heard someone CALLING.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "It was his mom.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was his MOM.",
+   "hit": 1
+  },
+  {
+   "t": "She had been looking for ten years.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She had been looking for TEN YEARS."
+  }
+ ]
+}

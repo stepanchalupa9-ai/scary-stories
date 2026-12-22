@@ -1,0 +1,135 @@
+{
+ "title": "In This School, FORGET Your Name And You're OUT... #shorts",
+ "mood": "blocky",
+ "description": "In this school, never forget your name.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this school, if they forget your name, you fade.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this school, if they forget your NAME, you FADE.",
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "First, your hands. Then, your face.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "First, your HANDS. Then, your FACE."
+  },
+  {
+   "t": "There was a boy in the back row.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There was a boy in the BACK row.",
+   "quiet": 1
+  },
+  {
+   "t": "You could see right through him.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "You could see right THROUGH him.",
+   "hit": 1
+  },
+  {
+   "t": "Nobody looked. Nobody asked.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody LOOKED. Nobody ASKED."
+  },
+  {
+   "t": "So I sat next to him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I sat NEXT to him.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "What's your name?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "What's your NAME?"
+  },
+  {
+   "t": "I don't remember.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So I gave him mine.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So I gave him MINE.",
+   "hit": 1
+  },
+  {
+   "t": "And he came back.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And he came BACK.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "But now, my hands are fading.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But now, my HANDS are fading.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the whole class stood up.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the whole class STOOD up.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And they all said my name.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And they all said my NAME."
+  }
+ ]
+}

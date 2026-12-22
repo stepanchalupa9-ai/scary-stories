@@ -1,0 +1,143 @@
+{
+ "title": "In This World, The LAST Player Is KING... #shorts",
+ "mood": "blocky",
+ "description": "In this world, the last player online is king.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, the last player online is king.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, the LAST player online is KING."
+  },
+  {
+   "t": "So every night, everybody left.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So every night, everybody LEFT.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.6
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And I stayed.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I STAYED."
+  },
+  {
+   "t": "I got the crown. The castle.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I got the CROWN. The CASTLE.",
+   "hit": 1
+  },
+  {
+   "t": "I got all the gold.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I got all the GOLD.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And nobody to show it to.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And NOBODY to show it to.",
+   "quiet": 1
+  },
+  {
+   "t": "So I waited. One day. One year.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I waited. One DAY. One YEAR.",
+   "sfx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then someone joined.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then someone JOINED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Hi. I'm new. What do I do?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I took off my crown.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I took off my CROWN.",
+   "quiet": 1
+  },
+  {
+   "t": "And I put it on him.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I put it on HIM.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It was way too big.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was way too BIG."
+  },
+  {
+   "t": "And that was my best day as king.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And that was my BEST day as king."
+  }
+ ]
+}

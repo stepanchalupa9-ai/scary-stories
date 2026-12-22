@@ -24,3 +24,8 @@
 024-robot
 025-shrink
 023-copy
+030-door
+031-king
+029-name
+027-elder
+028-moon

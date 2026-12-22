@@ -1,0 +1,27 @@
+import { HERO, LOOKS, person, put, cam, box, T, M, ease, lerp } from '../engine.js';
+import { film, rest, lift, crowd, lamp } from '../kit.js';
+import { note, stairs, onStep } from '../kit2.js';
+import { cyl } from '../kit4.js';
+export const KEY = new Set(['NOBODY', 'LIFT', 'IN', 'OUT', 'FORTY', 'DING', 'PRESSED', 'OPENED', 'STANDING', 'TRAPPED', 'JOB', 'STOP', 'HAND', 'STAIRS']);
+export const UI = {};
+const K = { ...HERO, shirt: 0x2f9bd6, pants: 0x3a3f55, s: .9 }, OLD = { skin: 0xf5cd30, shirt: 0xb3202c, pants: 0x23252b, hair: 0xb3202c, style: 3, art: 2, s: 1.04 }, PI = Math.PI;
+const beard = p => { const m = M(0xeef0f4, { roughness: .8 }); p.part.head.add(box(.46, .34, .12, m, 0, .02, .31), box(.3, .2, .1, m, 0, -.2, .3), box(.44, .1, .1, m, 0, .2, .33)); for (const q of [-1, 1]) p.part.head.add(box(.09, .34, .34, m, q * .31, .3, .02)); for (const y of [1.25, 1.5, 1.75]) p.rig.add(box(.08, .08, .05, 0xffd45e, 0, y, .27)); return p; };
+export default L => {
+  const { S, f, at } = film(L), s = lift(), h = put(s, person(K), 0, 0), o = put(s, beard(person(OLD)), 0, 0), y = put(s, person({ ...OLD }), 0, 0), W = crowd(s, [[-1.3, -8], [1.2, -8.6]], 2), nt = note(['OUT OF', 'ORDER'], 1.1, .8, '#fff3c4', 'Cap', 185), bt = cyl(.13, .13, .08, 0xfff2c4, 0, 0, 0, { emissive: 0xffa020, emissiveIntensity: 0 }), dn = box(.7, .3, .1, M(0xff8a20, { emissive: 0xff7a10, emissiveIntensity: 0 }), 0, 4.85, -2.36);
+  nt.position.set(.1, 2.9, -2.31); nt.rotation.y = PI; nt.rotation.z = .06; bt.rotation.x = PI / 2; bt.position.set(-1.9, 1.75, -2.4); s.add(nt, bt, dn, box(.34, .6, .06, 0xd9b45e, -1.9, 1.75, -2.35)); lamp(s, 0xffe0b0, 24, 0, 4.4, -5, 11);
+  const base = t => { for (const p of [h, o, y, ...W]) { rest(p, t); p.visible = false; } s.open(0); nt.visible = true; bt.material.emissiveIntensity = 0; dn.material.emissiveIntensity = 0; s.back.visible = true; }, op = k => { s.open(k); nt.visible = k <= 0; }, H = (x, z, r = 0) => { h.visible = true; h.position.set(x, 0, z); h.rotation.y = r; }, O = (x, z, r = PI) => { o.visible = true; o.position.set(x, 0, z); o.rotation.y = r; };
+  at(0, s, (t, u, c) => { base(t); W.forEach((p, i) => { p.visible = true; p.position.set(i ? 1.3 : -1.3, 0, -4 - u * 2.4 - i * .6); p.rotation.y = PI; p.walk(t + i, 9, .6); p.face('wide', i ? 1 : -1); }); cam(c, [.3, 2.9, -13], [.1, 2.8, -12], [0, 2.3, -2], [0, 2.3, -2], u); });
+  at(1, s, (t, u, c) => { base(t); nt.visible = false; y.visible = true; y.position.set(0, 0, lerp(-3.4, .3, ease(u * 1.7))); y.rotation.y = u < .5 ? 0 : PI; if (u < .5) y.walk(t, 9, .6); y.face('smile'); s.open(1 - ease((u - .55) * 2.6)); cam(c, [.2, 2.8, -10], [.1, 2.7, -8.4], [0, 2.2, -2], [0, 2.2, -2], u); });
+  at(2, s, (t, u, c) => { base(t); cam(c, [.6, 2.9, -7], [.2, 2.9, -5.2], [.1, 2.8, -2.3], [.1, 2.9, -2.3], u); }, 1500);
+  at(3, s, (t, u, c) => { base(t); H(-.7, -8, 0); h.rotation.y = PI * .85; h.face(t > f(3, .62) ? 'scared' : 'wide', 1); dn.material.emissiveIntensity = t > f(3, .62) ? 1.5 : 0; cam(c, [.6, 2.8, -14], [.4, 2.7, -13.2], [0, 2.1, -6], [0, 2.2, -5], u); });
+  at(4, s, (t, u, c) => { base(t); H(-.75, -3.75, -.55); h.part.armR.rotation.x = 0; h.part.armL.rotation.x = -1.4 * ease(u * 2); bt.material.emissiveIntensity = t > f(4, .6) ? 1.6 : 0; cam(c, [-1.9, 2.7, -8], [-1.9, 2.4, -6.6], [-1.2, 1.9, -2.6], [-1.4, 1.85, -2.6], u); });
+  at(5, s, (t, u, c) => { base(t); op(ease((u - .2) * 1.3)); H(.6, -6.6); dn.material.emissiveIntensity = 1.5; O(0, .4); o.face('blinkflat'); cam(c, [-.7, 2.9, -11], [-.6, 2.8, -10], [0, 2.1, -2], [0, 2.1, -2], u); });
+  at(6, s, (t, u, c) => { base(t); op(1); O(0, .3); o.face(u > .4 ? 'open' : 'blinkflat'); cam(c, [.3, 2.7, -6.6], [.1, 2.6, -4.6], [0, 2, .3], [0, 2.1, .3], u); });
+  at(7, s, (t, u, c) => { base(t); op(1); O(0, .1); o.face('smile'); o.part.armR.rotation.x = -.7; cam(c, [.2, 2.6, -4.4], [0, 2.55, -3.5], [0, 2.2, .1], [0, 2.3, .1], u); }, 1540);
+  at(8, s, (t, u, c) => { base(t); op(1); O(0, .3); H(.75, -4.2, .12); o.face('smile'); cam(c, [-.7, 2.9, -8.6], [-.5, 2.8, -8], [.1, 2, -1.4], [.1, 2, -1.4], u); });
+  at(9, s, (t, u, c) => { base(t); op(1); O(0, -.6); o.face('open'); o.part.armR.rotation.z = 2.7; o.part.armR.rotation.x = -.3; o.part.head.rotation.x = -.05; cam(c, [.4, 2.7, -5.8], [.2, 2.6, -5], [0, 2, -.6], [0, 2.1, -.6], u); }, 1500);
+  at(10, s, (t, u, c) => { base(t); op(1); O(0, -.6); o.face('wide', u > .5 ? 1 : 0); o.part.head.rotation.x = .1; cam(c, [0, 2.6, -4.8], [0, 2.5, -3.9], [0, 2.2, -.6], [0, 2.3, -.6], u); }, 1540);
+  at(11, s, (t, u, c) => { base(t); op(1); const z = lerp(-3, -5.4, u); O(-.75, z); H(.75, z, PI); o.walk(t, 7, .4); h.walk(t, 7, .4); o.part.armL.rotation.x = -.3; h.part.armR.rotation.x = -.3; o.face('smile', -1); h.face('smile', 1); cam(c, [.2, 2.8, -12.4], [.1, 2.7, -12.4], [0, 1.9, -4], [0, 1.9, -5], u); });
+  const q = stairs(), h2 = put(q, person(K), 0, 0), o2 = put(q, beard(person(OLD)), 0, 0); q.add(new T.HemisphereLight(0xffe6c0, 0x8a6a4a, 2.4));
+  at(12, q, (t, u, c) => { rest(h2, t); rest(o2, t); const k = u * 4; for (const [p, x] of [[h2, .8], [o2, -.8]]) { onStep(p, k + 2); p.position.x = x; p.rotation.y = PI; p.walk(t, 7, .5); p.face('smile', x > 0 ? 1 : -1); } const b = k + 2; cam(c, [.3, 2.2 - b * .5, -b * .8 - 8], [.3, 2.2 - b * .5, -b * .8 - 8], [0, 1.9 - b * .5, -b * .8], [0, 1.9 - b * .5, -b * .8], 0); });
+  return S; };

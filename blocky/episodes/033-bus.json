@@ -1,0 +1,118 @@
+{
+ "title": "NEVER Sleep On The LAST BUS... #shorts",
+ "mood": "blocky",
+ "description": "Never fall asleep on the last bus.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never fall asleep on the last bus.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never fall ASLEEP on the last BUS."
+  },
+  {
+   "t": "I closed my eyes for one second.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I closed my eyes for ONE second.",
+   "quiet": 1
+  },
+  {
+   "t": "And when I woke up, everybody was old.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And when I woke up, everybody was OLD.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My friend. The driver.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My FRIEND. The DRIVER.",
+   "quiet": 1
+  },
+  {
+   "t": "I ran home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I ran HOME.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But my house was gone.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But my house was GONE.",
+   "hit": 1
+  },
+  {
+   "t": "There was only a bench.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There was only a BENCH.",
+   "quiet": 1
+  },
+  {
+   "t": "With my name on it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "With my NAME on it.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And an old lady, waiting.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And an old lady, WAITING."
+  },
+  {
+   "t": "You're late for dinner.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  },
+  {
+   "t": "She waited sixty years.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She waited SIXTY years."
+  },
+  {
+   "t": "And the soup was still warm.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the soup was still WARM."
+  }
+ ]
+}
