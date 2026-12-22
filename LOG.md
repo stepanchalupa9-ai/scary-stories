@@ -6,10 +6,10 @@
 | 2026-12-22 | 18:03 | Roblox-style | In This Town, STANDING STILL Is Dangerous... | Stop and turn to stone / the statues do it | https://youtube.com/shorts/gEOxB1oTkbg | posted 18:03, approved in chat (002-stone) |
 | 2026-12-23 | 13:00 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | - | new voice ready, posts automatically (003-last) |
 | 2026-12-23 | 17:00 | Roblox-style | NEVER Open The Door After TWO Knocks... | Two knocks, never open / third knock is inside the closet | - | new voice ready, posts automatically (005-knock) |
-| 2026-12-24 | 10:00 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | - | waiting for the new voice (004-lie) |
-| 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | - | waiting for the new voice (006-sky) |
-| 2026-12-24 | 17:00 | Roblox-style | In This World, Turning TEN Is Dangerous... | Turning ten / everyone gets a second self | - | waiting for the new voice (009-ten) |
-| 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | waiting for the new voice (010-jump) |
+| 2026-12-24 | 10:00 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | - | new voice ready, posts automatically (004-lie) |
+| 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | - | new voice ready, posts automatically (006-sky) |
+| 2026-12-24 | 17:00 | Roblox-style | In This World, Turning TEN Is Dangerous... | Turning ten / everyone gets a second self | - | new voice ready, posts automatically (009-ten) |
+| 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | new voice ready, posts automatically (010-jump) |
 | 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | waiting for the new voice (012-shadow) |
 | 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | waiting for the new voice (013-color) |
 | 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | waiting for the new voice (015-freeze) |

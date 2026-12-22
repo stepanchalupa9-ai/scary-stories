@@ -1,3 +1,7 @@
 001-blink
 003-last
 005-knock
+004-lie
+006-sky
+009-ten
+010-jump
