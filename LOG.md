@@ -40,20 +40,20 @@
 | 2027-01-02 | 19:20 | Roblox-style | In This World, KINDNESS Makes You TALL... | Kindness makes you tall / giant shelters the town | - | ready, waiting for the owner OK (039-tall) |
 | 2027-01-03 | 11:20 | Roblox-style | This Mailman Brings Letters From THE FUTURE... | Letters from the future / the mailman is me | - | ready, waiting for the owner OK (041-mail) |
 | 2027-01-03 | 16:20 | Roblox-style | This Shop Sells TIME... | A shop sells time for toys / ten minutes with grandpa | - | ready, waiting for the owner OK (042-time) |
-| 2027-01-03 | 19:20 | Roblox-style | They LAUGHED At My PET ROCK... | His pet is a rock / it hatches | - | rendering (050-rock) |
+| 2027-01-03 | 19:20 | Roblox-style | They LAUGHED At My PET ROCK... | His pet is a rock / it hatches | - | ready, waiting for the owner OK (050-rock) |
 | 2027-01-04 | 11:20 | Roblox-style | They LAUGHED At The NOOB... | Everyone laughs at a noob / he made the game | - | ready, waiting for the owner OK (045-noob) |
-| 2027-01-04 | 16:20 | Roblox-style | In This World, Everyone Has A LIGHT... | A light over every head / sharing turns one on | - | rendering (048-light) |
-| 2027-01-04 | 19:20 | Roblox-style | The SUN Called In SICK... | The sun is sick / the town brings it soup | - | rendering (052-sun) |
-| 2027-01-05 | 11:20 | Roblox-style | NEVER Eat The LAST COOKIE... | Nobody dares eat the last cookie / it tastes terrible | - | rendering (046-cookie) |
-| 2027-01-05 | 16:20 | Roblox-style | In This Town, Everyone Wears A SMILE... | Everyone wears the same smile mask / one breaks | - | rendering (043-mask) |
-| 2027-01-05 | 19:20 | Roblox-style | This Key Opens EVERY Door... | A key opens every door but one / saying sorry does | - | rendering (051-key) |
-| 2027-01-06 | 11:20 | Roblox-style | Nobody Came To Fight The VILLAIN... | The hero does not come / villain brings soup | - | rendering (054-villain) |
-| 2027-01-06 | 16:20 | Roblox-style | This Bridge Only Lets FRIENDS Cross... | You can only cross with a friend / asks the guard | - | rendering (044-bridge) |
-| 2027-01-06 | 19:20 | Roblox-style | I Could Hear What Everyone THINKS... | Boy can read thoughts / nobody thinks bad of him | - | rendering (047-think) |
-| 2027-01-07 | 11:20 | Roblox-style | Plant A BROKEN TOY And WAIT... | Buried toys come back fixed / the old neighbour | - | rendering (056-toy) |
-| 2027-01-07 | 16:20 | Roblox-style | He Came LAST In EVERY Race... | Always last because he helps / they finish together | - | rendering (049-race) |
-| 2027-01-07 | 19:20 | Roblox-style | These Shoes Only Walk FORWARD... | Shoes only walk forward / around the world to mom | - | rendering (053-shoes) |
-| 2027-01-08 | 11:20 | Roblox-style | He Waited In Line For 20 YEARS... | A line lasts 20 years / man was tying his shoe | - | rendering (055-line) |
+| 2027-01-04 | 16:20 | Roblox-style | In This World, Everyone Has A LIGHT... | A light over every head / sharing turns one on | - | ready, waiting for the owner OK (048-light) |
+| 2027-01-04 | 19:20 | Roblox-style | The SUN Called In SICK... | The sun is sick / the town brings it soup | - | ready, waiting for the owner OK (052-sun) |
+| 2027-01-05 | 11:20 | Roblox-style | NEVER Eat The LAST COOKIE... | Nobody dares eat the last cookie / it tastes terrible | - | ready, waiting for the owner OK (046-cookie) |
+| 2027-01-05 | 16:20 | Roblox-style | In This Town, Everyone Wears A SMILE... | Everyone wears the same smile mask / one breaks | - | ready, waiting for the owner OK (043-mask) |
+| 2027-01-05 | 19:20 | Roblox-style | This Key Opens EVERY Door... | A key opens every door but one / saying sorry does | - | ready, waiting for the owner OK (051-key) |
+| 2027-01-06 | 11:20 | Roblox-style | Nobody Came To Fight The VILLAIN... | The hero does not come / villain brings soup | - | ready, waiting for the owner OK (054-villain) |
+| 2027-01-06 | 16:20 | Roblox-style | This Bridge Only Lets FRIENDS Cross... | You can only cross with a friend / asks the guard | - | ready, waiting for the owner OK (044-bridge) |
+| 2027-01-06 | 19:20 | Roblox-style | I Could Hear What Everyone THINKS... | Boy can read thoughts / nobody thinks bad of him | - | ready, waiting for the owner OK (047-think) |
+| 2027-01-07 | 11:20 | Roblox-style | Plant A BROKEN TOY And WAIT... | Buried toys come back fixed / the old neighbour | - | ready, waiting for the owner OK (056-toy) |
+| 2027-01-07 | 16:20 | Roblox-style | He Came LAST In EVERY Race... | Always last because he helps / they finish together | - | ready, waiting for the owner OK (049-race) |
+| 2027-01-07 | 19:20 | Roblox-style | These Shoes Only Walk FORWARD... | Shoes only walk forward / around the world to mom | - | ready, waiting for the owner OK (053-shoes) |
+| 2027-01-08 | 11:20 | Roblox-style | He Waited In Line For 20 YEARS... | A line lasts 20 years / man was tying his shoe | - | ready, waiting for the owner OK (055-line) |
 | 2027-01-08 | 16:20 | Roblox-style | If Your REFLECTION Smiles First, RUN... | Reflection smiles first / he is the one in the mirror | - | ready, waiting for the owner OK (007-mirror) |
 | 2027-01-08 | 19:20 | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | ready, waiting for the owner OK (008-grass) |
 | 2027-01-09 | 11:20 | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | ready, waiting for the owner OK (011-floor) |
