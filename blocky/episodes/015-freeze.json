@@ -1,0 +1,137 @@
+{
+ "title": "When The BELL Rings, DON'T MOVE... #shorts",
+ "mood": "blocky",
+ "description": "In this school, when the bell rings, nobody is allowed to move.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this school, when the bell rings, don't move.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this school, when the BELL rings, don't MOVE.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Not your hands. Not your eyes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Not your hands. Not your EYES."
+  },
+  {
+   "t": "Because that's when the teacher walks.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Because that's when the TEACHER walks.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ],
+    [
+     "step",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Nobody has ever seen her face.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody has ever seen her FACE.",
+   "quiet": 1
+  },
+  {
+   "t": "Today, she stopped. Right in front of me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Today, she STOPPED. Right in front of me.",
+   "hit": 1,
+   "sfx": [
+    [
+     "step",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "My nose started to itch.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "My nose started to ITCH."
+  },
+  {
+   "t": "And I sneezed.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I SNEEZED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "sneeze",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Everyone turned to look at me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everyone turned to look at ME.",
+   "quiet": 1
+  },
+  {
+   "t": "But the teacher wasn't angry.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But the teacher wasn't ANGRY."
+  },
+  {
+   "t": "She was crying.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "She was CRYING."
+  },
+  {
+   "t": "Finally. Somebody is alive.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "Then I looked at my friends.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I looked at my FRIENDS.",
+   "quiet": 1
+  },
+  {
+   "t": "And they were all made of plastic.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And they were all made of PLASTIC.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

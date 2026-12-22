@@ -1,0 +1,3 @@
+#!/bin/bash
+# frames from chosen lines: st.sh EPISODE WORKDIR OUT.jpg LINE...
+T=$(node -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1]+"/timing.json"));console.log(process.argv.slice(2).map(i=>(j.lines[+i].a+(j.lines[+i].b-j.lines[+i].a)*.8).toFixed(2)).join(" "))' "$2" "${@:4}"); node render.mjs "$1" "$2" "$3" stills $T | grep ERR

@@ -1,0 +1,23 @@
+import { HERO, LOOKS, person, put, cam, town, shadowMan, ease, lerp } from '../engine.js';
+import { film, rest, crowd, kitchen } from '../kit.js';
+export const KEY = new Set(['SHADOW', 'EVERY', 'SLOW', 'WAITED', 'STAYED', 'DOOR', 'ME', 'FACE', 'DOWN', 'FLOOR', 'LATE', 'WARN']);
+export const UI = {};
+const K = { ...HERO, shirt: 0xf5cd30, skin: 0xffcc99, pants: 0x27304a, hair: 0x2a1a12, style: 2, art: 1 }, MOM = { skin: 0xffcc99, shirt: 0x4bb3a7, pants: 0x27466f, hair: 0x2a1a12, style: 4 };
+export default L => {
+  const { S, f, at } = film(L), s = town(); s.sun.castShadow = false; const h = put(s, person(K), 0, 0), W = crowd(s, [[-1.3, -1], [1.3, -1.4], [-1.5, -4], [1.6, -4.6]], 3), sh = [h, ...W].map(() => { const m = shadowMan(.62); s.add(m); return m; }), eyes = (m, v) => m.traverse(o => { if (o.name === 'eye') o.visible = v; });
+  const base = t => { for (const p of [h, ...W]) { rest(p, t); } W.forEach(p => p.visible = false); sh.forEach((m, i) => { m.visible = false; eyes(m, false); m.scale.set(1, 1, 1); m.rotation.y = 0; }); h.position.set(-.75, 0, .5); }, cast = (i, p, k = 1) => { const m = sh[i]; m.visible = true; m.position.set(p.position.x, .09, p.position.z - .1); m.scale.set(1, 1, k); m.rotation.y = -.95; };
+  at(0, s, (t, u, c) => { base(t); cast(0, h, 1.2); h.face('open'); cam(c, [1.4, 5.6, 7.6], [.6, 5, 7], [0, .9, -.6], [0, .9, -.6], u); });
+  at(1, s, (t, u, c) => { base(t); h.position.set(-.3, 0, 1.6); W.forEach((p, i) => { p.visible = true; p.part.head.rotation.x = .35; p.face('wide'); p.position.x = [-1.35, 1.35, -1.6, 1.7][i]; cast(i + 1, p, 1.1); }); h.part.head.rotation.x = .35; cast(0, h, 1.1); cam(c, [.4, 5.4, 10], [0, 5, 9.4], [0, .9, -1], [0, .9, -1], u); });
+  at(2, s, (t, u, c) => { base(t); const x = Math.sin(t * 2.2) * .8 - .6; h.position.x = x; h.walk(t, 9, .6); cast(0, h, 1.2); sh[0].position.x = Math.sin((t - .6) * 2.2) * .8 - .6; cam(c, [0, 5.6, 7.8], [0, 5.4, 7.2], [0, .9, -.6], [0, .9, -.6], u); });
+  at(3, s, (t, u, c) => { base(t); cast(0, h, 1.2); h.part.armR.rotation.x = -2.8; h.part.armR.rotation.z = .2 + Math.sin(t * 12) * .35; h.face('smile'); cam(c, [-1.6, 5.2, 7.4], [-.8, 4.8, 6.8], [0, 1, -.6], [0, 1, -.6], u); });
+  at(4, s, (t, u, c) => { base(t); const k = ease((u - .25) * 1.4); h.position.set(lerp(-.75, 1.5, k), 0, lerp(.5, 2.6, k)); h.rotation.y = .5 * k; if (k > 0 && k < 1) h.walk(t); cast(0, h, 1.2); sh[0].position.set(-.75, .09, .4); sh[0].rotation.y = -.95 * (1 - k); eyes(sh[0], u > .7); cam(c, [-.3, 5.8, 8.4], [-.2, 5, 7], [.2, .8, -.6], [0, .4, -1], u); });
+  at(5, s, (t, u, c) => { base(t); h.position.set(.2, 0, lerp(-9, 1.5, u)); h.walk(t, 16, 1.15); h.face('scared'); cam(c, [.6, 2.4, 9.4], [.4, 2.4, 8.4], [0, 1.9, 0], [0, 1.9, 0], u); });
+  const k = kitchen(0); k.cake.visible = false; const m = put(k, person(MOM), -1.3, -3), x = put(k, person(K), 1.2, -3), o = put(k, person(K), 0, 3), fc = x.part.head.children[1], fl = shadowMan(.8); k.add(fl);
+  const din = t => { rest(m, t); rest(x, t); rest(o, t); m.position.set(-1.2, 0, -3); x.position.set(1.15, 0, -3); o.position.set(-.1, 0, 2.6); o.rotation.y = Math.PI; m.face('smile', 1); fc.visible = false; fl.visible = false; k.hemi.intensity = 1.9; };
+  at(6, k, (t, u, c) => { din(t); x.rotation.y = Math.PI; x.part.head.rotation.y = 0; m.rotation.y = .5; cam(c, [.5, 3.4, 8.6], [.3, 3.2, 7.4], [0, 2.1, -2], [0, 2.1, -2], u); if (u > .62) o.visible = false; });
+  at(7, k, (t, u, c) => { din(t); o.visible = false; x.rotation.y = lerp(Math.PI, 0, ease(u * 1.7)); m.rotation.y = .4; k.hemi.intensity = lerp(1.9, 1, u); cam(c, [.6, 3.1, 4.6], [.9, 2.9, 2.8], [.3, 2.2, -3], [1, 2.25, -3], u); });
+  at(8, k, (t, u, c) => { din(t); o.visible = false; m.visible = false; x.position.x = 0; x.part.head.rotation.z = .35 * ease(u * 1.4); k.hemi.intensity = 1; cam(c, [0, 2.9, 2.2], [0, 2.7, 1], [0, 2.3, -3], [0, 2.3, -3], u); }, 1500);
+  at(9, k, (t, u, c) => { din(t); m.visible = o.visible = false; x.position.set(0, 0, 1.4); x.part.head.rotation.x = .4; fl.visible = true; eyes(fl, true); fl.position.set(0, .06, 6.2); fl.rotation.y = 0; x.position.z = .9; cam(c, [0, 6.6, 9.6], [0, 6, 7.6], [0, .8, 3], [0, .2, 4], u); });
+  at(10, s, (t, u, c) => { base(t); cast(0, h, 1.3); sh[0].rotation.y = -.95 - .5 * ease(u * 1.6); eyes(sh[0], u > .5); h.face('open'); cam(c, [1, 5.6, 7.4], [.4, 5, 6], [0, .8, -.8], [0, .5, -1.2], u); });
+  at(11, s, (t, u, c) => { base(t); cast(0, h, 1.3); eyes(sh[0], true); sh[0].rotation.y = -.95 + Math.sin(t * 9) * .12; h.face('scared'); h.part.head.rotation.x = .25; h.part.head.rotation.y = .5; cam(c, [.3, 5.4, 7.6], [.3, 5, 6.2], [.2, .7, -.8], [.4, .5, -.9], u); }, 1500);
+  return S; };

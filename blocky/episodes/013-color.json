@@ -1,0 +1,128 @@
+{
+ "title": "In This World, COLOR Is Running Out... #shorts",
+ "mood": "blocky",
+ "description": "In this world, every time you get sad, you lose a color.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, every time you get sad, you lose a color.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, every time you get SAD, you lose a COLOR.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Most grown ups are completely grey.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Most grown ups are completely GREY."
+  },
+  {
+   "t": "So at school, crying is forbidden.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So at school, crying is FORBIDDEN."
+  },
+  {
+   "t": "One day, a new girl sat alone.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "One day, a new girl sat ALONE."
+  },
+  {
+   "t": "She had only one color left.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She had only one color LEFT.",
+   "quiet": 1
+  },
+  {
+   "t": "Everyone moved away from her.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everyone moved AWAY from her.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I sat down, and gave her my balloon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I sat down, and gave her my BALLOON.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It turned grey in my hand.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It turned GREY in my hand.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "And then, so did I.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And then, so did I."
+  },
+  {
+   "t": "But she started to smile.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But she started to SMILE."
+  },
+  {
+   "t": "Look behind you.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "Color doesn't run out. You can only give it away.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Color doesn't run OUT. You can only give it AWAY.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

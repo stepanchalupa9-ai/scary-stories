@@ -1,0 +1,110 @@
+{
+ "title": "NEVER Lose Your SHADOW... #shorts",
+ "mood": "blocky",
+ "description": "In this town, if you lose your shadow, someone else can wear your face.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, you must never lose your shadow.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, you must never lose your SHADOW."
+  },
+  {
+   "t": "Everyone checks theirs, every morning.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everyone checks theirs, EVERY morning."
+  },
+  {
+   "t": "Mine was always a little bit slow.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Mine was always a little bit SLOW."
+  },
+  {
+   "t": "When I waved, it waited.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When I waved, it WAITED.",
+   "quiet": 1
+  },
+  {
+   "t": "When I left, it stayed.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "When I left, it STAYED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I ran home, but the door was already open.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I ran home, but the DOOR was already open.",
+   "sfx": [
+    [
+     "creak",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "My mom was having dinner, with me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "My mom was having dinner, with ME.",
+   "hit": 1
+  },
+  {
+   "t": "Except that one had no face.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Except that one had no FACE.",
+   "quiet": 1
+  },
+  {
+   "t": "Can I help you?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "I looked down. I was flat. I was on the floor.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I looked DOWN. I was flat. I was on the FLOOR.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So if your shadow ever moves late.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So if your shadow ever moves LATE."
+  },
+  {
+   "t": "It's me. I'm trying to warn you.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It's me. I'm trying to WARN you."
+  }
+ ]
+}
