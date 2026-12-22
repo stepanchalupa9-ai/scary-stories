@@ -1,0 +1,32 @@
+"""Builds the "Shorts to check" page and the sheet rows from order.txt (posting order, two a day).
+Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as rendering)
+Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
+import sys, json, html, os, subprocess, datetime as d
+out, vid, ready = sys.argv[1], sys.argv[2], set(sys.argv[3:]); here = os.path.dirname(os.path.abspath(__file__))
+RAW = 'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-%s.mp4'
+SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8/edit'
+START = d.date(2026, 12, 22); os.makedirs(out + '/posters', exist_ok=True); rows, cards, wait = [], [], []
+for i, n in enumerate(open(here + '/order.txt').read().split()):
+    t = json.load(open(f'{here}/episodes/{n}.json'))['title'].replace(' #shorts', ''); day = START + d.timedelta(i // 2); hr = ('11:20', '16:20')[i % 2]; ok = n in ready
+    rows.append([day.isoformat(), hr, 'Roblox-style', t, '', 'ready to check' if ok else 'rendering', RAW % n if ok else '', ''])
+    if not ok: wait.append(f'<li>{html.escape(t)}</li>'); continue
+    p = f'{out}/posters/{n}.jpg'
+    if not os.path.exists(p): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1.2', '-i', f'{vid}/rbx-{n}.mp4', '-frames:v', '1', '-vf', 'scale=540:-1', '-q:v', '5', p], check=True)
+    cards.append(f'<li><video controls playsinline preload="none" poster="posters/{n}.jpg" src="videos/{n}.mp4" aria-label="{html.escape(t)}"></video><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}</p></li>')
+later = f'<section class="band late"><h2>Still rendering</h2><ul>{"".join(wait)}</ul></section>' if wait else ''
+open(out + '/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shorts to check</title>
+<meta name="claude:search" content="A viewing page for finished vertical block-figure story videos waiting for approval. Tap one to play it, see its planned posting time, then mark it OK in the linked Google Sheet. Bright blue page with a grid of tall video players. Also: Shorts gallery, video review, screening room.">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800&display=swap" rel="stylesheet">
+<style>:root{{color-scheme:light dark;--bg:light-dark(#fff,#101624);--ink:light-dark(#14203a,#eef3ff);--sky:light-dark(#3fa0f5,#164a86);--on:light-dark(#0a1730,#fff)}}
+:root[data-theme=light]{{color-scheme:light}}:root[data-theme=dark]{{color-scheme:dark}}*{{box-sizing:border-box;min-width:0}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}}
+.band{{padding:28px max(5vw,16px)}}.band>*{{max-width:1240px;margin-inline:auto}}header{{background:var(--sky);color:var(--on)}}
+h1{{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:800;margin-block:0 8px}}header p{{margin-block:0 16px;font-size:17px}}
+a{{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;background:#ffd61f;color:#14203a;font-weight:500;text-decoration:none}}a:focus-visible,video:focus-visible{{outline:3px solid var(--ink);outline-offset:2px}}
+ul{{list-style:none;padding:0;margin-block:0}}.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:28px 20px}}
+video{{display:block;width:100%;aspect-ratio:9/16;border-radius:10px;background:#14203a;object-fit:cover}}h2{{font-size:18px;line-height:1.25;margin:12px 0 2px;font-weight:500}}.grid p{{margin:0}}
+.late{{padding-top:8px}}.late h2{{font-size:22px}}.late li{{padding-block:4px}}</style></head><body>
+<header class="band"><h1>Shorts to check</h1><p>Tap a video to play it. If you like it, write yes in its “OK?” cell in the sheet. Nothing is posted without your yes.</p><p style="margin:0"><a href="{SHEET}" target="_blank" rel="noopener">Open the sheet</a></p></header>
+<main class="band"><ul class="grid">{"".join(cards)}</ul></main>{later}
+<script>{{const v=[...document.querySelectorAll('video')];v.forEach(a=>a.addEventListener('play',()=>v.forEach(b=>b!==a&&b.pause())))}}</script></body></html>''')
+json.dump(rows, open(out + '/rows.json', 'w'), ensure_ascii=False); print(len(cards), 'ready,', len(wait), 'rendering')

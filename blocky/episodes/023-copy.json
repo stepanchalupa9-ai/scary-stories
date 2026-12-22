@@ -1,0 +1,143 @@
+{
+ "title": "NEVER Press The COPY Button... #shorts",
+ "mood": "blocky",
+ "description": "Never press the copy button.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never press the copy button.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never press the COPY button."
+  },
+  {
+   "t": "I pressed it once.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed it ONCE.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He did all my homework.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He did all my HOMEWORK."
+  },
+  {
+   "t": "So I pressed it again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I pressed it AGAIN.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He cleaned my whole room.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He cleaned my whole ROOM.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Then one of them pressed it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then one of THEM pressed it.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And by dinner, there were thirty of me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And by dinner, there were THIRTY of me.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Mom said only the real one could stay.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Mom said only the REAL one could stay."
+  },
+  {
+   "t": "So we had a vote.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So we had a VOTE.",
+   "quiet": 1
+  },
+  {
+   "t": "I'm the real one!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "We all said that.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We ALL said that.",
+   "hit": 1
+  },
+  {
+   "t": "I got one vote. Mine.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I got ONE vote. Mine.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So if I knock, please. Let me in.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So if I knock, please. LET ME IN.",
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

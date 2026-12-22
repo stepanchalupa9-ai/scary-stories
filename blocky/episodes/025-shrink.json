@@ -1,0 +1,146 @@
+{
+ "title": "In This World, You SHRINK Every Year... #shorts",
+ "mood": "blocky",
+ "description": "In this world, you get smaller every birthday.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, you get smaller every birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, you get SMALLER every birthday.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Babies are as big as houses.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Babies are as big as HOUSES.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And my grandpa fits in my hand.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And my grandpa fits in my HAND."
+  },
+  {
+   "t": "He sleeps in a matchbox.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He sleeps in a MATCHBOX.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He rides my toy car.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He rides my toy CAR.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Last night, he turned ninety.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Last night, he turned NINETY.",
+   "quiet": 1
+  },
+  {
+   "t": "And I couldn't see him anymore.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I couldn't SEE him anymore."
+  },
+  {
+   "t": "I looked everywhere.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I looked EVERYWHERE.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then I found a tiny note.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then I found a tiny NOTE.",
+   "hit": 1
+  },
+  {
+   "t": "I'm not gone. I'm just small.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So now I walk very carefully.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So now I walk very CAREFULLY.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And every night, I leave the light on.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And every night, I leave the LIGHT on."
+  },
+  {
+   "t": "Because every morning, it's off.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Because every morning, it's OFF.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

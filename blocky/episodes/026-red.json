@@ -1,0 +1,162 @@
+{
+ "title": "He Waited At A RED LIGHT For 10 YEARS... #shorts",
+ "mood": "blocky",
+ "description": "In this town, nobody crosses on red.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, nobody crosses on red.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, NOBODY crosses on RED."
+  },
+  {
+   "t": "One day, the light got stuck.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, the light got STUCK.",
+   "hit": 1
+  },
+  {
+   "t": "Everyone went home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everyone went HOME.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But one man waited.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But one man WAITED."
+  },
+  {
+   "t": "One year. Then five. Then ten.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One YEAR. Then FIVE. Then TEN.",
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "boom",
+     0.4
+    ],
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Because on the other side, was his wife.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Because on the other side, was his WIFE.",
+   "quiet": 1
+  },
+  {
+   "t": "Every day, they waved.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every day, they WAVED."
+  },
+  {
+   "t": "Until one morning, I walked up to him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Until one morning, I walked UP to him.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And I pressed the button.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I pressed the BUTTON.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It turned green.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It turned GREEN.",
+   "hit": 1,
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "There's a button?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He ran to her.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He RAN to her.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And that's why I always press it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And that's why I always PRESS it.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

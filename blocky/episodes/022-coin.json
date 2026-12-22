@@ -1,0 +1,137 @@
+{
+ "title": "In This World, A SMILE Costs ONE COIN... #shorts",
+ "mood": "blocky",
+ "description": "In this world, every smile costs one coin.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, every smile costs one coin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, every SMILE costs one COIN.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Rich kids smile all day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rich kids smile all DAY.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My mom never does.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "My mom NEVER does.",
+   "quiet": 1
+  },
+  {
+   "t": "She says she's just tired.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She says she's just TIRED."
+  },
+  {
+   "t": "But I saw her jar. It was empty.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But I saw her JAR. It was EMPTY.",
+   "hit": 1
+  },
+  {
+   "t": "So I worked all summer.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I worked all SUMMER.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One coin. Then ten. Then a hundred.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One coin. Then TEN. Then a HUNDRED.",
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And on her birthday, I gave her all of them.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And on her birthday, I gave her ALL of them."
+  },
+  {
+   "t": "She didn't put in a single one.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She didn't put in a SINGLE one.",
+   "quiet": 1
+  },
+  {
+   "t": "She just looked at me. And smiled.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "She just looked at ME. And SMILED.",
+   "hit": 1
+  },
+  {
+   "t": "How did you do that?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "It never needed a coin.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It never needed a COIN."
+  },
+  {
+   "t": "We all just forgot.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We all just FORGOT."
+  }
+ ]
+}

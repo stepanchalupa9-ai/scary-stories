@@ -1,0 +1,129 @@
+{
+ "title": "My TEACHER Never Goes HOME... #shorts",
+ "mood": "blocky",
+ "description": "In this school, the teacher never goes home.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this school, the teacher never goes home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this school, the teacher never goes HOME."
+  },
+  {
+   "t": "He's a robot. So nobody ever asked why.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He's a ROBOT. So nobody ever asked WHY."
+  },
+  {
+   "t": "One night, I forgot my backpack.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One night, I forgot my BACKPACK.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The school was dark.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The school was DARK.",
+   "quiet": 1,
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But he was still there.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But he was still THERE.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Talking to the empty chairs.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Talking to the empty CHAIRS."
+  },
+  {
+   "t": "Good morning, class.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "On his desk was a photo.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On his desk was a PHOTO.",
+   "quiet": 1
+  },
+  {
+   "t": "His very first class. Sixty years ago.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "His very FIRST class. SIXTY years ago.",
+   "hit": 1
+  },
+  {
+   "t": "He asked me, is it morning yet?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He asked me, is it MORNING yet?"
+  },
+  {
+   "t": "I said yes. And I sat down.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I said YES. And I sat DOWN."
+  },
+  {
+   "t": "The next night, I brought a friend.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The next night, I brought a FRIEND.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Now, his class is never empty.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now, his class is never EMPTY."
+  }
+ ]
+}

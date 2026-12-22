@@ -1,0 +1,26 @@
+import { T, HERO, LOOKS, person, put, cam, town, classroom, hallway, box, ease, lerp } from '../engine.js';
+import { film, rest, crowd, lamp } from '../kit.js';
+import { photo, chair } from '../kit2.js';
+import { robot, dim, ROBO } from '../kit4.js';
+export const KEY = new Set(['HOME', 'ROBOT', 'WHY', 'BACKPACK', 'DARK', 'THERE', 'CHAIRS', 'PHOTO', 'FIRST', 'SIXTY', 'MORNING', 'YES', 'DOWN', 'FRIEND', 'EMPTY']);
+export const UI = {};
+const K = { ...HERO, shirt: 0xe0502f, pants: 0x27466f };
+export default L => {
+  const { S, f, at } = film(L), mk = night => { const s = classroom({ rule: 'BE ON TIME' }); if (night) { dim(s, .3, 0x10142c); lamp(s, 0xbfd0ff, 26, -3, 5.5, 0, 14); lamp(s, 0xffd9a0, 16, 1.6, 4.4, -2.6, 9); } const r = put(s, robot(), 0, -4.3), W = crowd(s, [[-1.6, -.6, Math.PI], [1.4, -.6, Math.PI], [-1.6, 2.3, Math.PI], [1.4, 2.3, Math.PI]], 0), h = put(s, person(K), 0, 0); s.desks.forEach(p => put(s, chair(0x5b7fc7), p.x, p.z + 1, Math.PI)); return { s, r, W, h }; }, D = mk(0), N = mk(1), ph = photo([LOOKS[5], LOOKS[1], ROBO, LOOKS[2], LOOKS[4]], 0xd8c49a); ph.scale.setScalar(.42); put(N.s, ph, 3.3, -4.4, -.15, 2.05); ph.ppl.forEach(p => p.tint(0xb8935a, .42));
+  const base = (o, t) => { rest(o.r, t); o.r.position.set(0, 0, -4.3); o.W.forEach((p, i) => { rest(p, t, i); p.rotation.y = Math.PI; }); rest(o.h, t); o.h.visible = false; o.r.bulb.material.emissiveIntensity = .5 + Math.sin(t * 5) * .8 + .8; }, none = o => o.W.forEach(p => p.visible = false);
+  at(0, D.s, (t, u, c) => { base(D, t); D.r.part.armR.rotation.x = -1.6 + Math.sin(t * 5) * .15; D.r.face('smile'); cam(c, [.2, 4.2, 5.6], [0, 3.6, 3.8], [0, 2.2, -4], [0, 2.3, -4.3], u); });
+  at(1, D.s, (t, u, c) => { base(D, t); none(D); D.r.face(u > .75 ? 'blink' : 'open'); D.r.part.head.rotation.y = Math.round(Math.sin(t * 2) * 3) / 3 * .4; cam(c, [.5, 2.8, .8], [.2, 2.7, -.4], [0, 2.3, -4.3], [0, 2.5, -4.3], u); }, 1480);
+  const nt = town(1), h = put(nt, person(K), 0, 0), fr = put(nt, person(LOOKS[3]), 0, 0); lamp(nt, 0xffe6bd, 24, 0, 4, 6, 14);
+  at(2, nt, (t, u, c) => { rest(h, t); fr.visible = false; h.position.set(0, 0, lerp(-1, 2, u)); h.walk(t, 10, .7); h.face('wide', Math.sin(t * 3) > 0 ? 1 : -1); cam(c, [.6, 2.6, 9.4], [.3, 2.5, 8.6], [0, 1.8, 0], [0, 1.8, 1], u); });
+  const ha = dim(hallway('ROOM 12'), .28, 0x080a18), hh = put(ha, person(K), 0, 0); lamp(ha, 0xbfd0ff, 20, 0, 4, 2, 12);
+  at(3, ha, (t, u, c) => { rest(hh, t); hh.position.set(0, 0, lerp(2, -1, u)); hh.rotation.y = Math.PI; hh.walk(t, 6, .4); cam(c, [.5, 3, 8.6], [.3, 2.8, 6.6], [0, 1.9, 0], [0, 1.9, -3], u); });
+  at(4, N.s, (t, u, c) => { base(N, t); none(N); N.h.visible = true; N.h.position.set(-1.7, 0, 1); N.h.rotation.y = Math.PI * .9; N.r.face('open'); cam(c, [-.4, 3.1, 5.2], [-.3, 2.9, 3], [0, 2.1, -4.3], [.1, 2.2, -4.3], u); });
+  at(5, N.s, (t, u, c) => { base(N, t); none(N); N.r.position.set(-.9, 0, -4.2); cam(c, [.7, 3.6, -6.4], [.5, 3.3, -6], [.1, 1.4, 0], [.2, 1.3, 0], u); });
+  at(6, N.s, (t, u, c) => { base(N, t); none(N); N.r.face('smile'); N.r.part.armR.rotation.x = -2.5 + Math.sin(t * 7) * .2; cam(c, [.3, 2.7, -.2], [0, 2.7, -1], [0, 2.4, -4.3], [0, 2.5, -4.3], u); }, 1500);
+  at(7, N.s, (t, u, c) => { base(N, t); none(N); N.r.visible = false; cam(c, [2.4, 3, -.6], [3, 2.6, -1.8], [3.2, 1.9, -4.4], [3.3, 2, -4.4], u); }, 1500);
+  at(8, N.s, (t, u, c) => { base(N, t); none(N); N.r.visible = false; cam(c, [3.1, 2.3, -2.2], [3.15, 2.2, -2.7], [3.3, 2.05, -4.4], [3.3, 2.02, -4.4], u); }, 1500);
+  at(9, N.s, (t, u, c) => { base(N, t); none(N); N.r.position.set(.75, 0, -3.6); N.r.rotation.y = -.6; N.r.face('scared', -1); N.h.visible = true; N.h.position.set(-.9, 0, -3); N.h.rotation.y = .55; N.h.face('wide', 1); cam(c, [0, 3, 4.6], [0, 2.8, 3.4], [0, 1.9, -3.4], [0, 2, -3.4], u); });
+  at(10, N.s, (t, u, c) => { base(N, t); none(N); N.r.visible = false; N.h.visible = true; N.h.position.set(-1.6, lerp(.12, -.1, ease((u - .5) * 4)), -.5); N.h.rotation.y = Math.PI; N.h.face('smile'); N.h.part.armL.rotation.x = N.h.part.armR.rotation.x = -.9; cam(c, [-1.2, 2.9, -6.2], [-1.5, 2.6, -5.2], [-1.6, 1.8, -.6], [-1.6, 1.8, -.6], u); });
+  at(11, nt, (t, u, c) => { rest(h, t); rest(fr, t); h.position.set(-.85, 0, lerp(-1, 2, u)); fr.position.set(.85, 0, lerp(-1.2, 1.8, u)); h.walk(t, 10, .7); fr.walk(t + .3, 10, .7); h.face('smile', 1); fr.face('wide', -1); cam(c, [.3, 2.8, 10], [.1, 2.7, 9.2], [0, 1.8, 0], [0, 1.8, 1], u); });
+  at(12, N.s, (t, u, c) => { base(N, t); N.h.visible = true; N.h.position.set(-3, 0, -2.9); N.h.rotation.y = 1.9; N.h.visible = false; N.r.face('smile'); N.r.part.armL.rotation.x = N.r.part.armR.rotation.x = -.5; cam(c, [0, 3.4, 2.8], [.1, 4.6, 6.8], [0, 2.3, -4.3], [0, 1.9, -3], u); });
+  return S; };

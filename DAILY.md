@@ -1,6 +1,6 @@
 # Daily production guide
 
-Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approved by the owner.
+Channel: Cartoon_miniMovies. Times are Europe/Prague. Public posting was approved by the owner, but **only videos the owner has checked**: post a row only if its "OK?" cell in the Google Sheet says yes (yes / ok / ano) or the owner approved it in chat. Otherwise post nothing and say so.
 
 | Post time | Kind | Engine |
 |---|---|---|
@@ -23,10 +23,13 @@ The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `sho
 - Classic figures with printed faces, smooth roads, clean bright light. NO overlay: no player list, chat, buttons, joystick, name tags or bubbles; the owner rejected them. Only the captions are on screen. All art is self-drawn: no Roblox logo, files or claim of being official.
 - An episode is `blocky/episodes/NAME.json` (lines, title, description) plus `NAME.js`, which exports `KEY` (yellow caption words), `UI` (unused now) and a default function returning shots `[startTime, scene, (t,u,camera)=>{...}, {y}]`. Parts render in parallel, so each shot must set all visibility, poses and faces itself.
 - Sets: `town(night)`, `classroom({desks,rule})`, `park()`, `hallway()`, `room()`. Hero: `HERO`; others: `LOOKS`. Keep the camera 5+ units away when two figures share a frame, or they are cropped. Captions cover small figures: move them with `{y}`.
+- More sets and props: `kit.js` (film/at/rest/crowd helpers, bath, yard, kitchen, lava, lift), `kit2.js` (note, chair, camera, photo, stairs), `kit3.js` (rain/snow, umbrella, snowyard, snowman, gift, Christmas room, map edge), `kit4.js` (coin, jar, button, bedroom, robot, giant tabletop, crossing). Put new sets in a new file while a render is running: pages load these files at the start of each part.
+- `tools-story.py stories.txt` turns plain text stories into episode JSON files. `st.sh NAME OUTDIR out.jpg LINE...` previews chosen lines. `check.sh VIDEO OUTDIR out.jpg` checks size, length, loudness and frames of a finished video.
+- `order.txt` is the posting order. `gallery.py OUT VIDEO_DIR NAME...` builds the owner's viewing page (artifact "Shorts to check") and the sheet rows.
 - `blocky/sheet.sh NAME OUTDIR sheet.jpg` shows one frame per spoken line. Check it before the full render.
 
 ## Google Sheet log
-Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns Date | Time (Prague) | Kind | Title | YouTube link | Status. Use the Zapier Google Sheets connection (list connections and pass its id). After posting, update that video's row; add one only if it is missing.
+Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns Date | Time (Prague) | Kind | Title | YouTube link | Status | Video file | OK? (write yes). Use the Zapier Google Sheets connection (list connections and pass its id). After posting, update that video's row; add one only if it is missing.
 
 ## Post
 1. `./publish-file.sh FILE.mp4` prints the link. Use a new, unique file name. Keep files under 45 MB.
