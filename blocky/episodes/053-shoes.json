@@ -1,0 +1,141 @@
+{
+ "title": "These Shoes Only Walk FORWARD... #shorts",
+ "mood": "blocky",
+ "description": "These shoes only walk forward.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "These shoes only walk forward.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "These shoes only walk FORWARD.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I put them on for fun.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I put them on for FUN.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And I couldn't turn back.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I couldn't turn BACK.",
+   "hit": 1
+  },
+  {
+   "t": "I walked past my school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I walked past my SCHOOL.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I walked past my mom.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I walked past my MOM.",
+   "quiet": 1
+  },
+  {
+   "t": "I shouted sorry. But I couldn't stop.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I shouted SORRY. But I couldn't stop."
+  },
+  {
+   "t": "I walked through the snow.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I walked through the SNOW.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I walked through the night.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I walked through the NIGHT.",
+   "quiet": 1
+  },
+  {
+   "t": "For three hundred days.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "For three hundred DAYS.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then I saw a house I knew.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then I saw a house I KNEW.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "The world is round.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The world is ROUND.",
+   "hit": 1
+  },
+  {
+   "t": "Mom was still waving.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Mom was still WAVING."
+  },
+  {
+   "t": "You're late. Shoes off.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  }
+ ]
+}

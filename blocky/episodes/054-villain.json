@@ -1,0 +1,137 @@
+{
+ "title": "Nobody Came To Fight The VILLAIN... #shorts",
+ "mood": "blocky",
+ "description": "The villain waited, but the hero never came.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Every day at noon, the villain fights the hero.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every day at noon, the villain fights the HERO.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And every day, he loses.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And every day, he LOSES.",
+   "hit": 1
+  },
+  {
+   "t": "But today, nobody came.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But today, nobody CAME.",
+   "quiet": 1
+  },
+  {
+   "t": "He waited until one.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He waited until ONE.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He waited until six.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He waited until SIX.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He even did his evil laugh. Twice.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He even did his evil LAUGH. TWICE.",
+   "sfx": [
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Then he got worried.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then he got WORRIED.",
+   "quiet": 1
+  },
+  {
+   "t": "So he walked into town. Everybody screamed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So he walked into TOWN. Everybody SCREAMED.",
+   "hit": 1
+  },
+  {
+   "t": "He knocked on the hero's door.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He knocked on the hero's DOOR.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The hero had a cold.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The hero had a COLD."
+  },
+  {
+   "t": "I brought you soup. Evil soup.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "They watched cartoons all day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They watched CARTOONS all day.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Tomorrow at noon, okay?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Tomorrow at NOON, okay?"
+  }
+ ]
+}

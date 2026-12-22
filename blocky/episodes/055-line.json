@@ -1,0 +1,137 @@
+{
+ "title": "He Waited In Line For 20 YEARS... #shorts",
+ "mood": "blocky",
+ "description": "Nobody knows what this line is for.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a line in our town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a line in our TOWN.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody knows what it's for.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody knows what it's FOR.",
+   "hit": 1
+  },
+  {
+   "t": "But it must be good. Because it's so long.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But it must be GOOD. Because it's so LONG.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "I waited one day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I waited one DAY.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I waited one year.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I waited one YEAR.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "People had birthdays in the line.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "People had BIRTHDAYS in the line.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Two people got married.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Two people got MARRIED.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "After twenty years, I was next.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "After twenty years, I was NEXT.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "I asked the man in front what we're waiting for.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I asked the man in front what we're WAITING for.",
+   "quiet": 1
+  },
+  {
+   "t": "What line? I'm just tying my shoe.",
+   "shot": "-",
+   "gap": 0.6,
+   "fx": "radio"
+  },
+  {
+   "t": "I didn't tell anybody.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I didn't tell ANYBODY."
+  },
+  {
+   "t": "I just turned around and smiled.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I just turned around and SMILED."
+  },
+  {
+   "t": "It was worth it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was WORTH it."
+  }
+ ]
+}

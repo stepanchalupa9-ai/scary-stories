@@ -1,0 +1,153 @@
+{
+ "title": "Plant A BROKEN TOY And WAIT... #shorts",
+ "mood": "blocky",
+ "description": "In this town, you plant your broken toys.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice. Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, you plant your broken toys.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, you PLANT your broken toys.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "You put them in the ground.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You put them in the GROUND.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And in the morning, they are fixed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And in the morning, they are FIXED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "My car. My robot.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My CAR. My ROBOT.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I thought it was magic.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I thought it was MAGIC.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "So one night, I stayed awake.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So one night, I stayed AWAKE.",
+   "quiet": 1
+  },
+  {
+   "t": "And I saw a light.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I saw a LIGHT.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "It was the old man from next door.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was the old man from NEXT DOOR.",
+   "hit": 1
+  },
+  {
+   "t": "With a shovel. And tiny tools.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "With a SHOVEL. And tiny TOOLS.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He fixed toys all night.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He fixed toys all NIGHT.",
+   "quiet": 1
+  },
+  {
+   "t": "The next day, I planted his broken glasses.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The next day, I planted his broken GLASSES.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I fixed them myself.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I fixed them MYSELF."
+  },
+  {
+   "t": "He still thinks it's magic.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He still thinks it's MAGIC."
+  }
+ ]
+}
