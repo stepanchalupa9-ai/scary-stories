@@ -39,21 +39,21 @@
 | 2027-01-03 | 10:00 | Roblox-style | NEVER Press The RED BUTTON... | Guard of the red button / it ends his shift | - | new voice ready, posts automatically (040-guard) |
 | 2027-01-03 | 13:00 | Roblox-style | In This World, KINDNESS Makes You TALL... | Kindness makes you tall / giant shelters the town | - | new voice ready, posts automatically (039-tall) |
 | 2027-01-03 | 17:00 | Roblox-style | This Mailman Brings Letters From THE FUTURE... | Letters from the future / the mailman is me | - | new voice ready, posts automatically (041-mail) |
-| 2027-01-04 | 10:00 | Roblox-style | This Shop Sells TIME... | A shop sells time for toys / ten minutes with grandpa | - | waiting for the new voice (042-time) |
-| 2027-01-04 | 13:00 | Roblox-style | They LAUGHED At My PET ROCK... | His pet is a rock / it hatches | - | waiting for the new voice (050-rock) |
-| 2027-01-04 | 17:00 | Roblox-style | They LAUGHED At The NOOB... | Everyone laughs at a noob / he made the game | - | waiting for the new voice (045-noob) |
-| 2027-01-05 | 10:00 | Roblox-style | In This World, Everyone Has A LIGHT... | A light over every head / sharing turns one on | - | waiting for the new voice (048-light) |
-| 2027-01-05 | 13:00 | Roblox-style | The SUN Called In SICK... | The sun is sick / the town brings it soup | - | waiting for the new voice (052-sun) |
-| 2027-01-05 | 17:00 | Roblox-style | NEVER Eat The LAST COOKIE... | Nobody dares eat the last cookie / it tastes terrible | - | waiting for the new voice (046-cookie) |
-| 2027-01-06 | 10:00 | Roblox-style | In This Town, Everyone Wears A SMILE... | Everyone wears the same smile mask / one breaks | - | waiting for the new voice (043-mask) |
-| 2027-01-06 | 13:00 | Roblox-style | This Key Opens EVERY Door... | A key opens every door but one / saying sorry does | - | waiting for the new voice (051-key) |
-| 2027-01-06 | 17:00 | Roblox-style | Nobody Came To Fight The VILLAIN... | The hero does not come / villain brings soup | - | waiting for the new voice (054-villain) |
-| 2027-01-07 | 10:00 | Roblox-style | This Bridge Only Lets FRIENDS Cross... | You can only cross with a friend / asks the guard | - | waiting for the new voice (044-bridge) |
-| 2027-01-07 | 13:00 | Roblox-style | I Could Hear What Everyone THINKS... | Boy can read thoughts / nobody thinks bad of him | - | waiting for the new voice (047-think) |
-| 2027-01-07 | 17:00 | Roblox-style | Plant A BROKEN TOY And WAIT... | Buried toys come back fixed / the old neighbour | - | waiting for the new voice (056-toy) |
-| 2027-01-08 | 10:00 | Roblox-style | He Came LAST In EVERY Race... | Always last because he helps / they finish together | - | waiting for the new voice (049-race) |
-| 2027-01-08 | 13:00 | Roblox-style | These Shoes Only Walk FORWARD... | Shoes only walk forward / around the world to mom | - | waiting for the new voice (053-shoes) |
-| 2027-01-08 | 17:00 | Roblox-style | He Waited In Line For 20 YEARS... | A line lasts 20 years / man was tying his shoe | - | waiting for the new voice (055-line) |
+| 2027-01-04 | 10:00 | Roblox-style | This Shop Sells TIME... | A shop sells time for toys / ten minutes with grandpa | - | new voice ready, posts automatically (042-time) |
+| 2027-01-04 | 13:00 | Roblox-style | They LAUGHED At My PET ROCK... | His pet is a rock / it hatches | - | new voice ready, posts automatically (050-rock) |
+| 2027-01-04 | 17:00 | Roblox-style | They LAUGHED At The NOOB... | Everyone laughs at a noob / he made the game | - | new voice ready, posts automatically (045-noob) |
+| 2027-01-05 | 10:00 | Roblox-style | In This World, Everyone Has A LIGHT... | A light over every head / sharing turns one on | - | new voice ready, posts automatically (048-light) |
+| 2027-01-05 | 13:00 | Roblox-style | The SUN Called In SICK... | The sun is sick / the town brings it soup | - | new voice ready, posts automatically (052-sun) |
+| 2027-01-05 | 17:00 | Roblox-style | NEVER Eat The LAST COOKIE... | Nobody dares eat the last cookie / it tastes terrible | - | new voice ready, posts automatically (046-cookie) |
+| 2027-01-06 | 10:00 | Roblox-style | In This Town, Everyone Wears A SMILE... | Everyone wears the same smile mask / one breaks | - | new voice ready, posts automatically (043-mask) |
+| 2027-01-06 | 13:00 | Roblox-style | This Key Opens EVERY Door... | A key opens every door but one / saying sorry does | - | new voice ready, posts automatically (051-key) |
+| 2027-01-06 | 17:00 | Roblox-style | Nobody Came To Fight The VILLAIN... | The hero does not come / villain brings soup | - | new voice ready, posts automatically (054-villain) |
+| 2027-01-07 | 10:00 | Roblox-style | This Bridge Only Lets FRIENDS Cross... | You can only cross with a friend / asks the guard | - | new voice ready, posts automatically (044-bridge) |
+| 2027-01-07 | 13:00 | Roblox-style | I Could Hear What Everyone THINKS... | Boy can read thoughts / nobody thinks bad of him | - | new voice ready, posts automatically (047-think) |
+| 2027-01-07 | 17:00 | Roblox-style | Plant A BROKEN TOY And WAIT... | Buried toys come back fixed / the old neighbour | - | new voice ready, posts automatically (056-toy) |
+| 2027-01-08 | 10:00 | Roblox-style | He Came LAST In EVERY Race... | Always last because he helps / they finish together | - | new voice ready, posts automatically (049-race) |
+| 2027-01-08 | 13:00 | Roblox-style | These Shoes Only Walk FORWARD... | Shoes only walk forward / around the world to mom | - | new voice ready, posts automatically (053-shoes) |
+| 2027-01-08 | 17:00 | Roblox-style | He Waited In Line For 20 YEARS... | A line lasts 20 years / man was tying his shoe | - | new voice ready, posts automatically (055-line) |
 | - | - | Roblox-style | If Your REFLECTION Smiles First, RUN... | Reflection smiles first / he is the one in the mirror | - | not planned, scary and old voice (007-mirror) |
 | - | - | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | not planned, scary and old voice (008-grass) |
 | - | - | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | not planned, scary and old voice (011-floor) |
