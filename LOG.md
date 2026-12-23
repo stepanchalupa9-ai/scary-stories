@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | 2026-12-23 | 10:00 | Roblox-style | In This Town, BLINKING Is Dangerous... | Blinking makes people vanish / blinking is waking up | https://youtube.com/shorts/idZ68OpZG1I | posted 10:00 (001-blink) |
 | 2026-12-22 | 18:03 | Roblox-style | In This Town, STANDING STILL Is Dangerous... | Stop and turn to stone / the statues do it | https://youtube.com/shorts/gEOxB1oTkbg | posted 18:03, approved in chat (002-stone) |
-| 2026-12-23 | 13:00 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | - | new voice ready, posts automatically (003-last) |
+| 2026-12-23 | 13:00 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | https://youtube.com/shorts/t9lLZ2uM6oA | posted 13:00 (003-last) |
 | 2026-12-23 | 17:00 | Roblox-style | NEVER Open The Door After TWO Knocks... | Two knocks, never open / third knock is inside the closet | - | new voice ready, posts automatically (005-knock) |
 | 2026-12-24 | 10:00 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | - | new voice ready, posts automatically (004-lie) |
 | 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | - | new voice ready, posts automatically (006-sky) |
