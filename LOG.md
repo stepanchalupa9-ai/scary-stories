@@ -14,31 +14,31 @@
 | 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | new voice ready, posts automatically (013-color) |
 | 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | new voice ready, posts automatically (015-freeze) |
 | 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | new voice ready, posts automatically (016-photo) |
-| 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | - | waiting for the new voice (017-music) |
-| 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | waiting for the new voice (018-rain) |
-| 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | waiting for the new voice (019-edge) |
-| 2026-12-27 | 17:00 | Roblox-style | NEVER Open A GIFT With NO NAME... | Gift with no name / a tiny copy of the room, and he is in one too | - | waiting for the new voice (020-gift) |
-| 2026-12-28 | 10:00 | Roblox-style | NEVER Build A SNOWMAN After Dark... | Snowman moves closer / he was guarding the house | - | waiting for the new voice (021-snowman) |
-| 2026-12-28 | 13:00 | Roblox-style | In This World, A SMILE Costs ONE COIN... | Smiles cost a coin / they were always free | - | waiting for the new voice (022-coin) |
-| 2026-12-28 | 17:00 | Roblox-style | He Waited At A RED LIGHT For 10 YEARS... | Ten years at a red light / nobody pressed the button | - | waiting for the new voice (026-red) |
-| 2026-12-29 | 10:00 | Roblox-style | My TEACHER Never Goes HOME... | Robot teacher never goes home / misses his first class | - | waiting for the new voice (024-robot) |
-| 2026-12-29 | 13:00 | Roblox-style | In This World, You SHRINK Every Year... | You shrink every birthday / grandpa is still there, tiny | - | waiting for the new voice (025-shrink) |
-| 2026-12-29 | 17:00 | Roblox-style | NEVER Press The COPY Button... | Copy button / the real one loses the vote | - | waiting for the new voice (023-copy) |
-| 2026-12-30 | 10:00 | Roblox-style | Every Door Leads To YESTERDAY... | A door to yesterday / the last goodbye | - | waiting for the new voice (030-door) |
-| 2026-12-30 | 13:00 | Roblox-style | In This World, The LAST Player Is KING... | Last player online is king / gives the crown to a newcomer | - | waiting for the new voice (031-king) |
-| 2026-12-30 | 17:00 | Roblox-style | In This School, FORGET Your Name And You're OUT... | Forgotten names fade / class says the name | - | waiting for the new voice (029-name) |
-| 2026-12-31 | 10:00 | Roblox-style | He Was Trapped In A LIFT For 40 YEARS... | Lift operator / kindness in the lift | - | waiting for the new voice (027-elder) |
-| 2026-12-31 | 13:00 | Roblox-style | In This Town, The MOON Is A LAMP... | Someone switches the moon on | - | waiting for the new voice (028-moon) |
-| 2026-12-31 | 17:00 | Roblox-style | Lost Things Go To THE WHITE ROOM... | White room of lost things / the boy nobody looked for | - | waiting for the new voice (032-lost) |
-| 2027-01-01 | 10:00 | Roblox-style | Everything He DRAWS Becomes REAL... | Boy draws anything real / last line is a smile | - | waiting for the new voice (034-draw) |
-| 2027-01-01 | 13:00 | Roblox-style | There's A WALL Around Our Town... | Wall around the town / the monster is a girl who asks the same | - | waiting for the new voice (035-wall) |
-| 2027-01-01 | 17:00 | Roblox-style | NEVER Sleep On The LAST BUS... | Asleep on the last bus / sister waited sixty years | - | waiting for the new voice (033-bus) |
-| 2027-01-02 | 10:00 | Roblox-style | In This World, SLEEP Costs A MEMORY... | Each sleep costs a memory / the book for a brother | - | waiting for the new voice (036-sleep) |
-| 2027-01-02 | 13:00 | Roblox-style | This NPC Said ONE Sentence For 10 YEARS... | NPC repeats one sentence / becomes a friend | - | waiting for the new voice (037-npc) |
-| 2027-01-02 | 17:00 | Roblox-style | In This World, HAPPY People FLOAT... | Happy people float / one boy holds the strings | - | waiting for the new voice (038-float) |
-| 2027-01-03 | 10:00 | Roblox-style | NEVER Press The RED BUTTON... | Guard of the red button / it ends his shift | - | waiting for the new voice (040-guard) |
-| 2027-01-03 | 13:00 | Roblox-style | In This World, KINDNESS Makes You TALL... | Kindness makes you tall / giant shelters the town | - | waiting for the new voice (039-tall) |
-| 2027-01-03 | 17:00 | Roblox-style | This Mailman Brings Letters From THE FUTURE... | Letters from the future / the mailman is me | - | waiting for the new voice (041-mail) |
+| 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | - | new voice ready, posts automatically (017-music) |
+| 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | new voice ready, posts automatically (018-rain) |
+| 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | new voice ready, posts automatically (019-edge) |
+| 2026-12-27 | 17:00 | Roblox-style | NEVER Open A GIFT With NO NAME... | Gift with no name / a tiny copy of the room, and he is in one too | - | new voice ready, posts automatically (020-gift) |
+| 2026-12-28 | 10:00 | Roblox-style | NEVER Build A SNOWMAN After Dark... | Snowman moves closer / he was guarding the house | - | new voice ready, posts automatically (021-snowman) |
+| 2026-12-28 | 13:00 | Roblox-style | In This World, A SMILE Costs ONE COIN... | Smiles cost a coin / they were always free | - | new voice ready, posts automatically (022-coin) |
+| 2026-12-28 | 17:00 | Roblox-style | He Waited At A RED LIGHT For 10 YEARS... | Ten years at a red light / nobody pressed the button | - | new voice ready, posts automatically (026-red) |
+| 2026-12-29 | 10:00 | Roblox-style | My TEACHER Never Goes HOME... | Robot teacher never goes home / misses his first class | - | new voice ready, posts automatically (024-robot) |
+| 2026-12-29 | 13:00 | Roblox-style | In This World, You SHRINK Every Year... | You shrink every birthday / grandpa is still there, tiny | - | new voice ready, posts automatically (025-shrink) |
+| 2026-12-29 | 17:00 | Roblox-style | NEVER Press The COPY Button... | Copy button / the real one loses the vote | - | new voice ready, posts automatically (023-copy) |
+| 2026-12-30 | 10:00 | Roblox-style | Every Door Leads To YESTERDAY... | A door to yesterday / the last goodbye | - | new voice ready, posts automatically (030-door) |
+| 2026-12-30 | 13:00 | Roblox-style | In This World, The LAST Player Is KING... | Last player online is king / gives the crown to a newcomer | - | new voice ready, posts automatically (031-king) |
+| 2026-12-30 | 17:00 | Roblox-style | In This School, FORGET Your Name And You're OUT... | Forgotten names fade / class says the name | - | new voice ready, posts automatically (029-name) |
+| 2026-12-31 | 10:00 | Roblox-style | He Was Trapped In A LIFT For 40 YEARS... | Lift operator / kindness in the lift | - | new voice ready, posts automatically (027-elder) |
+| 2026-12-31 | 13:00 | Roblox-style | In This Town, The MOON Is A LAMP... | Someone switches the moon on | - | new voice ready, posts automatically (028-moon) |
+| 2026-12-31 | 17:00 | Roblox-style | Lost Things Go To THE WHITE ROOM... | White room of lost things / the boy nobody looked for | - | new voice ready, posts automatically (032-lost) |
+| 2027-01-01 | 10:00 | Roblox-style | Everything He DRAWS Becomes REAL... | Boy draws anything real / last line is a smile | - | new voice ready, posts automatically (034-draw) |
+| 2027-01-01 | 13:00 | Roblox-style | There's A WALL Around Our Town... | Wall around the town / the monster is a girl who asks the same | - | new voice ready, posts automatically (035-wall) |
+| 2027-01-01 | 17:00 | Roblox-style | NEVER Sleep On The LAST BUS... | Asleep on the last bus / sister waited sixty years | - | new voice ready, posts automatically (033-bus) |
+| 2027-01-02 | 10:00 | Roblox-style | In This World, SLEEP Costs A MEMORY... | Each sleep costs a memory / the book for a brother | - | new voice ready, posts automatically (036-sleep) |
+| 2027-01-02 | 13:00 | Roblox-style | This NPC Said ONE Sentence For 10 YEARS... | NPC repeats one sentence / becomes a friend | - | new voice ready, posts automatically (037-npc) |
+| 2027-01-02 | 17:00 | Roblox-style | In This World, HAPPY People FLOAT... | Happy people float / one boy holds the strings | - | new voice ready, posts automatically (038-float) |
+| 2027-01-03 | 10:00 | Roblox-style | NEVER Press The RED BUTTON... | Guard of the red button / it ends his shift | - | new voice ready, posts automatically (040-guard) |
+| 2027-01-03 | 13:00 | Roblox-style | In This World, KINDNESS Makes You TALL... | Kindness makes you tall / giant shelters the town | - | new voice ready, posts automatically (039-tall) |
+| 2027-01-03 | 17:00 | Roblox-style | This Mailman Brings Letters From THE FUTURE... | Letters from the future / the mailman is me | - | new voice ready, posts automatically (041-mail) |
 | 2027-01-04 | 10:00 | Roblox-style | This Shop Sells TIME... | A shop sells time for toys / ten minutes with grandpa | - | waiting for the new voice (042-time) |
 | 2027-01-04 | 13:00 | Roblox-style | They LAUGHED At My PET ROCK... | His pet is a rock / it hatches | - | waiting for the new voice (050-rock) |
 | 2027-01-04 | 17:00 | Roblox-style | They LAUGHED At The NOOB... | Everyone laughs at a noob / he made the game | - | waiting for the new voice (045-noob) |
