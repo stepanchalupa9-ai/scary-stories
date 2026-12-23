@@ -2,7 +2,7 @@
 
 | Date (Prague) | Time | Kind | Title | Premise / twist | YouTube | Status |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | 10:00 | Roblox-style | In This Town, BLINKING Is Dangerous... | Blinking makes people vanish / blinking is waking up | - | new voice ready, posts automatically (001-blink) |
+| 2026-12-23 | 10:00 | Roblox-style | In This Town, BLINKING Is Dangerous... | Blinking makes people vanish / blinking is waking up | https://youtube.com/shorts/idZ68OpZG1I | posted 10:00 (001-blink) |
 | 2026-12-22 | 18:03 | Roblox-style | In This Town, STANDING STILL Is Dangerous... | Stop and turn to stone / the statues do it | https://youtube.com/shorts/gEOxB1oTkbg | posted 18:03, approved in chat (002-stone) |
 | 2026-12-23 | 13:00 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | - | new voice ready, posts automatically (003-last) |
 | 2026-12-23 | 17:00 | Roblox-style | NEVER Open The Door After TWO Knocks... | Two knocks, never open / third knock is inside the closet | - | new voice ready, posts automatically (005-knock) |

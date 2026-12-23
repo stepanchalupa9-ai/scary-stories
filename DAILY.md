@@ -37,7 +37,7 @@ Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns D
 2. At the post time, use Zapier YouTube `upload_video`: public, made_for_kids false, language en. The description says it is original, narrated with a synthetic voice and, for blocky episodes, not affiliated with Roblox.
    ElevenLabs credit: the voices were made on the free plan, so every title must end with `(voice: elevenlabs.io)` (already in the episode JSON; the sheet shows titles without it) and the videos may not be used commercially. Upgrading later does not change that for these recordings: they would have to be recorded again on the paid plan.
 3. Confirm `uploadStatus` and `privacyStatus` in the result. Never upload the same file twice: check `LOG.md` first.
-4. Add a row to `LOG.md` (and the Google Sheet "Shorts log" if Sheets is connected), commit and push `main`.
+4. `python3 blocky/posted.py NAME VIDEO_ID HH:MM` writes the link and "posted" into `LOG.md` (it refuses a second post of the same video) and prints the range and values for the video's row in the Google Sheet "Shorts log". Commit and push `main`.
 5. If a video is not good enough or a step fails, do not post it. Tell the owner what happened.
 
 `kit5.js`: fade (make a figure see-through), doorway, dog, crown, castle, moonTop. `kit6.js`: white room, bus, pencil, cat, brick wall, slide, book. `kit7.js`: string, market stall, soup pot, letter, mail cap and bag. `kit8.js`: cast (many figures in one scene), hold, lie, thought bubble, mask, sandwich, cookie, ice cream, river. `kit9.js`: race track, light over the head, dinosaur, rock, key, shop front with a door, sun with a face, shovel. `kit10.js`: hill, big soup, cape, horns, toy garden, lantern, TV.

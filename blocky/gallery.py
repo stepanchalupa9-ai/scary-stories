@@ -2,6 +2,7 @@
 Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as rendering)
 Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
 import sys, json, html, os, subprocess, datetime as d; from plan import row, SKIP, voiced, CREDIT
+POSTED = {l.rstrip(' |').rsplit('(', 1)[1].rstrip(')') for l in open(os.path.dirname(os.path.abspath(__file__)) + '/../LOG.md') if '| posted ' in l and l.rstrip().endswith(') |') and 'Roblox-style |' in l}
 out, vid, ready = sys.argv[1], sys.argv[2], set(sys.argv[3:]); here = os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-%s.mp4'
 SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8/edit'
@@ -13,7 +14,7 @@ for i, n in enumerate(open(here + '/order.txt').read().split()):
     if not ok: wait.append(f'<li>{html.escape(t)}</li>'); continue
     p = f'{out}/posters/{n}.jpg'
     if not os.path.exists(p): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1.2', '-i', f'{vid}/rbx-{n}.mp4', '-frames:v', '1', '-vf', 'scale=540:-1', '-q:v', '5', p], check=True)
-    cards.append(f'<li><video controls playsinline preload="none" poster="posters/{n}.jpg" src="videos/{n}.mp4" aria-label="{html.escape(t)}"></video><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}{" · posted" if n == "002-stone" else " · new voice" if n in voiced else " · old voice, being replaced"}</p></li>')
+    cards.append(f'<li><video controls playsinline preload="none" poster="posters/{n}.jpg" src="videos/{n}.mp4" aria-label="{html.escape(t)}"></video><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}{" · posted" if n in POSTED else " · new voice" if n in voiced else " · old voice, being replaced"}</p></li>')
 later = f'<section class="band late"><h2>Still rendering</h2><ul>{"".join(wait)}</ul></section>' if wait else ''
 open(out + '/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shorts to check</title>
 <meta name="claude:search" content="A viewing page for finished vertical block-figure story videos waiting for approval. Tap one to play it, see its planned posting time, then mark it OK in the linked Google Sheet. Bright blue page with a grid of tall video players. Also: Shorts gallery, video review, screening room.">
