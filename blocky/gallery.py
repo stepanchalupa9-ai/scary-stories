@@ -1,8 +1,8 @@
 """Builds the "Shorts to check" page from order.txt (posting order, three a day).
 Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as rendering)
 Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
-import sys, json, html, os, subprocess, datetime as d; from plan import row, SKIP, voiced, CREDIT
-POSTED = {l.rstrip(' |').rsplit('(', 1)[1].rstrip(')') for l in open(os.path.dirname(os.path.abspath(__file__)) + '/../LOG.md') if '| posted ' in l and l.rstrip().endswith(') |') and 'Roblox-style |' in l}
+import sys, json, html, os, re, subprocess, datetime as d; from plan import row, SKIP, voiced, CREDIT
+POSTED = set(re.findall(r'\| posted [^|]*\((\d{3}-\w+)\) \|$', open(os.path.dirname(os.path.abspath(__file__)) + '/../LOG.md').read(), re.M))  # videos already on the channel
 out, vid, ready = sys.argv[1], sys.argv[2], set(sys.argv[3:]); here = os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-%s.mp4'
 SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8/edit'
