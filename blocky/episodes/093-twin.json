@@ -1,0 +1,150 @@
+{
+ "title": "Everyone Here Has A TWIN. Except ME... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Everybody in this town has a twin. Except me.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everybody here has a twin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody here has a TWIN.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Except me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Except ME.",
+   "quiet": 1
+  },
+  {
+   "t": "Every bike has two seats.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every bike has two SEATS.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Every sandwich is cut in two.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every sandwich is cut in TWO.",
+   "sfx": [
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On the seesaw, I just sit.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "On the SEESAW, I just sit.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then a new girl moved in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a new girl moved IN.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Only one.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Only ONE.",
+   "hit": 1
+  },
+  {
+   "t": "She is tall. I am small.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She is TALL. I am SMALL.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "She likes rain. I like sun.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She likes RAIN. I like SUN.",
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Are you two twins?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "We looked at each other.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We looked at each OTHER.",
+   "quiet": 1
+  },
+  {
+   "t": "Yes. We have the same hat.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "YES. We have the same HAT.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "title": "He RENTED A FRIEND For One Hour... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "You can rent a friend here. One hour, five coins.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "You can rent me. I am a friend.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You can RENT me. I am a FRIEND.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "One hour. Five coins.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One hour. Five COINS.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "An old man rented me every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "An old man rented me every DAY.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We played chess. He always cheated.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We played CHESS. He always CHEATED.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "One day, he didn't come.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "One day, he didn't COME.",
+   "quiet": 1
+  },
+  {
+   "t": "I found him on his bench.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I found him on his BENCH."
+  },
+  {
+   "t": "I have no more coins.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So I sat down.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I sat DOWN."
+  },
+  {
+   "t": "It's my day off, I said.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It's my day OFF, I said."
+  },
+  {
+   "t": "That was three years ago.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That was three YEARS ago.",
+   "quiet": 1
+  },
+  {
+   "t": "It's still my day off.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It's still my day OFF."
+  },
+  {
+   "t": "And he still cheats.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And he still CHEATS.",
+   "sfx": [
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

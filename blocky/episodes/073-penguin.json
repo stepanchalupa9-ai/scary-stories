@@ -1,0 +1,157 @@
+{
+ "title": "A PENGUIN Lives In My FRIDGE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There is a penguin in my fridge. He had a suitcase.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a penguin in my fridge.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a PENGUIN in my FRIDGE.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He knocked. He had a suitcase.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He knocked. He had a SUITCASE.",
+   "sfx": [
+    [
+     "knock",
+     0.1
+    ],
+    [
+     "knock",
+     0.25
+    ]
+   ]
+  },
+  {
+   "t": "I said okay. One night.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I said okay. One NIGHT."
+  },
+  {
+   "t": "On Monday, there were two.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Monday, there were TWO.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "On Friday, forty.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Friday, FORTY.",
+   "hit": 1
+  },
+  {
+   "t": "They have a pool. And a band.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They have a POOL. And a BAND.",
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I just wanted some milk.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I just wanted some MILK."
+  },
+  {
+   "t": "Do you have a reservation?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "In spring, they went home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In spring, they went HOME.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The fridge was so quiet.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "The fridge was so QUIET.",
+   "quiet": 1
+  },
+  {
+   "t": "Then somebody knocked.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then somebody KNOCKED.",
+   "sfx": [
+    [
+     "knock",
+     0.7
+    ],
+    [
+     "knock",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It was a flamingo.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was a FLAMINGO.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Is the oven free?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  }
+ ]
+}

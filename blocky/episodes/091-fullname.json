@@ -1,0 +1,125 @@
+{
+ "title": "Mom Said My FULL NAME... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Mom said my full name. The birds stopped.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Mom said my full name.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Mom said my FULL name.",
+   "hit": 1
+  },
+  {
+   "t": "Oliver James Peterson!",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio",
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "The birds stopped. The cars stopped.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The BIRDS stopped. The CARS stopped.",
+   "quiet": 1
+  },
+  {
+   "t": "My friends looked at me. Good luck.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "My friends looked at me. Good LUCK."
+  },
+  {
+   "t": "One of them gave me his helmet.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One of them gave me his HELMET.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I walked home. People took off their hats.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I walked HOME. People took off their HATS.",
+   "sfx": [
+    [
+     "step",
+     0.1
+    ],
+    [
+     "step",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I opened the door.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I opened the DOOR.",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It was dark.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "It was DARK.",
+   "quiet": 1
+  },
+  {
+   "t": "Surprise!",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "SURPRISE!",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "It was my birthday.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was my BIRTHDAY."
+  },
+  {
+   "t": "And then she saw my room.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And THEN she saw my room.",
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

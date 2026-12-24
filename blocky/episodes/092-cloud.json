@@ -1,0 +1,140 @@
+{
+ "title": "My PET Is A CLOUD... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Everybody has a dog. I have a cloud. His name is Walter.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everybody has a dog. I have a cloud.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody has a DOG. I have a CLOUD.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "His name is Walter.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "His name is WALTER."
+  },
+  {
+   "t": "He rained on the cake. On the bride.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He rained on the CAKE. On the BRIDE.",
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ],
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Nobody wanted him at parties.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody wanted him at PARTIES.",
+   "quiet": 1
+  },
+  {
+   "t": "Then the bakery was on fire.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the bakery was on FIRE.",
+   "hit": 1
+  },
+  {
+   "t": "Walter flew right in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Walter flew right IN.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He rained until there was nothing left of him.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "He rained until there was nothing LEFT of him.",
+   "quiet": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "That night, the whole town made tea.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That night, the whole town made TEA.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Every window. Every pot.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every WINDOW. Every POT.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And the steam went up.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And the steam went UP.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Hello, Walter.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Hello, WALTER.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

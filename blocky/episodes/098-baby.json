@@ -1,0 +1,134 @@
+{
+ "title": "NEVER Wake The BABY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Nobody in this town makes a sound. The baby is asleep.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Nobody here makes a sound.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody here makes a SOUND.",
+   "quiet": 1
+  },
+  {
+   "t": "The baby is asleep.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The BABY is asleep."
+  },
+  {
+   "t": "We push our cars. The dog wears socks.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We PUSH our cars. The dog wears SOCKS.",
+   "sfx": [
+    [
+     "stone",
+     0.2
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The band plays on pillows.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The band plays on PILLOWS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She was awake for nine days.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She was awake for NINE days.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then somebody dropped a spoon.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then somebody dropped a SPOON.",
+   "sfx": [
+    [
+     "riser",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "We ran. We jumped.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We RAN. We JUMPED.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The mayor caught it. With his teeth.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The mayor caught it. With his TEETH.",
+   "hit": 1
+  },
+  {
+   "t": "She moved.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "She MOVED.",
+   "quiet": 1
+  },
+  {
+   "t": "She smiled.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She SMILED."
+  },
+  {
+   "t": "We really did it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "We really DID it."
+  },
+  {
+   "t": "And then somebody clapped.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And then somebody CLAPPED.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ],
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "title": "I RESPAWNED In The WRONG House... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I fell into lava and respawned in the wrong house.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I fell into lava. I respawned.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I fell into LAVA. I RESPAWNED.",
+   "sfx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "In the wrong house.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "In the WRONG house.",
+   "hit": 1
+  },
+  {
+   "t": "Dinner is ready!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "That was not my mom.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "That was not my MOM.",
+   "quiet": 1
+  },
+  {
+   "t": "But the soup smelled good.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But the soup smelled GOOD."
+  },
+  {
+   "t": "So I stayed. They asked about my day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I STAYED. They asked about my DAY.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Their son was at my house.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Their son was at MY house.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He was eating my dessert.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was eating my DESSERT.",
+   "sfx": [
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We both went home again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We both went HOME again.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But now, every Friday.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But now, every FRIDAY.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "We jump in the lava.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We jump in the LAVA.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "His mom makes pancakes.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "His mom makes PANCAKES."
+  }
+ ]
+}

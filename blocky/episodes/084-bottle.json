@@ -1,0 +1,126 @@
+{
+ "title": "My Grandpa Keeps The SEA In A BOTTLE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My grandpa keeps the sea in a bottle. Do not open it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My grandpa keeps the sea in a bottle.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My grandpa keeps the SEA in a BOTTLE.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Never open it.",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "He was a captain once.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He was a CAPTAIN once.",
+   "quiet": 1
+  },
+  {
+   "t": "So I opened it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So I OPENED it.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And our street became the ocean.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And our street became the OCEAN.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Cars floated. A whale said hello.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "CARS floated. A WHALE said hello.",
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Grandpa put on his old hat.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Grandpa put on his old HAT.",
+   "quiet": 1
+  },
+  {
+   "t": "All hands on deck!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "We sailed all night. To the bakery.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We sailed all NIGHT. To the BAKERY.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It took a week to put it back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It took a week to put it BACK."
+  },
+  {
+   "t": "With spoons.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "With SPOONS.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He asked if I'm free Saturday.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He asked if I'm free SATURDAY."
+  }
+ ]
+}

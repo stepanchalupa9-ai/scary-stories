@@ -1,0 +1,106 @@
+{
+ "title": "There Are NO MIRRORS In This Town... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There are no mirrors in our town. If you want to know how you look, you ask.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There are no mirrors in our town.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "There are no MIRRORS in our town."
+  },
+  {
+   "t": "How do I look? You have to ask.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "How do I look? You have to ASK."
+  },
+  {
+   "t": "Like summer. Like a lion.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Like SUMMER. Like a LION.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then a man came, selling mirrors.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then a man came, selling MIRRORS.",
+   "hit": 1
+  },
+  {
+   "t": "We looked. And we all went quiet.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We looked. And we all went QUIET.",
+   "quiet": 1
+  },
+  {
+   "t": "My nose. My ears. My teeth.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "My NOSE. My EARS. My TEETH."
+  },
+  {
+   "t": "Nobody went out that day.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody went OUT that day.",
+   "quiet": 1
+  },
+  {
+   "t": "Then grandma put on her hat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then grandma put on her HAT.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "How do I look?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "Beautiful, we said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "BEAUTIFUL, we said."
+  },
+  {
+   "t": "We use the mirrors as sleds now.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We use the mirrors as SLEDS now.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

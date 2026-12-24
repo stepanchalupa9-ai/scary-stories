@@ -1,0 +1,122 @@
+{
+ "title": "When She CRIES, It RAINS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "When my sister cries, it rains. So nobody lets her be sad.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "When my sister cries, it rains.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When my sister CRIES, it RAINS.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So nobody lets her be sad.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So nobody lets her be SAD."
+  },
+  {
+   "t": "Clowns. Ice cream. Six puppies.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "CLOWNS. Ice cream. Six PUPPIES.",
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "pop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It was sunny all year.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was SUNNY all year."
+  },
+  {
+   "t": "Then the flowers died.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then the FLOWERS died.",
+   "quiet": 1
+  },
+  {
+   "t": "And the river went away.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And the RIVER went away."
+  },
+  {
+   "t": "Make her cry!",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I just sat down next to her.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I just sat down NEXT to her.",
+   "quiet": 1
+  },
+  {
+   "t": "You don't have to smile, I said.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "You don't have to SMILE, I said."
+  },
+  {
+   "t": "One tear.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "One TEAR.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And then the whole sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And then the whole SKY.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "She cried. And we danced.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She cried. And we DANCED."
+  }
+ ]
+}

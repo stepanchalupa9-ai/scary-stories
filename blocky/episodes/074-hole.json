@@ -1,0 +1,125 @@
+{
+ "title": "He Dug The Same HOLE For 20 YEARS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This man has been digging the same hole for twenty years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "He has been digging for twenty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He has been DIGGING for twenty YEARS.",
+   "sfx": [
+    [
+     "stone",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "The same hole. Every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The same HOLE. Every DAY.",
+   "sfx": [
+    [
+     "stone",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "What are you looking for?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "What are you LOOKING for?"
+  },
+  {
+   "t": "The other side.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "Everybody laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody LAUGHED.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "I brought him a sandwich.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I brought him a SANDWICH.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "We went so deep, it got warm.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We went so DEEP, it got warm.",
+   "quiet": 1
+  },
+  {
+   "t": "Then his shovel hit something hard.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then his shovel hit something HARD.",
+   "sfx": [
+    [
+     "knock",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It was another shovel.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was another SHOVEL.",
+   "hit": 1
+  },
+  {
+   "t": "Hello?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "She was digging for twenty years, too.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She was digging for twenty years, TOO."
+  },
+  {
+   "t": "They got married in the middle.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "They got married in the MIDDLE.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "title": "NEVER Follow The DUCK... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "If this duck looks at you, do not follow it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "If this duck looks at you, don't follow it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "If this DUCK looks at you, don't FOLLOW it.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I followed it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I FOLLOWED it.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Through the park. Through a wedding.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Through the park. Through a WEDDING.",
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The baker came too. Then the mayor.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The BAKER came too. Then the MAYOR.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Forty people. One duck.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "FORTY people. One DUCK.",
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Then she stopped.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then she STOPPED.",
+   "quiet": 1
+  },
+  {
+   "t": "Under the street, something peeped.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Under the street, something PEEPED.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "We lifted the lid. All forty of us.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We lifted the LID. All FORTY of us.",
+   "sfx": [
+    [
+     "stone",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Six tiny ducklings.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "SIX tiny ducklings.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.45
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "She looked at us. Quack.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She looked at us. QUACK.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I think that means you're late.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I think that means you're LATE."
+  }
+ ]
+}

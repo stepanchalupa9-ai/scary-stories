@@ -1,0 +1,120 @@
+{
+ "title": "This BOOK Knows EVERYTHING I Do... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I found a book with my name on it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I found a book with my name on it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I found a BOOK with my NAME on it.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Page one. He is born.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Page one. He is BORN.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Page forty. He finds a book.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Page forty. He finds a BOOK."
+  },
+  {
+   "t": "He gasps.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I gasped.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I GASPED.",
+   "hit": 1
+  },
+  {
+   "t": "He looks behind him.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "I looked behind me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I looked BEHIND me.",
+   "quiet": 1
+  },
+  {
+   "t": "So I turned to the last page.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So I turned to the LAST page.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "It was empty.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "It was EMPTY.",
+   "hit": 1
+  },
+  {
+   "t": "There was just a pencil.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "There was just a PENCIL.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And then, he had pizza.",
+   "shot": "-",
+   "gap": 0.6,
+   "fx": "radio"
+  },
+  {
+   "t": "The doorbell rang.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The DOORBELL rang.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

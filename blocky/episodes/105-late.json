@@ -1,0 +1,134 @@
+{
+ "title": "The SLOWEST Superhero EVER... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This is Captain Late, the slowest superhero ever.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This is Captain Late.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This is CAPTAIN Late.",
+   "hit": 1
+  },
+  {
+   "t": "The robot came on Monday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The robot came on MONDAY.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He came on Thursday.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He came on THURSDAY.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The other heroes were long gone.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The other heroes were long GONE.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "They got the photos.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They got the PHOTOS.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He got a broom.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He got a BROOM.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He fixed my window. He found my cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He fixed my WINDOW. He found my CAT.",
+   "sfx": [
+    [
+     "knock",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He made soup for the whole street.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He made SOUP for the whole street."
+  },
+  {
+   "t": "And he stayed until Sunday.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And he stayed until SUNDAY.",
+   "quiet": 1
+  },
+  {
+   "t": "The fast ones saved the day.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The fast ones saved the DAY.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He saved the week.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "HE saved the WEEK.",
+   "hit": 1
+  }
+ ]
+}

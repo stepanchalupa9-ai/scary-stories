@@ -1,0 +1,161 @@
+{
+ "title": "In This Town, SNEEZING Is Dangerous... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, if you sneeze, you switch bodies.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "If you sneeze here, you switch bodies.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "If you SNEEZE here, you SWITCH bodies.",
+   "sfx": [
+    [
+     "sneeze",
+     0.3
+    ],
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I sneezed next to my teacher.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I sneezed next to my TEACHER.",
+   "sfx": [
+    [
+     "sneeze",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Now she does my homework.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now she does my HOMEWORK.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I gave myself an A.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I gave myself an A.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then dad sneezed. Next to the dog.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then DAD sneezed. Next to the DOG.",
+   "sfx": [
+    [
+     "sneeze",
+     0.35
+    ]
+   ]
+  },
+  {
+   "t": "Dad is fine. He likes the ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad is FINE. He likes the BALL.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The dog went to work.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The dog went to WORK.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He got promoted.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He got PROMOTED.",
+   "hit": 1
+  },
+  {
+   "t": "Then a pepper truck fell over.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a PEPPER truck fell over.",
+   "sfx": [
+    [
+     "boom",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Achoo!",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "ACHOO!",
+   "sfx": [
+    [
+     "sneeze",
+     0.1
+    ],
+    [
+     "sneeze",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody knows who is who.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody knows who is WHO.",
+   "quiet": 1
+  },
+  {
+   "t": "Grandma?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "Woof.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "WOOF."
+  }
+ ]
+}

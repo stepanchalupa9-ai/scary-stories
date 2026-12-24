@@ -1,0 +1,125 @@
+{
+ "title": "He Carries An UMBRELLA. It NEVER Rains... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "It never rains in our town, but this man always carries an umbrella.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "It never rains in our town.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It NEVER rains in our town."
+  },
+  {
+   "t": "But he always has an umbrella.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But he always has an UMBRELLA.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Every day. For thirty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every day. For thirty YEARS.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Everybody laughed at him.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Everybody LAUGHED at him."
+  },
+  {
+   "t": "Then, on Sunday, one drop.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Then, on Sunday, one DROP.",
+   "quiet": 1
+  },
+  {
+   "t": "He looked up.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He looked UP."
+  },
+  {
+   "t": "And he started to run.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And he started to RUN.",
+   "hit": 1,
+   "sfx": [
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Past the bank. Past the school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Past the BANK. Past the SCHOOL.",
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ],
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "To the lady who sells flowers.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "To the lady who sells FLOWERS."
+  },
+  {
+   "t": "You said, when it rains.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  },
+  {
+   "t": "I did say that.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I DID say that."
+  },
+  {
+   "t": "And he walked her home. Very slowly.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And he walked her HOME. Very SLOWLY."
+  }
+ ]
+}

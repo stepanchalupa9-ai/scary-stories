@@ -1,0 +1,107 @@
+{
+ "title": "My Brother Only Says POTATO... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My brother can only say one word.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My brother can only say one word.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "My brother can only say one WORD."
+  },
+  {
+   "t": "Potato.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "When he is hungry. When he is sad.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When he is HUNGRY. When he is SAD.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "When he is very angry.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When he is very ANGRY.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Potato!",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "He told a girl that he loves her.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He told a girl that he LOVES her."
+  },
+  {
+   "t": "She is still thinking about it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She is still THINKING about it."
+  },
+  {
+   "t": "Everybody laughed at him.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Everybody LAUGHED at him.",
+   "quiet": 1
+  },
+  {
+   "t": "Then came the spelling contest.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then came the spelling CONTEST.",
+   "hit": 1
+  },
+  {
+   "t": "Last round. A million coins.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Last ROUND. A million COINS.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "And your word is.",
+   "shot": "-",
+   "gap": 0.75,
+   "fx": "radio"
+  },
+  {
+   "t": "He smiled.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "He SMILED."
+  }
+ ]
+}

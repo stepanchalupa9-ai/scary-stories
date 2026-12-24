@@ -1,0 +1,118 @@
+{
+ "title": "Our New Teacher Is A GOLDFISH... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Our new teacher is a goldfish. He is very smart. For three seconds.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our new teacher is a goldfish.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our new teacher is a GOLDFISH.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He is very smart. For three seconds.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He is very SMART. For three SECONDS."
+  },
+  {
+   "t": "Then he forgets.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then he FORGETS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Good morning, class!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "We never have homework.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We never have HOMEWORK.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Good morning, class!",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "Then it was his birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then it was his BIRTHDAY.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "We made a cake. We all sang.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We made a CAKE. We all SANG."
+  },
+  {
+   "t": "He cried. Nobody ever did that.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He CRIED. Nobody ever did THAT.",
+   "quiet": 1
+  },
+  {
+   "t": "Then he forgot.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Then he FORGOT.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So we sang it again. And again.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So we sang it AGAIN. And AGAIN."
+  },
+  {
+   "t": "Every time was the first time.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Every time was the FIRST time."
+  }
+ ]
+}

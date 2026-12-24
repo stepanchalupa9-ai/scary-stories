@@ -1,0 +1,127 @@
+{
+ "title": "In This Town, Everything Is CANDY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, everything is made of candy.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, everything is candy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, everything is CANDY.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Cookie houses. Lollipop trees.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "COOKIE houses. LOLLIPOP trees.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Chocolate for breakfast. Every day.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Chocolate for BREAKFAST. Every DAY."
+  },
+  {
+   "t": "Then I found something strange.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I found something STRANGE.",
+   "sfx": [
+    [
+     "stone",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "It was orange. In the ground.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was ORANGE. In the GROUND.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "A carrot.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "A CARROT.",
+   "hit": 1
+  },
+  {
+   "t": "The whole town came to look.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The whole town came to LOOK.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The mayor took one bite.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The mayor took one BITE.",
+   "sfx": [
+    [
+     "knock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It goes crunch!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "He cried. Everybody cried.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He CRIED. Everybody cried.",
+   "quiet": 1
+  },
+  {
+   "t": "Now I dream about soup.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Now I dream about SOUP."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "The WIND Steals Our HATS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The wind in our town is a thief. It only takes hats.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The wind in our town is a thief.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The WIND in our town is a THIEF.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "It takes hats. Only hats.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It takes HATS. Only HATS.",
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It took the mayor's hat. Twice.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It took the mayor's hat. TWICE.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ],
+    [
+     "pop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "So I followed it. Up the hill.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I FOLLOWED it. Up the HILL.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Hats. Thousands of hats.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "HATS. Thousands of hats.",
+   "hit": 1
+  },
+  {
+   "t": "Why, I asked?",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "WHY, I asked?",
+   "quiet": 1
+  },
+  {
+   "t": "The wind put one on.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The wind put one ON.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "And for the first time, I could see it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And for the first time, I could SEE it.",
+   "quiet": 1
+  },
+  {
+   "t": "It waved at me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It WAVED at me.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So we brought kites. And flags.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we brought KITES. And FLAGS.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "And the whole town waved back.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the whole town waved BACK."
+  }
+ ]
+}

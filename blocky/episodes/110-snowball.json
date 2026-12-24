@@ -1,0 +1,140 @@
+{
+ "title": "The BIGGEST SNOWBALL EVER... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "We made the biggest snowball in the world. Then it rolled.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "We made the biggest snowball in the world.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We made the biggest SNOWBALL in the world.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And then, it rolled.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And then, it ROLLED.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It took the mailbox. It took the mailman.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It took the MAILBOX. It took the MAILMAN.",
+   "sfx": [
+    [
+     "pop",
+     0.35
+    ],
+    [
+     "pop",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "It took the whole school band.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It took the whole school BAND.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "They kept playing.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "They kept PLAYING."
+  },
+  {
+   "t": "Down the mountain. Into the next town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Down the MOUNTAIN. Into the next TOWN.",
+   "sfx": [
+    [
+     "stone",
+     0.2
+    ],
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Crash.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "CRASH.",
+   "hit": 1
+  },
+  {
+   "t": "We had never met them.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "We had never MET them.",
+   "quiet": 1
+  },
+  {
+   "t": "Nobody said a word.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Nobody said a WORD.",
+   "quiet": 1
+  },
+  {
+   "t": "Nice tuba.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "They made us hot chocolate.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They made us hot CHOCOLATE.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Every winter, we roll back.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Every winter, we roll BACK.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

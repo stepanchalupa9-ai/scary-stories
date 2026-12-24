@@ -1,0 +1,125 @@
+{
+ "title": "My ECHO Talked BACK... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I yelled hello at the mountain. The echo said hello. How are you?\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I yelled hello at the mountain.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I yelled HELLO at the mountain.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Hello! How are you?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "That is not how an echo works.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That is not how an ECHO works.",
+   "hit": 1
+  },
+  {
+   "t": "I am so bored. I only repeat people.",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "What's your name, I asked?",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "What's your NAME, I asked?",
+   "quiet": 1
+  },
+  {
+   "t": "Dave.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "So I told Dave a joke.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I told Dave a JOKE.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The whole mountain laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The whole mountain LAUGHED.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "For three days.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "For three DAYS.",
+   "sfx": [
+    [
+     "stone",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Go up there now, and yell hello.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Go up there now, and yell HELLO."
+  },
+  {
+   "t": "You won't hear hello.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "You won't hear HELLO.",
+   "quiet": 1
+  },
+  {
+   "t": "Knock knock!",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio",
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ],
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

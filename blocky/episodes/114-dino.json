@@ -1,0 +1,135 @@
+{
+ "title": "My DINOSAUR Thinks I'm His MOM... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I found an egg. It opened. And he called me mama.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I found an egg. It opened.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I found an EGG. It OPENED.",
+   "sfx": [
+    [
+     "knock",
+     0.5
+    ],
+    [
+     "pop",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Mama!",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "I am nine.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I am NINE."
+  },
+  {
+   "t": "First, he was this small.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "First, he was this SMALL.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Now he is this big.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now he is this BIG.",
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He still sits on my lap.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He still sits on my LAP.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He is afraid of the dark.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He is afraid of the DARK.",
+   "quiet": 1
+  },
+  {
+   "t": "So he sleeps in my room. Most of him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So he sleeps in my ROOM. Most of HIM.",
+   "sfx": [
+    [
+     "creak",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "At school, we had to draw our mom.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "At school, we had to draw our MOM.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He drew me.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "He drew ME.",
+   "quiet": 1
+  },
+  {
+   "t": "I was very green.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I was very GREEN.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It's on our fridge now.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It's on our FRIDGE now."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "title": "My TEDDY BEAR Has A SECRET... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Every morning, my teddy bear is a little more broken.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Every morning, my teddy is a little broken.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Every morning, my TEDDY is a little BROKEN."
+  },
+  {
+   "t": "A lost eye. A ripped ear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A lost EYE. A ripped EAR.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So one night, I stayed awake.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So one night, I stayed AWAKE.",
+   "quiet": 1
+  },
+  {
+   "t": "He climbed down. Under the bed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He climbed DOWN. UNDER the bed.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "creak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I looked. Monsters!",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I looked. MONSTERS!",
+   "hit": 1
+  },
+  {
+   "t": "Hundreds of them. Cheering.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Hundreds of them. CHEERING.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It was wrestling.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was WRESTLING.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And my teddy was in the ring.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And my teddy was in the RING.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He is the champion.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is the CHAMPION.",
+   "hit": 1
+  },
+  {
+   "t": "Undefeated. Nine years.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Undefeated. Nine YEARS."
+  },
+  {
+   "t": "So I fixed his ear.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I fixed his EAR.",
+   "quiet": 1
+  },
+  {
+   "t": "And I bought a ticket.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And I bought a TICKET.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "title": "NEVER Tell Grandma You're HUNGRY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Never tell this grandma that you are hungry.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never tell this grandma you are hungry.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "NEVER tell this grandma you are HUNGRY.",
+   "hit": 1
+  },
+  {
+   "t": "I said, maybe a little.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I said, MAYBE a little."
+  },
+  {
+   "t": "She gave me soup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She gave me SOUP.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then cake. Then a sweater.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then CAKE. Then a SWEATER.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "That was Tuesday.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "That was TUESDAY.",
+   "quiet": 1
+  },
+  {
+   "t": "There are nine of us now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There are NINE of us now.",
+   "sfx": [
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The mailman has been here since May.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The MAILMAN has been here since MAY."
+  },
+  {
+   "t": "We tried to leave.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We tried to LEAVE.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "She packed us lunch.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She packed us LUNCH.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "So we sat down and ate it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we sat DOWN and ate it.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "We are not locked in.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We are not LOCKED in."
+  },
+  {
+   "t": "We are just really full.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "We are just really FULL."
+  },
+  {
+   "t": "More soup?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "title": "At Night, PARENTS Go To Our SCHOOL... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "At night, our parents go to school, and we are the teachers.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "At night, our parents go to school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At night, our PARENTS go to school.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And we are the teachers.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And WE are the teachers.",
+   "hit": 1
+  },
+  {
+   "t": "Lesson one. How to play.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Lesson one. How to PLAY.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "My mom got an A in pillow forts.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My mom got an A in pillow forts.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The principal failed puddles.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The principal failed PUDDLES.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He walked around it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He walked AROUND it."
+  },
+  {
+   "t": "My dad had the hardest test.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "My dad had the hardest TEST."
+  },
+  {
+   "t": "Do nothing. For one minute.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He looked at his phone. Twice.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He looked at his PHONE. Twice.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So we looked at the stars.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So we looked at the STARS.",
+   "quiet": 1
+  },
+  {
+   "t": "That one looks like a duck.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "He passed.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He PASSED.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

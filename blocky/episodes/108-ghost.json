@@ -1,0 +1,113 @@
+{
+ "title": "The GHOST In My House Is Scared Of ME... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There is a ghost in my house. He is terrified of me.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a ghost in my house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a GHOST in my house.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He is terrified. Of me.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He is TERRIFIED. Of ME.",
+   "hit": 1
+  },
+  {
+   "t": "I said good morning. He fainted.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I said good MORNING. He FAINTED.",
+   "sfx": [
+    [
+     "step",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "He sleeps with the light on.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He sleeps with the LIGHT on.",
+   "quiet": 1
+  },
+  {
+   "t": "So I left him some cookies.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I left him some COOKIES.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And a note. I am nice.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And a note. I am NICE."
+  },
+  {
+   "t": "In the morning, the plate was empty.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the morning, the plate was EMPTY.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And he wrote back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And he wrote BACK."
+  },
+  {
+   "t": "Me too.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "Now we watch movies. The scary ones.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now we watch MOVIES. The SCARY ones.",
+   "sfx": [
+    [
+     "riser",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He holds my hand.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He holds my HAND."
+  }
+ ]
+}

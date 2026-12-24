@@ -1,0 +1,688 @@
+# 067-sneeze | In This Town, SNEEZING Is Dangerous... | In this town, if you sneeze, you switch bodies. | Mike
+If you *sneeze* here, you *switch* bodies. ~ sneeze@0.3 whoosh@0.6
+I sneezed next to my *teacher*. ~ sneeze@0.2
+Now she does my *homework*. ~ pop@0.6
+I gave myself an *A*. ~ gap=0.4 pop@0.7
+Then *dad* sneezed. Next to the *dog*. ~ sneeze@0.35
+Dad is *fine*. He likes the *ball*. ~ pop@0.8
+The dog went to *work*. ~ step@0.4 step@0.7
+He got *promoted*. ~ gap=0.45 hit
+Then a *pepper* truck fell over. ~ boom@0.8
+*Achoo*! ~ gap=0.5 sneeze@0.1 sneeze@0.6
+Nobody knows who is *who*. ~ gap=0.4 quiet
+Grandma? ~ gap=0.45 radio
+*Woof*. ~ gap=0.5
+
+# 068-ladder | There's A LADDER To The SKY... | There is a ladder in our park, and nobody knows where it goes. | Dan
+There is a *ladder* in our park. ~ pop@0.4
+It goes *up*. Nobody knows *where*. ~ whoosh@0.3
+So I *climbed*. ~ step@0.2 step@0.5 step@0.8
+Past the *birds*. Past the *clouds*. ~ whoosh@0.6
+At the top, an old man was *fishing*. ~ gap=0.4 hit
+But not for *fish*. ~ gap=0.4
+For *balloons*. ~ pop@0.7
+Every balloon a kid ever let *go*. ~ gap=0.45 quiet
+What color was yours? ~ gap=0.4 radio
+*Red*, I said. I was *four*. ~ gap=0.4
+He looked for a long *time*. ~ pop@0.3 pop@0.6
+And he put the string in my *hand*. ~ gap=0.5
+
+# 069-hungry | NEVER Tell Grandma You're HUNGRY... | Never tell this grandma that you are hungry. | Mike
+*Never* tell this grandma you are *hungry*. ~ hit
+I said, *maybe* a little. ~ gap=0.4
+She gave me *soup*. ~ pop@0.7
+Then *cake*. Then a *sweater*. ~ pop@0.3 pop@0.8
+That was *Tuesday*. ~ gap=0.45 quiet
+There are *nine* of us now. ~ boom@0.4
+The *mailman* has been here since *May*. ~ gap=0.4
+We tried to *leave*. ~ step@0.4 step@0.7
+She packed us *lunch*. ~ pop@0.7
+So we sat *down* and ate it. ~ step@0.3
+We are not *locked* in. ~ gap=0.4
+We are just really *full*. ~ gap=0.45
+More soup? ~ gap=0.5 radio
+
+# 070-number | Everyone Has A NUMBER Over Their HEAD... | Everybody has a number over their head, and nobody knows what it means. | Dan
+Everybody has a *number* over their head. ~ pop@0.5
+My mom has nine *thousand*. ~ pop@0.7
+The old man next door has *three*. ~ gap=0.45 quiet
+Is it *money*? Is it *years*? ~ gap=0.4
+Nobody *knew*. ~ gap=0.4
+Then I *hugged* my mom. ~ whoosh@0.4
+Nine thousand and *one*. ~ gap=0.5 hit pop@0.8
+It was *hugs*. ~ gap=0.5
+Three. In his whole *life*. ~ gap=0.5 quiet
+So I knocked on his *door*. ~ knock@0.5 knock@0.7
+*Four*. ~ gap=0.55 pop@0.2
+Now he has *ninety*. ~ pop@0.4 pop@0.6 pop@0.8
+And I am not *done*. ~ gap=0.5
+
+# 071-homework | My HOMEWORK Ate My DOG... | My homework ate my dog. Nobody believed me. | Mike
+My *homework* ate my *dog*. ~ hit pop@0.8
+That's not how it goes. ~ gap=0.4 radio
+So I brought it to *school*. ~ step@0.4 step@0.7
+It ate the *chalk*. It ate a *chair*. ~ pop@0.35 pop@0.85
+It ate the teacher's *hat*. ~ pop@0.7
+Nobody *moved*. ~ gap=0.45 quiet
+Then a girl went *closer*. ~ step@0.3 step@0.6
+It's just hungry. Nobody ever *did* it. ~ gap=0.45 radio
+So we did the *math*. ~ gap=0.4
+All *forty* pages. ~ pop@0.4
+It *burped*. And out came the *dog*. ~ boom@0.15 pop@0.8
+He can do *fractions* now. ~ gap=0.5
+
+# 072-goodbye | In This Town, Nobody Says GOODBYE... | In this town, nobody ever says goodbye. | Dan
+In our town, nobody says *goodbye*. ~ gap=0.4
+If you say it, you never come *back*. ~ gap=0.4 hit
+So we say other *things*. ~ pop@0.6
+Your shoe is *open*. Eat your *soup*. ~ pop@0.3 pop@0.8
+Then my best friend had to move. Far *away*. ~ gap=0.45 quiet
+He sat in the *car*. He looked at me. ~ gap=0.4 quiet
+So I touched his *arm*. And I *ran*. ~ whoosh@0.8
+*Tag*! You're *it*! ~ gap=0.55 hit
+A whole *year* went by. ~ gap=0.45 quiet
+Then somebody ran down my *street*. ~ step@0.3 step@0.5 step@0.7
+Tag. ~ gap=0.55 radio
+
+# 073-penguin | A PENGUIN Lives In My FRIDGE... | There is a penguin in my fridge. He had a suitcase. | Mike
+There is a *penguin* in my *fridge*. ~ pop@0.5
+He knocked. He had a *suitcase*. ~ knock@0.1 knock@0.25
+I said okay. One *night*. ~ gap=0.4
+On Monday, there were *two*. ~ pop@0.7
+On Friday, *forty*. ~ hit
+They have a *pool*. And a *band*. ~ whoosh@0.3 pop@0.8
+I just wanted some *milk*. ~ gap=0.4
+Do you have a reservation? ~ gap=0.5 radio
+In spring, they went *home*. ~ step@0.4 step@0.6 step@0.8
+The fridge was so *quiet*. ~ gap=0.55 quiet
+Then somebody *knocked*. ~ gap=0.45 knock@0.7 knock@0.9
+It was a *flamingo*. ~ pop@0.5
+Is the oven free? ~ gap=0.5 radio
+
+# 074-hole | He Dug The Same HOLE For 20 YEARS... | This man has been digging the same hole for twenty years. | Dan
+He has been *digging* for twenty *years*. ~ stone@0.3
+The same *hole*. Every *day*. ~ stone@0.5
+What are you *looking* for? ~ gap=0.4
+The other side. ~ gap=0.45 radio
+Everybody *laughed*. ~ pop@0.4
+I brought him a *sandwich*. ~ pop@0.7
+We went so *deep*, it got warm. ~ gap=0.4 quiet
+Then his shovel hit something *hard*. ~ gap=0.45 knock@0.9
+It was another *shovel*. ~ gap=0.5 hit
+Hello? ~ gap=0.45 radio
+She was digging for twenty years, *too*. ~ gap=0.4
+They got married in the *middle*. ~ gap=0.5 pop@0.6
+
+# 075-yawn | In This Town, YAWNING Is Dangerous... | In this town, one yawn puts everybody to sleep. | Mike
+In this town, you must never *yawn*. ~ hit
+One yawn, and *everybody* falls asleep. ~ step@0.5 boom@0.75
+So nothing here can be *boring*. ~ pop@0.7
+The bus has a *band*. The bank has a *slide*. ~ pop@0.4 whoosh@0.8
+Then a new *teacher* came. ~ step@0.4 step@0.7
+Today, the history of potatoes. ~ gap=0.5 radio
+We *fought*. We really *fought*. ~ gap=0.4
+Chapter two. ~ gap=0.5 radio
+We woke up on *Friday*. ~ gap=0.45 pop@0.6
+Best sleep of my *life*. ~ gap=0.4
+Now he reads to *babies*. ~ gap=0.5
+
+# 076-baddays | This Man Buys BAD DAYS... | This man buys your bad days. One coin each. | Dan
+This man buys *bad* days. One *coin* each. ~ pop@0.9
+You sit down. You *tell* him. ~ gap=0.4
+He puts it in his *bag*. ~ whoosh@0.4 pop@0.8
+And you feel *lighter*. ~ gap=0.4
+The whole *town* came. ~ step@0.3 step@0.6
+The bag got very *big*. ~ stone@0.4
+One night, he couldn't *lift* it. ~ gap=0.45 quiet
+Who buys *yours*, I asked? ~ gap=0.55 quiet
+Nobody ever asked *that*. ~ gap=0.45
+So he *told* me. Until *morning*. ~ gap=0.4
+I gave him one *coin*. ~ pop@0.7
+And we carried the bag *together*. ~ gap=0.5
+
+# 077-duck | NEVER Follow The DUCK... | If this duck looks at you, do not follow it. | Mike
+If this *duck* looks at you, don't *follow* it. ~ pop@0.3 hit
+I *followed* it. ~ gap=0.4 step@0.4 step@0.7
+Through the park. Through a *wedding*. ~ whoosh@0.7
+The *baker* came too. Then the *mayor*. ~ step@0.3 step@0.8
+*Forty* people. One *duck*. ~ gap=0.4 boom@0.2
+Then she *stopped*. ~ gap=0.5 quiet
+Under the street, something *peeped*. ~ gap=0.45 pop@0.8
+We lifted the *lid*. All *forty* of us. ~ stone@0.3
+*Six* tiny ducklings. ~ gap=0.4 pop@0.2 pop@0.45 pop@0.7
+She looked at us. *Quack*. ~ gap=0.45 pop@0.8
+I think that means you're *late*. ~ gap=0.5
+
+# 078-houses | Every Night, Our HOUSES Walk... | Every night, all the houses in our town walk. | Dan
+Every night, our *houses* walk. ~ step@0.4 boom@0.6
+On Monday, I woke up in the *forest*. ~ pop@0.7
+On Tuesday, next to the *zoo*. ~ pop@0.7
+But one house never *moves*. ~ gap=0.45 quiet
+It is *old*. It has a bad *leg*. ~ creak@0.7
+Rosa lives there. She is *ninety*. ~ gap=0.4
+She has never seen the *sea*. ~ gap=0.5 quiet
+Last night, the houses stood *around* hers. ~ step@0.3 boom@0.5 step@0.7
+And they *lifted*. ~ gap=0.45 hit stone@0.3
+This morning, Rosa opened her *door*. ~ gap=0.4 creak@0.7
+*Waves*. ~ gap=0.6 whoosh@0.1
+
+# 079-goldfish | Our New Teacher Is A GOLDFISH... | Our new teacher is a goldfish. He is very smart. For three seconds. | Mike
+Our new teacher is a *goldfish*. ~ pop@0.8
+He is very *smart*. For three *seconds*. ~ gap=0.4
+Then he *forgets*. ~ gap=0.4 pop@0.6
+Good morning, class! ~ gap=0.4 radio
+We never have *homework*. ~ pop@0.6
+Good morning, class! ~ gap=0.45 radio
+Then it was his *birthday*. ~ pop@0.7
+We made a *cake*. We all *sang*. ~ gap=0.4
+He *cried*. Nobody ever did *that*. ~ gap=0.45 quiet
+Then he *forgot*. ~ gap=0.6 pop@0.6
+So we sang it *again*. And *again*. ~ gap=0.4
+Every time was the *first* time. ~ gap=0.5
+
+# 080-secret | In This World, SECRETS Are HEAVY... | In this world, every secret is a stone in your bag. | Dan
+In this world, every *secret* is a *stone*. ~ stone@0.7
+You carry them in your *bag*. ~ step@0.5
+My teacher's bag is *huge*. ~ gap=0.4 boom@0.7
+Mine was *empty*. Until *Monday*. ~ gap=0.4
+I broke mom's *vase*. I said *nothing*. ~ hit knock@0.35
+On Tuesday, I could hardly *walk*. ~ stone@0.6
+On Friday, I couldn't get *up*. ~ boom@0.7
+Mom. It was *me*. ~ gap=0.85 quiet
+She took a stone out of *her* bag. ~ stone@0.5
+I always hated that vase. ~ gap=0.5 radio
+
+# 081-jump | My Game Character Said NO... | I pressed jump. My game character said no. | Mike
+I pressed *jump*. He said *no*. ~ pop@0.2 hit
+I jumped forty thousand times today. ~ gap=0.4 radio
+My knees hurt. ~ gap=0.45 radio
+He sat *down*. Next to the *lava*. ~ step@0.3
+So I let him *rest*. ~ gap=0.4 quiet
+He showed me his *house*. Behind the *level*. ~ creak@0.4
+The final *boss* was there. ~ gap=0.4 boom@0.4
+He was making *tea*. ~ gap=0.45 pop@0.7
+He showed us photos of his *kids*. ~ pop@0.6
+We didn't win *anything*. ~ gap=0.4
+Final score. *Zero*. ~ gap=0.4 pop@0.7
+Best game *ever*. ~ gap=0.5
+
+# 082-rent | He RENTED A FRIEND For One Hour... | You can rent a friend here. One hour, five coins. | Dan
+You can *rent* me. I am a *friend*. ~ pop@0.4
+One hour. Five *coins*. ~ pop@0.8
+An old man rented me every *day*. ~ step@0.5
+We played *chess*. He always *cheated*. ~ knock@0.4 knock@0.8
+One day, he didn't *come*. ~ gap=0.5 quiet
+I found him on his *bench*. ~ gap=0.4
+I have no more coins. ~ gap=0.5 radio
+So I sat *down*. ~ gap=0.4
+It's my day *off*, I said. ~ gap=0.5
+That was three *years* ago. ~ gap=0.4 quiet
+It's still my day *off*. ~ gap=0.4
+And he still *cheats*. ~ gap=0.5 knock@0.6
+
+# 083-potato | My Brother Only Says POTATO... | My brother can only say one word. | Mike
+My brother can only say one *word*. ~ gap=0.4
+Potato. ~ gap=0.45 radio
+When he is *hungry*. When he is *sad*. ~ pop@0.4
+When he is very *angry*. ~ gap=0.35 boom@0.6
+Potato! ~ gap=0.45 radio
+He told a girl that he *loves* her. ~ gap=0.4
+She is still *thinking* about it. ~ gap=0.4
+Everybody *laughed* at him. ~ gap=0.45 quiet
+Then came the spelling *contest*. ~ hit
+Last *round*. A million *coins*. ~ riser@0.2
+And your word is. ~ gap=0.75 radio
+He *smiled*. ~ gap=0.6
+
+# 084-bottle | My Grandpa Keeps The SEA In A BOTTLE... | My grandpa keeps the sea in a bottle. Do not open it. | Dan
+My grandpa keeps the *sea* in a *bottle*. ~ whoosh@0.6
+Never open it. ~ gap=0.4 radio
+He was a *captain* once. ~ gap=0.45 quiet
+So I *opened* it. ~ gap=0.45 pop@0.7
+And our street became the *ocean*. ~ hit whoosh@0.5
+*Cars* floated. A *whale* said hello. ~ boom@0.7
+Grandpa put on his old *hat*. ~ gap=0.4 quiet
+All hands on deck! ~ gap=0.4 radio
+We sailed all *night*. To the *bakery*. ~ whoosh@0.6
+It took a week to put it *back*. ~ gap=0.4
+With *spoons*. ~ gap=0.45 pop@0.5
+He asked if I'm free *Saturday*. ~ gap=0.5
+
+# 085-lava | At 3 O'CLOCK, The Floor Is LAVA... | At three o'clock, the floor is lava. Everybody climbs. | Mike
+At three o'clock, the floor is *lava*. ~ hit
+Everybody *climbs*. ~ step@0.3 step@0.7
+The teacher is on the *desk*. ~ step@0.5
+The principal is on the *lamp*. ~ creak@0.7
+Then a new boy walked *in*. ~ gap=0.4 step@0.5 step@0.8
+We all *screamed*. ~ boom@0.4
+He just *stood* there. ~ gap=0.5 quiet
+It's a carpet. ~ gap=0.6 radio
+We looked at each *other*. ~ gap=0.45 quiet
+Twenty *years*. ~ gap=0.45
+The next day, at three *o'clock*. ~ gap=0.4 riser@0.1
+He was on the lamp, *too*. ~ gap=0.5 creak@0.6
+
+# 086-loud | He Was Too LOUD For Our Town... | The loudest boy in the world lived in our town. | Dan
+This is the *loudest* boy in the world. ~ boom@0.5
+He says hello, and windows *break*. ~ hit pop@0.8
+Be quiet! ~ gap=0.4 radio
+So he stopped *talking*. For a whole *year*. ~ gap=0.5 quiet
+Then the *fog* came. ~ whoosh@0.4
+The *boats* couldn't find the *harbor*. ~ gap=0.4
+His *dad* was on one of them. ~ gap=0.5 quiet
+He took a deep *breath*. ~ gap=0.4 riser@0.1
+*Dad*! ~ gap=0.6 hit boom@0.2
+And one by one, they came *home*. ~ whoosh@0.5
+Nobody tells him to be *quiet* now. ~ gap=0.5
+
+# 087-no | In This Town, Nobody Can Say NO... | In this town, nobody can say no. | Mike
+In this town, nobody can say *no*. ~ gap=0.4
+Do you want a *cat*? *Yes*. ~ pop@0.7
+I have *eleven* cats. ~ pop@0.4 pop@0.7
+Can I have your *house*? *Yes*. ~ boom@0.7
+This man has *forty* houses now. ~ gap=0.4 hit
+Then he asked a *baby*. ~ gap=0.45 quiet
+Can I have your cookie? ~ gap=0.55 radio
+*No*. ~ gap=0.7 hit
+Nobody could *breathe*. ~ gap=0.45 quiet
+Then we all *tried* it. ~ riser@0.2
+*No*! No! *No*! ~ pop@0.1 pop@0.45 pop@0.8
+It feels *amazing*. ~ gap=0.4
+Do you want another cat? ~ gap=0.55 radio
+*Twelve*. ~ gap=0.5 pop@0.3
+
+# 088-giant | Our HILL Is BREATHING... | The hill behind our town is breathing. | Dan
+The *hill* behind our town is *breathing*. ~ whoosh@0.6
+It is not a hill. It is a *giant*. ~ gap=0.4 hit
+He has been asleep for a thousand *years*. ~ gap=0.4 quiet
+So we are very *quiet*. ~ gap=0.4
+Then my sister got a *drum*. ~ gap=0.45 pop@0.8
+*Boom*! ~ gap=0.6 boom@0.1
+One *eye* opened. ~ gap=0.45 riser@0.1
+Is it morning? ~ gap=0.5 radio boom@0.2
+Nobody *moved*. ~ gap=0.45 quiet
+Five more *minutes*, she said. ~ gap=0.5
+He smiled. He pulled up his *blanket*. ~ stone@0.6
+That was our *park*. ~ gap=0.5
+
+# 089-alien | The New Kid Is An ALIEN. Don't TELL Him... | The new boy is an alien. We all know. Nobody says anything. | Mike
+The new boy is an *alien*. ~ pop@0.7
+We all *know*. We don't say *anything*. ~ gap=0.4
+He ate his *pencil*. ~ knock@0.7
+He *floats* when he laughs. ~ grow@0.2
+Where are you *from*? ~ gap=0.4
+Canada. ~ gap=0.55 radio
+*Okay*. ~ gap=0.4
+But every night, he looked at the *sky*. ~ gap=0.45 quiet
+So we found his *star*. We made him a *map*. ~ pop@0.8
+You knew? ~ gap=0.55 radio
+Then our teacher took off her *hat*. ~ gap=0.45 pop@0.8
+Me too. ~ gap=0.5 radio
+
+# 090-mirror | There Are NO MIRRORS In This Town... | There are no mirrors in our town. If you want to know how you look, you ask. | Dan
+There are no *mirrors* in our town. ~ gap=0.4
+How do I look? You have to *ask*. ~ gap=0.4
+Like *summer*. Like a *lion*. ~ pop@0.3 pop@0.8
+Then a man came, selling *mirrors*. ~ gap=0.4 hit
+We looked. And we all went *quiet*. ~ gap=0.5 quiet
+My *nose*. My *ears*. My *teeth*. ~ gap=0.4
+Nobody went *out* that day. ~ gap=0.45 quiet
+Then grandma put on her *hat*. ~ pop@0.7
+How do I look? ~ gap=0.5 radio
+*Beautiful*, we said. ~ gap=0.4
+We use the mirrors as *sleds* now. ~ gap=0.5 whoosh@0.5
+
+# 091-fullname | Mom Said My FULL NAME... | Mom said my full name. The birds stopped. | Mike
+Mom said my *full* name. ~ hit
+Oliver James Peterson! ~ gap=0.45 radio boom@0.1
+The *birds* stopped. The *cars* stopped. ~ gap=0.4 quiet
+My friends looked at me. Good *luck*. ~ gap=0.4
+One of them gave me his *helmet*. ~ pop@0.7
+I walked *home*. People took off their *hats*. ~ step@0.1 step@0.3
+I opened the *door*. ~ gap=0.45 creak@0.6
+It was *dark*. ~ gap=0.55 quiet
+*Surprise*! ~ gap=0.45 hit pop@0.5
+It was my *birthday*. ~ gap=0.4
+And *then* she saw my room. ~ gap=0.5 boom@0.7
+
+# 092-cloud | My PET Is A CLOUD... | Everybody has a dog. I have a cloud. His name is Walter. | Dan
+Everybody has a *dog*. I have a *cloud*. ~ pop@0.8
+His name is *Walter*. ~ gap=0.4
+He rained on the *cake*. On the *bride*. ~ whoosh@0.3 whoosh@0.7
+Nobody wanted him at *parties*. ~ gap=0.45 quiet
+Then the bakery was on *fire*. ~ hit
+Walter flew right *in*. ~ whoosh@0.4
+He rained until there was nothing *left* of him. ~ gap=0.6 whoosh@0.2 quiet
+That night, the whole town made *tea*. ~ gap=0.4 pop@0.8
+Every *window*. Every *pot*. ~ pop@0.3 pop@0.8
+And the steam went *up*. ~ gap=0.45 riser@0.2
+Hello, *Walter*. ~ gap=0.5 pop@0.5
+
+# 093-twin | Everyone Here Has A TWIN. Except ME... | Everybody in this town has a twin. Except me. | Mike
+Everybody here has a *twin*. ~ pop@0.5 pop@0.7
+Except *me*. ~ gap=0.5 quiet
+Every bike has two *seats*. ~ pop@0.7
+Every sandwich is cut in *two*. ~ knock@0.6
+On the *seesaw*, I just sit. ~ gap=0.45 step@0.6
+Then a new girl moved *in*. ~ step@0.4 step@0.7
+Only *one*. ~ gap=0.5 hit
+She is *tall*. I am *small*. ~ pop@0.3 pop@0.8
+She likes *rain*. I like *sun*. ~ whoosh@0.3
+Are you two twins? ~ gap=0.5 radio
+We looked at each *other*. ~ gap=0.4 quiet
+*Yes*. We have the same *hat*. ~ gap=0.5 pop@0.7
+
+# 094-respawn | I RESPAWNED In The WRONG House... | I fell into lava and respawned in the wrong house. | Dan
+I fell into *lava*. I *respawned*. ~ boom@0.3 pop@0.8
+In the *wrong* house. ~ gap=0.45 hit
+Dinner is ready! ~ gap=0.4 radio
+That was not my *mom*. ~ gap=0.45 quiet
+But the soup smelled *good*. ~ gap=0.4
+So I *stayed*. They asked about my *day*. ~ pop@0.3
+Their son was at *my* house. ~ gap=0.4 pop@0.7
+He was eating my *dessert*. ~ knock@0.6
+We both went *home* again. ~ whoosh@0.5
+But now, every *Friday*. ~ gap=0.4 riser@0.2
+We jump in the *lava*. ~ boom@0.6
+His mom makes *pancakes*. ~ gap=0.5
+
+# 095-dogs | In This Shop, The DOGS Choose YOU... | In this shop, the dogs choose you. | Mike
+In this shop, the *dogs* choose *you*. ~ pop@0.6
+You sit in the *window*. You *smile*. ~ gap=0.4
+A puppy took the man with the *sausage*. ~ pop@0.3
+A poodle took the lady with the *hat*. ~ pop@0.3
+Nobody took *me*. ~ gap=0.45 quiet
+Not on *Monday*. Not all *winter*. ~ gap=0.4 whoosh@0.6
+Then an old dog came *in*. ~ gap=0.4 creak@0.5
+He looked at *everybody*. ~ gap=0.4 step@0.3 step@0.7
+And he lay down on my *shoes*. ~ gap=0.5
+He has been looking for *years*, they said. ~ gap=0.5 quiet
+Me *too*. ~ gap=0.5
+
+# 096-candy | In This Town, Everything Is CANDY... | In this town, everything is made of candy. | Dan
+In this town, everything is *candy*. ~ pop@0.6
+*Cookie* houses. *Lollipop* trees. ~ pop@0.2 pop@0.6
+Chocolate for *breakfast*. Every *day*. ~ gap=0.4
+Then I found something *strange*. ~ gap=0.4 stone@0.4
+It was *orange*. In the *ground*. ~ stone@0.6
+A *carrot*. ~ gap=0.5 hit
+The whole town came to *look*. ~ step@0.3 step@0.6
+The mayor took one *bite*. ~ gap=0.45 knock@0.8
+It goes crunch! ~ gap=0.4 radio
+He *cried*. Everybody cried. ~ gap=0.4 quiet
+Now I dream about *soup*. ~ gap=0.5
+
+# 097-umbrella | He Carries An UMBRELLA. It NEVER Rains... | It never rains in our town, but this man always carries an umbrella. | Mike
+It *never* rains in our town. ~ gap=0.4
+But he always has an *umbrella*. ~ pop@0.7
+Every day. For thirty *years*. ~ step@0.3 step@0.6
+Everybody *laughed* at him. ~ gap=0.4
+Then, on Sunday, one *drop*. ~ gap=0.6 quiet
+He looked *up*. ~ gap=0.45
+And he started to *run*. ~ hit step@0.5 step@0.7
+Past the *bank*. Past the *school*. ~ whoosh@0.3 whoosh@0.8
+To the lady who sells *flowers*. ~ gap=0.4
+You said, when it rains. ~ gap=0.55 radio
+I *did* say that. ~ gap=0.45
+And he walked her *home*. Very *slowly*. ~ gap=0.5
+
+# 098-baby | NEVER Wake The BABY... | Nobody in this town makes a sound. The baby is asleep. | Dan
+Nobody here makes a *sound*. ~ gap=0.4 quiet
+The *baby* is asleep. ~ gap=0.45
+We *push* our cars. The dog wears *socks*. ~ stone@0.2 pop@0.8
+The band plays on *pillows*. ~ gap=0.4 pop@0.6
+She was awake for *nine* days. ~ gap=0.4 boom@0.5
+Then somebody dropped a *spoon*. ~ gap=0.5 riser@0.3
+We *ran*. We *jumped*. ~ whoosh@0.4
+The mayor caught it. With his *teeth*. ~ gap=0.45 hit
+She *moved*. ~ gap=0.6 quiet
+She *smiled*. ~ gap=0.5
+We really *did* it. ~ gap=0.45
+And then somebody *clapped*. ~ gap=0.6 pop@0.8 boom@0.9
+
+# 099-echo | My ECHO Talked BACK... | I yelled hello at the mountain. The echo said hello. How are you? | Mike
+I yelled *hello* at the mountain. ~ whoosh@0.5
+Hello! How are you? ~ gap=0.5 radio
+That is not how an *echo* works. ~ gap=0.4 hit
+I am so bored. I only repeat people. ~ gap=0.4 radio
+What's your *name*, I asked? ~ gap=0.55 quiet
+Dave. ~ gap=0.5 radio
+So I told Dave a *joke*. ~ gap=0.4 pop@0.7
+The whole mountain *laughed*. ~ hit boom@0.6
+For three *days*. ~ gap=0.4 stone@0.4
+Go up there now, and yell *hello*. ~ gap=0.5
+You won't hear *hello*. ~ gap=0.45 quiet
+Knock knock! ~ gap=0.5 radio knock@0.2 knock@0.6
+
+# 100-king | Nobody Has Ever SEEN Our KING... | Nobody has ever seen our king. Only his hand. | Dan
+Nobody has ever *seen* our king. ~ gap=0.4
+Only his *hand*. Every *morning*. ~ pop@0.3
+And everything *works*. The roads. The *school*. ~ pop@0.7
+I climbed up to say *thank* you. ~ step@0.2 step@0.5 step@0.8
+It was a *glove*. On a *broom*. ~ gap=0.5 hit
+The king left thirty years *ago*. ~ gap=0.45 quiet
+It was the *cleaning* lady. ~ gap=0.4 pop@0.6
+Somebody had to wave. ~ gap=0.45 radio
+And the *roads*? The *school*? ~ gap=0.45
+I do that after lunch. ~ gap=0.5 radio
+The next day, we all waved *back*. ~ gap=0.5
+
+# 101-cry | When She CRIES, It RAINS... | When my sister cries, it rains. So nobody lets her be sad. | Mike
+When my sister *cries*, it *rains*. ~ whoosh@0.6
+So nobody lets her be *sad*. ~ gap=0.4
+*Clowns*. Ice cream. Six *puppies*. ~ pop@0.1 pop@0.5 pop@0.9
+It was *sunny* all year. ~ gap=0.4
+Then the *flowers* died. ~ gap=0.45 quiet
+And the *river* went away. ~ gap=0.4
+Make her cry! ~ gap=0.45 radio
+I just sat down *next* to her. ~ gap=0.45 quiet
+You don't have to *smile*, I said. ~ gap=0.6
+One *tear*. ~ gap=0.55 pop@0.6
+And then the whole *sky*. ~ hit whoosh@0.5
+She cried. And we *danced*. ~ gap=0.5
+
+# 102-parents | At Night, PARENTS Go To Our SCHOOL... | At night, our parents go to school, and we are the teachers. | Dan
+At night, our *parents* go to school. ~ step@0.6
+And *we* are the teachers. ~ gap=0.4 hit
+Lesson one. How to *play*. ~ pop@0.7
+My mom got an *A* in pillow forts. ~ pop@0.4
+The principal failed *puddles*. ~ whoosh@0.6
+He walked *around* it. ~ gap=0.45
+My dad had the hardest *test*. ~ gap=0.4
+Do nothing. For one minute. ~ gap=0.5 radio
+He looked at his *phone*. Twice. ~ gap=0.45 pop@0.5
+So we looked at the *stars*. ~ gap=0.45 quiet
+That one looks like a duck. ~ gap=0.5 radio
+He *passed*. ~ gap=0.5 pop@0.4
+
+# 103-teddy | My TEDDY BEAR Has A SECRET... | Every morning, my teddy bear is a little more broken. | Mike
+Every morning, my *teddy* is a little *broken*. ~ gap=0.4
+A lost *eye*. A ripped *ear*. ~ pop@0.3 pop@0.8
+So one night, I stayed *awake*. ~ gap=0.4 quiet
+He climbed *down*. *Under* the bed. ~ step@0.2 creak@0.7
+I looked. *Monsters*! ~ gap=0.45 hit
+Hundreds of them. *Cheering*. ~ boom@0.6
+It was *wrestling*. ~ gap=0.45 pop@0.5
+And my teddy was in the *ring*. ~ gap=0.4 step@0.5
+He is the *champion*. ~ hit
+Undefeated. Nine *years*. ~ gap=0.45
+So I fixed his *ear*. ~ gap=0.4 quiet
+And I bought a *ticket*. ~ gap=0.5 pop@0.7
+
+# 104-dance | These DOORS Only Open If You DANCE... | In this school, the doors only open if you dance. | Dan
+In this school, doors only open if you *dance*. ~ pop@0.8
+A little *spin* for the classroom. ~ whoosh@0.4
+Big *arms* for the kitchen. ~ whoosh@0.4
+Our principal is *amazing*. ~ hit
+But Leo never *danced*. ~ gap=0.45 quiet
+He waited for somebody *else*. ~ gap=0.4
+One day, he was *late*. ~ step@0.3 step@0.5 step@0.7
+The hall was *empty*. ~ gap=0.5 quiet
+So he danced. Like a *washing* machine. ~ gap=0.4 stone@0.6
+The door *opened*. ~ gap=0.45 creak@0.5
+We saw *everything*. ~ gap=0.55 hit
+Again! ~ gap=0.5 radio
+
+# 105-late | The SLOWEST Superhero EVER... | This is Captain Late, the slowest superhero ever. | Mike
+This is *Captain* Late. ~ hit
+The robot came on *Monday*. ~ boom@0.6
+He came on *Thursday*. ~ gap=0.45 step@0.4 step@0.8
+The other heroes were long *gone*. ~ whoosh@0.6
+They got the *photos*. ~ pop@0.7
+He got a *broom*. ~ gap=0.4 pop@0.7
+He fixed my *window*. He found my *cat*. ~ knock@0.3 pop@0.8
+He made *soup* for the whole street. ~ gap=0.4
+And he stayed until *Sunday*. ~ gap=0.45 quiet
+The fast ones saved the *day*. ~ gap=0.4 whoosh@0.4
+*He* saved the *week*. ~ gap=0.5 hit
+
+# 106-book | This BOOK Knows EVERYTHING I Do... | I found a book with my name on it. | Dan
+I found a *book* with my *name* on it. ~ pop@0.4
+Page one. He is *born*. ~ pop@0.7
+Page forty. He finds a *book*. ~ gap=0.4
+He gasps. ~ gap=0.45 radio
+I *gasped*. ~ gap=0.4 hit
+He looks behind him. ~ gap=0.45 radio
+I looked *behind* me. ~ gap=0.45 quiet
+So I turned to the *last* page. ~ gap=0.45 riser@0.2
+It was *empty*. ~ gap=0.55 hit
+There was just a *pencil*. ~ gap=0.4 pop@0.7
+And then, he had pizza. ~ gap=0.6 radio
+The *doorbell* rang. ~ gap=0.5 pop@0.6
+
+# 107-mayor | Our MAYOR Is A DOG... | Our mayor is a dog. He won with a hundred percent. | Mike
+Our *mayor* is a *dog*. ~ pop@0.7
+Rule one. Everybody gets a *ball*. ~ pop@0.8
+Rule two. *Nap* at noon. ~ gap=0.4 quiet
+Rule three. No *vacuum* cleaners. ~ hit
+Then a man in a *suit* came. ~ step@0.4 step@0.7
+A dog can't be mayor! ~ gap=0.4 radio
+In the front row, a girl was *crying*. ~ gap=0.45 quiet
+The man talked *louder*. ~ boom@0.5
+The dog sat down *next* to her. ~ gap=0.55 quiet
+We voted *again*. ~ pop@0.5
+Even the *man* voted for the dog. ~ gap=0.5 pop@0.6
+
+# 108-ghost | The GHOST In My House Is Scared Of ME... | There is a ghost in my house. He is terrified of me. | Dan
+There is a *ghost* in my house. ~ whoosh@0.5
+He is *terrified*. Of *me*. ~ gap=0.45 hit
+I said good *morning*. He *fainted*. ~ step@0.85
+He sleeps with the *light* on. ~ gap=0.4 quiet
+So I left him some *cookies*. ~ pop@0.6
+And a note. I am *nice*. ~ gap=0.45
+In the morning, the plate was *empty*. ~ pop@0.8
+And he wrote *back*. ~ gap=0.4
+Me too. ~ gap=0.5 radio
+Now we watch *movies*. The *scary* ones. ~ gap=0.4 riser@0.5
+He holds my *hand*. ~ gap=0.5
+
+# 109-monday | In This Town, It's Always MONDAY... | In this town, it is always Monday. For seven years. | Mike
+In this town, it's always *Monday*. ~ hit
+Monday. *Monday*. Monday. ~ step@0.1 step@0.45 step@0.8
+For seven *years*. ~ gap=0.45
+Then I found a page in the *trash*. ~ gap=0.4 pop@0.7
+*Tuesday*. ~ gap=0.55 riser@0.1
+I put it on the *wall*. People *cried*. ~ pop@0.4
+Then came *Friday*. We *danced*. ~ hit
+Then came *Saturday*. ~ gap=0.45 quiet
+And nobody knew what to *do*. ~ gap=0.4
+We just *stood* there. ~ gap=0.55 quiet
+So we all went to *school*. ~ step@0.4 step@0.7
+Best *Saturday* ever. ~ gap=0.5
+
+# 110-snowball | The BIGGEST SNOWBALL EVER... | We made the biggest snowball in the world. Then it rolled. | Dan
+We made the biggest *snowball* in the world. ~ pop@0.6
+And then, it *rolled*. ~ gap=0.45 stone@0.6
+It took the *mailbox*. It took the *mailman*. ~ pop@0.35 pop@0.85
+It took the whole school *band*. ~ boom@0.6
+They kept *playing*. ~ gap=0.4
+Down the *mountain*. Into the next *town*. ~ stone@0.2 boom@0.9
+*Crash*. ~ gap=0.55 hit
+We had never *met* them. ~ gap=0.45 quiet
+Nobody said a *word*. ~ gap=0.5 quiet
+Nice tuba. ~ gap=0.5 radio
+They made us hot *chocolate*. ~ pop@0.7
+Every winter, we roll *back*. ~ gap=0.5 stone@0.6
+
+# 111-laugh | In This School, LAUGHING Is FORBIDDEN... | In this school, nobody is allowed to laugh. | Mike
+In this school, nobody may *laugh*. ~ hit
+Not for thirty *years*. ~ gap=0.4 quiet
+Then a *chair* made a sound. ~ gap=0.55 creak@0.8
+A very *bad* sound. ~ gap=0.5 quiet
+Nobody *moved*. ~ gap=0.45
+Tim bit his *pencil*. Anna ate her *scarf*. ~ knock@0.35 pop@0.85
+The teacher turned *red*. Then *purple*. ~ gap=0.4 riser@0.3
+Then we heard a *laugh*. ~ gap=0.45 hit
+From the *principal's* office. ~ gap=0.4 boom@0.7
+He laughed until *Thursday*. ~ gap=0.45
+New rule, he said. ~ gap=0.5 radio
+And he sat *down* again. ~ gap=0.55 creak@0.7
+
+# 112-wind | The WIND Steals Our HATS... | The wind in our town is a thief. It only takes hats. | Dan
+The *wind* in our town is a *thief*. ~ whoosh@0.4
+It takes *hats*. Only *hats*. ~ whoosh@0.2 pop@0.8
+It took the mayor's hat. *Twice*. ~ whoosh@0.4 pop@0.9
+So I *followed* it. Up the *hill*. ~ step@0.4 step@0.7
+*Hats*. Thousands of hats. ~ gap=0.45 hit
+*Why*, I asked? ~ gap=0.55 quiet
+The wind put one *on*. ~ gap=0.45 whoosh@0.4
+And for the first time, I could *see* it. ~ gap=0.5 quiet
+It *waved* at me. ~ gap=0.45 pop@0.5
+So we brought *kites*. And *flags*. ~ whoosh@0.4
+And the whole town waved *back*. ~ gap=0.5
+
+# 113-backwards | In This Town, Everybody Walks BACKWARDS... | In this town, everybody walks backwards. | Mike
+In this town, we all walk *backwards*. ~ step@0.4 step@0.7
+You only see where you have *been*. ~ gap=0.4
+*Sorry*. Sorry. *Sorry*. ~ boom@0.05 boom@0.4 boom@0.75
+Never turn around! ~ gap=0.4 radio
+It could be something *bad*. ~ gap=0.45 quiet
+Then a little girl turned *around*. ~ gap=0.5 hit
+Her mouth fell *open*. ~ gap=0.45 quiet
+What do you see? ~ gap=0.45 radio
+She just *pointed*. ~ gap=0.5
+So we turned around, one by *one*. ~ step@0.3 step@0.6
+It was an *ice* cream truck. ~ gap=0.45 pop@0.5
+It was there the whole *time*. ~ gap=0.5
+
+# 114-dino | My DINOSAUR Thinks I'm His MOM... | I found an egg. It opened. And he called me mama. | Dan
+I found an *egg*. It *opened*. ~ knock@0.5 pop@0.85
+Mama! ~ gap=0.5 radio
+I am *nine*. ~ gap=0.45
+First, he was this *small*. ~ pop@0.7
+Now he is this *big*. ~ gap=0.4 boom@0.7
+He still sits on my *lap*. ~ gap=0.4 step@0.6
+He is afraid of the *dark*. ~ gap=0.4 quiet
+So he sleeps in my *room*. Most of *him*. ~ creak@0.8
+At school, we had to draw our *mom*. ~ gap=0.4 pop@0.7
+He drew *me*. ~ gap=0.55 quiet
+I was very *green*. ~ gap=0.5 pop@0.6
+It's on our *fridge* now. ~ gap=0.5
+
+# 115-back | In This Town, Everything Comes BACK... | In this town, everything you give comes back. | Mike
+In this town, everything comes *back*. ~ whoosh@0.6
+Throw a *ball*. It comes *back*. ~ whoosh@0.3 pop@0.9
+Throw your *trash* on the street. ~ gap=0.4 whoosh@0.5
+Good morning. ~ gap=0.45 radio boom@0.5
+Then I met a man with no *coat*. ~ gap=0.4 quiet
+It was *snowing*. ~ gap=0.4 whoosh@0.4
+So I gave him *mine*. ~ gap=0.45
+I was *cold* all night. ~ gap=0.45 quiet
+In the morning, my *door* was stuck. ~ gap=0.4 knock@0.7
+*Coats*. Two *hundred* coats. ~ gap=0.45 hit
+So I gave those away, *too*. ~ gap=0.4 pop@0.6
+I'm going to need a bigger *door*. ~ gap=0.5
+
+# 116-zipper | I Found A ZIPPER In The SKY... | There is a zipper in the sky. I opened it. | Dan
+There is a *zipper* in the sky. ~ pop@0.5
+So I got a very long *ladder*. ~ step@0.5 step@0.8
+And I *opened* it. ~ gap=0.45 whoosh@0.4
+A *giant* boy looked in. ~ gap=0.5 hit
+Oh no. Did I wake you? ~ gap=0.45 radio
+He built our town. In his *bedroom*. ~ pop@0.4
+The *sun* is his lamp. ~ gap=0.4 pop@0.5
+Every night, he says good *night* to us. ~ gap=0.4 quiet
+We always thought that was the *wind*. ~ gap=0.55 quiet
+So now, we all go *outside*. ~ step@0.4 step@0.7
+Good night! ~ gap=0.5 radio
+And the sky goes *click*. ~ gap=0.5 pop@0.8

@@ -1,0 +1,122 @@
+{
+ "title": "In This Town, Nobody Says GOODBYE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, nobody ever says goodbye.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In our town, nobody says goodbye.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "In our town, nobody says GOODBYE."
+  },
+  {
+   "t": "If you say it, you never come back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "If you say it, you never come BACK.",
+   "hit": 1
+  },
+  {
+   "t": "So we say other things.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we say other THINGS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Your shoe is open. Eat your soup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Your shoe is OPEN. Eat your SOUP.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then my best friend had to move. Far away.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then my best friend had to move. Far AWAY.",
+   "quiet": 1
+  },
+  {
+   "t": "He sat in the car. He looked at me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He sat in the CAR. He looked at me.",
+   "quiet": 1
+  },
+  {
+   "t": "So I touched his arm. And I ran.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I touched his ARM. And I RAN.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Tag! You're it!",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "TAG! You're IT!",
+   "hit": 1
+  },
+  {
+   "t": "A whole year went by.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "A whole YEAR went by.",
+   "quiet": 1
+  },
+  {
+   "t": "Then somebody ran down my street.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then somebody ran down my STREET.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Tag.",
+   "shot": "-",
+   "gap": 0.55,
+   "fx": "radio"
+  }
+ ]
+}

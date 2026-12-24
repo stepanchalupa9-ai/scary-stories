@@ -1,0 +1,115 @@
+{
+ "title": "Nobody Has Ever SEEN Our KING... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Nobody has ever seen our king. Only his hand.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Nobody has ever seen our king.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody has ever SEEN our king."
+  },
+  {
+   "t": "Only his hand. Every morning.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Only his HAND. Every MORNING.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "And everything works. The roads. The school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And everything WORKS. The roads. The SCHOOL.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I climbed up to say thank you.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I climbed up to say THANK you.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It was a glove. On a broom.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was a GLOVE. On a BROOM.",
+   "hit": 1
+  },
+  {
+   "t": "The king left thirty years ago.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The king left thirty years AGO.",
+   "quiet": 1
+  },
+  {
+   "t": "It was the cleaning lady.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was the CLEANING lady.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Somebody had to wave.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "And the roads? The school?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And the ROADS? The SCHOOL?"
+  },
+  {
+   "t": "I do that after lunch.",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "The next day, we all waved back.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The next day, we all waved BACK."
+  }
+ ]
+}

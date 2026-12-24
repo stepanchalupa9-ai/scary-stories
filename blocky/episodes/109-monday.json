@@ -1,0 +1,133 @@
+{
+ "title": "In This Town, It's Always MONDAY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, it is always Monday. For seven years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, it's always Monday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, it's always MONDAY.",
+   "hit": 1
+  },
+  {
+   "t": "Monday. Monday. Monday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Monday. MONDAY. Monday.",
+   "sfx": [
+    [
+     "step",
+     0.1
+    ],
+    [
+     "step",
+     0.45
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "For seven years.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "For seven YEARS."
+  },
+  {
+   "t": "Then I found a page in the trash.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I found a page in the TRASH.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Tuesday.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "TUESDAY.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "I put it on the wall. People cried.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I put it on the WALL. People CRIED.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Then came Friday. We danced.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then came FRIDAY. We DANCED.",
+   "hit": 1
+  },
+  {
+   "t": "Then came Saturday.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then came SATURDAY.",
+   "quiet": 1
+  },
+  {
+   "t": "And nobody knew what to do.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And nobody knew what to DO."
+  },
+  {
+   "t": "We just stood there.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "We just STOOD there.",
+   "quiet": 1
+  },
+  {
+   "t": "So we all went to school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we all went to SCHOOL.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Best Saturday ever.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Best SATURDAY ever."
+  }
+ ]
+}

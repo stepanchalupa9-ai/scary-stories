@@ -1,0 +1,140 @@
+{
+ "title": "I Found A ZIPPER In The SKY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There is a zipper in the sky. I opened it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a zipper in the sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a ZIPPER in the sky.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So I got a very long ladder.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I got a very long LADDER.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And I opened it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I OPENED it.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "A giant boy looked in.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "A GIANT boy looked in.",
+   "hit": 1
+  },
+  {
+   "t": "Oh no. Did I wake you?",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "He built our town. In his bedroom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He built our town. In his BEDROOM.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The sun is his lamp.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The SUN is his lamp.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Every night, he says good night to us.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Every night, he says good NIGHT to us.",
+   "quiet": 1
+  },
+  {
+   "t": "We always thought that was the wind.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "We always thought that was the WIND.",
+   "quiet": 1
+  },
+  {
+   "t": "So now, we all go outside.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So now, we all go OUTSIDE.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Good night!",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  },
+  {
+   "t": "And the sky goes click.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the sky goes CLICK.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

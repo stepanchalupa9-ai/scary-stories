@@ -1,0 +1,131 @@
+{
+ "title": "My Game Character Said NO... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I pressed jump. My game character said no.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I pressed jump. He said no.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed JUMP. He said NO.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "I jumped forty thousand times today.",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "My knees hurt.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "He sat down. Next to the lava.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He sat DOWN. Next to the LAVA.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "So I let him rest.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I let him REST.",
+   "quiet": 1
+  },
+  {
+   "t": "He showed me his house. Behind the level.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He showed me his HOUSE. Behind the LEVEL.",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The final boss was there.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The final BOSS was there.",
+   "sfx": [
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He was making tea.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He was making TEA.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He showed us photos of his kids.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He showed us photos of his KIDS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We didn't win anything.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We didn't win ANYTHING."
+  },
+  {
+   "t": "Final score. Zero.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Final score. ZERO.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Best game ever.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Best game EVER."
+  }
+ ]
+}

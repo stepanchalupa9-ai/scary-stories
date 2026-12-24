@@ -1,0 +1,125 @@
+{
+ "title": "Our MAYOR Is A DOG... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Our mayor is a dog. He won with a hundred percent.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our mayor is a dog.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our MAYOR is a DOG.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Rule one. Everybody gets a ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rule one. Everybody gets a BALL.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Rule two. Nap at noon.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Rule two. NAP at noon.",
+   "quiet": 1
+  },
+  {
+   "t": "Rule three. No vacuum cleaners.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rule three. No VACUUM cleaners.",
+   "hit": 1
+  },
+  {
+   "t": "Then a man in a suit came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a man in a SUIT came.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "A dog can't be mayor!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "In the front row, a girl was crying.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "In the front row, a girl was CRYING.",
+   "quiet": 1
+  },
+  {
+   "t": "The man talked louder.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The man talked LOUDER.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The dog sat down next to her.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "The dog sat down NEXT to her.",
+   "quiet": 1
+  },
+  {
+   "t": "We voted again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We voted AGAIN.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Even the man voted for the dog.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Even the MAN voted for the dog.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

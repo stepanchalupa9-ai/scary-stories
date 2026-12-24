@@ -1,0 +1,121 @@
+{
+ "title": "He Was Too LOUD For Our Town... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The loudest boy in the world lived in our town.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This is the loudest boy in the world.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This is the LOUDEST boy in the world.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He says hello, and windows break.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He says hello, and windows BREAK.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Be quiet!",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "So he stopped talking. For a whole year.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So he stopped TALKING. For a whole YEAR.",
+   "quiet": 1
+  },
+  {
+   "t": "Then the fog came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the FOG came.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The boats couldn't find the harbor.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The BOATS couldn't find the HARBOR."
+  },
+  {
+   "t": "His dad was on one of them.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "His DAD was on one of them.",
+   "quiet": 1
+  },
+  {
+   "t": "He took a deep breath.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He took a deep BREATH.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Dad!",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "DAD!",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "And one by one, they came home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And one by one, they came HOME.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Nobody tells him to be quiet now.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Nobody tells him to be QUIET now."
+  }
+ ]
+}

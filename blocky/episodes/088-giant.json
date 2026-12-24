@@ -1,0 +1,126 @@
+{
+ "title": "Our HILL Is BREATHING... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The hill behind our town is breathing.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The hill behind our town is breathing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The HILL behind our town is BREATHING.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It is not a hill. It is a giant.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It is not a hill. It is a GIANT.",
+   "hit": 1
+  },
+  {
+   "t": "He has been asleep for a thousand years.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He has been asleep for a thousand YEARS.",
+   "quiet": 1
+  },
+  {
+   "t": "So we are very quiet.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So we are very QUIET."
+  },
+  {
+   "t": "Then my sister got a drum.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then my sister got a DRUM.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Boom!",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "BOOM!",
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "One eye opened.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "One EYE opened.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Is it morning?",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio",
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Nobody moved.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody MOVED.",
+   "quiet": 1
+  },
+  {
+   "t": "Five more minutes, she said.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Five more MINUTES, she said."
+  },
+  {
+   "t": "He smiled. He pulled up his blanket.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He smiled. He pulled up his BLANKET.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "That was our park.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "That was our PARK."
+  }
+ ]
+}

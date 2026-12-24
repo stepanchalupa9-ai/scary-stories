@@ -1,0 +1,135 @@
+{
+ "title": "These DOORS Only Open If You DANCE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this school, the doors only open if you dance.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this school, doors only open if you dance.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this school, doors only open if you DANCE.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "A little spin for the classroom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A little SPIN for the classroom.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Big arms for the kitchen.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Big ARMS for the kitchen.",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Our principal is amazing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our principal is AMAZING.",
+   "hit": 1
+  },
+  {
+   "t": "But Leo never danced.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But Leo never DANCED.",
+   "quiet": 1
+  },
+  {
+   "t": "He waited for somebody else.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He waited for somebody ELSE."
+  },
+  {
+   "t": "One day, he was late.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, he was LATE.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The hall was empty.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The hall was EMPTY.",
+   "quiet": 1
+  },
+  {
+   "t": "So he danced. Like a washing machine.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So he danced. Like a WASHING machine.",
+   "sfx": [
+    [
+     "stone",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The door opened.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The door OPENED.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We saw everything.",
+   "shot": "-",
+   "gap": 0.55,
+   "cap": "We saw EVERYTHING.",
+   "hit": 1
+  },
+  {
+   "t": "Again!",
+   "shot": "-",
+   "gap": 0.5,
+   "fx": "radio"
+  }
+ ]
+}
