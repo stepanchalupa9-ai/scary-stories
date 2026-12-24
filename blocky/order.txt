@@ -54,3 +54,13 @@
 008-grass
 011-floor
 014-stairs
+057-gravity
+058-bob
+059-chair
+060-things
+061-rocket
+062-ceiling
+063-seconds
+064-statue
+065-machine
+066-wish

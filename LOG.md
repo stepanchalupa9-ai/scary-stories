@@ -58,5 +58,15 @@
 | - | - | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | not planned, scary and old voice (008-grass) |
 | - | - | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | not planned, scary and old voice (011-floor) |
 | - | - | Roblox-style | NEVER Count The STAIRS Twice... | Counting stairs twice | - | not planned, scary and old voice (014-stairs) |
+| 2027-01-12 | 10:00 | Roblox-style | At NOON, GRAVITY Turns OFF... | Gravity turns off every noon / the boy in the wheelchair is the best flyer | - | waiting for the new voice (057-gravity) |
+| 2027-01-12 | 13:00 | Roblox-style | EVERYBODY Here Is Named BOB... | Everybody has the same name / a girl called Emma moves in | - | waiting for the new voice (058-bob) |
+| 2027-01-12 | 17:00 | Roblox-style | The EMPTY CHAIR Gave It BACK... | The empty chair in class / a boy nobody ever greeted | - | waiting for the new voice (059-chair) |
+| 2027-01-13 | 10:00 | Roblox-style | You Can Only Own TEN Things... | You may own only ten things / a dog is a friend, not a thing | - | waiting for the new voice (060-things) |
+| 2027-01-13 | 13:00 | Roblox-style | He Built A ROCKET Out Of BOXES... | A rocket made of boxes / the whole street carries it | - | waiting for the new voice (061-rocket) |
+| 2027-01-13 | 17:00 | Roblox-style | My Neighbors Live On The CEILING... | Neighbors live on the ceiling / the street gets a ceiling for their son | - | waiting for the new voice (062-ceiling) |
+| 2027-01-14 | 10:00 | Roblox-style | I Can STOP TIME For TEN Seconds... | Stops time ten seconds a day to help / others do it too | - | waiting for the new voice (063-seconds) |
+| 2027-01-14 | 13:00 | Roblox-style | This STATUE Moves Every NIGHT... | A statue walks one step a night / a truck brings him to his love | - | waiting for the new voice (064-statue) |
+| 2027-01-14 | 17:00 | Roblox-style | This Machine Knows What You NEED... | A machine gives what you need / it needed a friend | - | waiting for the new voice (065-machine) |
+| 2027-01-15 | 10:00 | Roblox-style | You Only Get ONE WISH... | One wish per life / Grandma spent hers on the sick boy, he gives her a dragon | - | waiting for the new voice (066-wish) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.
