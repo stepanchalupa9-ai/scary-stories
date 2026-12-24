@@ -5,9 +5,13 @@ A fresh machine needs only python3, node and ffmpeg: the Python packages go into
 import json, os, re, subprocess as sp, sys
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); mode, W, names = sys.argv[1], os.path.abspath(sys.argv[2]), sys.argv[3:]; PY = W + '/venv/bin/python'
-HEAR = '''import json,sys,re,difflib,subprocess,numpy as np
+HEAR = '''import os,json,sys,re,difflib,subprocess,numpy as np
+os.environ['HF_HUB_DISABLE_XET']='1'  # the plain download host is the one this environment allows
 from faster_whisper import WhisperModel
-m=WhisperModel('base.en',device='cpu',compute_type='int8',cpu_threads=4); n=lambda s:re.sub(r"[^a-z0-9 ]",'',s.lower().replace('-',' ')).split()
+def model(**k): return WhisperModel('base.en',device='cpu',compute_type='int8',cpu_threads=4,**k)
+try: m=model(local_files_only=True)
+except Exception: m=model()
+n=lambda s:re.sub(r"[^a-z0-9 ]",'',s.lower().replace('-',' ')).split()
 for e,f,o in [a.split('|') for a in sys.argv[1:]]:
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,'float32'); a=n(' '.join(l['t'] for l in json.load(open(e))['lines'])); b=n(' '.join(s.text for s in m.transcribe(x,beam_size=5)[0])); q=difflib.SequenceMatcher(None,a,b,False)
     open(o,'w').write(f"{q.ratio():.2f} "+' | '.join(f"{' '.join(a[i:j])} -> {' '.join(b[k:l])}" for t,i,j,k,l in q.get_opcodes() if t!='equal'))'''
