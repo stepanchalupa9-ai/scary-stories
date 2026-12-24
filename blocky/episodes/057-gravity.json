@@ -1,0 +1,170 @@
+{
+ "title": "At NOON, GRAVITY Turns OFF... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, gravity turns off every day at noon.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "At noon, gravity turns off.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At NOON, GRAVITY turns OFF.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ],
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "For one minute. Every single day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "For one MINUTE. Every single DAY.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Cars float. Cats float.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Cars FLOAT. Cats FLOAT.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everybody holds on tight.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody holds on TIGHT.",
+   "hit": 1
+  },
+  {
+   "t": "But not Tom. Tom waits for it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But not TOM. Tom WAITS for it.",
+   "quiet": 1
+  },
+  {
+   "t": "Tom has a wheelchair. And at noon, it flies.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Tom has a WHEELCHAIR. And at noon, it FLIES.",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Flips. Spins. Nobody is faster.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "FLIPS. SPINS. Nobody is FASTER.",
+   "sfx": [
+    [
+     "whoosh",
+     0.1
+    ],
+    [
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "I was holding on to a lamp.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was holding on to a LAMP.",
+   "sfx": [
+    [
+     "step",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Just let go.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "So I let go.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I let GO.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ],
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Now he teaches the whole town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now he TEACHES the whole TOWN.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "It is the best minute of the day.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It is the best MINUTE of the day.",
+   "quiet": 1
+  },
+  {
+   "t": "And then it's over. Ouch.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And then it's OVER. OUCH.",
+   "sfx": [
+    [
+     "boom",
+     0.55
+    ]
+   ]
+  }
+ ]
+}

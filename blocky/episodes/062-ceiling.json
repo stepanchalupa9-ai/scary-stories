@@ -1,0 +1,173 @@
+{
+ "title": "My Neighbors Live On The CEILING... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My neighbors live upside down.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My neighbors live on the ceiling.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My neighbors live on the CEILING.",
+   "hit": 1
+  },
+  {
+   "t": "Their table is up there. Their cat is up there.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Their TABLE is up there. Their CAT is up there.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "They gave me soup. It fell up.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They gave me SOUP. It fell UP.",
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I gave them cake. It fell down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I gave them CAKE. It fell DOWN.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ],
+    [
+     "step",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "They never go outside.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "They never go OUTSIDE.",
+   "quiet": 1
+  },
+  {
+   "t": "They would fall into the sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They would fall into the SKY.",
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ],
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "So their son just watched us play.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So their son just WATCHED us play.",
+   "quiet": 1
+  },
+  {
+   "t": "One day, we got some wood. And some nails.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, we got some WOOD. And some NAILS.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     0.7
+    ],
+    [
+     "knock",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "We built a ceiling. Over the whole street.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We built a CEILING. Over the whole STREET.",
+   "hit": 1
+  },
+  {
+   "t": "And he opened the door.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And he opened the DOOR.",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Now he plays tag with us.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now he plays TAG with us.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He is really good at it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is really GOOD at it.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He never falls down.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He never falls DOWN."
+  }
+ ]
+}

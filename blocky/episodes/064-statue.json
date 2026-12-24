@@ -1,0 +1,151 @@
+{
+ "title": "This STATUE Moves Every NIGHT... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The statue in our park moves one step every night.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The statue in our park moves.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The STATUE in our park MOVES.",
+   "sfx": [
+    [
+     "stone",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "One step. Every night.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One STEP. Every NIGHT.",
+   "sfx": [
+    [
+     "stone",
+     0.1
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We thought it was a joke.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We thought it was a JOKE."
+  },
+  {
+   "t": "So I looked where he was going.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I looked where he was GOING.",
+   "quiet": 1
+  },
+  {
+   "t": "Down the street. Over the bridge.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Down the street. Over the BRIDGE.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And there was another statue.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And there was another STATUE.",
+   "hit": 1
+  },
+  {
+   "t": "With her arms open.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "With her arms OPEN.",
+   "quiet": 1
+  },
+  {
+   "t": "At one step a night, he needed fifty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At one step a night, he needed FIFTY years.",
+   "sfx": [
+    [
+     "stone",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "So I called my uncle.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I called my UNCLE.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "My uncle has a truck.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My uncle has a TRUCK.",
+   "sfx": [
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We even got him some flowers.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We even got him some FLOWERS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now there is only one statue.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now there is only one STATUE.",
+   "hit": 1
+  },
+  {
+   "t": "And it never moves.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And it never MOVES."
+  }
+ ]
+}

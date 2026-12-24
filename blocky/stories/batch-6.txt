@@ -1,0 +1,149 @@
+# 057-gravity | At NOON, GRAVITY Turns OFF... | In this town, gravity turns off every day at noon. | Mike
+At *noon*, *gravity* turns *off*. ~ riser@0.1 whoosh@0.8
+For one *minute*. Every single *day*. ~ step@0.3 step@0.7
+Cars *float*. Cats *float*. ~ pop@0.3 pop@0.8
+Everybody holds on *tight*. ~ hit
+But not *Tom*. Tom *waits* for it. ~ gap=0.4 quiet
+Tom has a *wheelchair*. And at noon, it *flies*. ~ whoosh@0.8
+*Flips*. *Spins*. Nobody is *faster*. ~ whoosh@0.1 whoosh@0.4
+I was holding on to a *lamp*. ~ step@0.5
+Just let go. ~ gap=0.45 radio
+So I let *go*. ~ riser@0.2 whoosh@0.7
+Now he *teaches* the whole *town*. ~ pop@0.5
+It is the best *minute* of the day. ~ gap=0.4 quiet
+And then it's *over*. *Ouch*. ~ gap=0.5 boom@0.55
+
+# 058-bob | EVERYBODY Here Is Named BOB... | In this town, everybody has the same name. | Dan
+Everybody in this town is named *Bob*. ~ pop@0.8
+The teacher is *Bob*. The dog is *Bob*. ~ pop@0.3 pop@0.8
+The mayor is *Bob*. *Big* Bob. ~ boom@0.6
+If you yell *Bob*, the whole street turns *around*. ~ hit whoosh@0.7
+Nobody ever gets the right *pizza*. ~ pop@0.6
+Then a new girl moved *in*. ~ step@0.4 step@0.7
+Hi. I'm Emma. ~ gap=0.45 radio
+The whole town went *silent*. ~ gap=0.4 quiet
+Somebody dropped a *sandwich*. ~ step@0.7
+The mayor walked up to her. *Slowly*. ~ boom@0.2 boom@0.6
+Emma, he said. What a *beautiful* name. ~ gap=0.4
+The next day, everybody was named *Emma*. ~ hit
+Even the *dog*. ~ gap=0.5 pop@0.6
+
+# 059-chair | The EMPTY CHAIR Gave It BACK... | Nobody ever looks at the empty chair in our class. | Mike
+There is an *empty* chair in our class. ~ creak@0.5
+Nobody sits there. Nobody even *looks* there. ~ gap=0.4 quiet
+One day, I dropped my *pencil*. ~ pop@0.7
+And the chair gave it *back*. ~ gap=0.45 hit
+So I said *thank you*. ~ gap=0.4
+And I saw two *shoes*. ~ pop@0.5 pop@0.8
+The next day, I said good *morning*. ~ gap=0.4
+And I saw two *hands*. ~ pop@0.5 pop@0.8
+I gave him half of my *sandwich*. ~ pop@0.6
+And I saw a *smile*. ~ gap=0.45 riser@0.1
+His name is *Max*. He was there all *year*. ~ hit
+He was never *invisible*. ~ gap=0.4 quiet
+Nobody ever said *hello*. ~ gap=0.5
+
+# 060-things | You Can Only Own TEN Things... | In this town, you can only own ten things. | Dan
+In this town, you can only own *ten* things. ~ boom@0.7
+Not *eleven*. Somebody *counts* them. ~ step@0.6
+I had a *bed*. A *ball*. A *lamp*. ~ pop@0.2 pop@0.5 pop@0.8
+Ten things. I was *fine*. ~ gap=0.4
+Then a *dog* followed me home. ~ step@0.4 step@0.6 step@0.8
+*Eleven*. ~ gap=0.5 hit
+So I gave away my *bed*. ~ whoosh@0.6
+We slept on the *floor*. Both of us. ~ gap=0.4 quiet
+In the morning, the *counter* came. ~ knock@0.4 knock@0.6
+He looked at the *dog*. For a long *time*. ~ gap=0.45 quiet
+That is not a thing. ~ gap=0.4 radio
+That is a *friend*. ~ gap=0.4 hit
+And he gave me back my *bed*. ~ gap=0.5 pop@0.7
+
+# 061-rocket | He Built A ROCKET Out Of BOXES... | My little brother built a rocket out of boxes. | Mike
+My little brother built a *rocket*. ~ riser@0.2
+Out of *boxes*. And a lot of *tape*. ~ pop@0.2 pop@0.7
+He wanted to fly to the *moon*. ~ whoosh@0.5
+Everybody *laughed*. ~ hit
+But he *invited* them. The whole *street*. ~ pop@0.3 pop@0.8
+And everybody *came*. ~ step@0.4 step@0.7
+Three. Two. *One*. ~ gap=0.3 step@0.1 step@0.4 riser@0.3
+*Nothing*. ~ gap=0.6 quiet
+He just looked at his *shoes*. ~ gap=0.4 quiet
+Then my dad picked up one *corner*. ~ step@0.6
+Then the *neighbors*. Then the whole *street*. ~ step@0.2 step@0.5 step@0.8
+We *ran*. And it *flew*. ~ hit whoosh@0.6
+Tomorrow, he wants to see *Mars*. ~ gap=0.5
+
+# 062-ceiling | My Neighbors Live On The CEILING... | My neighbors live upside down. | Dan
+My neighbors live on the *ceiling*. ~ hit
+Their *table* is up there. Their *cat* is up there. ~ pop@0.2 pop@0.7
+They gave me *soup*. It fell *up*. ~ whoosh@0.7
+I gave them *cake*. It fell *down*. ~ whoosh@0.5 step@0.9
+They never go *outside*. ~ gap=0.4 quiet
+They would fall into the *sky*. ~ riser@0.1 whoosh@0.7
+So their son just *watched* us play. ~ gap=0.4 quiet
+One day, we got some *wood*. And some *nails*. ~ knock@0.4 knock@0.7 knock@0.9
+We built a *ceiling*. Over the whole *street*. ~ hit
+And he opened the *door*. ~ gap=0.4 creak@0.4
+Now he plays *tag* with us. ~ step@0.3 step@0.5 step@0.7
+He is really *good* at it. ~ pop@0.6
+He never falls *down*. ~ gap=0.5
+
+# 063-seconds | I Can STOP TIME For TEN Seconds... | I can stop time for ten seconds, once a day. | Mike
+I can stop *time*. For ten *seconds*. ~ hit whoosh@0.3
+But only *once* a day. ~ step@0.6
+First, I stole a *cookie*. ~ pop@0.7
+Then I saw a kid drop his *ice cream*. ~ gap=0.4 quiet
+*Stop*. And I *caught* it. ~ hit pop@0.8
+So now I do it every *day*. ~ step@0.6
+A falling *cat*. A lost *balloon*. An open *shoe*. ~ pop@0.2 pop@0.5 pop@0.8
+Nobody ever *knew*. ~ gap=0.4 quiet
+Then one day, I *fell*. Down the *stairs*. ~ hit whoosh@0.5
+And I had already used my *seconds*. ~ gap=0.4
+I closed my *eyes*. ~ gap=0.45 quiet
+And I landed on *pillows*. ~ pop@0.6
+I am not the only *one*. ~ gap=0.5
+
+# 064-statue | This STATUE Moves Every NIGHT... | The statue in our park moves one step every night. | Dan
+The *statue* in our park *moves*. ~ stone@0.4
+One *step*. Every *night*. ~ stone@0.1 step@0.6
+We thought it was a *joke*. ~ gap=0.4
+So I looked where he was *going*. ~ gap=0.4 quiet
+Down the street. Over the *bridge*. ~ step@0.2 step@0.4 step@0.7
+And there was another *statue*. ~ hit
+With her arms *open*. ~ gap=0.45 quiet
+At one step a night, he needed *fifty* years. ~ stone@0.4
+So I called my *uncle*. ~ pop@0.5
+My uncle has a *truck*. ~ boom@0.5
+We even got him some *flowers*. ~ pop@0.6
+Now there is only one *statue*. ~ hit
+And it never *moves*. ~ gap=0.5
+
+# 065-machine | This Machine Knows What You NEED... | This machine never gives you what you want. | Mike
+This machine never gives you what you *want*. ~ boom@0.6
+I pressed *cola*. I got an *umbrella*. ~ pop@0.2 step@0.8
+And then it *rained*. ~ hit
+My brother pressed *candy*. He got a *bandage*. ~ pop@0.2 step@0.8
+And then he *fell*. ~ hit
+It knows what you *need*. ~ gap=0.4 quiet
+But one day, it gave me a *chair*. ~ boom@0.7
+I pressed again. *Chair*. *Chair*. *Chair*. ~ step@0.4 step@0.6 step@0.8
+So I sat *down*. ~ gap=0.4
+And I asked it: how was your *day*? ~ gap=0.5 quiet
+All its lights came *on*. ~ riser@0.1 hit
+I didn't need a *chair*. ~ gap=0.4
+It needed a *friend*. ~ gap=0.5
+
+# 066-wish | You Only Get ONE WISH... | In this town, everybody gets one wish. | Dan
+In this town, everybody gets one *wish*. ~ pop@0.8
+Just *one*. In your whole *life*. ~ hit
+My dad wished for a fast *car*. ~ whoosh@0.6
+My teacher wished for *hair*. ~ pop@0.6
+But Grandma never used *hers*. ~ gap=0.4
+I am saving it. ~ gap=0.45 radio
+Then I got *sick*. Really *sick*. ~ gap=0.4 quiet
+And one morning, I was *fine*. ~ riser@0.1 hit
+Grandma's wish was *gone*. ~ gap=0.45 quiet
+She never said a *word*. ~ gap=0.4
+So I used *mine*. ~ riser@0.2 pop@0.8
+Now Grandma has a *dragon*. ~ hit boom@0.6
+She always *wanted* one. ~ gap=0.5

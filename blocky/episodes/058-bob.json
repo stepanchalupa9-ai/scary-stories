@@ -1,0 +1,162 @@
+{
+ "title": "EVERYBODY Here Is Named BOB... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, everybody has the same name.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everybody in this town is named Bob.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody in this town is named BOB.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The teacher is Bob. The dog is Bob.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The teacher is BOB. The dog is BOB.",
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The mayor is Bob. Big Bob.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The mayor is BOB. BIG Bob.",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "If you yell Bob, the whole street turns around.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "If you yell BOB, the whole street turns AROUND.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever gets the right pizza.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody ever gets the right PIZZA.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then a new girl moved in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a new girl moved IN.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Hi. I'm Emma.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "The whole town went silent.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The whole town went SILENT.",
+   "quiet": 1
+  },
+  {
+   "t": "Somebody dropped a sandwich.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody dropped a SANDWICH.",
+   "sfx": [
+    [
+     "step",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The mayor walked up to her. Slowly.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The mayor walked up to her. SLOWLY.",
+   "sfx": [
+    [
+     "boom",
+     0.2
+    ],
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Emma, he said. What a beautiful name.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Emma, he said. What a BEAUTIFUL name."
+  },
+  {
+   "t": "The next day, everybody was named Emma.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The next day, everybody was named EMMA.",
+   "hit": 1
+  },
+  {
+   "t": "Even the dog.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Even the DOG.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

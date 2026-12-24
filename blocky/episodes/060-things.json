@@ -1,0 +1,159 @@
+{
+ "title": "You Can Only Own TEN Things... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, you can only own ten things.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, you can only own ten things.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, you can only own TEN things.",
+   "sfx": [
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Not eleven. Somebody counts them.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Not ELEVEN. Somebody COUNTS them.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I had a bed. A ball. A lamp.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I had a BED. A BALL. A LAMP.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Ten things. I was fine.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Ten things. I was FINE."
+  },
+  {
+   "t": "Then a dog followed me home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a DOG followed me home.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Eleven.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "ELEVEN.",
+   "hit": 1
+  },
+  {
+   "t": "So I gave away my bed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I gave away my BED.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We slept on the floor. Both of us.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We slept on the FLOOR. Both of us.",
+   "quiet": 1
+  },
+  {
+   "t": "In the morning, the counter came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the morning, the COUNTER came.",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ],
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He looked at the dog. For a long time.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He looked at the DOG. For a long TIME.",
+   "quiet": 1
+  },
+  {
+   "t": "That is not a thing.",
+   "shot": "-",
+   "gap": 0.4,
+   "fx": "radio"
+  },
+  {
+   "t": "That is a friend.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That is a FRIEND.",
+   "hit": 1
+  },
+  {
+   "t": "And he gave me back my bed.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And he gave me back my BED.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "You Only Get ONE WISH... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, everybody gets one wish.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, everybody gets one wish.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, everybody gets one WISH.",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Just one. In your whole life.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Just ONE. In your whole LIFE.",
+   "hit": 1
+  },
+  {
+   "t": "My dad wished for a fast car.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My dad wished for a fast CAR.",
+   "sfx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My teacher wished for hair.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My teacher wished for HAIR.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But Grandma never used hers.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But Grandma never used HERS."
+  },
+  {
+   "t": "I am saving it.",
+   "shot": "-",
+   "gap": 0.45,
+   "fx": "radio"
+  },
+  {
+   "t": "Then I got sick. Really sick.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I got SICK. Really SICK.",
+   "quiet": 1
+  },
+  {
+   "t": "And one morning, I was fine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And one morning, I was FINE.",
+   "hit": 1,
+   "sfx": [
+    [
+     "riser",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Grandma's wish was gone.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Grandma's wish was GONE.",
+   "quiet": 1
+  },
+  {
+   "t": "She never said a word.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She never said a WORD."
+  },
+  {
+   "t": "So I used mine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I used MINE.",
+   "sfx": [
+    [
+     "riser",
+     0.2
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Now Grandma has a dragon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now Grandma has a DRAGON.",
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She always wanted one.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She always WANTED one."
+  }
+ ]
+}

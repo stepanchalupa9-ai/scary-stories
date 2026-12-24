@@ -1,0 +1,155 @@
+{
+ "title": "I Can STOP TIME For TEN Seconds... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I can stop time for ten seconds, once a day.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I can stop time. For ten seconds.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I can stop TIME. For ten SECONDS.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "But only once a day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But only ONCE a day.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "First, I stole a cookie.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "First, I stole a COOKIE.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then I saw a kid drop his ice cream.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I saw a kid drop his ICE CREAM.",
+   "quiet": 1
+  },
+  {
+   "t": "Stop. And I caught it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "STOP. And I CAUGHT it.",
+   "hit": 1,
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So now I do it every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So now I do it every DAY.",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "A falling cat. A lost balloon. An open shoe.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A falling CAT. A lost BALLOON. An open SHOE.",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever knew.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody ever KNEW.",
+   "quiet": 1
+  },
+  {
+   "t": "Then one day, I fell. Down the stairs.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then one day, I FELL. Down the STAIRS.",
+   "hit": 1,
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And I had already used my seconds.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I had already used my SECONDS."
+  },
+  {
+   "t": "I closed my eyes.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I closed my EYES.",
+   "quiet": 1
+  },
+  {
+   "t": "And I landed on pillows.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And I landed on PILLOWS.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I am not the only one.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I am not the only ONE."
+  }
+ ]
+}
