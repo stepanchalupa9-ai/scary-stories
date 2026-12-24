@@ -1,0 +1,35 @@
+// Third drawer of props for batch 7: worn bags, stones, small helpers. Sizes in studs, people are 3 tall.
+import { M, box, lerp, ease } from './engine.js';
+import { cyl } from './kit4.js';
+import { grp, orb, cone, ringm, rucksack } from './kit13.js';
+const PI = Math.PI;
+export const pebble = (k = 1, c = 0x9aa0aa) => { const g = grp(box(.5, .38, .44, M(c, { roughness: .9 }), 0, .19, 0, .14), box(.34, .2, .3, M(c, { roughness: .9 }), .04, .38, -.02, .09)); g.scale.setScalar(k); return g; }; // plain stone, .5 wide
+export function pack(p, c = 0xe63946) { // rucksack worn on the back; g.size(k, stones 0..7)
+  const g = rucksack(c); g.rotation.y = PI; p.rig.add(g); g.s = [box(.15, .98, .06, c, -.3, 1.5, .27, .02), box(.15, .98, .06, c, .3, 1.5, .27, .02)]; p.rig.add(...g.s); g.st = [[-.26, 1.16, .05], [.2, 1.18, -.06], [0, 1.32, .06], [.34, 1.1, .14], [-.1, 1.48, -.04], [-.38, 1.06, -.1], [.16, 1.42, .1]].map(([x, y, z], i) => { const o = pebble(.62 + (i % 3) * .1); o.position.set(x, y, z); o.rotation.y = i; g.add(o); return o; });
+  g.size = (k, n = 0) => { g.visible = k > 0; g.s.forEach(o => { o.visible = k > 0; }); g.scale.setScalar(k); g.position.set(0, Math.max(.02, 2.06 - 1.14 * k), -.27 - .28 * k); g.st.forEach((o, i) => { o.visible = i < n; }); return g; }; g.size(1); return g; }
+void lerp; void ease; void cyl; void orb; void cone; void ringm;
+export function muffs(p, c = 0xff8c1a) { const g = grp(cyl(.24, .24, .2, c, -.46, .02, 0), cyl(.24, .24, .2, c, .46, .02, 0), ringm(.5, .05, 0x23252b, 0, .12, 0)); g.children[0].rotation.z = g.children[1].rotation.z = PI / 2; g.children[2].scale.y = 1.2; p.part.head.add(g); return g; } // ear protection
+// A giant asleep on their side behind the town, the park is their blanket. Lies along x, head at the left; g.eye(k) opens the upper eye, g.breath(t), g.pull(k)
+import { T, person, tree, put, tex, studTex } from './engine.js';
+import { bench } from './kit11.js';
+export function giant(k = 5) {
+  const g = grp(), p = person({ skin: 0xe8b48a, shirt: 0x8a5a3a, pants: 0x4a4a55, hair: 0x5a6b2f, style: 1, s: 1 }); p.rotation.z = PI / 2; p.position.set(1.5, .72, 0); p.face('blinkflat'); const w = grp(p); w.scale.setScalar(k); g.add(w, box(1.5 * k, .42 * k, 1.5 * k, 0xf7f4ff, -.95 * k, .2 * k, 0, .16 * k)); g.p = p;
+  const b = new T.Mesh(new T.IcosahedronGeometry(1, 1), M(0xffffff)); void b;
+  const top = M(0xffffff, { map: studTex('#4fa352', [7, 4]), roughness: .9 }); g.bl = grp(); const hill = box(3.1 * k, 1.72 * k, 1.9 * k, top, 1.2 * k, .76 * k, .02 * k, .62 * k); const edge = box(.3 * k, 1.66 * k, 1.86 * k, 0xf4f1e4, -.38 * k, .76 * k, .02 * k, .13 * k); g.bl.add(hill, edge, box(.7 * k, .04, 1.2 * k, 0xd9c79a, .67 * k, 1.63 * k, 0, .01)); for (let i = 0; i < 46; i++) g.bl.add(orb(.035 * k, [0xffffff, 0xffd61f, 0xff7ab8, 0x6fc04a, 0x3f8f45][i % 5], (.12 + (i * 61 % 100) / 100 * 2.2) * k, (.12 + (i * 37 % 100) / 100 * 1.25) * k, .955 * k));
+  [[.05, 0, 1], [.95, .35, .8], [1.5, -.3, 1.1], [1.95, .3, .85], [.25, .55, .7]].forEach(([x, z, q]) => put(g.bl, tree(q), (x + .12) * k, z * k, x * 3, 1.6 * k)); const be = bench(); be.position.set(.72 * k, 1.64 * k, .35 * k); g.bl.add(be); g.add(g.bl);
+  const wh = orb(.115, M(0xffffff, { roughness: .25 }), .1, .385, .245), pu = orb(.058, M(0x2f7d3a, { roughness: .2 }), .1, .385, .335), pb = orb(.032, M(0x15161a, { roughness: .2 }), .1, .385, .375), sk = box(.19, .16, .05, 0xe8b48a, .1, .39, .285, .03); g.e = grp(sk, wh, pu, pb); p.part.head.add(g.e);
+  g.eye = q => { g.e.visible = q > .02; wh.scale.set(1, Math.max(.02, q), .75); pu.visible = pb.visible = q > .45; return g; }; g.eye(0);
+  const bd = grp(box(.5, .34, .16, 0x5a6b2f, 0, -.02, .24, .06), box(.36, .34, .14, 0x66783a, 0, -.26, .26, .05)); g.beard = bd; p.part.head.add(bd);
+  for (const [x, y, z, c] of [[-.3, .3, .2, 0xff7ab8], [-.28, .55, .16, 0xffd61f], [.05, .74, .2, 0xffffff], [.2, .7, .16, 0xff7ab8]]) p.part.head.add(orb(.045, c, x, y, z));
+  g.breath = (t, a = 1) => { const q = (Math.sin(t * 1.9) + 1) / 2 * a; g.bl.scale.set(1, 1 + q * .1, 1 + q * .03); return q; }; g.pull = q => { g.bl.position.x = -q * .42 * k; }; return g; }
+void tex;
+export function pane(w = 2.5, h = 3.7, c = 0xffc928) { // full-length mirror you can look into: stand the "reflection" about 1 behind it
+  const g = grp(box(.2, h + .4, .2, c, -w / 2 - .1, h / 2 + .1, 0, .05), box(.2, h + .4, .2, c, w / 2 + .1, h / 2 + .1, 0, .05), box(w + .5, .24, .22, c, 0, h + .2, 0, .06), box(w + .5, .24, .22, c, 0, .08, 0, .06)); const bg = new T.Mesh(new T.PlaneGeometry(w + 2.4, h + 1.6), M(0xffffff, { emissive: 0xbfe3f7, emissiveIntensity: .45, map: tex(256, 400, (x, W, H) => { const a = x.createLinearGradient(0, 0, W, H); a.addColorStop(0, '#d8effc'); a.addColorStop(1, '#94c6e6'); x.fillStyle = a; x.fillRect(0, 0, W, H); }) })); bg.position.set(0, h / 2, -1.9);
+  const sh = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ transparent: true, depthWrite: false, map: tex(256, 400, (x, W, H) => { x.clearRect(0, 0, W, H); x.fillStyle = 'rgba(255,255,255,.2)'; for (const [q, d] of [[-90, 46], [-20, 18], [120, 30]]) { x.beginPath(); x.moveTo(q, H); x.lineTo(q + d, H); x.lineTo(q + d + 180, 0); x.lineTo(q + 180, 0); x.fill(); } }) })); sh.position.set(0, h / 2 + .1, .02); g.add(bg, sh); return g; }
+export function funny(p, k) { // nose, ears or teeth that stand out
+  const g = grp(), s = 0xf0b48a; if (k === 'nose') g.add(orb(.15, 0xe89a70, 0, .27, .4)); if (k === 'ears') for (const q of [-1, 1]) { const e = cyl(.24, .24, .08, s, q * .5, .36, 0); e.rotation.x = PI / 2; g.add(e, orb(.11, 0xe08d78, q * .52, .36, .05)); } if (k === 'teeth') g.add(box(.09, .15, .05, 0xffffff, -.05, .1, .325, .01), box(.09, .15, .05, 0xffffff, .05, .1, .325, .01)); p.part.head.add(g); return g; }
+export const paperbag = () => { const g = grp(box(.82, .96, .82, 0xc79a63, 0, .34, 0, .03)); for (const q of [-1, 1]) g.add(cyl(.085, .085, .04, 0x15161a, q * .17, .42, .405)); g.children.slice(1).forEach(o => { o.rotation.x = PI / 2; }); g.add(box(.26, .04, .03, 0x15161a, 0, .16, .41, .01)); return g; };
+export function veil(p) { const g = grp(cyl(.36, .36, .07, 0xffffff, 0, .66, 0), box(.86, 1.3, .06, M(0xffffff, { transparent: true, opacity: .72 }), 0, .05, -.42, .03)); for (let i = 0; i < 7; i++) { const a = -1.3 + i * .43; g.add(orb(.075, [0xffb3c6, 0xffffff][i % 2], Math.sin(a) * .36, .7, Math.cos(a) * .36)); } p.part.head.add(g); return g; }
+export const skirt = (p, c = 0xffffff) => { const g = cyl(.52, .92, 1.05, c, 0, .52, 0); p.rig.add(g); return g; };
+export function bobble(c = 0x2fa35c, d = 0xffd61f) { const m = new T.Mesh(new T.SphereGeometry(.4, 28, 16, 0, 2 * PI, 0, PI / 2), M(c, { roughness: .9 })); m.scale.y = 1.05; m.castShadow = true; return grp(m, cyl(.42, .42, .17, d, 0, .04, 0), orb(.16, d, 0, .5, 0), box(.09, .2, .04, d, 0, .24, .36, .02)); } // knitted hat, on the head at y .5
+export function nightlight(s, h = 5.6, d = 1.5) { s.children.forEach(o => { if (o.isHemisphereLight) o.intensity = h; }); const l = new T.DirectionalLight(0xc9d6ff, d); l.position.set(5, 9, 14); s.add(l); return s; }
