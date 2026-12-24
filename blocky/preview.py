@@ -3,7 +3,7 @@ Uses the real timing (WORK/v2/NAME/timing.json) when the sound is made, else one
 import json, os, re, subprocess as sp, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-H = os.path.dirname(os.path.abspath(__file__)); W, names = os.path.abspath(sys.argv[1]), sys.argv[2:]; WHEN = [float(os.environ['ONE'])] if 'ONE' in os.environ else [.25, .78]
+H = os.path.dirname(os.path.abspath(__file__)); WHEN = [float(os.environ['ONE'])] if 'ONE' in os.environ else [.25, .78]
 def guess(n):  # speaking speed of the two narrators, about 15 characters a second
     t, words, lines, S = .12, [], [], r'[^.!?]+[.!?]+'
     for L in json.load(open(f'{H}/episodes/{n}.json'))['lines']:
@@ -24,5 +24,7 @@ def sheet(n):
     for i in range(N):
         for j, a in enumerate(im): o.paste(a.crop((i % 6 * w, i // 6 * h, i % 6 * w + w, i // 6 * h + h)).resize((tw, th)), (i % c * tw, i // c * (th * len(im) + 6) + j * th))
     o.save(f'{W}/pv/{n}.jpg', quality=86); return n
-with ThreadPoolExecutor(2) as x:
-    for n in x.map(sheet, names): print(f'{W}/pv/{n}.jpg', flush=True)
+if __name__ == '__main__':
+    W, names = os.path.abspath(sys.argv[1]), sys.argv[2:]
+    with ThreadPoolExecutor(2) as x:
+        for n in x.map(sheet, names): print(f'{W}/pv/{n}.jpg', flush=True)

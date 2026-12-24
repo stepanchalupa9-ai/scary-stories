@@ -1,9 +1,10 @@
 """Builds the "Shorts to check" page from order.txt (posting order, three a day).
-Usage: gallery.py OUT_DIR VIDEO_DIR NAME...   (NAMEs = checked and hosted videos; the rest are listed as waiting for the voices)
-Writes OUT_DIR/index.html, OUT_DIR/posters/NAME.jpg and OUT_DIR/rows.json."""
+Usage: gallery.py OUT_DIR [VIDEO_DIR NAME...]   (NAMEs = checked and hosted videos, all of voiced.txt when left out; the rest are listed as waiting for the voices)
+Writes OUT_DIR/index.html and OUT_DIR/rows.json. Every video needs posters/NAME.jpg on the page and every ready one videos/NAME.mp4: the page keeps the files it already has,
+so only new ones are uploaded. A missing poster is made from VIDEO_DIR/rbx-NAME.mp4 when that exists; posters.py makes them for videos that wait for a voice."""
 import sys, json, html, os, re, subprocess, datetime as d; from plan import row, SKIP, voiced, CREDIT
 POSTED = {n: u for u, n in re.findall(r'\| (https://\S+) \| posted [^|]*\((\d{3}-\w+)\) \|$', open(os.path.dirname(os.path.abspath(__file__)) + '/../LOG.md').read(), re.M)}  # videos already on the channel: listed with their link, no player, so their files can be removed from the page
-out, vid, ready = sys.argv[1], sys.argv[2], set(sys.argv[3:]); here = os.path.dirname(os.path.abspath(__file__))
+out, vid, ready = sys.argv[1], (sys.argv + [""])[2], set(sys.argv[3:]) or voiced; here = os.path.dirname(os.path.abspath(__file__))
 RAW = 'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-%s.mp4'
 SHEET = 'https://docs.google.com/spreadsheets/d/1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8/edit'
 os.makedirs(out + '/posters', exist_ok=True); rows, cards, wait, done = [], [], [], []
@@ -13,8 +14,8 @@ for i, n in enumerate(open(here + '/order.txt').read().split()):
     rows.append([A, hr, 'Roblox-style', t, '', 'new voice ready' if n in voiced else 'waiting for the new voice', RAW % n if ok else '', ''])
     if n in POSTED: done.append(f'<li><a class="t" href="{POSTED[n]}" target="_blank" rel="noopener">{html.escape(t)}</a><span>{day.day} {day:%b}, {hr}</span></li>'); continue
     p = f'{out}/posters/{n}.jpg'
-    if not ok: wait.append(f'<li><img loading="lazy" src="posters/{n}.jpg" width="540" height="960" alt=""><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}</p></li>' if os.path.exists(p) else f'<li><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}</p></li>'); continue
-    if not os.path.exists(p): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1.2', '-i', f'{vid}/rbx-{n}.mp4', '-frames:v', '1', '-vf', 'scale=540:-1', '-q:v', '5', p], check=True)
+    if not ok: wait.append(f'<li><img loading="lazy" src="posters/{n}.jpg" width="540" height="960" alt=""><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}</p></li>'); continue
+    if not os.path.exists(p) and os.path.exists(f'{vid}/rbx-{n}.mp4'): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1.2', '-i', f'{vid}/rbx-{n}.mp4', '-frames:v', '1', '-vf', 'scale=540:-1', '-q:v', '5', p], check=True)
     cards.append(f'<li><video controls playsinline preload="none" poster="posters/{n}.jpg" src="videos/{n}.mp4" aria-label="{html.escape(t)}"></video><h2>{html.escape(t)}</h2><p>{day.day} {day:%b}, {hr}{" · new voice" if n in voiced else " · old voice, being replaced"}</p></li>')
 later = f'<section class="band"><h2 class="big">Waiting for the voices</h2><p class="note">The stories and pictures of these {len(wait)} are finished. The narrators can be recorded from 12 January, then they turn into videos here.</p><ul class="grid">{"".join(wait)}</ul></section>' if wait else ''
 if done: later += f'<section class="band late"><h2>Already on the channel</h2><ul>{"".join(done[::-1])}</ul></section>'
