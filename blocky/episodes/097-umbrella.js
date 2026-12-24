@@ -1,0 +1,41 @@
+import { T, HERO, LOOKS, M, cam, world, town, box, ease, lerp } from '../engine.js';
+import { fall, umbrella } from '../kit3.js';
+import { stall } from '../kit7.js';
+import { front } from '../kit9.js';
+import { corner } from '../kit12.js';
+import { cyl } from '../kit4.js';
+import { reel, arm, arms, flowers, tophat } from '../kit11.js';
+import { act, dolly, troupe, grp, orb, heart, say, hop, wob } from '../kit13.js';
+export const KEY = new Set(['NEVER', 'UMBRELLA', 'YEARS', 'LAUGHED', 'DROP', 'UP', 'RUN', 'BANK', 'SCHOOL', 'FLOWERS', 'DID', 'HOME', 'SLOWLY']);
+export const UI = {};
+const Y = { skin: 0xffcc99, shirt: 0x5a6b8c, pants: 0x3a3f4e, hair: 0x5a3420, style: 0, art: 2 }, O = { ...Y, hair: 0xe3e6ec, glasses: 1 }, FL = { skin: 0xf0c6a0, shirt: 0x3f9d6a, pants: 0x7a4a6a, hair: 0xdfe2e8, style: 4, glasses: 0 }, PI = Math.PI;
+export default L => {
+  const { S, f, at, cut } = reel(L);
+  const mk = s => { const c = troupe(s, { y: Y, o: O, fl: FL, h: { ...HERO, art: 1, shirt: 0x2f6fc4 }, a: LOOKS[0], b: LOOKS[1], d: LOOKS[3], e: LOOKS[4], w: LOOKS[6] }); c.um = c.add(umbrella(0xe63946)); c.fw = c.add(flowers()); c.ht = [...Array(6)].map(() => c.add(heart())); return c; };
+  // an umbrella in the right hand of a figure at (x, z)
+  const hold = (c, p, x, z, t, o = {}) => { arm(p, 1, 1.75, .02); const r = p.rotation.y, k = p.scale.y; return Object.assign(c.show(c.um, x + Math.cos(r) * .72 * k + Math.sin(r) * .82 * k, z - Math.sin(r) * .72 * k + Math.cos(r) * .82 * k, 0, (o.y || 0) + 3.05 * k + wob(t, 3, .03), o.k || 1), {}); };
+  const s = town(), c = mk(s);
+  at(0, s, (t, u, m) => { c.base(t); act(c.o, 0, 1.4, 0, 'wide', { h: [Math.min(0, -.5 + u * .7), 0, 0], L: [.2, .08] }); hold(c, c.o, 0, 1.4, t); [[c.a, -2, -2.4, .2], [c.b, 2.1, -3, -.2]].forEach(([p, x, z, q], i) => act(p, x, z, q, 'laugh', { a: [.5, .4], y: hop(t + i * .2, 6, .06) })); cam(m, [.3, 2.8, 9.8], [.1, 2.7, 8.8], [.5, 3, 0], [.45, 2.8, 0], ease(u * 1.2)); }, 1560);
+  at(1, s, (t, u, m) => { c.base(t); const z = lerp(-1.6, 1.8, u); act(c.o, -.1, z, .15, 'smile', { t, w: 5, g: .45 }); hold(c, c.o, -.1, z, t); act(c.d, -1.9, 1.2, 1, 'wide', { l: 1 }); act(c.e, 2.1, .4, -.9, 'wide', { l: -1 }); cam(m, [.3, 3, 10.6], [.1, 2.9, 9.8], [.42, 2.6, 0], [.42, 2.7, .4], u); }, 1560);
+  at(2, s, (t, u, m) => { c.base(t); const z = lerp(-2.4, .4, u), p = u < .5 ? c.y : c.o; act(p, 0, z, .12, 'smile', { t, w: 5, g: .45 }); hold(c, p, 0, z, t); cam(m, [.2, 2.9, 9.4], [.1, 2.8, 8.4], [.5, 2.7, 0], [.5, 2.7, 0], u); }, 1560);
+  at(3, s, (t, u, m) => { c.base(t); act(c.o, 0, .4, 0, 'blinkflat', { L: [.2, .08], h: [.1, 0, 0] }); hold(c, c.o, 0, .4, t, { k: .95 }); [[c.a, -1.45, 1.6, 2.4], [c.h, 1.55, 1.7, -2.4], [c.b, -2.1, -.9, .8], [c.w, 2.2, -1, -.8]].forEach(([p, x, z, q], i) => { act(p, x, z, i < 2 ? Math.sign(-x) * .9 : q, 'laugh', { l: -Math.sign(x), a: i % 2 ? [.9, -.45] : [1.5, -.05], y: hop(t + i * .13, 11, .13) }); }); dolly(m, u, [.3, 2.7, .4], 9.8, 9, .15, .25); }, 1560);
+  const drop = c.add(grp(orb(.13, M(0x4cb0f5, { emissive: 0x2f86d9, emissiveIntensity: .5 }), 0, 0, 0), cone2()));
+  function cone2() { const m = new T.Mesh(new T.ConeGeometry(.12, .3, 18), M(0x4cb0f5, { emissive: 0x2f86d9, emissiveIntensity: .5 })); m.position.y = .19; return m; }
+  at(4, s, (t, u, m) => { c.base(t); const T0 = f(4, .72), k = Math.min(1, Math.max(0, (t - T0 + .8) / .8)), q = t - T0; act(c.o, 0, .6, 0, q > 0 ? 'wide' : 'blinkflat', { L: [1.15, .15], R: [.3, .1], h: [q > 0 ? .3 : 0, 0, 0], l: q > 0 ? -1 : 0 }); c.show(c.um, 1.15, .9, 0, .95, .9).rotation.z = -.2; if (q < 0) c.show(drop, -.86, 1.55, 0, lerp(7, 1.95, k * k), 1.3); else c.burst(-.86, 1.95, 1.6, 10, [0x4cb0f5, 0xbfe6ff]).at(q * .7); cam(m, [.1, 3.3, 8.6], [-.05, 2.7, 6.2], [0, 3.4, 0], [-.1, 2.5, .3], ease(u * 1.3)); }, 1560);
+  const rs = (sc, col = 0x8fc0e8) => fall(sc, 380, [.045, .5, .045], col, 12, [16, 13, 15]), grey = sc => { sc.background = new T.Color(0xa9b8c8); if (sc.fog) sc.fog.color.set(0xa9b8c8); sc.sun && (sc.sun.intensity = .9); return sc; };
+  const g = grey(town()), G = mk(g), rg = rs(g);
+  at(5, g, (t, u, m) => { G.base(t); rg(t); g.children.forEach(o => { if (o.isInstancedMesh) o.visible = u > .45; }); act(G.o, 0, 1.1, 0, u > .45 ? 'wow' : 'wide', { h: [-.42, 0, 0], a: [.4, .3] }); cam(m, [.2, 4.6, 6.4], [.05, 4.3, 5.2], [0, 2.8, .8], [0, 2.8, .9], u); }, 1560);
+  at(6, g, (t, u, m) => { G.base(t); rg(t); g.children.forEach(o => { if (o.isInstancedMesh) o.visible = true; }); const z = lerp(-4.5, 2.4, u); act(G.o, 0, z, 0, 'laugh', { t, w: 15, g: 1, lean: .22 }); hold(G, G.o, 0, z, t); G.um.rotation.x = .25; [[G.a, -2.1, .5, 1.1], [G.b, 2.2, -.4, -1.1]].forEach(([p, x, zz, q]) => act(p, x, zz, q, 'wow', { l: -Math.sign(x), a: [1.9, -.3] })); cam(m, [.3, 2.9, 11.4], [.1, 2.7, 10.6], [.1, 2.6, 0], [.1, 2.6, 0], u); }, 1560);
+  const fs = [['BANK', 0xd9d2c0, 0x3a4a5a], ['SCHOOL', 0xe8a07a, 0x2f6fc4]].map(([n, col, d]) => { const sc = grey(front(col, n, d, '#fff4d6')), F = mk(sc), r = rs(sc); return [sc, F, r]; });
+  const past = i => (t, u, m) => { const [sc, F, r] = fs[i]; F.base(t); r(t); sc.door.open(0); const x = lerp(-3.6, 3.6, u); act(F.o, x, 2.2, PI / 2 - .35, 'laugh', { t, w: 15, g: 1, lean: .2 }); hold(F, F.o, x, 2.2, t); F.um.rotation.z = -.25; cam(m, [x * .55 + .2, 2.9, 11.6], [x * .55 + .1, 2.9, 11.2], [x * .55, 3.1, 0], [x * .55, 3.1, 0], u); };
+  at(7, fs[0][0], past(0), 1600);
+  cut(f(7, .5), fs[1][0], past(1), 1600);
+  const k = corner(1), K = mk(k), rk = rs(k, 0xbfe0f8), sl = K.add(stall()), vs = [...Array(7)].map((_, i) => K.add(grp(cyl(.24, .18, .42, [0xe63946, 0x2f7fd6, 0xffd61f][i % 3], 0, .21, 0), flowers()))); vs.forEach(o => { o.children[1].position.y = .45; }); sl.children.slice(-6).forEach(o => { o.visible = false; });
+  const shop = (t, sx = 1.3) => { K.base(t); rk(t); K.show(sl, sx, -.2, -.12); sl.children.slice(-6).forEach(o => { o.visible = false; }); vs.forEach((o, i) => K.show(o, sx - 1.35 + i * .45, .02 + (i % 2) * .16, i, 1.22, .85)); };
+  at(8, k, (t, u, m) => { shop(t); act(K.fl, 1.35, -1.05, -.25, u > .5 ? 'wow' : 'smile', { a: [1.1, -.2], l: u > .4 ? -1 : 0 }); const q = Math.min(1, u * 1.4), x = lerp(-4, -1.25, q); act(K.o, x, 1.1, 1, 'laugh', { t: q < 1 ? t : undefined, w: q < 1 ? 14 : 0, g: .95, l: 1 }); hold(K, K.o, x, 1.1, t); dolly(m, u, [0, 2.5, .2], 9.6, 8.8, .15, .25); }, 1580);
+  at(9, k, (t, u, m) => { shop(t, 1.9); act(K.fl, 1.55, -1.05, -.45, 'wow', { l: -1, a: [1.1, -.2] }); act(K.o, -.55, 1.1, .55, 'open', { l: 1, L: [.8, -.4] }); say(K.o, t, 1, 'smile'); hold(K, K.o, -.55, 1.1, t); dolly(m, u, [0, 2.6, .4], 8, 6.8, -.1, .15); }, 1580);
+  at(10, k, (t, u, m) => { shop(t, .2); act(K.fl, .1, -1, 0, u > .5 ? 'smile' : 'wow', { a: [1.95, -.55], h: [.05, 0, wob(t, 2, .08)] }); K.ht.forEach((o, i) => { const q = (t * .45 + i / 6) % 1; K.show(o, .1 + Math.sin(i * 2.4) * 1.2, -.6, 0, 3.1 + q * 1.8, .42 * Math.sin(q * PI) + .01).visible = u > .35; }); dolly(m, u, [0, 2.6, -.2], 7.2, 6, .1, .1); }, 1580);
+  const pd = [...Array(5)].map((_, i) => { const o = new T.Mesh(new T.CylinderGeometry(.9, .9, .03, 30), M(0x8fb4d4, { roughness: .1 })); o.scale.z = .5; return G.add(o); });
+  at(11, g, (t, u, m) => { G.base(t); rg(t); g.children.forEach(o => { if (o.isInstancedMesh) o.visible = true; }); const z = lerp(-1.4, .8, u); act(G.o, -.62, z, .12, 'smile', { t, w: 2.6, g: .28, l: 1 }); act(G.fl, .72, z, -.12, 'blink', { t: t + .4, w: 2.6, g: .28, R: [1.1, -.35] }); G.show(G.fw, .66, z + .78, 0, 1.55, .9); hold(G, G.o, -.62, z, t, { k: 1.3 }); G.um.position.x = .05; G.um.position.y = 3.25; pd.forEach((o, i) => G.show(o, [-1.9, 1.8, -.4, 2.3, -2.4][i], [2.4, 1.6, 3.1, -1.6, -1][i], 0, .07, 1)); G.ht.forEach((o, i) => { const q = (t * .35 + i / 6) % 1; G.show(o, Math.sin(i * 2.4) * 1.4, z - .2, 0, 4 + q * 1.8, .36 * Math.sin(q * PI) + .01); }); cam(m, [.3, 2.9, 10], [.1, 3, 11], [0, 2.8, 0], [0, 2.9, 0], u); }, 1580);
+  void arms; void tophat; void world;
+  return S; };
