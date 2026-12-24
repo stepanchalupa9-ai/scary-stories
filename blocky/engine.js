@@ -12,19 +12,24 @@ function rbox(w, h, d, r = .06) { // box with softened edges
 }
 export function box(w, h, d, m, x = 0, y = 0, z = 0, round = 0) { const o = new T.Mesh(round ? rbox(w, h, d, round) : new T.BoxGeometry(w, h, d), typeof m === 'object' ? m : M(m)); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; }
 export function tex(w, h, f, rep) { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; if (rep) { t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(...rep); } return t; }
-const FACES = {}; // open smile wide blink blinkflat scared sneeze
+const FACES = {}; // open smile wide blink blinkflat scared sneeze evil; wow (round mouth) talk laugh sad cry mad
 function face(kind, look = 0) {
   const k = kind + look; if (FACES[k]) return FACES[k];
   return FACES[k] = tex(512, 512, (g) => {
-    g.lineCap = g.lineJoin = 'round'; g.strokeStyle = g.fillStyle = '#0b0b0d'; const big = kind === 'wide' || kind === 'scared'; if (kind === 'evil') { g.lineWidth = 20; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(256 + s * 122, 122); g.lineTo(256 + s * 40, 164); g.stroke(); } }
+    g.lineCap = g.lineJoin = 'round'; g.strokeStyle = g.fillStyle = '#0b0b0d'; const big = kind === 'wide' || kind === 'scared' || kind === 'wow'; if (kind === 'evil') { g.lineWidth = 20; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(256 + s * 122, 122); g.lineTo(256 + s * 40, 164); g.stroke(); } }
     for (const s of [-1, 1]) { const x = 256 + s * 74, y = 200; g.lineWidth = 15;
       if (kind.startsWith('blink')) { g.beginPath(); g.moveTo(x - 27, y + 6); g.quadraticCurveTo(x, y + 26, x + 27, y + 6); g.stroke(); continue; }
+      if (kind === 'laugh') { g.lineWidth = 17; g.beginPath(); g.moveTo(x - 29, y + 14); g.quadraticCurveTo(x, y - 40, x + 29, y + 14); g.stroke(); continue; }
+      if (kind === 'sad' || kind === 'cry' || kind === 'mad') { const m = kind === 'mad'; g.lineWidth = 14; g.beginPath(); g.moveTo(x + s * 36, y - (m ? 78 : 50)); g.lineTo(x - s * 30, y - (m ? 48 : 80)); g.stroke(); if (kind === 'cry') { g.fillStyle = '#4db8ff'; g.beginPath(); g.ellipse(x + s * 16, y + 78, 13, 24, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; } }
       if (kind === 'sneeze') { g.beginPath(); g.moveTo(x + s * 26, y - 24); g.lineTo(x - s * 20, y); g.lineTo(x + s * 26, y + 24); g.stroke(); continue; }
       if (big) { const e = kind === 'scared' ? 1.12 : 1; g.beginPath(); g.ellipse(x + look * 15, y, 23 * e, 42 * e, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x + look * 15 + 7, y - 19, 8, 11, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; g.lineWidth = 13; g.beginPath(); if (kind === 'scared') { g.moveTo(x + s * 38, y - 66); g.lineTo(x - s * 28, y - 92); } else { g.moveTo(x - 30, y - 74); g.quadraticCurveTo(x, y - 90, x + 30, y - 74); } g.stroke(); }
       else { g.beginPath(); g.ellipse(x + look * 13, y, 19, 37, 0, 0, 7); g.fill(); g.fillStyle = kind === 'evil' ? '#ff1f1f' : '#fff'; g.beginPath(); g.ellipse(x + look * 13 + (kind === 'evil' ? 0 : 6), y - (kind === 'evil' ? 0 : 16), kind === 'evil' ? 8 : 6, kind === 'evil' ? 13 : 9, 0, 0, 7); g.fill(); g.fillStyle = '#0b0b0d'; } }
     g.lineWidth = 15; g.beginPath();
     if (kind === 'scared') { g.ellipse(256, 350, 34, 26, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
     else if (kind === 'sneeze') { g.ellipse(256, 345, 40, 48, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
+    else if (kind === 'wow') { g.ellipse(256, 352, 32, 40, 0, 0, 7); g.fillStyle = '#5d1016'; g.fill(); g.stroke(); }
+    else if (kind === 'laugh' || kind === 'talk') { const w = kind === 'laugh' ? 86 : 62, h = kind === 'laugh' ? 92 : 66, y = kind === 'laugh' ? 290 : 306; g.moveTo(256 - w, y); g.lineTo(256 + w, y); g.bezierCurveTo(256 + w, y + h * 1.3, 256 - w, y + h * 1.3, 256 - w, y); g.closePath(); g.fillStyle = '#5d1016'; g.fill(); g.save(); g.clip(); g.fillStyle = '#ff6b81'; g.beginPath(); g.ellipse(256, y + h, w * .62, h * .42, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(256 - w, y, w * 2, h * .2); g.restore(); g.stroke(); }
+    else if (kind === 'sad' || kind === 'cry' || kind === 'mad') { g.moveTo(200, 372); g.quadraticCurveTo(256, 306, 312, 372); g.stroke(); }
     else if (kind === 'wide' || kind === 'blinkflat') { g.moveTo(212, 345); g.lineTo(300, 345); g.stroke(); }
     else if (kind === 'evil') { g.moveTo(150, 300); g.quadraticCurveTo(256, 440, 362, 300); g.quadraticCurveTo(256, 356, 150, 300); g.fill(); g.stroke(); }
     else { g.moveTo(166, 306); g.quadraticCurveTo(256, 398, 346, 306); g.stroke(); g.lineWidth = 11; g.beginPath(); g.moveTo(152, 312); g.lineTo(176, 296); g.moveTo(360, 312); g.lineTo(336, 296); g.stroke(); }
