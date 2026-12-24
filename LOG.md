@@ -7,7 +7,7 @@
 | 2026-12-23 | 13:00 | Roblox-style | In This School, Being LAST Is Dangerous... | Last in line vanishes / the thing behind takes his face | https://youtube.com/shorts/t9lLZ2uM6oA | posted 13:00 (003-last) |
 | 2026-12-23 | 17:00 | Roblox-style | NEVER Open The Door After TWO Knocks... | Two knocks, never open / third knock is inside the closet | https://youtube.com/shorts/G8SEqb719H4 | posted 17:00 (005-knock) |
 | 2026-12-24 | 10:00 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | https://youtube.com/shorts/oc6TCjKYe7o | posted 10:00 (004-lie) |
-| 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | - | new voice ready, posts automatically (006-sky) |
+| 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | https://youtube.com/shorts/s9Kr25YqyO0 | posted 13:00 (006-sky) |
 | 2026-12-24 | 17:00 | Roblox-style | In This World, Turning TEN Is Dangerous... | Turning ten / everyone gets a second self | - | new voice ready, posts automatically (009-ten) |
 | 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | new voice ready, posts automatically (010-jump) |
 | 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | new voice ready, posts automatically (012-shadow) |
