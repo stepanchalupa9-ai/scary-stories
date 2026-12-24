@@ -10,5 +10,5 @@ url = f'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/
 with tempfile.TemporaryDirectory() as t:
     f = t + '/v.mp4'; run('curl', '-sSf', '-m', '60', '-o', f, url); run('git', 'fetch', '-q', 'origin', 'media'); assert run('git', 'hash-object', f) == run('git', 'rev-parse', f'FETCH_HEAD:rbx-{n}.mp4'), 'public link differs from the media branch'
     p = run('ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,width,height:format=duration', '-of', 'csv=p=0', f).split(); assert 'h264,1080,1920' in p and 'aac' in p and 20 < float(p[-1]) < 60, p
-print(f'{n}: planned {slot[n][0]} {slot[n][1]}, sheet row {order.index(n) + 2}, {p[-1]} s, file checked; {len(left)} unposted videos left with this one\n')
+print(f'{n}: planned {slot[n][0]} {slot[n][1]}, sheet row {order.index(n) + 2}, {p[-1]} s, file checked; {len(due)} ready videos left with this one, {len(left) - len(due)} more wait for their voices\n')
 print(json.dumps({'title': e['title'], 'description': e['description'], 'video': url, 'tags': e['tags'], 'privacy_status': 'public', 'made_for_kids': False, 'category_id': '1', 'default_language': 'en', 'default_audio_language': 'en'}, ensure_ascii=False))
