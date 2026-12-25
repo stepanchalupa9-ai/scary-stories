@@ -1,0 +1,172 @@
+{
+ "title": "NEVER Press SNOOZE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I pressed snooze. And somebody else got up.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never press snooze.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never press SNOOZE.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "alarmclock",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t": "I pressed it. Five more minutes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed it. Five more MINUTES.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "click",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "And somebody else got up.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And somebody ELSE got up.",
+   "hit": 1
+  },
+  {
+   "t": "He had my face. He ate my pancakes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He had my FACE. He ate my PANCAKES.",
+   "sfx": [
+    [
+     "plate",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He went to my school. He got an A.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He went to my SCHOOL. He got an A.",
+   "mus": "play",
+   "sfx": [
+    [
+     "ding",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "I pressed it again. And again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed it AGAIN. And AGAIN.",
+   "sfx": [
+    [
+     "alarmclock",
+     0.0,
+     0.6
+    ],
+    [
+     "click",
+     0.3
+    ],
+    [
+     "click",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "He made three new friends.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He made three new FRIENDS.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Even my dog liked him more.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Even my dog liked him MORE.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "bark",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So on Friday, I got up first.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So on Friday, I got up FIRST.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He was standing next to my bed.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He was standing next to my BED.",
+   "mus": "stop"
+  },
+  {
+   "t": "Finally, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "FINALLY, he said.",
+   "sfx": [
+    [
+     "yawn",
+     0.9,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I am so tired.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "I am so TIRED.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "thump",
+     0.95
+    ],
+    [
+     "snore",
+     1.1,
+     0.8
+    ]
+   ]
+  }
+ ]
+}

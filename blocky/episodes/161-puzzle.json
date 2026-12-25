@@ -1,0 +1,140 @@
+{
+ "title": "This PUZZLE Is Missing ONE PIECE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This puzzle took our town twenty years. One piece is missing.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This puzzle took our town twenty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This puzzle took our town twenty YEARS.",
+   "mus": "play",
+   "sfx": [
+    [
+     "tap",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Every evening, everybody came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every evening, EVERYBODY came.",
+   "mus": "warm"
+  },
+  {
+   "t": "There was soup. There was music.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There was soup. There was MUSIC.",
+   "mus": "fun"
+  },
+  {
+   "t": "Last night, we were done.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Last night, we were DONE.",
+   "mus": "epic"
+  },
+  {
+   "t": "Almost. One piece was missing.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Almost. One piece was MISSING.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "wah",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "We looked under the tables. We looked in the dog.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We looked under the tables. We looked in the DOG.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bark",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Then old Ida opened her hand.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then old Ida opened her HAND.",
+   "mus": "stop"
+  },
+  {
+   "t": "When it's finished, you all go home.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "When it's finished, you all go HOME.",
+   "pitch": 2.0,
+   "mus": "sad"
+  },
+  {
+   "t": "Nobody said a word.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody said a WORD."
+  },
+  {
+   "t": "Then the mayor leaned on the table.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the mayor leaned on the TABLE.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "creak",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Oops.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "OOPS.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "rubble",
+     0.1
+    ],
+    [
+     "thump",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Same time tomorrow?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Same time TOMORROW?",
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.6,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

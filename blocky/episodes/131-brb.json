@@ -1,0 +1,143 @@
+{
+ "title": "He Said BE RIGHT BACK. 5 YEARS Ago... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Be right back, he said. That was five years ago.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Be right back, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "BE RIGHT BACK, he said.",
+   "mus": "play"
+  },
+  {
+   "t": "That was five years ago.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "That was five YEARS ago.",
+   "mus": "stop"
+  },
+  {
+   "t": "He just stands there. In the middle of the street.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He just stands there. In the middle of the STREET.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "hornreal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "When it rained, we gave him an umbrella.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When it rained, we gave him an UMBRELLA.",
+   "amb": "rain",
+   "sfx": [
+    [
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Some birds moved in on his head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Some birds moved in on his HEAD.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bird",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So we built the road around him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we built the road AROUND him.",
+   "sfx": [
+    [
+     "hammer",
+     0.1
+    ],
+    [
+     "hammer",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On his birthday, we bring him cake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On his birthday, we bring him CAKE.",
+   "mus": "party",
+   "sfx": [
+    [
+     "toyhorn",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I tell him everything. He is a good listener.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I tell him EVERYTHING. He is a good listener.",
+   "mus": "warm"
+  },
+  {
+   "t": "Then, on Tuesday, he moved.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then, on Tuesday, he MOVED.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The whole town stopped.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "The whole town STOPPED.",
+   "sfx": [
+    [
+     "skid",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Sorry, he said.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "SORRY, he said."
+  },
+  {
+   "t": "Dinner.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "DINNER.",
+   "pitch": 2.0,
+   "mus": "fun"
+  }
+ ]
+}

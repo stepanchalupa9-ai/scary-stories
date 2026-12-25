@@ -15,20 +15,36 @@
    "t": "In our town, nobody says goodbye.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "In our town, nobody says GOODBYE."
+   "cap": "In our town, nobody says GOODBYE.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bell",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "If you say it, you never come back.",
    "shot": "-",
    "gap": 0.4,
    "cap": "If you say it, you never come BACK.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "wind",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "So we say other things.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So we say other THINGS.",
+   "mus": "play",
    "sfx": [
     [
      "pop",
@@ -43,12 +59,12 @@
    "cap": "Your shoe is OPEN. Eat your SOUP.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "zip",
+     0.2
     ],
     [
-     "pop",
-     0.8
+     "slurp",
+     0.7
     ]
    ]
   },
@@ -57,7 +73,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Then my best friend had to move. Far AWAY.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "engine",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "He sat in the car. He looked at me.",
@@ -73,8 +97,12 @@
    "cap": "So I touched his ARM. And I RAN.",
    "sfx": [
     [
-     "whoosh",
-     0.8
+     "step",
+     0.2
+    ],
+    [
+     "run",
+     0.6
     ]
    ]
   },
@@ -83,32 +111,48 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "TAG! You're IT!",
-   "hit": 1
+   "hit": 1,
+   "mus": "party",
+   "sfx": [
+    [
+     "whip",
+     0.1
+    ],
+    [
+     "kidlaugh",
+     0.5
+    ]
+   ]
   },
   {
    "t": "A whole year went by.",
    "shot": "-",
    "gap": 0.45,
    "cap": "A whole YEAR went by.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "leaves",
+     0.2
+    ],
+    [
+     "wind",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then somebody ran down my street.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then somebody ran down my STREET.",
+   "mus": "warm",
    "sfx": [
     [
-     "step",
-     0.3
-    ],
-    [
-     "step",
-     0.5
-    ],
-    [
-     "step",
-     0.7
+     "run",
+     0.2
     ]
    ]
   },
@@ -116,7 +160,17 @@
    "t": "Tag.",
    "shot": "-",
    "gap": 0.55,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "shimmer",
+     0.5
+    ]
+   ]
   }
  ]
 }

@@ -1,0 +1,145 @@
+{
+ "title": "DON'T SWIPE. It Gets DARK Here... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "When you swipe, it gets dark here. Please stay.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Wait! Don't swipe!",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Wait! Don't SWIPE!",
+   "hit": 1,
+   "mus": "tense"
+  },
+  {
+   "t": "When you swipe, it gets dark here.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "When you swipe, it gets DARK here.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "powerdown",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "We never see the end.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We never see the END.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "That's my dog. That's my mom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "That's my dog. That's my MOM.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bark",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "She has been holding that cake for three years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She has been holding that CAKE for three years.",
+   "sfx": [
+    [
+     "creak",
+     0.8,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Everybody always leaves.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Everybody always LEAVES.",
+   "mus": "sad"
+  },
+  {
+   "t": "But you are still here!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But you are still HERE!",
+   "mus": "fun",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever stayed this long!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody ever stayed this LONG!",
+   "sfx": [
+    [
+     "gasp",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Quick! The candles!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Quick! The CANDLES!",
+   "mus": "tense",
+   "sfx": [
+    [
+     "run",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Happy birthday to me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "HAPPY BIRTHDAY to me.",
+   "mus": "party",
+   "sfx": [
+    [
+     "confetti",
+     0.4
+    ],
+    [
+     "toyhorn",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Thank you for staying.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Thank you for STAYING.",
+   "mus": "warm"
+  },
+  {
+   "t": "See you tomorrow?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "See you TOMORROW?",
+   "quiet": 1
+  }
+ ]
+}

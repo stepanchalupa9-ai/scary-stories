@@ -16,13 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "If you SNEEZE here, you SWITCH bodies.",
+   "mus": "play",
    "sfx": [
     [
      "sneeze",
      0.3
     ],
     [
-     "whoosh",
+     "whip",
      0.6
     ]
    ]
@@ -36,6 +37,10 @@
     [
      "sneeze",
      0.2
+    ],
+    [
+     "poof",
+     0.5
     ]
    ]
   },
@@ -46,8 +51,8 @@
    "cap": "Now she does my HOMEWORK.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "pencil",
+     0.4
     ]
    ]
   },
@@ -58,7 +63,11 @@
    "cap": "I gave myself an A.",
    "sfx": [
     [
-     "pop",
+     "write",
+     0.3
+    ],
+    [
+     "ding",
      0.7
     ]
    ]
@@ -68,10 +77,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Then DAD sneezed. Next to the DOG.",
+   "mus": "fun",
    "sfx": [
     [
      "sneeze",
      0.35
+    ],
+    [
+     "poof",
+     0.6
     ]
    ]
   },
@@ -82,8 +96,12 @@
    "cap": "Dad is FINE. He likes the BALL.",
    "sfx": [
     [
-     "pop",
-     0.8
+     "pant",
+     0.3
+    ],
+    [
+     "bark",
+     0.75
     ]
    ]
   },
@@ -94,11 +112,11 @@
    "cap": "The dog went to WORK.",
    "sfx": [
     [
-     "step",
-     0.4
+     "trot",
+     0.3
     ],
     [
-     "step",
+     "typing",
      0.7
     ]
    ]
@@ -108,17 +126,37 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He got PROMOTED.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "tada",
+     0.3
+    ],
+    [
+     "applause",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Then a pepper truck fell over.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then a PEPPER truck fell over.",
+   "mus": "tense",
    "sfx": [
     [
-     "boom",
-     0.8
+     "skid",
+     0.1
+    ],
+    [
+     "boomreal",
+     0.65
+    ],
+    [
+     "rubble",
+     0.75
     ]
    ]
   },
@@ -127,10 +165,15 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "ACHOO!",
+   "mus": "party",
    "sfx": [
     [
      "sneeze",
      0.1
+    ],
+    [
+     "sneeze",
+     0.35
     ],
     [
      "sneeze",
@@ -143,19 +186,29 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Nobody knows who is WHO.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "amb": "night"
   },
   {
    "t": "Grandma?",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "sneaky"
   },
   {
    "t": "Woof.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "WOOF."
+   "cap": "WOOF.",
+   "sfx": [
+    [
+     "bark",
+     0.6,
+     0.7
+    ]
+   ]
   }
  ]
 }

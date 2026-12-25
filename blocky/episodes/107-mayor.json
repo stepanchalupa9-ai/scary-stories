@@ -16,10 +16,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Our MAYOR is a DOG.",
+   "mus": "march",
    "sfx": [
     [
-     "pop",
-     0.7
+     "fanfare",
+     0.0,
+     0.6
+    ],
+    [
+     "bark",
+     0.6
     ]
    ]
   },
@@ -28,10 +34,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Rule one. Everybody gets a BALL.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.8
+     "bounceball",
+     0.7
     ]
    ]
   },
@@ -40,20 +47,43 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Rule two. NAP at noon.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "churchbell",
+     0.1,
+     0.5
+    ],
+    [
+     "snore",
+     0.6,
+     0.7
+    ]
+   ]
   },
   {
    "t": "Rule three. No vacuum cleaners.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Rule three. No VACUUM cleaners.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "vacuum",
+     0.5
+    ],
+    [
+     "powerdown",
+     0.8
+    ]
+   ]
   },
   {
    "t": "Then a man in a suit came.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then a man in a SUIT came.",
+   "mus": "tense",
    "sfx": [
     [
      "step",
@@ -76,7 +106,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "In the front row, a girl was CRYING.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "cry",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "The man talked louder.",
@@ -85,8 +123,13 @@
    "cap": "The man talked LOUDER.",
    "sfx": [
     [
-     "boom",
+     "squeak",
      0.5
+    ],
+    [
+     "boom",
+     0.6,
+     0.4
     ]
    ]
   },
@@ -95,17 +138,34 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "The dog sat down NEXT to her.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "trot",
+     0.1,
+     0.6
+    ],
+    [
+     "pant",
+     0.5
+    ]
+   ]
   },
   {
    "t": "We voted again.",
    "shot": "-",
    "gap": 0.35,
    "cap": "We voted AGAIN.",
+   "mus": "march",
    "sfx": [
     [
-     "pop",
-     0.5
+     "paper",
+     0.3
+    ],
+    [
+     "paper",
+     0.6
     ]
    ]
   },
@@ -116,7 +176,12 @@
    "cap": "Even the MAN voted for the dog.",
    "sfx": [
     [
-     "pop",
+     "applause",
+     0.5,
+     0.6
+    ],
+    [
+     "bark",
      0.6
     ]
    ]

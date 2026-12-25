@@ -3,7 +3,7 @@ import { note } from '../kit2.js';
 import { pencil } from '../kit6.js';
 import { card } from '../kit8.js';
 import { dino, front } from '../kit9.js';
-import { reel, arm, arms, bed, den, plant, floorlamp } from '../kit11.js';
+import { reel, arm, arms, bed, den, plant, floorlamp, nightview } from '../kit11.js';
 import { act, dolly, troupe, grp, orb, blackboard, desk, egg, fridge, heart, words, say, hop, wob } from '../kit13.js';
 import { teddy } from '../kit14.js';
 import { dinotail, doodle, night, nightlight, sofa } from '../kit15.js';
@@ -26,7 +26,7 @@ export default L => {
   at(4, p, (t, u, m) => { c.base(t); const k = ease((t - t4 + .15) * 3); act(c.h, 0, 2.4, 0, 'wow', { a: [.5, .2], h: [-.3 * k, 0, 0] }); di(c, t, 0, -2.6, 0, 2.5, { hx: .32 }); cam(m, [.2, 2.2, 7.4], [.2, lerp(2.2, 4.6, k), lerp(7.4, 14.6, k)], [0, 2, 0], [0, lerp(2, 5, k), 0], ease((t - L[4].a) / (t4 - L[4].a + .25))); }, 1160);
   const hm = den(0xf3d9a8), D = mk(hm), so = D.add(sofa(0x3f7d8e, 5)), fl = D.add(floorlamp());
   at(5, hm, (t, u, m) => { D.base(t); D.show(so, 0, -.9, 0, -.12, 1.05); act(D.h, -1.2, .3, .1, u > .5 ? 'sneeze' : 'blinkflat', { y: .32, sit: 1, R: [1.35, -.1], L: [.4, .3], tip: .22, h: [0, 0, .1] }); di(D, t, .35, .35, -.08, 1.22, { y: .72 + Math.abs(wob(t, 3, .06)), hx: .1 }); D.show(D.ht[0], .35, .8, 0, 6 + wob(t, 3, .08), .5); cam(m, [.3, 3.7, 10], [.1, 3.5, 9.2], [0, 3, 0], [0, 2.95, 0], u); }, 1580);
-  const nr = nightlight(den(0x6a7096), 3.8, .8); nr.glass.color.set(0x141d44); nr.glass.emissive.set(0x0d1536); const N = mk(nr), td = N.add(teddy()), bd = N.add(bed(0x4c8fe0)), lt = new T.PointLight(0xffd9a0, 11, 11, 1.4); nr.add(lt); const n0 = N.base; N.base = t => { n0(t); td.rotation.set(0, 0, 0); };
+  const nr = nightlight(den(0x6a7096), 3.8, .8); nightview(nr); const N = mk(nr), td = N.add(teddy()), bd = N.add(bed(0x4c8fe0)), lt = new T.PointLight(0xffd9a0, 11, 11, 1.4); nr.add(lt); const n0 = N.base; N.base = t => { n0(t); td.rotation.set(0, 0, 0); };
   at(6, nr, (t, u, m) => { N.base(t); lt.position.set(-1.6, 2.4, 3); const j = wob(t, 36, .035); di(N, t, .45 + j, -1.4, -.15, 1.35, { hx: .25, hy: .1 }); N.show(td, .15 + j, .7, .1, .62, .85); td.torn(0); td.pose(.4, .4); act(N.h, -1.3, .7, .5, u > .5 ? 'smile' : 'blinkflat', { R: [1.5, .1], L: [.3, .1], l: 1 }); cam(m, [.2, 3.4, 9.8], [.1, 3.2, 8.8], [0, 2.8, 0], [0, 2.7, 0], u); }, 1580);
   const q7 = f(7, .5);
   at(7, nr, (t, u, m) => { N.base(t); lt.position.set(1.7, 4.2, 2); N.show(bd, -.2, -1.1, 0, 0, 1.1); const h = N.h; h.visible = true; h.rotation.order = 'YXZ'; h.rotation.set(-PI / 2 + .42, 0, 0); h.position.set(-.95, 1.28, .55); h.face('blink'); arms(h, .2, .05); h.part.legL.rotation.x = h.part.legR.rotation.x = 0; N.show(N.d, .5, 1.2, 0, -1.25 + wob(t, 1.5, .05), 1.15); N.d.rotation.x = -.5; N.d.head.rotation.set(.5, 0, .12); N.lid.forEach(o => { o.visible = true; }); cam(m, [.3, 4.8, 7.6], [.1, 4.5, 6.8], [0, 1.9, -.3], [0, 1.9, -.3], u); }, 1580);

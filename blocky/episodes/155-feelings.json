@@ -1,0 +1,143 @@
+{
+ "title": "This Store Sells FEELINGS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This store sells feelings. Joy is sold out.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This store sells feelings.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This store sells FEELINGS.",
+   "mus": "play",
+   "sfx": [
+    [
+     "shopbell",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t": "Joy is sold out.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Joy is sold OUT.",
+   "sfx": [
+    [
+     "denied",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Somebody dropped a box of giggles.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody dropped a box of GIGGLES.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "rubble",
+     0.4,
+     0.4
+    ],
+    [
+     "giggle",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The line for patience is very long.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The line for PATIENCE is very long.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "clock",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I needed some courage.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I needed some COURAGE.",
+   "mus": "tense"
+  },
+  {
+   "t": "There was only one can left.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There was only one can LEFT.",
+   "sfx": [
+    [
+     "shimmer",
+     0.4,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then a little girl reached for it, too.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then a little girl reached for it, TOO.",
+   "mus": "stop"
+  },
+  {
+   "t": "Her hands were shaking.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Her hands were SHAKING.",
+   "mus": "sad"
+  },
+  {
+   "t": "I really needed it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I really NEEDED it."
+  },
+  {
+   "t": "I gave it to her.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I gave it to HER.",
+   "mus": "warm"
+  },
+  {
+   "t": "The cashier looked at my empty cart.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The cashier looked at my empty CART.",
+   "sfx": [
+    [
+     "beep",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "You already have some, she said.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "You already HAVE some, she said.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "sparkle",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

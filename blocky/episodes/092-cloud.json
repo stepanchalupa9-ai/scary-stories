@@ -16,10 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Everybody has a DOG. I have a CLOUD.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.8
+     "bark",
+     0.2
+    ],
+    [
+     "poof",
+     0.75
     ]
    ]
   },
@@ -27,7 +32,18 @@
    "t": "His name is Walter.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "His name is WALTER."
+   "cap": "His name is WALTER.",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "thunder",
+     0.5,
+     0.3
+    ]
+   ]
   },
   {
    "t": "He rained on the cake. On the bride.",
@@ -36,12 +52,18 @@
    "cap": "He rained on the CAKE. On the BRIDE.",
    "sfx": [
     [
-     "whoosh",
-     0.3
+     "splash",
+     0.25
     ],
     [
-     "whoosh",
-     0.7
+     "rain",
+     0.5,
+     0.6
+    ],
+    [
+     "scream",
+     0.7,
+     0.5
     ]
    ]
   },
@@ -50,20 +72,38 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Nobody wanted him at PARTIES.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "slam",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then the bakery was on fire.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then the bakery was on FIRE.",
-   "hit": 1
+   "hit": 1,
+   "mus": "epic",
+   "amb": "fire",
+   "sfx": [
+    [
+     "siren",
+     0.4,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Walter flew right in.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Walter flew right IN.",
+   "amb": "fire",
    "sfx": [
     [
      "whoosh",
@@ -77,22 +117,19 @@
    "gap": 0.6,
    "cap": "He rained until there was nothing LEFT of him.",
    "quiet": 1,
-   "sfx": [
-    [
-     "whoosh",
-     0.2
-    ]
-   ]
+   "mus": "sad",
+   "amb": "rain"
   },
   {
    "t": "That night, the whole town made tea.",
    "shot": "-",
    "gap": 0.4,
    "cap": "That night, the whole town made TEA.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
-     0.8
+     "kettle",
+     0.6
     ]
    ]
   },
@@ -103,12 +140,12 @@
    "cap": "Every WINDOW. Every POT.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "kettle",
+     0.2
     ],
     [
-     "pop",
-     0.8
+     "bubbles",
+     0.6
     ]
    ]
   },
@@ -119,8 +156,13 @@
    "cap": "And the steam went UP.",
    "sfx": [
     [
-     "riser",
-     0.2
+     "wind",
+     0.2,
+     0.5
+    ],
+    [
+     "shimmer",
+     0.4
     ]
    ]
   },
@@ -129,10 +171,11 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Hello, WALTER.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.5
+     "poof",
+     0.4
     ]
    ]
   }

@@ -1,0 +1,146 @@
+{
+ "title": "My DAD Joined My GAME. He Is TERRIBLE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My dad joined my game. He walked into a wall for ten minutes.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My dad joined my game.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My dad joined my GAME.",
+   "mus": "play",
+   "sfx": [
+    [
+     "powerup",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "He walked into a wall. For ten minutes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He walked into a wall. For ten MINUTES.",
+   "sfx": [
+    [
+     "bonk",
+     0.3,
+     0.6
+    ],
+    [
+     "bonk",
+     0.6,
+     0.6
+    ],
+    [
+     "bonk",
+     0.9,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He fell into the lava. Nine times.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He fell into the LAVA. Nine times.",
+   "sfx": [
+    [
+     "fry",
+     0.4
+    ],
+    [
+     "popout",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He said hello to a zombie.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He said hello to a ZOMBIE.",
+   "sfx": [
+    [
+     "zombie",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Do you know him, my friends asked?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Do you KNOW him, my friends asked?",
+   "mus": "stop",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "No, I said.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "NO, I said."
+  },
+  {
+   "t": "He was standing right behind me.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He was standing right BEHIND me.",
+   "mus": "sad"
+  },
+  {
+   "t": "The next morning, there was a new house next to mine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The next morning, there was a new HOUSE next to mine.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "rooster",
+     0.1,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The door was upside down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The door was upside DOWN.",
+   "sfx": [
+    [
+     "creak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Inside, there were two chairs.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Inside, there were two CHAIRS."
+  },
+  {
+   "t": "So. How do I jump?",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "So. How do I JUMP?",
+   "pitch": -3.0,
+   "mus": "fun"
+  }
+ ]
+}

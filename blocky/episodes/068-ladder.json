@@ -16,10 +16,12 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "There is a LADDER in our park.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
-     0.4
+     "wind",
+     0.2,
+     0.5
     ]
    ]
   },
@@ -32,6 +34,10 @@
     [
      "whoosh",
      0.3
+    ],
+    [
+     "shimmer",
+     0.6
     ]
    ]
   },
@@ -41,6 +47,11 @@
    "gap": 0.35,
    "cap": "So I CLIMBED.",
    "sfx": [
+    [
+     "creak",
+     0.2,
+     0.6
+    ],
     [
      "step",
      0.2
@@ -62,8 +73,16 @@
    "cap": "Past the BIRDS. Past the CLOUDS.",
    "sfx": [
     [
+     "bird",
+     0.15
+    ],
+    [
+     "wings",
+     0.3
+    ],
+    [
      "whoosh",
-     0.6
+     0.7
     ]
    ]
   },
@@ -72,7 +91,19 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "At the top, an old man was FISHING.",
-   "hit": 1
+   "hit": 1,
+   "mus": "island",
+   "sfx": [
+    [
+     "splash",
+     0.5,
+     0.5
+    ],
+    [
+     "drip",
+     0.7
+    ]
+   ]
   },
   {
    "t": "But not for fish.",
@@ -87,8 +118,8 @@
    "cap": "For BALLOONS.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "squeak",
+     0.6
     ]
    ]
   },
@@ -97,7 +128,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Every balloon a kid ever let GO.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "shimmer",
+     0.4,
+     0.6
+    ]
+   ]
   },
   {
    "t": "What color was yours?",
@@ -118,12 +157,13 @@
    "cap": "He looked for a long TIME.",
    "sfx": [
     [
-     "pop",
+     "squeak",
      0.3
     ],
     [
      "pop",
-     0.6
+     0.6,
+     0.5
     ]
    ]
   },
@@ -131,7 +171,13 @@
    "t": "And he put the string in my hand.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "And he put the string in my HAND."
+   "cap": "And he put the string in my HAND.",
+   "sfx": [
+    [
+     "shimmer",
+     0.5
+    ]
+   ]
   }
  ]
 }

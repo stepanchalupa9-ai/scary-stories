@@ -16,10 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Our new teacher is a GOLDFISH.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.8
+     "bubbles",
+     0.1
+    ],
+    [
+     "splash",
+     0.75
     ]
    ]
   },
@@ -27,7 +32,13 @@
    "t": "He is very smart. For three seconds.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "He is very SMART. For three SECONDS."
+   "cap": "He is very SMART. For three SECONDS.",
+   "sfx": [
+    [
+     "bubble",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then he forgets.",
@@ -36,6 +47,10 @@
    "cap": "Then he FORGETS.",
    "sfx": [
     [
+     "bubble",
+     0.3
+    ],
+    [
      "pop",
      0.6
     ]
@@ -45,7 +60,18 @@
    "t": "Good morning, class!",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "bell",
+     0.05
+    ],
+    [
+     "bubble",
+     0.8,
+     0.5
+    ]
+   ]
   },
   {
    "t": "We never have homework.",
@@ -54,8 +80,9 @@
    "cap": "We never have HOMEWORK.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "kidscheer",
+     0.4,
+     0.7
     ]
    ]
   },
@@ -63,17 +90,24 @@
    "t": "Good morning, class!",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "bell",
+     0.05
+    ]
+   ]
   },
   {
    "t": "Then it was his birthday.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then it was his BIRTHDAY.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.7
+     "toyhorn",
+     0.6
     ]
    ]
   },
@@ -81,14 +115,36 @@
    "t": "We made a cake. We all sang.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "We made a CAKE. We all SANG."
+   "cap": "We made a CAKE. We all SANG.",
+   "sfx": [
+    [
+     "kidscheer",
+     0.5,
+     0.5
+    ],
+    [
+     "notes",
+     0.6
+    ]
+   ]
   },
   {
    "t": "He cried. Nobody ever did that.",
    "shot": "-",
    "gap": 0.45,
    "cap": "He CRIED. Nobody ever did THAT.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "drip",
+     0.2
+    ],
+    [
+     "bubble",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then he forgot.",
@@ -96,6 +152,10 @@
    "gap": 0.6,
    "cap": "Then he FORGOT.",
    "sfx": [
+    [
+     "bubble",
+     0.4
+    ],
     [
      "pop",
      0.6
@@ -106,13 +166,33 @@
    "t": "So we sang it again. And again.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So we sang it AGAIN. And AGAIN."
+   "cap": "So we sang it AGAIN. And AGAIN.",
+   "mus": "party",
+   "sfx": [
+    [
+     "toyhorn",
+     0.3
+    ],
+    [
+     "cheer",
+     0.6,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Every time was the first time.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Every time was the FIRST time."
+   "cap": "Every time was the FIRST time.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "shimmer",
+     0.4,
+     0.6
+    ]
+   ]
   }
  ]
 }

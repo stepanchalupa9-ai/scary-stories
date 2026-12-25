@@ -16,9 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this school, doors only open if you DANCE.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
+     "latch",
+     0.7
+    ],
+    [
+     "creak",
      0.8
     ]
    ]
@@ -30,8 +35,13 @@
    "cap": "A little SPIN for the classroom.",
    "sfx": [
     [
-     "whoosh",
-     0.4
+     "spin",
+     0.3
+    ],
+    [
+     "creak",
+     0.8,
+     0.6
     ]
    ]
   },
@@ -43,7 +53,11 @@
    "sfx": [
     [
      "whoosh",
-     0.4
+     0.2
+    ],
+    [
+     "whoosh",
+     0.6
     ]
    ]
   },
@@ -52,38 +66,58 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Our principal is AMAZING.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "slide",
+     0.2
+    ],
+    [
+     "cheer",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "But Leo never danced.",
    "shot": "-",
    "gap": 0.45,
    "cap": "But Leo never DANCED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad"
   },
   {
    "t": "He waited for somebody else.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "He waited for somebody ELSE."
+   "cap": "He waited for somebody ELSE.",
+   "sfx": [
+    [
+     "clock",
+     0.4
+    ],
+    [
+     "creak",
+     0.7,
+     0.5
+    ]
+   ]
   },
   {
    "t": "One day, he was late.",
    "shot": "-",
    "gap": 0.35,
    "cap": "One day, he was LATE.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "step",
-     0.3
+     "bell",
+     0.0
     ],
     [
-     "step",
-     0.5
-    ],
-    [
-     "step",
-     0.7
+     "run",
+     0.4
     ]
    ]
   },
@@ -92,17 +126,38 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "The hall was EMPTY.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
   },
   {
    "t": "So he danced. Like a washing machine.",
    "shot": "-",
    "gap": 0.4,
    "cap": "So he danced. Like a WASHING machine.",
+   "mus": "party",
    "sfx": [
     [
-     "stone",
-     0.6
+     "boing",
+     0.3
+    ],
+    [
+     "squeak",
+     0.5
+    ],
+    [
+     "shortrumble",
+     0.7,
+     0.5
     ]
    ]
   },
@@ -113,8 +168,12 @@
    "cap": "The door OPENED.",
    "sfx": [
     [
+     "latch",
+     0.3
+    ],
+    [
      "creak",
-     0.5
+     0.45
     ]
    ]
   },
@@ -123,13 +182,25 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "We saw EVERYTHING.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "crowdgasp",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Again!",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "cheer",
+     0.3
+    ]
+   ]
   }
  ]
 }

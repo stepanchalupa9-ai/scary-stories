@@ -17,10 +17,15 @@
    "gap": 0.35,
    "cap": "I can stop TIME. For ten SECONDS.",
    "hit": 1,
+   "mus": "space",
    "sfx": [
     [
-     "whoosh",
+     "switch",
      0.3
+    ],
+    [
+     "subdrop",
+     0.45
     ]
    ]
   },
@@ -31,8 +36,8 @@
    "cap": "But only ONCE a day.",
    "sfx": [
     [
-     "step",
-     0.6
+     "clock",
+     0.2
     ]
    ]
   },
@@ -41,10 +46,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "First, I stole a COOKIE.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "pop",
-     0.7
+     "crunch",
+     0.75
     ]
    ]
   },
@@ -53,7 +59,14 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Then I saw a kid drop his ICE CREAM.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "gasp",
+     0.5,
+     0.7
+    ]
+   ]
   },
   {
    "t": "Stop. And I caught it.",
@@ -61,10 +74,15 @@
    "gap": 0.35,
    "cap": "STOP. And I CAUGHT it.",
    "hit": 1,
+   "mus": "space",
    "sfx": [
     [
+     "subdrop",
+     0.0
+    ],
+    [
      "pop",
-     0.8
+     0.75
     ]
    ]
   },
@@ -73,9 +91,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So now I do it every DAY.",
+   "mus": "fun",
    "sfx": [
     [
-     "step",
+     "click",
+     0.3
+    ],
+    [
+     "ding",
+     0.7,
      0.6
     ]
    ]
@@ -87,16 +111,16 @@
    "cap": "A falling CAT. A lost BALLOON. An open SHOE.",
    "sfx": [
     [
-     "pop",
-     0.2
+     "meow",
+     0.15
     ],
     [
-     "pop",
+     "squeak",
      0.5
     ],
     [
-     "pop",
-     0.8
+     "zip",
+     0.85
     ]
    ]
   },
@@ -105,7 +129,8 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Nobody ever KNEW.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm"
   },
   {
    "t": "Then one day, I fell. Down the stairs.",
@@ -113,9 +138,14 @@
    "gap": 0.35,
    "cap": "Then one day, I FELL. Down the STAIRS.",
    "hit": 1,
+   "mus": "tense",
    "sfx": [
     [
-     "whoosh",
+     "slip",
+     0.3
+    ],
+    [
+     "faller",
      0.5
     ]
    ]
@@ -124,24 +154,43 @@
    "t": "And I had already used my seconds.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "And I had already used my SECONDS."
+   "cap": "And I had already used my SECONDS.",
+   "sfx": [
+    [
+     "denied",
+     0.5,
+     0.7
+    ]
+   ]
   },
   {
    "t": "I closed my eyes.",
    "shot": "-",
    "gap": 0.45,
    "cap": "I closed my EYES.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "heartbeat",
+     0.1
+    ]
+   ]
   },
   {
    "t": "And I landed on pillows.",
    "shot": "-",
    "gap": 0.35,
    "cap": "And I landed on PILLOWS.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
-     0.6
+     "thump",
+     0.5
+    ],
+    [
+     "shimmer",
+     0.65
     ]
    ]
   },
@@ -149,7 +198,18 @@
    "t": "I am not the only one.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "I am not the only ONE."
+   "cap": "I am not the only ONE.",
+   "sfx": [
+    [
+     "subdrop",
+     0.2,
+     0.5
+    ],
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
   }
  ]
 }

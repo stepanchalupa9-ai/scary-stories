@@ -16,7 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Mom said my FULL name.",
-   "hit": 1
+   "hit": 1,
+   "mus": "tense",
+   "sfx": [
+    [
+     "thunder",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Oliver James Peterson!",
@@ -27,6 +34,11 @@
     [
      "boom",
      0.1
+    ],
+    [
+     "glass",
+     0.6,
+     0.5
     ]
    ]
   },
@@ -35,13 +47,32 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "The BIRDS stopped. The CARS stopped.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "bird",
+     0.0,
+     0.6
+    ],
+    [
+     "skid",
+     0.55
+    ]
+   ]
   },
   {
    "t": "My friends looked at me. Good luck.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "My friends looked at me. Good LUCK."
+   "cap": "My friends looked at me. Good LUCK.",
+   "mus": "west",
+   "sfx": [
+    [
+     "churchbell",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "One of them gave me his helmet.",
@@ -50,8 +81,8 @@
    "cap": "One of them gave me his HELMET.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "clunk",
+     0.6
     ]
    ]
   },
@@ -68,6 +99,15 @@
     [
      "step",
      0.3
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "wind",
+     0.5,
+     0.5
     ]
    ]
   },
@@ -76,10 +116,11 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "I opened the DOOR.",
+   "mus": "tense",
    "sfx": [
     [
      "creak",
-     0.6
+     0.5
     ]
    ]
   },
@@ -88,7 +129,14 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "It was DARK.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "heartbeat",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Surprise!",
@@ -96,10 +144,19 @@
    "gap": 0.45,
    "cap": "SURPRISE!",
    "hit": 1,
+   "mus": "party",
    "sfx": [
     [
-     "pop",
-     0.5
+     "toyhorn",
+     0.3
+    ],
+    [
+     "confetti",
+     0.35
+    ],
+    [
+     "cheer",
+     0.4
     ]
    ]
   },
@@ -114,10 +171,15 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "And THEN she saw my room.",
+   "mus": "tense",
    "sfx": [
     [
-     "boom",
-     0.7
+     "skid",
+     0.0
+    ],
+    [
+     "thunder",
+     0.6
     ]
    ]
   }

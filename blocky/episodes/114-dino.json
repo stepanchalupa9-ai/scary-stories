@@ -16,9 +16,10 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I found an EGG. It OPENED.",
+   "mus": "magic",
    "sfx": [
     [
-     "knock",
+     "crackwood",
      0.5
     ],
     [
@@ -31,7 +32,8 @@
    "t": "Mama!",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "play"
   },
   {
    "t": "I am nine.",
@@ -46,8 +48,8 @@
    "cap": "First, he was this SMALL.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "squeak",
+     0.6
     ]
    ]
   },
@@ -59,7 +61,12 @@
    "sfx": [
     [
      "boom",
-     0.7
+     0.5
+    ],
+    [
+     "roar",
+     0.6,
+     0.6
     ]
    ]
   },
@@ -70,7 +77,11 @@
    "cap": "He still sits on my LAP.",
    "sfx": [
     [
-     "step",
+     "creak",
+     0.3
+    ],
+    [
+     "thud",
      0.6
     ]
    ]
@@ -80,7 +91,14 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "He is afraid of the DARK.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "whine",
+     0.3
+    ]
+   ]
   },
   {
    "t": "So he sleeps in my room. Most of him.",
@@ -89,8 +107,13 @@
    "cap": "So he sleeps in my ROOM. Most of HIM.",
    "sfx": [
     [
+     "snore",
+     0.5,
+     0.6
+    ],
+    [
      "creak",
-     0.8
+     0.7
     ]
    ]
   },
@@ -99,10 +122,11 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "At school, we had to draw our MOM.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.7
+     "pencil",
+     0.5
     ]
    ]
   },
@@ -111,7 +135,14 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "He drew ME.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "write",
+     0.3
+    ]
+   ]
   },
   {
    "t": "I was very green.",
@@ -121,7 +152,7 @@
    "sfx": [
     [
      "pop",
-     0.6
+     0.5
     ]
    ]
   },
@@ -129,7 +160,13 @@
    "t": "It's on our fridge now.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "It's on our FRIDGE now."
+   "cap": "It's on our FRIDGE now.",
+   "sfx": [
+    [
+     "click",
+     0.6
+    ]
+   ]
   }
  ]
 }

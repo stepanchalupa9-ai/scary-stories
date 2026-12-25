@@ -1,0 +1,128 @@
+{
+ "title": "He Won HIDE AND SEEK For 30 YEARS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "We played hide and seek. Nobody could find Ben.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "We played hide and seek.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We played hide and SEEK.",
+   "mus": "play",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody could find Ben.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody could find BEN.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "That was thirty years ago.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "That was thirty YEARS ago.",
+   "mus": "stop"
+  },
+  {
+   "t": "We got older. We got jobs.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We got older. We got JOBS.",
+   "mus": "play",
+   "sfx": [
+    [
+     "typing",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But every Sunday, we still look.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But every Sunday, we still LOOK.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Then they took down the old school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then they took down the old SCHOOL.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "boomreal",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Behind the curtain, there were two shoes.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Behind the curtain, there were two SHOES.",
+   "mus": "stop"
+  },
+  {
+   "t": "Ben?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "BEN?"
+  },
+  {
+   "t": "Did I win?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Did I WIN?",
+   "pitch": 2.0
+  },
+  {
+   "t": "Yes, Ben. You won.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Yes, Ben. You WON.",
+   "mus": "warm"
+  },
+  {
+   "t": "Okay. Now I count.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Okay. Now I count.",
+   "pitch": 2.0,
+   "mus": "fun"
+  },
+  {
+   "t": "And forty grown ups ran.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And forty grown ups RAN.",
+   "sfx": [
+    [
+     "run",
+     0.3
+    ],
+    [
+     "kidlaugh",
+     0.9,
+     0.6
+    ]
+   ]
+  }
+ ]
+}

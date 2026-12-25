@@ -1,7 +1,7 @@
 """Turns recorded voices into finished videos. Needs voices/NAME.mp3 + NAME.json (see clips.py).
-python3 blocky/produce.py make WORK NAME...   sound (-14 LUFS), word check, render (about 3 minutes each), technical check, small copy; finished parts are not made again
+python3 blocky/produce.py make WORK NAME...   sound (-14 LUFS), word check, render (about 5 minutes each), technical check, small copy; finished parts are not made again
 python3 blocky/produce.py host WORK NAME...   after LOOKING at WORK/c-NAME.jpg: puts WORK/rbx-NAME.mp4 on the media branch, checks it, updates voiced.txt and the plan
-A fresh machine needs only python3, node and ffmpeg: the Python packages go into WORK/venv."""
+A fresh machine needs only python3, node and ffmpeg: setup.sh installs the rest, the Python packages go into WORK/venv."""
 import json, os, re, subprocess as sp, sys
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); mode, W, names = sys.argv[1], os.path.abspath(sys.argv[2]), sys.argv[3:]; PY = W + '/venv/bin/python'
@@ -20,7 +20,7 @@ def loud(f, *k): t = sp.run(['ffmpeg', '-hide_banner', '-nostats', '-i', f, '-vn
 def sound(n):
     o = f'{W}/v2/{n}'
     if os.path.exists(o + '/ready'): return
-    os.makedirs(o, exist_ok=True); run(PY, '../short/sound.py', f'episodes/{n}.json', f'voices/{n}.json', o); m = o + '/mix.wav'
+    os.makedirs(o, exist_ok=True); run(PY, 'sound.py', f'episodes/{n}.json', f'voices/{n}.json', o); m = o + '/mix.wav'
     run('ffmpeg', '-y', '-v', 'error', '-i', m, '-af', f"volume={-14 - loud(m, 'I')[0]}dB,alimiter=limit=0.8:attack=2:release=60:level=false", '-ar', '44100', o + '/m2.wav'); os.replace(o + '/m2.wav', m); open(o + '/ready', 'w').close()
 def check(n):
     o, f = f'{W}/v2/{n}', f'{W}/rbx-{n}.mp4'; run('./check.sh', f, o, f'{W}/c-{n}.jpg'); p = run('ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,width,height:format=duration', '-of', 'csv=p=0', f).split(); i, k = loud(f, 'I', 'Peak'); h = open(o + '/heard').read()
@@ -30,8 +30,7 @@ def check(n):
 for n in names: assert all(os.path.exists(f'{H}/voices/{n}.{x}') for x in ('mp3', 'json')) and os.path.exists(f'{H}/episodes/{n}.js'), n + ': voice or episode is missing'
 if mode == 'make':
     os.makedirs(W + '/small', exist_ok=True)
-    if not os.path.exists(PY): run('python3', '-m', 'venv', W + '/venv'); run(PY, '-m', 'pip', 'install', '-q', 'numpy', 'scipy', 'faster-whisper')
-    if not os.path.isdir(H + '/node_modules/three'): run('npm', 'ci', '--silent')
+    run('./setup.sh', W)
     with ThreadPoolExecutor(3) as x: list(x.map(sound, names))
     todo = [f'episodes/{n}.json|{W}/v2/{n}/mix.wav|{W}/v2/{n}/heard' for n in names if not os.path.exists(f'{W}/v2/{n}/heard')]
     if todo: run(PY, '-c', HEAR, *todo)

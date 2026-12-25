@@ -1,0 +1,135 @@
+{
+ "title": "I Swallowed A SEED. Now I Have A TREE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I swallowed an apple seed. On Friday, I had a tree.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I swallowed an apple seed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I swallowed an apple SEED.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "gulp",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On Monday, I had a leaf.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Monday, I had a LEAF.",
+   "mus": "play",
+   "sfx": [
+    [
+     "pophigh",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "On Friday, I had a tree.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Friday, I had a TREE.",
+   "sfx": [
+    [
+     "grow",
+     0.4
+    ],
+    [
+     "leaves",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Now I can't go through doors.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now I can't go through DOORS.",
+   "sfx": [
+    [
+     "bonk",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Some birds moved in. They don't pay rent.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Some BIRDS moved in. They don't pay rent.",
+   "sfx": [
+    [
+     "bird",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "In summer, the whole class sat under me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In summer, the whole class sat under ME.",
+   "mus": "warm"
+  },
+  {
+   "t": "Everybody loved my apples.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody loved my APPLES.",
+   "mus": "party",
+   "sfx": [
+    [
+     "crunch",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then came autumn.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then came AUTUMN.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "leaves",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I looked in the mirror.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I looked in the MIRROR.",
+   "mus": "stop"
+  },
+  {
+   "t": "My dad took off his hat.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "My dad took off his HAT."
+  },
+  {
+   "t": "It happens to all of us.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "It happens to ALL of us.",
+   "pitch": -3.0,
+   "mus": "warm"
+  }
+ ]
+}

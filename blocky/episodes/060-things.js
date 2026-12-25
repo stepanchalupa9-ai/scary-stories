@@ -6,7 +6,7 @@ import { dog } from '../kit5.js';
 import { cast, lie } from '../kit8.js';
 import { front } from '../kit9.js';
 import { tv } from '../kit10.js';
-import { film, arm, arms, seat, den, bed, ball, floorlamp, plant, skateboard, clock } from '../kit11.js';
+import { film, arm, arms, seat, den, bed, ball, floorlamp, plant, skateboard, clock, nightview } from '../kit11.js';
 import { card, clipboard } from '../kit12.js';
 export const KEY = new Set(['TEN', 'ELEVEN', 'COUNTS', 'BED', 'BALL', 'LAMP', 'FINE', 'DOG', 'FLOOR', 'COUNTER', 'TIME', 'FRIEND']);
 export const UI = {};
@@ -26,7 +26,7 @@ export default L => {
   at(4, s, (t, u, m) => { w.base(t); const z = lerp(-5, .8, u); w.at(w.h, -.5, z).walk(t, 8, .6); w.pet(.55, z - 1.5 + Math.sin(t * 2) * .12, 0); w.dog.move(t); const k = u > .55; w.h.part.head.rotation.y = k ? .9 : 0; w.h.face(k ? 'wide' : 'open', k ? 1 : 0); cam(m, [.3, 2.5, 8.6], [.2, 2.4, 8], [0, 1.8, -1], [0, 1.8, .2], u); });
   at(5, D, (t, u, m) => { room(t); c.pet(.1, 2.9, 0); c.dog.head.rotation.z = Math.sin(t * 3) * .2; n11.visible = true; n11.position.set(.98, 0, 2.6); [N[4], N[7], N[8], tc, sk].forEach(q => q.visible = false); c.at(c.h, -.1, .6); c.h.face('scared'); arms(c.h, 2.5, -.55); cam(m, [.3, 3, 10.6], [.1, 2.6, 9.4], [0, 1.7, 1], [.05, 1.65, 1.2], ease(u * 1.6)); }, 1600);
   at(6, s, (t, u, m) => { w.base(t); bs.visible = true; const e = ease(u * 1.5); bs.position.set(.5, 0, lerp(-1.6, -2.4, e)); bs.rotation.y = .25; w.at(w.k, .55, -2.6, .2, 1.32 + Math.abs(Math.sin(t * 6)) * .8); arms(w.k, 2.8, .4); w.k.face('open'); w.at(w.h, -1.3, .6, .9); w.h.face(u > .5 ? 'smile' : 'blinkflat', 1); arm(w.h, 1, 2.3 + Math.sin(t * 7) * .3, .3); w.pet(-.35, 1.5, 1.2); cam(m, [.2, 2.9, 9.4], [0, 2.8, 8.6], [0, 1.9, -.6], [0, 1.9, -.6], u); });
-  const n = den(), q = add(n); dim(n, .2, 0x0a0f2a); n.glass.color.set(0x23306a); lamp(n, 0x9fb6ff, 34, 1.5, 6, 4, 18); lamp(n, 0xffc987, 9, -3, 2.6, 2.6, 9);
+  const n = den(), q = add(n); dim(n, .2, 0x0a0f2a); nightview(n); lamp(n, 0x9fb6ff, 34, 1.5, 6, 4, 18); lamp(n, 0xffc987, 9, -3, 2.6, 2.6, 9);
   at(7, n, (t, u, m) => { q.base(t); lie(q.h, -.55, 2.3, .28); q.h.face('blink'); q.h.part.head.rotation.y = .35; arm(q.h, 1, .1, 1.1); q.pet(.95, .35, -.25, -.42); q.dog.legs.forEach((l, i) => l.rotation.x = i % 2 ? -1.4 : 1.4); q.dog.head.rotation.set(.35 + Math.sin(t * 2) * .04, -.4, 0); q.dog.tail.rotation.set(-1.2, 0, 0); cam(m, [1, 6.2, 6.4], [.7, 5.4, 5.4], [0, .5, .4], [.1, .5, .3], u); }, 1500);
   at(8, F, (t, u, m) => { g.base(t); const k = u > .72; F.door.open(k ? ease((u - .72) * 5) : 0); g.man(t, .55, 1.9, PI * .93, '10', 'MAX'); arm(g.o, 1, 1.5 + (Math.abs(((t - f(8, .4)) * 5) % 1) < .4 && !k ? .25 : 0), 0); if (k) { g.at(g.h, -.35, -.02); g.h.face('scared', 1); } cam(m, [-1.6, 2.7, 8.8], [-1.1, 2.6, 8], [0, 2.2, .4], [0, 2.1, .3], u); });
   const men = (t, bend) => { room(t, { nobed: 1, bare: 1 }); [tc, sk, rb, ck, bl].forEach(o => o.visible = false); c.man(t, 1, .4, -.35, '10', '+ ?'); c.o.rotation.order = 'YXZ'; c.o.rotation.x = bend; c.pet(-.35, 1.7, .55); };

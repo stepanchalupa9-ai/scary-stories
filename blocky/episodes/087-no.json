@@ -15,7 +15,8 @@
    "t": "In this town, nobody can say no.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "In this town, nobody can say NO."
+   "cap": "In this town, nobody can say NO.",
+   "mus": "play"
   },
   {
    "t": "Do you want a cat? Yes.",
@@ -24,8 +25,8 @@
    "cap": "Do you want a CAT? YES.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "meow",
+     0.5
     ]
    ]
   },
@@ -36,12 +37,21 @@
    "cap": "I have ELEVEN cats.",
    "sfx": [
     [
-     "pop",
-     0.4
+     "meow",
+     0.2
     ],
     [
-     "pop",
+     "meow",
+     0.45
+    ],
+    [
+     "meow",
      0.7
+    ],
+    [
+     "purr",
+     0.8,
+     0.6
     ]
    ]
   },
@@ -52,8 +62,8 @@
    "cap": "Can I have your HOUSE? YES.",
    "sfx": [
     [
-     "boom",
-     0.7
+     "keys",
+     0.55
     ]
    ]
   },
@@ -62,14 +72,32 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "This man has FORTY houses now.",
-   "hit": 1
+   "hit": 1,
+   "mus": "march",
+   "sfx": [
+    [
+     "coins",
+     0.2
+    ],
+    [
+     "register",
+     0.7
+    ]
+   ]
   },
   {
    "t": "Then he asked a baby.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Then he asked a BABY.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "tense",
+   "sfx": [
+    [
+     "babytalk",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Can I have your cookie?",
@@ -82,20 +110,28 @@
    "shot": "-",
    "gap": 0.7,
    "cap": "NO.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop"
   },
   {
    "t": "Nobody could breathe.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Nobody could BREATHE.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "crowdgasp",
+     0.1
+    ]
+   ]
   },
   {
    "t": "Then we all tried it.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then we all TRIED it.",
+   "mus": "party",
    "sfx": [
     [
      "riser",
@@ -111,15 +147,20 @@
    "sfx": [
     [
      "pop",
-     0.1
+     0.05
     ],
     [
      "pop",
-     0.45
+     0.4
+    ],
+    [
+     "cheer",
+     0.6,
+     0.6
     ],
     [
      "pop",
-     0.8
+     0.75
     ]
    ]
   },
@@ -127,13 +168,26 @@
    "t": "It feels amazing.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "It feels AMAZING."
+   "cap": "It feels AMAZING.",
+   "sfx": [
+    [
+     "shimmer",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Do you want another cat?",
    "shot": "-",
    "gap": 0.55,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "play",
+   "sfx": [
+    [
+     "meow",
+     0.7
+    ]
+   ]
   },
   {
    "t": "Twelve.",
@@ -142,8 +196,8 @@
    "cap": "TWELVE.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "meow",
+     0.4
     ]
    ]
   }

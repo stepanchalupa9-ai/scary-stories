@@ -1,4 +1,4 @@
-import { T, HERO, LOOKS, M, cam, town, world, ground, tree, box, put, ease, lerp } from '../engine.js';
+import { T, HERO, LOOKS, M, cam, town, world, ground, tree, box, put, ease, lerp, setSky } from '../engine.js';
 import { fall, umbrella } from '../kit3.js';
 import { icecream } from '../kit8.js';
 import { sun } from '../kit9.js';
@@ -12,7 +12,7 @@ const H = { ...HERO, shirt: 0x2f6fc4, pants: 0x23252b, art: 1 }, G = { skin: 0xf
 export default L => {
   const { S, f, at, cut } = reel(L);
   const mk = s => { const c = troupe(s, { h: H, q: G, m: MY, a: LOOKS[0], b: LOOKS[1], d: LOOKS[3], e: LOOKS[4], w: LOOKS[6], g: LOOKS[5], c1: { ...LOOKS[2], shirt: 0xffd61f, pants: 0x4cc9f0, style: 5 }, c2: { ...LOOKS[2], skin: 0xffcc99, shirt: 0x2fd06a, pants: 0xff8c1a, style: 5 } }); clown(c.c1); clown(c.c2); sash(c.m, 0xe63946); const th = tophat(0x23252b, 0xffd61f); th.position.y = .66; c.m.part.head.add(th); c.um = c.add(umbrella(0xe63946)); c.tr = [...Array(8)].map(() => c.add(grp(orb(.075, M(0x6fc8ff, { emissive: 0x3b93dc, emissiveIntensity: .45 }), 0, 0, 0)))); return c; };
-  const grey = sc => { sc.background = new T.Color(0x9fb0c2); if (sc.fog) sc.fog.color.set(0x9fb0c2); if (sc.sun) sc.sun.intensity = 1; return sc; }, wet = (sc, col = 0x9fd0f5) => { const r = fall(sc, 420, [.045, .55, .045], col, 12, [16, 13, 15]); const o = sc.children.filter(q => q.isInstancedMesh); return (t, on = 1) => { r(t); o.forEach(q => { q.visible = !!on; }); }; };
+  const grey = sc => { setSky(sc, 'grey'); if (sc.fog) sc.fog.color.set(0x9fb0c2); if (sc.sun) sc.sun.intensity = 1; return sc; }, wet = (sc, col = 0x9fd0f5) => { const r = fall(sc, 420, [.045, .55, .045], col, 12, [16, 13, 15]); const o = sc.children.filter(q => q.isInstancedMesh); return (t, on = 1) => { r(t); o.forEach(q => { q.visible = !!on; }); }; };
   const tears = (c, t, x, y, z, k = 1) => c.tr.forEach((o, i) => { const q = (t * 1.5 + i / 8) % 1, d = i % 2 ? 1 : -1; c.show(o, x + d * (.13 + q * .3) * k, z + .32 * k, 0, y - q * q * 1.3 * k, k); });
   const g = grey(town()), C = mk(g), rn = wet(g), pd = [...Array(5)].map(() => { const o = new T.Mesh(new T.CylinderGeometry(.9, .9, .03, 30), M(0x8fb4d4, { roughness: .1 })); o.scale.z = .5; return C.add(o); }), puddles = () => pd.forEach((o, i) => C.show(o, [-1.9, 1.8, -.5, 2.4, -2.5][i], [2.4, 1.8, 3.2, -1.6, -1][i], 0, .09, 1));
   at(0, g, (t, u, m) => { C.base(t); rn(t, t > f(0, .22)); puddles(); act(C.q, .15, 1.6, 0, 'cry', { a: [1.95, -.55], y: Math.abs(wob(t, 9, .04)) }); tears(C, t, .15, 2.35, 1.6, .85); act(C.h, -1.3, .5, .3, u > .3 ? 'scared' : 'wide', { R: [1.9, .05], L: [.2, .1], l: 1 }); C.show(C.um, -.55, 1.1, 0, 3.3, .82); cam(m, [.3, 2.8, 9], [.1, 2.4, 7.6], [0, 2.5, 0], [0, 2.2, .3], ease(u * 1.2)); }, 1580);

@@ -1,0 +1,161 @@
+{
+ "title": "My Best Friend LAGS In REAL LIFE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My best friend lags. Not online. In real life.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My best friend lags.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My best friend LAGS.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "glitch",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "How are you?",
+   "shot": "-",
+   "gap": 1.1,
+   "cap": "How ARE you?"
+  },
+  {
+   "t": "Good!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "GOOD!",
+   "pitch": 3.0,
+   "sfx": [
+    [
+     "glitch",
+     0.0,
+     0.6
+    ],
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "I threw him the ball on Monday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I threw him the ball on MONDAY.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He caught it on Tuesday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He caught it on TUESDAY.",
+   "sfx": [
+    [
+     "glitch",
+     0.3
+    ],
+    [
+     "clap",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He laughs at jokes from last week.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He laughs at jokes from last WEEK.",
+   "sfx": [
+    [
+     "giggle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Then dad got a new job. Far away.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then dad got a new job. Far AWAY.",
+   "mus": "sad"
+  },
+  {
+   "t": "I'm moving, I told him.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I'm MOVING, I told him."
+  },
+  {
+   "t": "He just smiled.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He just SMILED."
+  },
+  {
+   "t": "So I got in the car.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I got in the CAR.",
+   "sfx": [
+    [
+     "slam",
+     0.9
+    ],
+    [
+     "engine",
+     1.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One street. Two streets.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One street. Two STREETS."
+  },
+  {
+   "t": "And then, it arrived.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And then, it ARRIVED.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "glitch",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Wait!",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "WAIT!",
+   "pitch": 3.0,
+   "mus": "epic",
+   "sfx": [
+    [
+     "run",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

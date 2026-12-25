@@ -1,0 +1,139 @@
+{
+ "title": "The SUN Follows This BOY Everywhere... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The sun follows this boy everywhere he goes.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The sun follows this boy everywhere.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The SUN follows this boy everywhere.",
+   "mus": "magic"
+  },
+  {
+   "t": "When it rains, we all stand next to Sam.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When it rains, we all stand next to SAM.",
+   "mus": "play",
+   "amb": "rain"
+  },
+  {
+   "t": "In winter, he is very popular.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In winter, he is very POPULAR.",
+   "mus": "fun"
+  },
+  {
+   "t": "But for Sam, it never gets dark.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But for Sam, it never gets DARK.",
+   "mus": "sad"
+  },
+  {
+   "t": "He sleeps with a bucket on his head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He sleeps with a BUCKET on his head.",
+   "sfx": [
+    [
+     "bonk",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "What are stars, he asked me?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "What are STARS, he asked me?"
+  },
+  {
+   "t": "How do you explain a star?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "How do you explain a STAR?"
+  },
+  {
+   "t": "So we got all our blankets.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we got all our BLANKETS.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "cloth",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The whole town sewed them together.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The whole town SEWED them together.",
+   "mus": "epic"
+  },
+  {
+   "t": "We held it over Sam. And it was dark.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We held it over Sam. And it was DARK.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "bigwhoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Then I poked some holes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I poked some HOLES.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "pophigh",
+     0.4
+    ],
+    [
+     "pophigh",
+     0.6
+    ],
+    [
+     "pophigh",
+     0.75
+    ],
+    [
+     "pophigh",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Oh, said Sam.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "OH, said Sam.",
+   "sfx": [
+    [
+     "shimmer",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

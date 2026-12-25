@@ -17,10 +17,15 @@
    "gap": 0.35,
    "cap": "My HOMEWORK ate my DOG.",
    "hit": 1,
+   "mus": "epic",
    "sfx": [
     [
-     "pop",
-     0.8
+     "growl",
+     0.2
+    ],
+    [
+     "gulp",
+     0.75
     ]
    ]
   },
@@ -28,14 +33,21 @@
    "t": "That's not how it goes.",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "stop"
   },
   {
    "t": "So I brought it to school.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So I brought it to SCHOOL.",
+   "mus": "sneaky",
    "sfx": [
+    [
+     "growl",
+     0.3,
+     0.6
+    ],
     [
      "step",
      0.4
@@ -53,11 +65,11 @@
    "cap": "It ate the CHALK. It ate a CHAIR.",
    "sfx": [
     [
-     "pop",
+     "crunch",
      0.35
     ],
     [
-     "pop",
+     "crackwood",
      0.85
     ]
    ]
@@ -69,8 +81,8 @@
    "cap": "It ate the teacher's HAT.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "gulp",
+     0.65
     ]
    ]
   },
@@ -79,7 +91,14 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Nobody MOVED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "tense",
+   "sfx": [
+    [
+     "heartbeat",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Then a girl went closer.",
@@ -102,13 +121,25 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "It's just hungry. Nobody ever DID it.",
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "warm"
   },
   {
    "t": "So we did the math.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So we did the MATH."
+   "cap": "So we did the MATH.",
+   "mus": "march",
+   "sfx": [
+    [
+     "pencil",
+     0.2
+    ],
+    [
+     "write",
+     0.5
+    ]
+   ]
   },
   {
    "t": "All forty pages.",
@@ -117,8 +148,17 @@
    "cap": "All FORTY pages.",
    "sfx": [
     [
-     "pop",
-     0.4
+     "page",
+     0.2
+    ],
+    [
+     "page",
+     0.5
+    ],
+    [
+     "success",
+     0.75,
+     0.7
     ]
    ]
   },
@@ -127,14 +167,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "It BURPED. And out came the DOG.",
+   "mus": "party",
    "sfx": [
     [
-     "boom",
+     "burp",
      0.15
     ],
     [
      "pop",
-     0.8
+     0.7
+    ],
+    [
+     "bark",
+     0.85
     ]
    ]
   },
@@ -142,7 +187,17 @@
    "t": "He can do fractions now.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "He can do FRACTIONS now."
+   "cap": "He can do FRACTIONS now.",
+   "sfx": [
+    [
+     "chalk",
+     0.3
+    ],
+    [
+     "bark",
+     0.75
+    ]
+   ]
   }
  ]
 }

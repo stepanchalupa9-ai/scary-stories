@@ -1,0 +1,332 @@
+# Where the sounds come from
+
+Everything here is CC0 (public domain dedication): free to use, no credit needed. Credits anyway:
+
+- `pop.ogg` sfx-kit by wyzowl, CC0: pop-large-in
+- `pop1.ogg` sfx-kit by wyzowl, CC0: pop-medium-in
+- `pop2.ogg` sfx-kit by wyzowl, CC0: pop-large-bubble
+- `pop3.ogg` sfx-kit by wyzowl, CC0: pop-medium-bubble
+- `pophigh.ogg` sfx-kit by wyzowl, CC0: pop-small-in
+- `pophigh1.ogg` sfx-kit by wyzowl, CC0: pop-small-bubble
+- `popout.ogg` sfx-kit by wyzowl, CC0: pop-large-out
+- `popout1.ogg` sfx-kit by wyzowl, CC0: pop-medium-out
+- `bubbles.ogg` sfx-kit by wyzowl, CC0: pop-large-bubble
+- `boom.ogg` sfx-kit by wyzowl, CC0: impact-deep-hard + bass-sub-drop-short
+- `boom1.ogg` sfx-kit by wyzowl, CC0: impact-deep-firm + bass-808-short
+- `hit.ogg` sfx-kit by wyzowl, CC0: impact-deep-hard + bass-808-medium + whoosh-fast-hard
+- `hit1.ogg` sfx-kit by wyzowl, CC0: impact-deep-firm + bass-808-medium
+- `bighit.ogg` sfx-kit by wyzowl, CC0: impact-deep-hard + bass-808-long + appear-burst
+- `subdrop.ogg` sfx-kit by wyzowl, CC0: bass-sub-drop-medium
+- `rumble.ogg` sfx-kit by wyzowl, CC0: bass-rumble-medium
+- `shortrumble.ogg` sfx-kit by wyzowl, CC0: bass-rumble-short
+- `whoosh.ogg` sfx-kit by wyzowl, CC0: whoosh-medium-medium
+- `whoosh1.ogg` sfx-kit by wyzowl, CC0: whoosh-medium-soft
+- `whoosh2.ogg` sfx-kit by wyzowl, CC0: whoosh-medium-hard
+- `whip.ogg` sfx-kit by wyzowl, CC0: whoosh-fast-hard
+- `whip1.ogg` sfx-kit by wyzowl, CC0: whoosh-fast-medium
+- `bigwhoosh.ogg` sfx-kit by wyzowl, CC0: whoosh-slow-hard
+- `bigwhoosh1.ogg` sfx-kit by wyzowl, CC0: whoosh-slow-medium
+- `riser.ogg` sfx-kit by wyzowl, CC0: riser-1s-soft
+- `riser1.ogg` sfx-kit by wyzowl, CC0: riser-1s-strong
+- `riser2.ogg` sfx-kit by wyzowl, CC0: riser-2s-soft
+- `faller.ogg` sfx-kit by wyzowl, CC0: faller-1s-soft
+- `suck.ogg` sfx-kit by wyzowl, CC0: reverse-whoosh-medium-strong
+- `grow.ogg` sfx-kit by wyzowl, CC0: move-zoom-in
+- `shrink.ogg` sfx-kit by wyzowl, CC0: move-zoom-out
+- `boing.ogg` sfx-kit by wyzowl, CC0: move-spring
+- `bounce.ogg` sfx-kit by wyzowl, CC0: move-bounce
+- `spin.ogg` sfx-kit by wyzowl, CC0: move-spin
+- `poof.ogg` sfx-kit by wyzowl, CC0: appear-poof
+- `magic.ogg` sfx-kit by wyzowl, CC0: appear-materialise
+- `burst.ogg` sfx-kit by wyzowl, CC0: appear-burst
+- `flip.ogg` sfx-kit by wyzowl, CC0: appear-flip-quick
+- `flip1.ogg` sfx-kit by wyzowl, CC0: appear-flip-slow
+- `sparkle.ogg` sfx-kit by wyzowl, CC0: shimmer-medium-sparkle
+- `sparkle1.ogg` sfx-kit by wyzowl, CC0: shimmer-medium-bright
+- `shimmer.ogg` sfx-kit by wyzowl, CC0: shimmer-long-soft
+- `ding.ogg` sfx-kit by wyzowl, CC0: tone-ding-high
+- `ding1.ogg` sfx-kit by wyzowl, CC0: tone-ding-mid
+- `dinglow.ogg` sfx-kit by wyzowl, CC0: tone-ding-low
+- `success.ogg` sfx-kit by wyzowl, CC0: notification-success-flourish
+- `tada.ogg` sfx-kit by wyzowl, CC0: notification-success-fanfare
+- `fail.ogg` sfx-kit by wyzowl, CC0: notification-failure-deflate
+- `wah.ogg` sfx-kit by wyzowl, CC0: notification-failure-wobble
+- `denied.ogg` sfx-kit by wyzowl, CC0: digital-denied
+- `playsting.ogg` sfx-kit by wyzowl, CC0: sting-playful-short
+- `marimbasting.ogg` sfx-kit by wyzowl, CC0: sting-warm-short
+- `confetti.ogg` sfx-kit by wyzowl, CC0: celebration-popper
+- `confetti1.ogg` sfx-kit by wyzowl, CC0: celebration-confetti
+- `firework.ogg` sfx-kit by wyzowl, CC0: celebration-fireworks
+- `smallapplause.ogg` sfx-kit by wyzowl, CC0: celebration-applause-small
+- `bigapplause.ogg` sfx-kit by wyzowl, CC0: celebration-applause-big
+- `thump.ogg` sfx-kit by wyzowl, CC0: impact-heavy-soft
+- `thump1.ogg` sfx-kit by wyzowl, CC0: impact-medium-soft
+- `clunk.ogg` sfx-kit by wyzowl, CC0: impact-heavy-firm
+- `clunk1.ogg` sfx-kit by wyzowl, CC0: impact-medium-firm
+- `tap.ogg` sfx-kit by wyzowl, CC0: impact-light-firm
+- `tap1.ogg` sfx-kit by wyzowl, CC0: impact-light-soft
+- `bonk.ogg` sfx-kit by wyzowl, CC0: impact-heavy-hard + move-spring
+- `slide.ogg` sfx-kit by wyzowl, CC0: foley-wood-slide
+- `cloth.ogg` sfx-kit by wyzowl, CC0: foley-fabric-slide
+- `cloth1.ogg` sfx-kit by wyzowl, CC0: foley-fabric-touch
+- `page.ogg` sfx-kit by wyzowl, CC0: props-page-turn
+- `bookclose.ogg` sfx-kit by wyzowl, CC0: props-book-close
+- `box.ogg` sfx-kit by wyzowl, CC0: props-box-open
+- `tape.ogg` sfx-kit by wyzowl, CC0: props-tape
+- `shopbell.ogg` sfx-kit by wyzowl, CC0: props-shop-bell
+- `dingdong.ogg` sfx-kit by wyzowl, CC0: props-doorbell
+- `snip.ogg` sfx-kit by wyzowl, CC0: props-scissors
+- `zip.ogg` sfx-kit by wyzowl, CC0: props-zip
+- `plop.ogg` sfx-kit by wyzowl, CC0: props-splash
+- `drop.ogg` sfx-kit by wyzowl, CC0: props-drip
+- `shutter.ogg` sfx-kit by wyzowl, CC0: mechanical-shutter-heavy
+- `shutter1.ogg` sfx-kit by wyzowl, CC0: mechanical-shutter-light
+- `latch.ogg` sfx-kit by wyzowl, CC0: mechanical-latch-heavy
+- `lock.ogg` sfx-kit by wyzowl, CC0: mechanical-lock-heavy
+- `ratchet.ogg` sfx-kit by wyzowl, CC0: mechanical-ratchet-heavy
+- `switch.ogg` sfx-kit by wyzowl, CC0: mechanical-switch-heavy
+- `click.ogg` sfx-kit by wyzowl, CC0: mechanical-switch-light
+- `click1.ogg` sfx-kit by wyzowl, CC0: click-tap-firm
+- `coinkit.ogg` sfx-kit by wyzowl, CC0: money-coin-drop
+- `coins.ogg` sfx-kit by wyzowl, CC0: money-coins-pour
+- `coins1.ogg` sfx-kit by wyzowl, CC0: money-coin-stack
+- `register.ogg` sfx-kit by wyzowl, CC0: money-register
+- `notes.ogg` sfx-kit by wyzowl, CC0: money-notes
+- `beep.ogg` sfx-kit by wyzowl, CC0: money-card-tap
+- `phonering.ogg` sfx-kit by wyzowl, CC0: phone-ring-classic
+- `phonebuzz.ogg` sfx-kit by wyzowl, CC0: phone-vibrate-table
+- `message.ogg` sfx-kit by wyzowl, CC0: notification-message-in-clear
+- `alarmclock.ogg` sfx-kit by wyzowl, CC0: time-alarm
+- `clock.ogg` sfx-kit by wyzowl, CC0: time-clock
+- `fastclock.ogg` sfx-kit by wyzowl, CC0: time-clock-fast
+- `countdown.ogg` sfx-kit by wyzowl, CC0: time-countdown
+- `timer.ogg` sfx-kit by wyzowl, CC0: time-timer
+- `powerup.ogg` sfx-kit by wyzowl, CC0: digital-power-up
+- `powerdown.ogg` sfx-kit by wyzowl, CC0: digital-power-down
+- `glitch.ogg` sfx-kit by wyzowl, CC0: digital-glitch-clear
+- `scan.ogg` sfx-kit by wyzowl, CC0: digital-scan-clear
+- `static.ogg` sfx-kit by wyzowl, CC0: digital-static
+- `radio.ogg` sfx-kit by wyzowl, CC0: digital-radio
+- `compute.ogg` sfx-kit by wyzowl, CC0: digital-process-clear
+- `scramble.ogg` sfx-kit by wyzowl, CC0: digital-scramble
+- `breach.ogg` sfx-kit by wyzowl, CC0: digital-breach
+- `countup.ogg` sfx-kit by wyzowl, CC0: data-countup-short
+- `chalk.ogg` sfx-kit by wyzowl, CC0: writing-chalk-write
+- `pencil.ogg` sfx-kit by wyzowl, CC0: writing-pencil-write
+- `marker.ogg` sfx-kit by wyzowl, CC0: writing-marker-write
+- `pen.ogg` sfx-kit by wyzowl, CC0: writing-pen-write
+- `typing.ogg` sfx-kit by wyzowl, CC0: keyboard-typing-quick-medium
+- `sigh_synth.ogg` sfx-kit by wyzowl, CC0: faller-1s-soft
+- `alarm.ogg` freesound.org/s/119523 "House_alarm clock_loud.aif" by vrodge, CC0
+- `alarm1.ogg` freesound.org/s/132340 "Old alarm clock (ticking and ringing)" by PlayPauseAndRewind, CC0
+- `applause.ogg` freesound.org/s/196098 "Applause, polite, short, echoey space 3" by peridactyloptrix, CC0
+- `applause1.ogg` freesound.org/s/108511 "Applause_2.wav" by BugInTheSYS, CC0
+- `babycry.ogg` freesound.org/s/240372 "baby cry.mp3" by mariiao2, CC0
+- `babycry1.ogg` freesound.org/s/371303 "C1_baby_crying.mp3" by Iamgiorgio, CC0
+- `babylaugh.ogg` freesound.org/s/260774 "Baby laughs.wav" by iccleste, CC0
+- `babylaugh1.ogg` freesound.org/s/60606 "Babylach.wav" by zeshoog, CC0
+- `babytalk.ogg` freesound.org/s/416647 "Baby Gibberish 9.wav" by FunWithSound, CC0
+- `babytalk1.ogg` freesound.org/s/416646 "Baby Gibberish 8.wav" by FunWithSound, CC0
+- `balloonpop.ogg` freesound.org/s/403570 "Balloon_Pop.wav" by LamaMakesMusic, CC0
+- `balloonpop1.ogg` freesound.org/s/324533 "Pop Balloon 7.wav" by Adam_N, CC0
+- `bark.ogg` freesound.org/s/396307 "Dog play.WAV" by Cribbler, CC0
+- `bark1.ogg` freesound.org/s/351876 "Small dog.wav" by apolloaiello, CC0
+- `bee.ogg` freesound.org/s/352075 "House Fly, Take Of, Fly By" by Kinoton, CC0
+- `bell.ogg` freesound.org/s/10430 "gbell_7-2_pp.aif" by batchku, CC0
+- `bikebell.ogg` freesound.org/s/383593 "bicycle-bell_04.wav" by newagesoup, CC0
+- `bikebell1.ogg` freesound.org/s/383630 "bicycle-bell_15.wav" by newagesoup, CC0
+- `bird.ogg` freesound.org/s/122618 "Chaffinch (ziablik)" by urupin, CC0
+- `bird1.ogg` freesound.org/s/152722 "Bird-Cry-Spooky6.aif" by timgormly, CC0
+- `blowout.ogg` freesound.org/s/406643 "Blowing Out Candle_harsh.wav" by tlcolbe, CC0
+- `boat.ogg` freesound.org/s/253580 "Ship Buzz.wav" by P3PP3R, CC0
+- `boomreal.ogg` freesound.org/s/132929 "Explosion and Rubble/Debris" by CkSned, CC0
+- `boomreal1.ogg` freesound.org/s/220062 "Explosion004.wav" by klangfabrik, CC0
+- `bounceball.ogg` freesound.org/s/381410 "Outdoor Basketball Shot.wav" by fattirewhitey, CC0
+- `bubble.ogg` freesound.org/s/420869 "bubbles in glass cup 2.wav" by swordofkings128, CC0
+- `bubble1.ogg` freesound.org/s/395280 "water bubbles" by Sejebel, CC0
+- `burp.ogg` freesound.org/s/12730 "Burp.wav" by Pingel, CC0
+- `burp1.ogg` freesound.org/s/114585 "Burp.aif" by soundclown, CC0
+- `bus.ogg` freesound.org/s/133050 "OLD Trolleybus doors.wav" by temawas, CC0
+- `camera.ogg` freesound.org/s/116609 "MrM_OldShutter_Nikon2020.wav" by mrmccormack, CC0
+- `camera1.ogg` freesound.org/s/118201 "Canon 60D Shutter.aif" by MegaPenguin13, CC0
+- `carpass.ogg` freesound.org/s/233465 "Car by Med Smart Car DonFX.wav" by Donmann, CC0
+- `chain.ogg` freesound.org/s/386172 "Chain pulley 750kg - Pulled up 1 short" by ldezem, CC0
+- `chatter.ogg` freesound.org/s/222993 "People (talking).wav" by ZyryTSounds, CC0
+- `cheer.ogg` freesound.org/s/139971 "Crowd.Yay.Applause.25ppl.Medium.wav" by jessepash, CC0
+- `cheer1.ogg` freesound.org/s/139973 "Crowd.Yay.Applause.25ppl.Long.wav" by jessepash, CC0
+- `chicken.ogg` freesound.org/s/155145 "chicken-clucking-shortened.mp3" by sampa.sp.br, CC0
+- `chicken1.ogg` freesound.org/s/232495 "Polish hen cackling.wav" by eksaa, CC0
+- `chime.ogg` freesound.org/s/347684 "chimes.mp3" by Atkom, CC0
+- `churchbell.ogg` freesound.org/s/159166 "Churches of Ohrid 2.wav" by cms4f, CC0
+- `clap.ogg` freesound.org/s/146353 "clap.wav" by Sound1A, CC0
+- `clink.ogg` freesound.org/s/344712 "Glass_rubbing_cups.wav" by Jamitch2, CC0
+- `clink1.ogg` freesound.org/s/118199 "Bottles Clinking.aif" by MegaPenguin13, CC0
+- `coin.ogg` freesound.org/s/108530 "Coins Dropped and Pickedup on TabletopX4.wav" by jfreem3, CC0
+- `coin1.ogg` freesound.org/s/341419 "COINS IN A GLASS 20.wav" by stebbi30000@gmail.com, CC0
+- `cough.ogg` freesound.org/s/154766 "Man Coughing.wav" by jpkweli, CC0
+- `cough1.ogg` freesound.org/s/148224 "cough2" by skxr, CC0
+- `cow.ogg` freesound.org/s/233127 "Cow - Moo 4 - 96kHz.wav" by JarredGibb, CC0
+- `cow1.ogg` freesound.org/s/233133 "Cow - Moo 6 - 96kHz.wav" by JarredGibb, CC0
+- `crackwood.ogg` freesound.org/s/109359 "wood breaking.aiff" by SoundCollectah, CC0
+- `crackwood1.ogg` freesound.org/s/119452 "Ice Cube Tray Crack.wav" by lmbubec, CC0
+- `creak.ogg` freesound.org/s/216879 "squeaky wooden door solid close.wav" by CastIronCarousel, CC0
+- `creak1.ogg` freesound.org/s/335956 "marker-whiteboard-squeak01" by newagesoup, CC0
+- `crickets.ogg` freesound.org/s/112339 "6_27_07 cricket 1.mp3" by alyceobvious, CC0
+- `crow.ogg` freesound.org/s/361470 "Crow Caw" by josepharaoh99, CC0
+- `crow1.ogg` freesound.org/s/54973 "crow1.wav" by davidworksonline, CC0
+- `crowdgasp.ogg` freesound.org/s/324895 "Crowd gasp.wav" by Adam_N, CC0
+- `crowdgasp1.ogg` freesound.org/s/232472 "surprised gasps.wav" by Reitanna, CC0
+- `crowdlaugh.ogg` freesound.org/s/324894 "Crowd laugh.wav" by Adam_N, CC0
+- `crowdlaugh1.ogg` freesound.org/s/337795 "Small Group Laughter" by mrmunk, CC0
+- `crunch.ogg` freesound.org/s/144166 "crisp crunch 2.wav" by lolamadeus, CC0
+- `crunch1.ogg` freesound.org/s/412768 "Eating_Crunchy.mp3" by ohnobones, CC0
+- `cry.ogg` freesound.org/s/143919 "Asher.aif" by Snapalicious32, CC0
+- `cupboard.ogg` freesound.org/s/402142 "opening-closing-cupboard_2.wav" by Mickael_Leroi, CC0
+- `cymbal.ogg` freesound.org/s/104212 "CRASH Paiste Pst5 17'' left PF.wav" by minorr, CC0
+- `dig.ogg` freesound.org/s/422630 "Steps on snow passing by" by Aurelon, CC0
+- `doorbell.ogg` freesound.org/s/203943 "DoorBell2.wav" by FrogPrince79, CC0
+- `doorbell1.ogg` freesound.org/s/331569 "Bell2.wav" by pac007, CC0
+- `drill.ogg` freesound.org/s/377525 "Driller.wav" by 13FPanska_Machacova_Petra, CC0
+- `drip.ogg` freesound.org/s/335749 "small_water_droplets.wav" by j1987, CC0
+- `drumroll.ogg` freesound.org/s/424927 "Drum Roll, Please!" by HoBoTrails, CC0
+- `elevator.ogg` freesound.org/s/257902 "elevator door close 3" by Yoyodaman234, CC0
+- `engine.ogg` freesound.org/s/432638 "Starting and revving a 74 Corvette.mp3" by DigPro120, CC0
+- `engine1.ogg` freesound.org/s/119774 "Motorcycle Start Engine.wav" by spenceomatic, CC0
+- `fanfare.ogg` freesound.org/s/413204 "Clean Trumpet Fanfare with Wobble.mp3" by joepayne, CC0
+- `fire.ogg` freesound.org/s/158476 "fire burning.mp3" by SoundCollectah, CC0
+- `flush.ogg` freesound.org/s/128746 "Toilet_Flush_short_1.wav" by 1pjladd2, CC0
+- `frog.ogg` freesound.org/s/149092 "Frogs" by lepolainyann, CC0
+- `fry.ogg` freesound.org/s/165431 "frying haloumis.mp3" by sotterbeck, CC0
+- `gasp.ogg` freesound.org/s/232472 "surprised gasps.wav" by Reitanna, CC0
+- `gasp1.ogg` freesound.org/s/344416 "Male Gasp 3.wav" by jawbutch, CC0
+- `gasp2.ogg` freesound.org/s/232263 "Gasp!" by ZerOcarina, CC0
+- `giggle.ogg` freesound.org/s/135387 "child laughing.wav" by ashjenx, CC0
+- `giggle1.ogg` freesound.org/s/119450 "Girl Laugh.wav" by lmbubec, CC0
+- `glass.ogg` freesound.org/s/112213 "Window breaking.MP3" by m1a2t3z4, CC0
+- `gong.ogg` freesound.org/s/245879 "gong whirl distant.wav" by thma, CC0
+- `growl.ogg` freesound.org/s/401820 "dog_growling_mono_4824.wav" by Mystikuum, CC0
+- `gull.ogg` freesound.org/s/207131 "Seagulls_Circling.wav" by ahill86, CC0
+- `gulp.ogg` freesound.org/s/422263 "Drinking water from a glass" by seenms, CC0
+- `gulp1.ogg` freesound.org/s/271456 "Drinking.wav" by bdunis4, CC0
+- `hammer.ogg` freesound.org/s/180135 "hammering (3).flac" by toiletrolltube, CC0
+- `hammer1.ogg` freesound.org/s/262000 "Hammer.aif" by olliehahn12, CC0
+- `heli.ogg` freesound.org/s/162367 "Various Helicopter Loops" by qubodup, CC0
+- `hiccup.ogg` freesound.org/s/38615 "hiccups.wav" by UncleSigmund, CC0
+- `hornreal.ogg` freesound.org/s/125520 "car-horn.wav" by krissyeliot, CC0
+- `hornreal1.ogg` freesound.org/s/423990 "Car horn beep beep two beeps honk honk" by AmishRob, CC0
+- `horse.ogg` freesound.org/s/149024 "Horse_Whinny.wav" by foxen10, CC0
+- `howl.ogg` freesound.org/s/378334 "Howling wolves" by Kingcornz, CC0
+- `ice.ogg` freesound.org/s/119452 "Ice Cube Tray Crack.wav" by lmbubec, CC0
+- `jet.ogg` freesound.org/s/219466 "Jet Takeoff 1.WAV" by bigpickle51, CC0
+- `kettle.ogg` freesound.org/s/137229 "Boiling water.wav" by xenognosis, CC0
+- `keys.ogg` freesound.org/s/138043 "Keys_Jingling_from_beltloop.wav" by daboy291, CC0
+- `kidlaugh.ogg` freesound.org/s/184616 "Young Female Child Laughing" by kim.headlee, CC0
+- `kidlaugh1.ogg` freesound.org/s/388407 "Baby Giggles.wav" by amccoy711, CC0
+- `kidscheer.ogg` freesound.org/s/353923 "yay.wav" by dr_skitz, CC0
+- `kisses.ogg` freesound.org/s/234975 "baby talk- kisses.wav" by Reitanna, CC0
+- `knock.ogg` freesound.org/s/104000 "Wood_Knocks_3.aif" by RutgerMuller, CC0
+- `knock1.ogg` freesound.org/s/243786 "Nice, simple knock on door" by ndhfilms, CC0
+- `laugh.ogg` freesound.org/s/118487 "FemaleLaughing.wav" by morningfrost, CC0
+- `leaves.ogg` freesound.org/s/368453 "LeavesRustling.mp3" by SierraHWills, CC0
+- `madlaugh.ogg` freesound.org/s/148915 "Crazy old man laugh.wav" by Cavernstones, CC0
+- `magicwand.ogg` freesound.org/s/429525 "magical sound effect.mp3" by reasanka, CC0
+- `meow.ogg` freesound.org/s/110010 "cat meow II" by tuberatanka, CC0
+- `meow1.ogg` freesound.org/s/118522 "meow.wav" by UncleSigmund, CC0
+- `metal.ogg` freesound.org/s/319529 "metal-hammer-hit-01.wav" by Vehicle, CC0
+- `open.ogg` freesound.org/s/333249 "Door Open:Close, Weather Stripping.wav" by Barnface, CC0
+- `owl.ogg` freesound.org/s/415153 "Owl Hooting.mp3" by howebzar, CC0
+- `pant.ogg` freesound.org/s/220901 "Dog Panting and Barking.mp3" by rhostik, CC0
+- `paper.ogg` freesound.org/s/180738 "crumpling_paper.wav" by mohomran, CC0
+- `paper1.ogg` freesound.org/s/181908 "Paper Crumple.wav" by CapsLok, CC0
+- `parrot.ogg` freesound.org/s/352609 "budgies .MP3" by macdaddyno1, CC0
+- `phone.ogg` freesound.org/s/106744 "80s_car_phone1.wav" by nixsound, CC0
+- `pig.ogg` freesound.org/s/130783 "pig.wav" by killerpig, CC0
+- `plane.ogg` freesound.org/s/251962 "Jet Plane 6 (cleanest recording)" by cliftonmcarlson, CC0
+- `plate.ogg` freesound.org/s/202009 "pan hit7.wav" by ryancacophony, CC0
+- `plate1.ogg` freesound.org/s/164579 "Pan impact 6.wav" by Adam_N, CC0
+- `pour.ogg` freesound.org/s/382911 "Pouring Drink Sound Effect by Rea.mp3" by reasanka, CC0
+- `printer.ogg` freesound.org/s/143290 "printer.wav" by jwestbury, CC0
+- `purr.ogg` freesound.org/s/254080 "Cat Purr.wav" by CapsLok, CC0
+- `quack.ogg` freesound.org/s/233103 "Duck - Chatter 1 - 96kHz.wav" by JarredGibb, CC0
+- `rain.ogg` freesound.org/s/118514 "VC_Rain_01.mp3" by thefsoundman, CC0
+- `roar.ogg` freesound.org/s/270383 "lion_growls.wav" by stratcat322, CC0
+- `rooster.ogg` freesound.org/s/391313 "Rooster Crowing_27112016 [Processed]" by cabled_mess, CC0
+- `rubberduck.ogg` freesound.org/s/11571 "squeak duck7.WAV" by samplecat, CC0
+- `rubberduck1.ogg` freesound.org/s/11567 "squeak duck3.WAV" by samplecat, CC0
+- `rubble.ogg` freesound.org/s/132929 "Explosion and Rubble/Debris" by CkSned, CC0
+- `scissors.ogg` freesound.org/s/133868 "INT SCISSORS.wav" by vhlam, CC0
+- `scooter.ogg` freesound.org/s/119774 "Motorcycle Start Engine.wav" by spenceomatic, CC0
+- `scooter1.ogg` freesound.org/s/405019 "motorcycle real pass by fast Saravena, Colombia 2016.flac" by kyles, CC0
+- `scooter2.ogg` freesound.org/s/412431 "Lenznbua Motorbike single 1.mp3" by lenznbua, CC0
+- `scream.ogg` freesound.org/s/149825 "Desperate shout" by Gheorghelaza, CC0
+- `sewing.ogg` freesound.org/s/412820 "sewing machine.wav" by blukotek, CC0
+- `sheep.ogg` freesound.org/s/200333 "Baby goat bleating" by jsbarrett, CC0
+- `shower.ogg` freesound.org/s/257959 "Faucet" by FillSoko, CC0
+- `sigh.ogg` freesound.org/s/389992 "female sigh- medium distance" by morganveilleux, CC0
+- `sigh1.ogg` freesound.org/s/411068 "Sighing.wav" by 1475061, CC0
+- `siren.ogg` freesound.org/s/117120 "siren_med.wav" by UncleSigmund, CC0
+- `skateboard.ogg` freesound.org/s/398883 "skateboard_ride.wav" by PHetish, CC0
+- `skid.ogg` freesound.org/s/131385 "CarStartSkidCrash.wav" by musicmasta1, CC0
+- `slam.ogg` freesound.org/s/108671 "DoorClose.wav" by Hotlavaman, CC0
+- `slam1.ogg` freesound.org/s/138084 "wooden_Door_slamming_small_room.wav" by daboy291, CC0
+- `slurp.ogg` freesound.org/s/336541 "Taking a sip 2" by chrillz3r, CC0
+- `snap.ogg` freesound.org/s/117117 "fingersnaps.wav" by UncleSigmund, CC0
+- `sneeze.ogg` freesound.org/s/156844 "Sneeze Female x3 JGray.wav" by JGrayArt, CC0
+- `sneeze1.ogg` freesound.org/s/142601 "sneeze2.mp3" by loisgwenllian, CC0
+- `snore.ogg` freesound.org/s/376316 "Snoring.mp3" by hmsschoolwork2, CC0
+- `snore1.ogg` freesound.org/s/121801 "snore.wav" by BOSS MUSIC, CC0
+- `snowstep.ogg` freesound.org/s/422630 "Steps on snow passing by" by Aurelon, CC0
+- `splash.ogg` freesound.org/s/415669 "Water splash, emptying a bucket 3" by wormer2, CC0
+- `splash1.ogg` freesound.org/s/391943 "water splashing" by ssierra1202, CC0
+- `spray.ogg` freesound.org/s/178751 "Febreze Spray.wav" by forestclay, CC0
+- `spring.ogg` freesound.org/s/429130 "Spring Loaded Metal Door Creak Open Close 02" by leonelmail, CC0
+- `squeak.ogg` freesound.org/s/109826 "TubeSqueak04_NTG3.wav" by uwesoundboiz, CC0
+- `step.ogg` freesound.org/s/148796 "Footsteps, Solid Wood, Female Socks, Jumping.wav" by SpliceSound, CC0
+- `step1.ogg` freesound.org/s/205749 "footsteps staircase carpet" by Yuval, CC0
+- `stone.ogg` freesound.org/s/390858 "RockScrape03.wav" by nickyg11p, CC0
+- `swing.ogg` freesound.org/s/216879 "squeaky wooden door solid close.wav" by CastIronCarousel, CC0
+- `tear.ogg` freesound.org/s/119785 "Paper Tear.wav" by lmbubec, CC0
+- `thud.ogg` freesound.org/s/164584 "Thump 2.wav" by Adam_N, CC0
+- `thunder.ogg` freesound.org/s/244693 "TEPC_THUNDERCLAP_v1_14082014.mp3" by pabloepc, CC0
+- `thunder1.ogg` freesound.org/s/21733 "sudden_thunder.aif" by Heigh-hoo, CC0
+- `tick.ogg` freesound.org/s/237210 "Clock ticking" by Mortifreshman, CC0
+- `train.ogg` freesound.org/s/103025 "Train Pass By.wav" by DjangoAltona, CC0
+- `trainhorn.ogg` freesound.org/s/162816 "Toy Train Whistle1.aif" by timgormly, CC0
+- `trot.ogg` freesound.org/s/182504 "Horse Clip Clopping Downhill (stereo)" by swiftoid, CC0
+- `typewriter.ogg` freesound.org/s/360603 "Typewriter snippet 01 mono [loop]" by cabled_mess, CC0
+- `typing.ogg` freesound.org/s/109316 "Keyboard, writing.wav" by Ryding, CC0
+- `vacuum.ogg` freesound.org/s/146200 "Vacuum Cleaner.wav" by brumbar, CC0
+- `vroom.ogg` freesound.org/s/413904 "dune buggy pass nearby with sharp rev +tourist voices.wav" by kyles, CC0
+- `waves.ogg` freesound.org/s/82103 "Stepona beach.wav" by juanma71, CC0
+- `whine.ogg` freesound.org/s/118969 "Dog Whine 4.wav" by esperri, CC0
+- `whine1.ogg` freesound.org/s/350592 "Chihuahua Puppy Singing" by AustinXYZ, CC0
+- `wind.ogg` freesound.org/s/165345 "light wind blowing.WAV" by TaySwiftie13, CC0
+- `wolf.ogg` freesound.org/s/378334 "Howling wolves" by Kingcornz, CC0
+- `write.ogg` freesound.org/s/167265 "Writing" by Hornetan1, CC0
+- `yawn.ogg` freesound.org/s/157303 "Yawning Man.mp3" by husky70, CC0
+- `yawn1.ogg` freesound.org/s/371301 "B9_yawning.mp3" by Iamgiorgio, CC0
+- `zipper.ogg` freesound.org/s/125422 "Zipper Open & Close.wav" by jyoung20, CC0
+- `zipper1.ogg` freesound.org/s/256404 "Zipper sound" by Kodack, CC0
+- `zombie.ogg` freesound.org/s/193759 "Zombie" by nanity05, CC0
+
+## Made here
+
+- `tuba.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `tubabad.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `tubabad1.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `pianocrash.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `whistlea.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `whistleb.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `whistlec.ogg` made for this project with FluidR3 GM instruments (MIT)
+- `whalesong.ogg` made for this project
+- `whalesong1.ogg` made for this project
+- `toyhorn.ogg` made for this project
+- `toyhorn1.ogg` made for this project
+- `slip.ogg` made for this project
+- `wings.ogg` made for this project
+- `wings1.ogg` made for this project
+- `heartbeat.ogg` made for this project
+- `run.ogg` made for this project
+- `run1.ogg` made for this project
+- `march.ogg` made for this project
+- `walk.ogg` made for this project

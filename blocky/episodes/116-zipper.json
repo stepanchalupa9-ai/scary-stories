@@ -16,9 +16,10 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "There is a ZIPPER in the sky.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
+     "shimmer",
      0.5
     ]
    ]
@@ -28,7 +29,12 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So I got a very long LADDER.",
+   "mus": "epic",
    "sfx": [
+    [
+     "creak",
+     0.4
+    ],
     [
      "step",
      0.5
@@ -46,8 +52,8 @@
    "cap": "And I OPENED it.",
    "sfx": [
     [
-     "whoosh",
-     0.4
+     "zipper",
+     0.3
     ]
    ]
   },
@@ -56,7 +62,14 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "A GIANT boy looked in.",
-   "hit": 1
+   "hit": 1,
+   "mus": "spooky",
+   "sfx": [
+    [
+     "rumble",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Oh no. Did I wake you?",
@@ -69,10 +82,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "He built our town. In his BEDROOM.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.4
+     "tap",
+     0.3
+    ],
+    [
+     "hammer",
+     0.6
     ]
    ]
   },
@@ -83,8 +101,8 @@
    "cap": "The SUN is his lamp.",
    "sfx": [
     [
-     "pop",
-     0.5
+     "switch",
+     0.6
     ]
    ]
   },
@@ -93,20 +111,36 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Every night, he says good NIGHT to us.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "wind",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "We always thought that was the wind.",
    "shot": "-",
    "gap": 0.55,
    "cap": "We always thought that was the WIND.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "wind",
+     0.4
+    ]
+   ]
   },
   {
    "t": "So now, we all go outside.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So now, we all go OUTSIDE.",
+   "mus": "warm",
    "sfx": [
     [
      "step",
@@ -122,7 +156,14 @@
    "t": "Good night!",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "kidscheer",
+     0.2,
+     0.5
+    ]
+   ]
   },
   {
    "t": "And the sky goes click.",
@@ -131,8 +172,8 @@
    "cap": "And the sky goes CLICK.",
    "sfx": [
     [
-     "pop",
-     0.8
+     "switch",
+     0.75
     ]
    ]
   }

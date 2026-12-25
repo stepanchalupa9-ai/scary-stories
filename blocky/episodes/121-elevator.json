@@ -1,0 +1,161 @@
+{
+ "title": "This ELEVATOR Goes To Any AGE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this elevator, the floors are ages.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this elevator, the floors are ages.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this elevator, the floors are AGES.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "beep",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I pressed five.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed FIVE.",
+   "sfx": [
+    [
+     "click",
+     0.4
+    ],
+    [
+     "ding",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Cake. A balloon. And my old dog!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Cake. A balloon. And my old DOG!",
+   "mus": "fun",
+   "sfx": [
+    [
+     "party",
+     0.0
+    ],
+    [
+     "bark",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I pressed thirty.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed THIRTY.",
+   "sfx": [
+    [
+     "click",
+     0.3
+    ],
+    [
+     "ding",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "I had a tie. And no hair.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I had a tie. And no HAIR.",
+   "mus": "play",
+   "sfx": [
+    [
+     "popout",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I pressed fifty. My back made a noise.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pressed FIFTY. My back made a NOISE.",
+   "sfx": [
+    [
+     "click",
+     0.2
+    ],
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "crackwood",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Then I pressed ninety.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then I pressed NINETY.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "click",
+     0.6
+    ],
+    [
+     "dinglow",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "An old man sat by the window.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "An old man sat by the WINDOW.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "He looked at me for a long time.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He looked at me for a long TIME."
+  },
+  {
+   "t": "You are early, he said.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "You are EARLY, he said."
+  },
+  {
+   "t": "Go back down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Go back DOWN.",
+   "pitch": -2.0,
+   "mus": "warm"
+  },
+  {
+   "t": "And this time, take the stairs.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "And this time, take the STAIRS.",
+   "pitch": -2.0
+  }
+ ]
+}

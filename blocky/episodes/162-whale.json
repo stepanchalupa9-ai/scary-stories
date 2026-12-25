@@ -1,0 +1,153 @@
+{
+ "title": "Once A Year, A WHALE Flies Over Our TOWN... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Once a year, a whale flies over our town. He sings, and he waits.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Once a year, a whale flies over our town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Once a year, a WHALE flies over our town.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "whalesong",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He is bigger than the school.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is bigger than the SCHOOL.",
+   "sfx": [
+    [
+     "bigwhoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "He sings one song. And he waits.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He sings one song. And he WAITS.",
+   "sfx": [
+    [
+     "whalesong",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "And then, he leaves.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And then, he LEAVES.",
+   "mus": "sad"
+  },
+  {
+   "t": "My sister plays the tuba.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My sister plays the TUBA.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "tubabad",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She is really, really bad.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She is really, really BAD.",
+   "sfx": [
+    [
+     "tubabad",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "This year, the whale sang his song.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "This year, the whale sang his SONG.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "whalesong",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And he waited.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "And he WAITED."
+  },
+  {
+   "t": "And my sister played one note.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And my sister played one NOTE.",
+   "sfx": [
+    [
+     "tuba",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "He turned around.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He turned AROUND.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "whalesong",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever answered him before.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody ever ANSWERED him before.",
+   "mus": "warm"
+  },
+  {
+   "t": "The next year, he brought his whole family.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "The next year, he brought his whole FAMILY.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "whalesong",
+     0.3
+    ],
+    [
+     "whalesong",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

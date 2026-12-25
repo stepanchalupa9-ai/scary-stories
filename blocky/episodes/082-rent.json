@@ -16,10 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "You can RENT me. I am a FRIEND.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.4
+     "shopbell",
+     0.1
+    ],
+    [
+     "ding",
+     0.5
     ]
    ]
   },
@@ -30,8 +35,12 @@
    "cap": "One hour. Five COINS.",
    "sfx": [
     [
-     "pop",
-     0.8
+     "clock",
+     0.2
+    ],
+    [
+     "coins",
+     0.7
     ]
    ]
   },
@@ -43,7 +52,7 @@
    "sfx": [
     [
      "step",
-     0.5
+     0.4
     ]
    ]
   },
@@ -54,11 +63,15 @@
    "cap": "We played CHESS. He always CHEATED.",
    "sfx": [
     [
-     "knock",
-     0.4
+     "tap",
+     0.35
     ],
     [
-     "knock",
+     "tap",
+     0.5
+    ],
+    [
+     "snap",
      0.8
     ]
    ]
@@ -68,13 +81,31 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "One day, he didn't COME.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "clock",
+     0.4
+    ],
+    [
+     "wind",
+     0.6,
+     0.4
+    ]
+   ]
   },
   {
    "t": "I found him on his bench.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "I found him on his BENCH."
+   "cap": "I found him on his BENCH.",
+   "sfx": [
+    [
+     "leaves",
+     0.3
+    ]
+   ]
   },
   {
    "t": "I have no more coins.",
@@ -86,7 +117,14 @@
    "t": "So I sat down.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So I sat DOWN."
+   "cap": "So I sat DOWN.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
   },
   {
    "t": "It's my day off, I said.",
@@ -99,7 +137,13 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "That was three YEARS ago.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "bird",
+     0.3
+    ]
+   ]
   },
   {
    "t": "It's still my day off.",
@@ -112,10 +156,16 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "And he still CHEATS.",
+   "mus": "play",
    "sfx": [
     [
-     "knock",
-     0.6
+     "tap",
+     0.5
+    ],
+    [
+     "giggle",
+     0.7,
+     0.7
     ]
    ]
   }

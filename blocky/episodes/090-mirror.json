@@ -15,7 +15,8 @@
    "t": "There are no mirrors in our town.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "There are no MIRRORS in our town."
+   "cap": "There are no MIRRORS in our town.",
+   "mus": "fun"
   },
   {
    "t": "How do I look? You have to ask.",
@@ -30,12 +31,12 @@
    "cap": "Like SUMMER. Like a LION.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "bird",
+     0.2
     ],
     [
-     "pop",
-     0.8
+     "roar",
+     0.65
     ]
    ]
   },
@@ -44,14 +45,32 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Then a man came, selling MIRRORS.",
-   "hit": 1
+   "hit": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bell",
+     0.1
+    ],
+    [
+     "shimmer",
+     0.5
+    ]
+   ]
   },
   {
    "t": "We looked. And we all went quiet.",
    "shot": "-",
    "gap": 0.5,
    "cap": "We looked. And we all went QUIET.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "dinglow",
+     0.4
+    ]
+   ]
   },
   {
    "t": "My nose. My ears. My teeth.",
@@ -64,17 +83,29 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Nobody went OUT that day.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "wind",
+     0.4
+    ],
+    [
+     "lock",
+     0.7
+    ]
+   ]
   },
   {
    "t": "Then grandma put on her hat.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then grandma put on her HAT.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.7
+     "cloth",
+     0.5
     ]
    ]
   },
@@ -88,17 +119,32 @@
    "t": "Beautiful, we said.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "BEAUTIFUL, we said."
+   "cap": "BEAUTIFUL, we said.",
+   "sfx": [
+    [
+     "shimmer",
+     0.3
+    ]
+   ]
   },
   {
    "t": "We use the mirrors as sleds now.",
    "shot": "-",
    "gap": 0.5,
    "cap": "We use the mirrors as SLEDS now.",
+   "mus": "party",
    "sfx": [
+    [
+     "slide",
+     0.3
+    ],
     [
      "whoosh",
      0.5
+    ],
+    [
+     "kidscheer",
+     0.6
     ]
    ]
   }

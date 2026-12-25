@@ -16,10 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I found a BOOK with my NAME on it.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "pop",
-     0.4
+     "page",
+     0.3
     ]
    ]
   },
@@ -30,8 +31,13 @@
    "cap": "Page one. He is BORN.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "page",
+     0.1
+    ],
+    [
+     "babycry",
+     0.6,
+     0.6
     ]
    ]
   },
@@ -39,20 +45,44 @@
    "t": "Page forty. He finds a book.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Page forty. He finds a BOOK."
+   "cap": "Page forty. He finds a BOOK.",
+   "sfx": [
+    [
+     "page",
+     0.2
+    ],
+    [
+     "page",
+     0.6
+    ]
+   ]
   },
   {
    "t": "He gasps.",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "spooky",
+   "sfx": [
+    [
+     "gasp",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "I gasped.",
    "shot": "-",
    "gap": 0.4,
    "cap": "I GASPED.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "gasp",
+     0.2
+    ]
+   ]
   },
   {
    "t": "He looks behind him.",
@@ -65,17 +95,37 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "I looked BEHIND me.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
   },
   {
    "t": "So I turned to the last page.",
    "shot": "-",
    "gap": 0.45,
    "cap": "So I turned to the LAST page.",
+   "mus": "spooky",
    "sfx": [
+    [
+     "page",
+     0.1
+    ],
     [
      "riser",
      0.2
+    ],
+    [
+     "page",
+     0.3
+    ],
+    [
+     "page",
+     0.5
     ]
    ]
   },
@@ -84,17 +134,29 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "It was EMPTY.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "wind",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "There was just a pencil.",
    "shot": "-",
    "gap": 0.4,
    "cap": "There was just a PENCIL.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.7
+     "pencil",
+     0.6
+    ],
+    [
+     "click",
+     0.65
     ]
    ]
   },
@@ -102,17 +164,24 @@
    "t": "And then, he had pizza.",
    "shot": "-",
    "gap": 0.6,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "write",
+     0.3
+    ]
+   ]
   },
   {
    "t": "The doorbell rang.",
    "shot": "-",
    "gap": 0.5,
    "cap": "The DOORBELL rang.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
-     0.6
+     "doorbell",
+     0.3
     ]
    ]
   }

@@ -1,0 +1,182 @@
+{
+ "title": "In This Town, Everything PARENTS Say Is TRUE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, everything your parents tell you is true.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never turn on the light in the car, said dad.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "Never turn on the LIGHT in the car, said dad.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "I turned it on.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I turned it ON.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "click",
+     0.55
+    ],
+    [
+     "siren",
+     0.95,
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "In this town, everything your parents say is true.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, everything your parents say is TRUE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "heli",
+     0.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Too much TV, and your eyes get square.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Too much TV, and your eyes get square.",
+   "sfx": [
+    [
+     "pop",
+     0.75
+    ],
+    [
+     "pop",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Eat your carrots, and you see in the dark.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Eat your CARROTS, and you see in the dark.",
+   "sfx": [
+    [
+     "crunch",
+     0.25
+    ],
+    [
+     "powerup",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And mom really has eyes in the back of her head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And mom really has eyes in the BACK of her head.",
+   "sfx": [
+    [
+     "boing",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then came the big storm.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then came the big STORM.",
+   "mus": "tense",
+   "amb": "rain",
+   "sfx": [
+    [
+     "thunder",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I was so scared.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I was so SCARED.",
+   "amb": "rain",
+   "sfx": [
+    [
+     "thunder",
+     0.8,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Mom sat down on my bed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Mom sat down on my BED.",
+   "mus": "warm",
+   "amb": "rain"
+  },
+  {
+   "t": "There are no monsters, she said.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "There are no MONSTERS, she said.",
+   "amb": "rain"
+  },
+  {
+   "t": "And there were no monsters.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And there were no MONSTERS.",
+   "sfx": [
+    [
+     "poof",
+     0.3
+    ],
+    [
+     "poof",
+     0.55
+    ],
+    [
+     "poof",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everything will be okay.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Everything will be OKAY.",
+   "pitch": 3.0,
+   "quiet": 1
+  },
+  {
+   "t": "And it was.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And it WAS.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "bird",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

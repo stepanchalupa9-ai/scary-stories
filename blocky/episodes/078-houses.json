@@ -16,14 +16,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Every night, our HOUSES walk.",
+   "mus": "magic",
    "sfx": [
     [
-     "step",
+     "creak",
+     0.2
+    ],
+    [
+     "thud",
      0.4
     ],
     [
-     "boom",
-     0.6
+     "thud",
+     0.7
     ]
    ]
   },
@@ -32,10 +37,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "On Monday, I woke up in the FOREST.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.7
+     "rooster",
+     0.1,
+     0.5
+    ],
+    [
+     "bird",
+     0.5
     ]
    ]
   },
@@ -46,8 +57,8 @@
    "cap": "On Tuesday, next to the ZOO.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "roar",
+     0.65
     ]
    ]
   },
@@ -56,7 +67,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "But one house never MOVES.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "wind",
+     0.4,
+     0.6
+    ]
+   ]
   },
   {
    "t": "It is old. It has a bad leg.",
@@ -66,7 +85,7 @@
    "sfx": [
     [
      "creak",
-     0.7
+     0.6
     ]
    ]
   },
@@ -74,31 +93,46 @@
    "t": "Rosa lives there. She is ninety.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Rosa lives there. She is NINETY."
+   "cap": "Rosa lives there. She is NINETY.",
+   "sfx": [
+    [
+     "clock",
+     0.4,
+     0.5
+    ]
+   ]
   },
   {
    "t": "She has never seen the sea.",
    "shot": "-",
    "gap": 0.5,
    "cap": "She has never seen the SEA.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "gull",
+     0.6,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Last night, the houses stood around hers.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Last night, the houses stood AROUND hers.",
+   "mus": "tense",
    "sfx": [
     [
-     "step",
-     0.3
+     "thud",
+     0.25
     ],
     [
-     "boom",
+     "thud",
      0.5
     ],
     [
-     "step",
+     "thud",
      0.7
     ]
    ]
@@ -109,7 +143,12 @@
    "gap": 0.45,
    "cap": "And they LIFTED.",
    "hit": 1,
+   "mus": "epic",
    "sfx": [
+    [
+     "creak",
+     0.2
+    ],
     [
      "stone",
      0.3
@@ -121,10 +160,11 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "This morning, Rosa opened her DOOR.",
+   "mus": "stop",
    "sfx": [
     [
      "creak",
-     0.7
+     0.6
     ]
    ]
   },
@@ -133,10 +173,12 @@
    "shot": "-",
    "gap": 0.6,
    "cap": "WAVES.",
+   "mus": "magic",
+   "amb": "waves",
    "sfx": [
     [
-     "whoosh",
-     0.1
+     "gull",
+     0.4
     ]
    ]
   }

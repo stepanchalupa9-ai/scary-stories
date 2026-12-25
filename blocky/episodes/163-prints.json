@@ -1,0 +1,128 @@
+{
+ "title": "In This Town, FOOTPRINTS Never Disappear... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, footprints never disappear.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, footprints never disappear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, footprints never DISAPPEAR.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So we always know who took the cake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we always know who took the CAKE.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "whine",
+     0.9,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Every morning, grandma walks to the lake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every morning, grandma walks to the LAKE.",
+   "mus": "warm"
+  },
+  {
+   "t": "She takes very big steps. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She takes very BIG steps. ~"
+  },
+  {
+   "t": "They are not hers. They are grandpa's.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "They are not hers. They are GRANDPA'S."
+  },
+  {
+   "t": "He is gone. But his steps are not.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He is gone. But his STEPS are not.",
+   "mus": "sad"
+  },
+  {
+   "t": "Last night, it snowed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Last night, it SNOWED.",
+   "amb": "wind"
+  },
+  {
+   "t": "Everything was white. She just stood there.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Everything was white. She just STOOD there.",
+   "mus": "stop",
+   "amb": "wind"
+  },
+  {
+   "t": "So I took my shovel.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I took my SHOVEL.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "dig",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then the neighbors took theirs.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the neighbors took THEIRS.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "dig",
+     0.4
+    ],
+    [
+     "dig",
+     0.7
+    ],
+    [
+     "dig",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "We found every single one.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "We found every single ONE.",
+   "mus": "warm"
+  }
+ ]
+}

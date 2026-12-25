@@ -1,0 +1,129 @@
+{
+ "title": "In This Town, You Pay With JOKES... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, you pay with jokes.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, you pay with jokes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, you pay with JOKES.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "register",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Bread is one joke. A car is a hundred.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Bread is one joke. A car is a HUNDRED.",
+   "sfx": [
+    [
+     "ding",
+     0.35
+    ],
+    [
+     "hornreal",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "The richest man here is hilarious.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The richest man here is HILARIOUS.",
+   "mus": "party",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But old Pete only knows one.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But old Pete only knows ONE.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Knock knock.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "KNOCK KNOCK.",
+   "pitch": -2.0,
+   "sfx": [
+    [
+     "knock",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Every morning. The same joke.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every morning. The SAME joke.",
+   "sfx": [
+    [
+     "rooster",
+     0.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And every morning, the baker laughs until he cries.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And every morning, the baker laughs until he CRIES.",
+   "mus": "play",
+   "sfx": [
+    [
+     "laugh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He has heard it four thousand times. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He has heard it four THOUSAND times. ~"
+  },
+  {
+   "t": "I asked him, is it really that funny?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I asked him, is it really that FUNNY?",
+   "mus": "stop"
+  },
+  {
+   "t": "No, he said.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "NO, he said."
+  },
+  {
+   "t": "But he is hungry.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "But he is HUNGRY.",
+   "mus": "warm"
+  }
+ ]
+}

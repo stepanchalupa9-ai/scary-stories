@@ -16,6 +16,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "This is the LOUDEST boy in the world.",
+   "mus": "epic",
    "sfx": [
     [
      "boom",
@@ -31,8 +32,8 @@
    "hit": 1,
    "sfx": [
     [
-     "pop",
-     0.8
+     "glass",
+     0.75
     ]
    ]
   },
@@ -47,17 +48,34 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "So he stopped TALKING. For a whole YEAR.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "zip",
+     0.2
+    ],
+    [
+     "clock",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Then the fog came.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then the FOG came.",
+   "mus": "tense",
    "sfx": [
     [
-     "whoosh",
-     0.4
+     "wind",
+     0.2
+    ],
+    [
+     "boat",
+     0.5,
+     0.6
     ]
    ]
   },
@@ -65,24 +83,38 @@
    "t": "The boats couldn't find the harbor.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "The BOATS couldn't find the HARBOR."
+   "cap": "The BOATS couldn't find the HARBOR.",
+   "sfx": [
+    [
+     "boat",
+     0.4
+    ]
+   ]
   },
   {
    "t": "His dad was on one of them.",
    "shot": "-",
    "gap": 0.5,
    "cap": "His DAD was on one of them.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "waves",
+     0.2,
+     0.6
+    ]
+   ]
   },
   {
    "t": "He took a deep breath.",
    "shot": "-",
    "gap": 0.4,
    "cap": "He took a deep BREATH.",
+   "mus": "stop",
    "sfx": [
     [
-     "riser",
-     0.1
+     "suck",
+     0.2
     ]
    ]
   },
@@ -92,9 +124,14 @@
    "gap": 0.6,
    "cap": "DAD!",
    "hit": 1,
+   "mus": "epic",
    "sfx": [
     [
      "boom",
+     0.1
+    ],
+    [
+     "bigwhoosh",
      0.2
     ]
    ]
@@ -104,10 +141,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "And one by one, they came HOME.",
+   "mus": "warm",
    "sfx": [
     [
-     "whoosh",
-     0.5
+     "boat",
+     0.3
+    ],
+    [
+     "bell",
+     0.6
     ]
    ]
   },
@@ -115,7 +157,14 @@
    "t": "Nobody tells him to be quiet now.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Nobody tells him to be QUIET now."
+   "cap": "Nobody tells him to be QUIET now.",
+   "sfx": [
+    [
+     "cheer",
+     0.3,
+     0.6
+    ]
+   ]
   }
  ]
 }

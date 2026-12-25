@@ -16,10 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this town, everything comes BACK.",
+   "mus": "fun",
    "sfx": [
     [
      "whoosh",
-     0.6
+     0.4
     ]
    ]
   },
@@ -31,11 +32,11 @@
    "sfx": [
     [
      "whoosh",
-     0.3
+     0.25
     ],
     [
-     "pop",
-     0.9
+     "bounceball",
+     0.85
     ]
    ]
   },
@@ -44,10 +45,15 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Throw your TRASH on the street.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "whoosh",
+     "plop",
      0.5
+    ],
+    [
+     "whoosh",
+     0.7
     ]
    ]
   },
@@ -58,8 +64,9 @@
    "fx": "radio",
    "sfx": [
     [
-     "boom",
-     0.5
+     "rubble",
+     0.5,
+     0.8
     ]
    ]
   },
@@ -68,42 +75,58 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Then I met a man with no COAT.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "amb": "wind"
   },
   {
    "t": "It was snowing.",
    "shot": "-",
    "gap": 0.4,
    "cap": "It was SNOWING.",
-   "sfx": [
-    [
-     "whoosh",
-     0.4
-    ]
-   ]
+   "amb": "wind"
   },
   {
    "t": "So I gave him mine.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "So I gave him MINE."
+   "cap": "So I gave him MINE.",
+   "mus": "warm",
+   "amb": "wind",
+   "sfx": [
+    [
+     "cloth",
+     0.5
+    ]
+   ]
   },
   {
    "t": "I was cold all night.",
    "shot": "-",
    "gap": 0.45,
    "cap": "I was COLD all night.",
-   "quiet": 1
+   "quiet": 1,
+   "amb": "wind"
   },
   {
    "t": "In the morning, my door was stuck.",
    "shot": "-",
    "gap": 0.4,
    "cap": "In the morning, my DOOR was stuck.",
+   "mus": "tense",
    "sfx": [
     [
+     "bird",
+     0.0,
+     0.4
+    ],
+    [
      "knock",
-     0.7
+     0.6
+    ],
+    [
+     "creak",
+     0.75
     ]
    ]
   },
@@ -112,17 +135,29 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "COATS. Two HUNDRED coats.",
-   "hit": 1
+   "hit": 1,
+   "mus": "epic",
+   "sfx": [
+    [
+     "cloth",
+     0.2
+    ],
+    [
+     "bigwhoosh",
+     0.3
+    ]
+   ]
   },
   {
    "t": "So I gave those away, too.",
    "shot": "-",
    "gap": 0.4,
    "cap": "So I gave those away, TOO.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.6
+     "cloth",
+     0.5
     ]
    ]
   },
@@ -130,7 +165,14 @@
    "t": "I'm going to need a bigger door.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "I'm going to need a bigger DOOR."
+   "cap": "I'm going to need a bigger DOOR.",
+   "sfx": [
+    [
+     "boing",
+     0.6,
+     0.6
+    ]
+   ]
   }
  ]
 }

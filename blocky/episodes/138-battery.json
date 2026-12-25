@@ -1,0 +1,172 @@
+{
+ "title": "In This World, PEOPLE Run On BATTERIES... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this world, everybody has a battery.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this world, everybody has a battery.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this world, everybody has a BATTERY.",
+   "mus": "play",
+   "sfx": [
+    [
+     "powerup",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Kids are always at a hundred.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Kids are always at a HUNDRED.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "boing",
+     0.3
+    ],
+    [
+     "boing",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Dad is at forty. He needs a nap.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad is at FORTY. He needs a nap.",
+   "sfx": [
+    [
+     "snore",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Mom is always at one.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Mom is always at ONE.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "beep",
+     0.5
+    ],
+    [
+     "beep",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "We told her to rest. She laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We told her to REST. She laughed.",
+   "mus": "play"
+  },
+  {
+   "t": "Then I saw why.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I saw WHY.",
+   "mus": "magic"
+  },
+  {
+   "t": "When she hugs us, ours goes up.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When she hugs us, ours goes UP.",
+   "sfx": [
+    [
+     "powerup",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And hers goes down.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And hers goes DOWN.",
+   "sfx": [
+    [
+     "powerdown",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Every night, she reads me a story.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every night, she reads me a STORY.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "page",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "At one percent.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "At one PERCENT.",
+   "sfx": [
+    [
+     "beep",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So tonight, I read one to her.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So tonight, I read one to HER.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "page",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Two. Three. Four.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "TWO. THREE. FOUR.",
+   "sfx": [
+    [
+     "ding",
+     0.15
+    ],
+    [
+     "ding",
+     0.5
+    ],
+    [
+     "ding",
+     0.85
+    ]
+   ]
+  }
+ ]
+}

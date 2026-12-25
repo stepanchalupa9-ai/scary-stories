@@ -16,10 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I yelled HELLO at the mountain.",
+   "mus": "fun",
    "sfx": [
     [
-     "whoosh",
-     0.5
+     "bigwhoosh",
+     0.45
     ]
    ]
   },
@@ -34,26 +35,48 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "That is not how an ECHO works.",
-   "hit": 1
+   "hit": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "subdrop",
+     0.4
+    ]
+   ]
   },
   {
    "t": "I am so bored. I only repeat people.",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "sigh",
+     0.0,
+     0.7
+    ]
+   ]
   },
   {
    "t": "What's your name, I asked?",
    "shot": "-",
    "gap": 0.55,
    "cap": "What's your NAME, I asked?",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "play"
   },
   {
    "t": "Dave.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "rumble",
+     0.2,
+     0.5
+    ]
+   ]
   },
   {
    "t": "So I told Dave a joke.",
@@ -62,8 +85,8 @@
    "cap": "So I told Dave a JOKE.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "giggle",
+     0.6
     ]
    ]
   },
@@ -73,10 +96,15 @@
    "gap": 0.35,
    "cap": "The whole mountain LAUGHED.",
    "hit": 1,
+   "mus": "epic",
    "sfx": [
     [
-     "boom",
-     0.6
+     "crowdlaugh",
+     0.3
+    ],
+    [
+     "rumble",
+     0.5
     ]
    ]
   },
@@ -88,7 +116,16 @@
    "sfx": [
     [
      "stone",
-     0.4
+     0.3
+    ],
+    [
+     "laugh",
+     0.5
+    ],
+    [
+     "rumble",
+     0.6,
+     0.6
     ]
    ]
   },
@@ -96,7 +133,14 @@
    "t": "Go up there now, and yell hello.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Go up there now, and yell HELLO."
+   "cap": "Go up there now, and yell HELLO.",
+   "mus": "play",
+   "sfx": [
+    [
+     "wind",
+     0.4
+    ]
+   ]
   },
   {
    "t": "You won't hear hello.",
@@ -110,6 +154,7 @@
    "shot": "-",
    "gap": 0.5,
    "fx": "radio",
+   "mus": "fun",
    "sfx": [
     [
      "knock",
@@ -117,7 +162,7 @@
     ],
     [
      "knock",
-     0.6
+     0.55
     ]
    ]
   }

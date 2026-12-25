@@ -1,0 +1,141 @@
+{
+ "title": "NOBODY Came To His BIRTHDAY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Nobody came to his birthday. Then the pizza man made one call.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Nobody came to his birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody came to his BIRTHDAY.",
+   "mus": "sad"
+  },
+  {
+   "t": "Twenty chairs. Twenty hats.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Twenty chairs. Twenty HATS."
+  },
+  {
+   "t": "He looked at the door for three hours.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He looked at the door for three HOURS.",
+   "sfx": [
+    [
+     "clock",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Maybe they are late.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Maybe they are LATE.",
+   "pitch": 4.0
+  },
+  {
+   "t": "Then the doorbell rang!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the doorbell RANG!",
+   "mus": "stop",
+   "sfx": [
+    [
+     "doorbell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "It was only the pizza man.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was only the PIZZA MAN.",
+   "sfx": [
+    [
+     "wah",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He looked at the chairs.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He looked at the CHAIRS.",
+   "mus": "sad"
+  },
+  {
+   "t": "He took off his helmet. He made one call.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He took off his helmet. He made one CALL.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "beep",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And then, we heard them.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And then, we HEARD them.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "scooter",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Forty pizza scooters.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Forty pizza SCOOTERS.",
+   "mus": "party",
+   "sfx": [
+    [
+     "hornreal",
+     0.3
+    ],
+    [
+     "hornreal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He is thirty now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is thirty NOW.",
+   "mus": "warm"
+  },
+  {
+   "t": "They still come.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "They still COME.",
+   "sfx": [
+    [
+     "confetti",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

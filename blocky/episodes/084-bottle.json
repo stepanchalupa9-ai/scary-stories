@@ -16,9 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "My grandpa keeps the SEA in a BOTTLE.",
+   "mus": "magic",
    "sfx": [
     [
-     "whoosh",
+     "waves",
+     0.2,
+     0.7
+    ],
+    [
+     "shimmer",
      0.6
     ]
    ]
@@ -34,16 +40,24 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He was a CAPTAIN once.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "gull",
+     0.4
+    ]
+   ]
   },
   {
    "t": "So I opened it.",
    "shot": "-",
    "gap": 0.45,
    "cap": "So I OPENED it.",
+   "mus": "tense",
    "sfx": [
     [
-     "pop",
+     "popout",
      0.7
     ]
    ]
@@ -54,10 +68,16 @@
    "gap": 0.35,
    "cap": "And our street became the OCEAN.",
    "hit": 1,
+   "mus": "epic",
+   "amb": "waves",
    "sfx": [
     [
-     "whoosh",
-     0.5
+     "bigwhoosh",
+     0.2
+    ],
+    [
+     "splash",
+     0.3
     ]
    ]
   },
@@ -66,10 +86,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "CARS floated. A WHALE said hello.",
+   "amb": "waves",
    "sfx": [
     [
-     "boom",
-     0.7
+     "hornreal",
+     0.2,
+     0.6
+    ],
+    [
+     "whalesong",
+     0.6
     ]
    ]
   },
@@ -78,23 +104,45 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Grandpa put on his old HAT.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "amb": "waves",
+   "sfx": [
+    [
+     "cloth",
+     0.5
+    ]
+   ]
   },
   {
    "t": "All hands on deck!",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "island",
+   "amb": "waves",
+   "sfx": [
+    [
+     "bell",
+     0.1
+    ],
+    [
+     "cheer",
+     0.6,
+     0.6
+    ]
+   ]
   },
   {
    "t": "We sailed all night. To the bakery.",
    "shot": "-",
    "gap": 0.35,
    "cap": "We sailed all NIGHT. To the BAKERY.",
+   "amb": "waves",
    "sfx": [
     [
-     "whoosh",
-     0.6
+     "shopbell",
+     0.8
     ]
    ]
   },
@@ -102,7 +150,19 @@
    "t": "It took a week to put it back.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "It took a week to put it BACK."
+   "cap": "It took a week to put it BACK.",
+   "mus": "play",
+   "sfx": [
+    [
+     "drip",
+     0.4
+    ],
+    [
+     "splash",
+     0.6,
+     0.5
+    ]
+   ]
   },
   {
    "t": "With spoons.",
@@ -111,8 +171,12 @@
    "cap": "With SPOONS.",
    "sfx": [
     [
-     "pop",
-     0.5
+     "clink",
+     0.3
+    ],
+    [
+     "clink",
+     0.6
     ]
    ]
   },
@@ -120,7 +184,13 @@
    "t": "He asked if I'm free Saturday.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "He asked if I'm free SATURDAY."
+   "cap": "He asked if I'm free SATURDAY.",
+   "sfx": [
+    [
+     "giggle",
+     0.6
+    ]
+   ]
   }
  ]
 }

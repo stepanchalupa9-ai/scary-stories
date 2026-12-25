@@ -1,0 +1,151 @@
+{
+ "title": "Nobody BOUGHT This TOY For 50 YEARS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Nobody wants this bear. He has been here for fifty years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Nobody wants this bear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody wants this BEAR.",
+   "mus": "sad"
+  },
+  {
+   "t": "He has one eye. He has been here for fifty years. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He has one EYE. He has been here for fifty years. ~"
+  },
+  {
+   "t": "Ten coins. Five coins. Free.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Ten coins. Five coins. FREE.",
+   "sfx": [
+    [
+     "page",
+     0.1
+    ],
+    [
+     "page",
+     0.45
+    ],
+    [
+     "page",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Kids took the robot. Kids took the train.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Kids took the ROBOT. Kids took the TRAIN.",
+   "mus": "play",
+   "sfx": [
+    [
+     "shopbell",
+     0.1
+    ],
+    [
+     "trainhorn",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Every night, he looked at the street.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every night, he looked at the STREET.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "Then an old man came in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then an old man came IN.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "shopbell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He walked past the trains. Past the robots.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He walked past the trains. Past the ROBOTS.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ],
+    [
+     "step",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "And he stopped.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And he STOPPED.",
+   "mus": "stop"
+  },
+  {
+   "t": "I was six. I had no money.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was six. I had no MONEY.",
+   "pitch": -3.0,
+   "mus": "sad"
+  },
+  {
+   "t": "He put ten coins on the table.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He put ten coins on the TABLE.",
+   "sfx": [
+    [
+     "coins",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He picked him up.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He picked him UP.",
+   "mus": "warm"
+  },
+  {
+   "t": "Sorry I'm late.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Sorry I'm LATE.",
+   "pitch": -3.0
+  }
+ ]
+}

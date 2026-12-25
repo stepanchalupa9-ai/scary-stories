@@ -1,0 +1,147 @@
+{
+ "title": "We Bought A HOUSE With A GRANDPA In It... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Our new house was very cheap. It came with a grandpa.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our new house was very cheap.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our new house was very CHEAP.",
+   "mus": "play",
+   "sfx": [
+    [
+     "open",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It came with a grandpa.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It came with a GRANDPA.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He is in the contract.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is in the CONTRACT.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "page",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He ate our cheese. He told dad how to park.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He ate our cheese. He told dad how to PARK.",
+   "sfx": [
+    [
+     "hornreal",
+     0.7
+    ],
+    [
+     "clunk",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "But he fixed the roof.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But he fixed the ROOF.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "hammer",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "And he taught me to ride a bike.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And he taught me to ride a BIKE.",
+   "sfx": [
+    [
+     "bikebell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then we had to move again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then we had to MOVE again.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "tape",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "A new family came to see the house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A new family came to see the HOUSE.",
+   "sfx": [
+    [
+     "dingdong",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "What stays here, they asked? ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "What stays HERE, they asked? ~"
+  },
+  {
+   "t": "The oven, said mom. The lamps. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The oven, said mom. The LAMPS. ~"
+  },
+  {
+   "t": "And the grandpa?",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And the GRANDPA?",
+   "mus": "stop"
+  },
+  {
+   "t": "No. He is ours.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "No. He is OURS.",
+   "pitch": 2.0,
+   "mus": "warm"
+  }
+ ]
+}

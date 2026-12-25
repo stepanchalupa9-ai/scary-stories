@@ -1,0 +1,2276 @@
+{
+"pop": {
+"g": 0.34,
+"files": [
+{
+"f": "pop.ogg",
+"at": 0.011
+},
+{
+"f": "pop1.ogg",
+"at": 0.011
+},
+{
+"f": "pop2.ogg",
+"at": 0.011
+},
+{
+"f": "pop3.ogg",
+"at": 0.011
+}
+]
+},
+"pophigh": {
+"g": 0.3,
+"files": [
+{
+"f": "pophigh.ogg",
+"at": 0.01
+},
+{
+"f": "pophigh1.ogg",
+"at": 0.01
+}
+]
+},
+"popout": {
+"g": 0.34,
+"files": [
+{
+"f": "popout.ogg",
+"at": 0.012
+},
+{
+"f": "popout1.ogg",
+"at": 0.012
+}
+]
+},
+"bubbles": {
+"g": 0.34,
+"files": [
+{
+"f": "bubbles.ogg",
+"at": 0.011
+}
+]
+},
+"boom": {
+"g": 0.62,
+"files": [
+{
+"f": "boom.ogg",
+"at": 0.021
+},
+{
+"f": "boom1.ogg",
+"at": 0.011
+}
+]
+},
+"hit": {
+"g": 0.66,
+"files": [
+{
+"f": "hit.ogg",
+"at": 0.092
+},
+{
+"f": "hit1.ogg",
+"at": 0.011
+}
+]
+},
+"bighit": {
+"g": 0.7,
+"files": [
+{
+"f": "bighit.ogg",
+"at": 0.011
+}
+]
+},
+"subdrop": {
+"g": 0.6,
+"files": [
+{
+"f": "subdrop.ogg",
+"at": 0.021
+}
+]
+},
+"rumble": {
+"g": 0.5,
+"files": [
+{
+"f": "rumble.ogg",
+"at": 0.017
+}
+]
+},
+"shortrumble": {
+"g": 0.5,
+"files": [
+{
+"f": "shortrumble.ogg",
+"at": 0.003
+}
+]
+},
+"whoosh": {
+"g": 0.36,
+"files": [
+{
+"f": "whoosh.ogg",
+"at": 0.209
+},
+{
+"f": "whoosh1.ogg",
+"at": 0.229
+},
+{
+"f": "whoosh2.ogg",
+"at": 0.201
+}
+]
+},
+"whip": {
+"g": 0.36,
+"files": [
+{
+"f": "whip.ogg",
+"at": 0.092
+},
+{
+"f": "whip1.ogg",
+"at": 0.096
+}
+]
+},
+"bigwhoosh": {
+"g": 0.4,
+"files": [
+{
+"f": "bigwhoosh.ogg",
+"at": 0.403
+},
+{
+"f": "bigwhoosh1.ogg",
+"at": 0.438
+}
+]
+},
+"riser": {
+"g": 0.3,
+"files": [
+{
+"f": "riser.ogg",
+"at": 0.982
+},
+{
+"f": "riser1.ogg",
+"at": 0.984
+}
+]
+},
+"riser2": {
+"g": 0.32,
+"files": [
+{
+"f": "riser2.ogg",
+"at": 1.994
+}
+]
+},
+"faller": {
+"g": 0.32,
+"files": [
+{
+"f": "faller.ogg",
+"at": 0.01
+}
+]
+},
+"suck": {
+"g": 0.4,
+"files": [
+{
+"f": "suck.ogg",
+"at": 0.682
+}
+]
+},
+"grow": {
+"g": 0.4,
+"files": [
+{
+"f": "grow.ogg",
+"at": 0.489
+}
+]
+},
+"shrink": {
+"g": 0.4,
+"files": [
+{
+"f": "shrink.ogg"
+}
+]
+},
+"boing": {
+"g": 0.42,
+"files": [
+{
+"f": "boing.ogg"
+}
+]
+},
+"bounce": {
+"g": 0.4,
+"files": [
+{
+"f": "bounce.ogg",
+"at": 0.011
+}
+]
+},
+"spin": {
+"g": 0.36,
+"files": [
+{
+"f": "spin.ogg",
+"at": 0.007
+}
+]
+},
+"poof": {
+"g": 0.42,
+"files": [
+{
+"f": "poof.ogg",
+"at": 0.026
+}
+]
+},
+"magic": {
+"g": 0.4,
+"files": [
+{
+"f": "magic.ogg",
+"at": 0.026
+}
+]
+},
+"burst": {
+"g": 0.46,
+"files": [
+{
+"f": "burst.ogg",
+"at": 0.01
+}
+]
+},
+"flip": {
+"g": 0.36,
+"files": [
+{
+"f": "flip.ogg",
+"at": 0.155
+},
+{
+"f": "flip1.ogg",
+"at": 0.407
+}
+]
+},
+"sparkle": {
+"g": 0.3,
+"files": [
+{
+"f": "sparkle.ogg",
+"at": 0.011
+},
+{
+"f": "sparkle1.ogg",
+"at": 0.011
+}
+]
+},
+"shimmer": {
+"g": 0.3,
+"files": [
+{
+"f": "shimmer.ogg",
+"at": 0.01
+}
+]
+},
+"ding": {
+"g": 0.34,
+"files": [
+{
+"f": "ding.ogg"
+},
+{
+"f": "ding1.ogg"
+}
+]
+},
+"dinglow": {
+"g": 0.34,
+"files": [
+{
+"f": "dinglow.ogg"
+}
+]
+},
+"success": {
+"g": 0.36,
+"files": [
+{
+"f": "success.ogg"
+}
+]
+},
+"tada": {
+"g": 0.4,
+"files": [
+{
+"f": "tada.ogg"
+}
+]
+},
+"fail": {
+"g": 0.42,
+"files": [
+{
+"f": "fail.ogg",
+"at": 0.002
+}
+]
+},
+"wah": {
+"g": 0.42,
+"files": [
+{
+"f": "wah.ogg"
+}
+]
+},
+"denied": {
+"g": 0.36,
+"files": [
+{
+"f": "denied.ogg"
+}
+]
+},
+"playsting": {
+"g": 0.4,
+"files": [
+{
+"f": "playsting.ogg",
+"at": 0.131
+}
+]
+},
+"marimbasting": {
+"g": 0.4,
+"files": [
+{
+"f": "marimbasting.ogg",
+"at": 0.107
+}
+]
+},
+"confetti": {
+"g": 0.44,
+"files": [
+{
+"f": "confetti.ogg",
+"at": 0.01
+},
+{
+"f": "confetti1.ogg",
+"at": 0.166
+}
+]
+},
+"firework": {
+"g": 0.44,
+"files": [
+{
+"f": "firework.ogg",
+"at": 0.989
+}
+]
+},
+"smallapplause": {
+"g": 0.4,
+"files": [
+{
+"f": "smallapplause.ogg"
+}
+]
+},
+"bigapplause": {
+"g": 0.42,
+"files": [
+{
+"f": "bigapplause.ogg"
+}
+]
+},
+"thump": {
+"g": 0.44,
+"files": [
+{
+"f": "thump.ogg",
+"at": 0.018
+},
+{
+"f": "thump1.ogg",
+"at": 0.013
+}
+]
+},
+"clunk": {
+"g": 0.44,
+"files": [
+{
+"f": "clunk.ogg",
+"at": 0.011
+},
+{
+"f": "clunk1.ogg",
+"at": 0.012
+}
+]
+},
+"tap": {
+"g": 0.32,
+"files": [
+{
+"f": "tap.ogg",
+"at": 0.011
+},
+{
+"f": "tap1.ogg",
+"at": 0.012
+}
+]
+},
+"bonk": {
+"g": 0.5,
+"files": [
+{
+"f": "bonk.ogg",
+"at": 0.01
+}
+]
+},
+"slide": {
+"g": 0.36,
+"files": [
+{
+"f": "slide.ogg",
+"at": 0.01
+}
+]
+},
+"cloth": {
+"g": 0.36,
+"files": [
+{
+"f": "cloth.ogg",
+"at": 0.006
+},
+{
+"f": "cloth1.ogg",
+"at": 0.022
+}
+]
+},
+"page": {
+"g": 0.38,
+"files": [
+{
+"f": "page.ogg"
+}
+]
+},
+"bookclose": {
+"g": 0.42,
+"files": [
+{
+"f": "bookclose.ogg",
+"at": 0.052
+}
+]
+},
+"box": {
+"g": 0.4,
+"files": [
+{
+"f": "box.ogg"
+}
+]
+},
+"tape": {
+"g": 0.36,
+"files": [
+{
+"f": "tape.ogg"
+}
+]
+},
+"shopbell": {
+"g": 0.36,
+"files": [
+{
+"f": "shopbell.ogg"
+}
+]
+},
+"dingdong": {
+"g": 0.36,
+"files": [
+{
+"f": "dingdong.ogg"
+}
+]
+},
+"snip": {
+"g": 0.4,
+"files": [
+{
+"f": "snip.ogg",
+"at": 0.158
+}
+]
+},
+"zip": {
+"g": 0.38,
+"files": [
+{
+"f": "zip.ogg"
+}
+]
+},
+"plop": {
+"g": 0.4,
+"files": [
+{
+"f": "plop.ogg",
+"at": 0.013
+}
+]
+},
+"drop": {
+"g": 0.34,
+"files": [
+{
+"f": "drop.ogg"
+}
+]
+},
+"shutter": {
+"g": 0.4,
+"files": [
+{
+"f": "shutter.ogg",
+"at": 0.01
+},
+{
+"f": "shutter1.ogg",
+"at": 0.01
+}
+]
+},
+"latch": {
+"g": 0.4,
+"files": [
+{
+"f": "latch.ogg",
+"at": 0.078
+}
+]
+},
+"lock": {
+"g": 0.42,
+"files": [
+{
+"f": "lock.ogg",
+"at": 0.331
+}
+]
+},
+"ratchet": {
+"g": 0.36,
+"files": [
+{
+"f": "ratchet.ogg"
+}
+]
+},
+"switch": {
+"g": 0.4,
+"files": [
+{
+"f": "switch.ogg",
+"at": 0.021
+}
+]
+},
+"click": {
+"g": 0.34,
+"files": [
+{
+"f": "click.ogg",
+"at": 0.01
+},
+{
+"f": "click1.ogg",
+"at": 0.009
+}
+]
+},
+"coinkit": {
+"g": 0.36,
+"files": [
+{
+"f": "coinkit.ogg",
+"at": 0.01
+}
+]
+},
+"coins": {
+"g": 0.36,
+"files": [
+{
+"f": "coins.ogg"
+},
+{
+"f": "coins1.ogg"
+}
+]
+},
+"register": {
+"g": 0.4,
+"files": [
+{
+"f": "register.ogg",
+"at": 0.093
+}
+]
+},
+"notes": {
+"g": 0.36,
+"files": [
+{
+"f": "notes.ogg"
+}
+]
+},
+"beep": {
+"g": 0.36,
+"files": [
+{
+"f": "beep.ogg",
+"at": 0.113
+}
+]
+},
+"phonering": {
+"g": 0.36,
+"files": [
+{
+"f": "phonering.ogg"
+}
+]
+},
+"phonebuzz": {
+"g": 0.36,
+"files": [
+{
+"f": "phonebuzz.ogg"
+}
+]
+},
+"message": {
+"g": 0.36,
+"files": [
+{
+"f": "message.ogg",
+"at": 0.041
+}
+]
+},
+"alarmclock": {
+"g": 0.36,
+"files": [
+{
+"f": "alarmclock.ogg"
+}
+]
+},
+"clock": {
+"g": 0.36,
+"files": [
+{
+"f": "clock.ogg"
+}
+]
+},
+"fastclock": {
+"g": 0.38,
+"files": [
+{
+"f": "fastclock.ogg"
+}
+]
+},
+"countdown": {
+"g": 0.36,
+"files": [
+{
+"f": "countdown.ogg"
+}
+]
+},
+"timer": {
+"g": 0.36,
+"files": [
+{
+"f": "timer.ogg",
+"at": 0.139
+}
+]
+},
+"powerup": {
+"g": 0.38,
+"files": [
+{
+"f": "powerup.ogg"
+}
+]
+},
+"powerdown": {
+"g": 0.38,
+"files": [
+{
+"f": "powerdown.ogg"
+}
+]
+},
+"glitch": {
+"g": 0.36,
+"files": [
+{
+"f": "glitch.ogg",
+"at": 0.018
+}
+]
+},
+"scan": {
+"g": 0.32,
+"files": [
+{
+"f": "scan.ogg"
+}
+]
+},
+"static": {
+"g": 0.3,
+"files": [
+{
+"f": "static.ogg"
+}
+]
+},
+"radio": {
+"g": 0.32,
+"files": [
+{
+"f": "radio.ogg"
+}
+]
+},
+"compute": {
+"g": 0.3,
+"files": [
+{
+"f": "compute.ogg",
+"at": 0.071
+}
+]
+},
+"scramble": {
+"g": 0.3,
+"files": [
+{
+"f": "scramble.ogg"
+}
+]
+},
+"breach": {
+"g": 0.36,
+"files": [
+{
+"f": "breach.ogg"
+}
+]
+},
+"countup": {
+"g": 0.34,
+"files": [
+{
+"f": "countup.ogg"
+}
+]
+},
+"chalk": {
+"g": 0.36,
+"files": [
+{
+"f": "chalk.ogg"
+}
+]
+},
+"pencil": {
+"g": 0.36,
+"files": [
+{
+"f": "pencil.ogg"
+}
+]
+},
+"marker": {
+"g": 0.36,
+"files": [
+{
+"f": "marker.ogg"
+}
+]
+},
+"pen": {
+"g": 0.34,
+"files": [
+{
+"f": "pen.ogg"
+}
+]
+},
+"typing": {
+"g": 0.34,
+"files": [
+{
+"f": "typing.ogg"
+},
+{
+"f": "typing.ogg"
+}
+]
+},
+"sigh_synth": {
+"g": 0.2,
+"files": [
+{
+"f": "sigh_synth.ogg",
+"at": 0.01
+}
+]
+},
+"alarm": {
+"g": 0.42,
+"files": [
+{
+"f": "alarm.ogg"
+},
+{
+"f": "alarm1.ogg"
+}
+]
+},
+"applause": {
+"g": 0.42,
+"files": [
+{
+"f": "applause.ogg"
+},
+{
+"f": "applause1.ogg"
+}
+]
+},
+"babycry": {
+"g": 0.42,
+"files": [
+{
+"f": "babycry.ogg"
+},
+{
+"f": "babycry1.ogg"
+}
+]
+},
+"babylaugh": {
+"g": 0.42,
+"files": [
+{
+"f": "babylaugh.ogg"
+},
+{
+"f": "babylaugh1.ogg"
+}
+]
+},
+"babytalk": {
+"g": 0.42,
+"files": [
+{
+"f": "babytalk.ogg"
+},
+{
+"f": "babytalk1.ogg"
+}
+]
+},
+"balloonpop": {
+"g": 0.42,
+"files": [
+{
+"f": "balloonpop.ogg"
+},
+{
+"f": "balloonpop1.ogg"
+}
+]
+},
+"bark": {
+"g": 0.42,
+"files": [
+{
+"f": "bark.ogg"
+},
+{
+"f": "bark1.ogg"
+}
+]
+},
+"bee": {
+"g": 0.42,
+"files": [
+{
+"f": "bee.ogg"
+}
+]
+},
+"bell": {
+"g": 0.42,
+"files": [
+{
+"f": "bell.ogg"
+}
+]
+},
+"bikebell": {
+"g": 0.42,
+"files": [
+{
+"f": "bikebell.ogg"
+},
+{
+"f": "bikebell1.ogg"
+}
+]
+},
+"bird": {
+"g": 0.24,
+"files": [
+{
+"f": "bird.ogg"
+},
+{
+"f": "bird1.ogg"
+}
+]
+},
+"blowout": {
+"g": 0.42,
+"files": [
+{
+"f": "blowout.ogg"
+}
+]
+},
+"boat": {
+"g": 0.42,
+"files": [
+{
+"f": "boat.ogg"
+}
+]
+},
+"boomreal": {
+"g": 0.42,
+"files": [
+{
+"f": "boomreal.ogg"
+},
+{
+"f": "boomreal1.ogg"
+}
+]
+},
+"bounceball": {
+"g": 0.42,
+"files": [
+{
+"f": "bounceball.ogg"
+}
+]
+},
+"bubble": {
+"g": 0.42,
+"files": [
+{
+"f": "bubble.ogg"
+},
+{
+"f": "bubble1.ogg"
+}
+]
+},
+"burp": {
+"g": 0.42,
+"files": [
+{
+"f": "burp.ogg"
+},
+{
+"f": "burp1.ogg"
+}
+]
+},
+"bus": {
+"g": 0.36,
+"files": [
+{
+"f": "bus.ogg"
+}
+]
+},
+"camera": {
+"g": 0.42,
+"files": [
+{
+"f": "camera.ogg"
+},
+{
+"f": "camera1.ogg"
+}
+]
+},
+"carpass": {
+"g": 0.42,
+"files": [
+{
+"f": "carpass.ogg"
+}
+]
+},
+"chain": {
+"g": 0.42,
+"files": [
+{
+"f": "chain.ogg"
+}
+]
+},
+"chatter": {
+"g": 0.22,
+"files": [
+{
+"f": "chatter.ogg"
+}
+]
+},
+"cheer": {
+"g": 0.42,
+"files": [
+{
+"f": "cheer.ogg"
+},
+{
+"f": "cheer1.ogg"
+}
+]
+},
+"chicken": {
+"g": 0.42,
+"files": [
+{
+"f": "chicken.ogg"
+},
+{
+"f": "chicken1.ogg"
+}
+]
+},
+"chime": {
+"g": 0.42,
+"files": [
+{
+"f": "chime.ogg"
+}
+]
+},
+"churchbell": {
+"g": 0.42,
+"files": [
+{
+"f": "churchbell.ogg"
+}
+]
+},
+"clap": {
+"g": 0.42,
+"files": [
+{
+"f": "clap.ogg"
+}
+]
+},
+"clink": {
+"g": 0.42,
+"files": [
+{
+"f": "clink.ogg"
+},
+{
+"f": "clink1.ogg"
+}
+]
+},
+"coin": {
+"g": 0.42,
+"files": [
+{
+"f": "coin.ogg"
+},
+{
+"f": "coin1.ogg"
+}
+]
+},
+"cough": {
+"g": 0.42,
+"files": [
+{
+"f": "cough.ogg"
+},
+{
+"f": "cough1.ogg"
+}
+]
+},
+"cow": {
+"g": 0.42,
+"files": [
+{
+"f": "cow.ogg"
+},
+{
+"f": "cow1.ogg"
+}
+]
+},
+"crackwood": {
+"g": 0.42,
+"files": [
+{
+"f": "crackwood.ogg"
+},
+{
+"f": "crackwood1.ogg"
+}
+]
+},
+"creak": {
+"g": 0.36,
+"files": [
+{
+"f": "creak.ogg"
+},
+{
+"f": "creak1.ogg"
+}
+]
+},
+"crickets": {
+"g": 0.16,
+"files": [
+{
+"f": "crickets.ogg"
+}
+]
+},
+"crow": {
+"g": 0.42,
+"files": [
+{
+"f": "crow.ogg"
+},
+{
+"f": "crow1.ogg"
+}
+]
+},
+"crowdgasp": {
+"g": 0.42,
+"files": [
+{
+"f": "crowdgasp.ogg"
+},
+{
+"f": "crowdgasp1.ogg"
+}
+]
+},
+"crowdlaugh": {
+"g": 0.42,
+"files": [
+{
+"f": "crowdlaugh.ogg"
+},
+{
+"f": "crowdlaugh1.ogg"
+}
+]
+},
+"crunch": {
+"g": 0.42,
+"files": [
+{
+"f": "crunch.ogg"
+},
+{
+"f": "crunch1.ogg"
+}
+]
+},
+"cry": {
+"g": 0.42,
+"files": [
+{
+"f": "cry.ogg"
+}
+]
+},
+"cupboard": {
+"g": 0.42,
+"files": [
+{
+"f": "cupboard.ogg"
+}
+]
+},
+"cymbal": {
+"g": 0.42,
+"files": [
+{
+"f": "cymbal.ogg"
+}
+]
+},
+"dig": {
+"g": 0.4,
+"files": [
+{
+"f": "dig.ogg"
+}
+]
+},
+"doorbell": {
+"g": 0.42,
+"files": [
+{
+"f": "doorbell.ogg"
+},
+{
+"f": "doorbell1.ogg"
+}
+]
+},
+"drill": {
+"g": 0.42,
+"files": [
+{
+"f": "drill.ogg"
+}
+]
+},
+"drip": {
+"g": 0.42,
+"files": [
+{
+"f": "drip.ogg"
+}
+]
+},
+"drumroll": {
+"g": 0.42,
+"files": [
+{
+"f": "drumroll.ogg"
+}
+]
+},
+"elevator": {
+"g": 0.42,
+"files": [
+{
+"f": "elevator.ogg"
+}
+]
+},
+"engine": {
+"g": 0.34,
+"files": [
+{
+"f": "engine.ogg"
+},
+{
+"f": "engine1.ogg"
+}
+]
+},
+"fanfare": {
+"g": 0.42,
+"files": [
+{
+"f": "fanfare.ogg"
+}
+]
+},
+"fire": {
+"g": 0.22,
+"files": [
+{
+"f": "fire.ogg"
+}
+]
+},
+"flush": {
+"g": 0.42,
+"files": [
+{
+"f": "flush.ogg"
+}
+]
+},
+"frog": {
+"g": 0.42,
+"files": [
+{
+"f": "frog.ogg"
+}
+]
+},
+"fry": {
+"g": 0.42,
+"files": [
+{
+"f": "fry.ogg"
+}
+]
+},
+"gasp": {
+"g": 0.42,
+"files": [
+{
+"f": "gasp.ogg"
+},
+{
+"f": "gasp1.ogg"
+},
+{
+"f": "gasp2.ogg"
+}
+]
+},
+"giggle": {
+"g": 0.42,
+"files": [
+{
+"f": "giggle.ogg"
+},
+{
+"f": "giggle1.ogg"
+}
+]
+},
+"glass": {
+"g": 0.42,
+"files": [
+{
+"f": "glass.ogg"
+}
+]
+},
+"gong": {
+"g": 0.42,
+"files": [
+{
+"f": "gong.ogg"
+}
+]
+},
+"growl": {
+"g": 0.42,
+"files": [
+{
+"f": "growl.ogg"
+}
+]
+},
+"gull": {
+"g": 0.42,
+"files": [
+{
+"f": "gull.ogg"
+}
+]
+},
+"gulp": {
+"g": 0.42,
+"files": [
+{
+"f": "gulp.ogg"
+},
+{
+"f": "gulp1.ogg"
+}
+]
+},
+"hammer": {
+"g": 0.42,
+"files": [
+{
+"f": "hammer.ogg"
+},
+{
+"f": "hammer1.ogg"
+}
+]
+},
+"heli": {
+"g": 0.3,
+"files": [
+{
+"f": "heli.ogg"
+}
+]
+},
+"hiccup": {
+"g": 0.42,
+"files": [
+{
+"f": "hiccup.ogg"
+}
+]
+},
+"hornreal": {
+"g": 0.42,
+"files": [
+{
+"f": "hornreal.ogg"
+},
+{
+"f": "hornreal1.ogg"
+}
+]
+},
+"horse": {
+"g": 0.42,
+"files": [
+{
+"f": "horse.ogg"
+}
+]
+},
+"howl": {
+"g": 0.42,
+"files": [
+{
+"f": "howl.ogg"
+}
+]
+},
+"ice": {
+"g": 0.42,
+"files": [
+{
+"f": "ice.ogg"
+}
+]
+},
+"jet": {
+"g": 0.42,
+"files": [
+{
+"f": "jet.ogg"
+}
+]
+},
+"kettle": {
+"g": 0.42,
+"files": [
+{
+"f": "kettle.ogg"
+}
+]
+},
+"keys": {
+"g": 0.42,
+"files": [
+{
+"f": "keys.ogg"
+}
+]
+},
+"kidlaugh": {
+"g": 0.42,
+"files": [
+{
+"f": "kidlaugh.ogg"
+},
+{
+"f": "kidlaugh1.ogg"
+}
+]
+},
+"kidscheer": {
+"g": 0.42,
+"files": [
+{
+"f": "kidscheer.ogg"
+}
+]
+},
+"kisses": {
+"g": 0.42,
+"files": [
+{
+"f": "kisses.ogg"
+}
+]
+},
+"knock": {
+"g": 0.46,
+"files": [
+{
+"f": "knock.ogg"
+},
+{
+"f": "knock1.ogg"
+}
+]
+},
+"laugh": {
+"g": 0.42,
+"files": [
+{
+"f": "laugh.ogg"
+}
+]
+},
+"leaves": {
+"g": 0.3,
+"files": [
+{
+"f": "leaves.ogg"
+}
+]
+},
+"madlaugh": {
+"g": 0.42,
+"files": [
+{
+"f": "madlaugh.ogg"
+}
+]
+},
+"magicwand": {
+"g": 0.42,
+"files": [
+{
+"f": "magicwand.ogg"
+}
+]
+},
+"meow": {
+"g": 0.42,
+"files": [
+{
+"f": "meow.ogg"
+},
+{
+"f": "meow1.ogg"
+}
+]
+},
+"metal": {
+"g": 0.34,
+"files": [
+{
+"f": "metal.ogg"
+}
+]
+},
+"open": {
+"g": 0.42,
+"files": [
+{
+"f": "open.ogg"
+}
+]
+},
+"owl": {
+"g": 0.42,
+"files": [
+{
+"f": "owl.ogg"
+}
+]
+},
+"pant": {
+"g": 0.42,
+"files": [
+{
+"f": "pant.ogg"
+}
+]
+},
+"paper": {
+"g": 0.42,
+"files": [
+{
+"f": "paper.ogg"
+},
+{
+"f": "paper1.ogg"
+}
+]
+},
+"parrot": {
+"g": 0.42,
+"files": [
+{
+"f": "parrot.ogg"
+}
+]
+},
+"phone": {
+"g": 0.42,
+"files": [
+{
+"f": "phone.ogg"
+}
+]
+},
+"pig": {
+"g": 0.42,
+"files": [
+{
+"f": "pig.ogg"
+}
+]
+},
+"plane": {
+"g": 0.42,
+"files": [
+{
+"f": "plane.ogg"
+}
+]
+},
+"plate": {
+"g": 0.36,
+"files": [
+{
+"f": "plate.ogg"
+},
+{
+"f": "plate1.ogg"
+}
+]
+},
+"pour": {
+"g": 0.42,
+"files": [
+{
+"f": "pour.ogg"
+}
+]
+},
+"printer": {
+"g": 0.42,
+"files": [
+{
+"f": "printer.ogg"
+}
+]
+},
+"purr": {
+"g": 0.42,
+"files": [
+{
+"f": "purr.ogg"
+}
+]
+},
+"quack": {
+"g": 0.42,
+"files": [
+{
+"f": "quack.ogg"
+}
+]
+},
+"rain": {
+"g": 0.2,
+"files": [
+{
+"f": "rain.ogg"
+}
+]
+},
+"roar": {
+"g": 0.42,
+"files": [
+{
+"f": "roar.ogg"
+}
+]
+},
+"rooster": {
+"g": 0.42,
+"files": [
+{
+"f": "rooster.ogg"
+}
+]
+},
+"rubberduck": {
+"g": 0.42,
+"files": [
+{
+"f": "rubberduck.ogg"
+},
+{
+"f": "rubberduck1.ogg"
+}
+]
+},
+"rubble": {
+"g": 0.42,
+"files": [
+{
+"f": "rubble.ogg"
+}
+]
+},
+"scissors": {
+"g": 0.42,
+"files": [
+{
+"f": "scissors.ogg"
+}
+]
+},
+"scooter": {
+"g": 0.42,
+"files": [
+{
+"f": "scooter.ogg"
+},
+{
+"f": "scooter1.ogg"
+},
+{
+"f": "scooter2.ogg"
+}
+]
+},
+"scream": {
+"g": 0.42,
+"files": [
+{
+"f": "scream.ogg"
+}
+]
+},
+"sewing": {
+"g": 0.42,
+"files": [
+{
+"f": "sewing.ogg"
+}
+]
+},
+"sheep": {
+"g": 0.42,
+"files": [
+{
+"f": "sheep.ogg"
+}
+]
+},
+"shower": {
+"g": 0.42,
+"files": [
+{
+"f": "shower.ogg"
+}
+]
+},
+"sigh": {
+"g": 0.42,
+"files": [
+{
+"f": "sigh.ogg"
+},
+{
+"f": "sigh1.ogg"
+}
+]
+},
+"siren": {
+"g": 0.32,
+"files": [
+{
+"f": "siren.ogg"
+}
+]
+},
+"skateboard": {
+"g": 0.42,
+"files": [
+{
+"f": "skateboard.ogg"
+}
+]
+},
+"skid": {
+"g": 0.42,
+"files": [
+{
+"f": "skid.ogg"
+}
+]
+},
+"slam": {
+"g": 0.52,
+"files": [
+{
+"f": "slam.ogg"
+},
+{
+"f": "slam1.ogg"
+}
+]
+},
+"slurp": {
+"g": 0.42,
+"files": [
+{
+"f": "slurp.ogg"
+}
+]
+},
+"snap": {
+"g": 0.42,
+"files": [
+{
+"f": "snap.ogg"
+}
+]
+},
+"sneeze": {
+"g": 0.42,
+"files": [
+{
+"f": "sneeze.ogg"
+},
+{
+"f": "sneeze1.ogg"
+}
+]
+},
+"snore": {
+"g": 0.4,
+"files": [
+{
+"f": "snore.ogg"
+},
+{
+"f": "snore1.ogg"
+}
+]
+},
+"snowstep": {
+"g": 0.34,
+"files": [
+{
+"f": "snowstep.ogg"
+}
+]
+},
+"splash": {
+"g": 0.42,
+"files": [
+{
+"f": "splash.ogg"
+},
+{
+"f": "splash1.ogg"
+}
+]
+},
+"spray": {
+"g": 0.42,
+"files": [
+{
+"f": "spray.ogg"
+}
+]
+},
+"spring": {
+"g": 0.42,
+"files": [
+{
+"f": "spring.ogg"
+}
+]
+},
+"squeak": {
+"g": 0.42,
+"files": [
+{
+"f": "squeak.ogg"
+}
+]
+},
+"step": {
+"g": 0.3,
+"files": [
+{
+"f": "step.ogg"
+},
+{
+"f": "step1.ogg"
+}
+]
+},
+"stone": {
+"g": 0.42,
+"files": [
+{
+"f": "stone.ogg"
+}
+]
+},
+"swing": {
+"g": 0.42,
+"files": [
+{
+"f": "swing.ogg"
+}
+]
+},
+"tear": {
+"g": 0.42,
+"files": [
+{
+"f": "tear.ogg"
+}
+]
+},
+"thud": {
+"g": 0.42,
+"files": [
+{
+"f": "thud.ogg"
+}
+]
+},
+"thunder": {
+"g": 0.42,
+"files": [
+{
+"f": "thunder.ogg"
+},
+{
+"f": "thunder1.ogg"
+}
+]
+},
+"tick": {
+"g": 0.42,
+"files": [
+{
+"f": "tick.ogg"
+}
+]
+},
+"train": {
+"g": 0.42,
+"files": [
+{
+"f": "train.ogg"
+}
+]
+},
+"trainhorn": {
+"g": 0.42,
+"files": [
+{
+"f": "trainhorn.ogg"
+}
+]
+},
+"trot": {
+"g": 0.42,
+"files": [
+{
+"f": "trot.ogg"
+}
+]
+},
+"typewriter": {
+"g": 0.42,
+"files": [
+{
+"f": "typewriter.ogg"
+}
+]
+},
+"vacuum": {
+"g": 0.24,
+"files": [
+{
+"f": "vacuum.ogg"
+}
+]
+},
+"vroom": {
+"g": 0.42,
+"files": [
+{
+"f": "vroom.ogg"
+}
+]
+},
+"waves": {
+"g": 0.22,
+"files": [
+{
+"f": "waves.ogg"
+}
+]
+},
+"whine": {
+"g": 0.34,
+"files": [
+{
+"f": "whine.ogg"
+},
+{
+"f": "whine1.ogg"
+}
+]
+},
+"wind": {
+"g": 0.2,
+"files": [
+{
+"f": "wind.ogg"
+}
+]
+},
+"wolf": {
+"g": 0.42,
+"files": [
+{
+"f": "wolf.ogg"
+}
+]
+},
+"write": {
+"g": 0.42,
+"files": [
+{
+"f": "write.ogg"
+}
+]
+},
+"yawn": {
+"g": 0.42,
+"files": [
+{
+"f": "yawn.ogg"
+},
+{
+"f": "yawn1.ogg"
+}
+]
+},
+"zipper": {
+"g": 0.42,
+"files": [
+{
+"f": "zipper.ogg"
+},
+{
+"f": "zipper1.ogg"
+}
+]
+},
+"zombie": {
+"g": 0.42,
+"files": [
+{
+"f": "zombie.ogg"
+}
+]
+},
+"tuba": {
+"g": 0.62,
+"files": [
+{
+"f": "tuba.ogg"
+}
+]
+},
+"tubabad": {
+"g": 0.5,
+"files": [
+{
+"f": "tubabad.ogg"
+},
+{
+"f": "tubabad1.ogg"
+}
+]
+},
+"pianocrash": {
+"g": 0.66,
+"files": [
+{
+"f": "pianocrash.ogg"
+}
+]
+},
+"whistlea": {
+"g": 0.42,
+"files": [
+{
+"f": "whistlea.ogg"
+}
+]
+},
+"whistleb": {
+"g": 0.34,
+"files": [
+{
+"f": "whistleb.ogg"
+}
+]
+},
+"whistlec": {
+"g": 0.46,
+"files": [
+{
+"f": "whistlec.ogg"
+}
+]
+},
+"whalesong": {
+"g": 0.5,
+"files": [
+{
+"f": "whalesong.ogg"
+},
+{
+"f": "whalesong1.ogg"
+}
+]
+},
+"toyhorn": {
+"g": 0.3,
+"files": [
+{
+"f": "toyhorn.ogg"
+},
+{
+"f": "toyhorn1.ogg"
+}
+]
+},
+"slip": {
+"g": 0.42,
+"files": [
+{
+"f": "slip.ogg"
+}
+]
+},
+"wings": {
+"g": 0.26,
+"files": [
+{
+"f": "wings.ogg"
+},
+{
+"f": "wings1.ogg"
+}
+]
+},
+"heartbeat": {
+"g": 0.55,
+"files": [
+{
+"f": "heartbeat.ogg"
+}
+]
+},
+"run": {
+"g": 0.36,
+"files": [
+{
+"f": "run.ogg"
+},
+{
+"f": "run1.ogg"
+}
+]
+},
+"march": {
+"g": 0.36,
+"files": [
+{
+"f": "march.ogg"
+}
+]
+},
+"walk": {
+"g": 0.32,
+"files": [
+{
+"f": "walk.ogg"
+}
+]
+}
+}

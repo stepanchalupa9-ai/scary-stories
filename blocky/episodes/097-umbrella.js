@@ -1,4 +1,4 @@
-import { T, HERO, LOOKS, M, cam, world, town, box, ease, lerp } from '../engine.js';
+import { T, HERO, LOOKS, M, cam, world, town, box, ease, lerp, setSky } from '../engine.js';
 import { fall, umbrella } from '../kit3.js';
 import { stall } from '../kit7.js';
 import { front } from '../kit9.js';
@@ -22,7 +22,7 @@ export default L => {
   const drop = c.add(grp(orb(.13, M(0x4cb0f5, { emissive: 0x2f86d9, emissiveIntensity: .5 }), 0, 0, 0), cone2()));
   function cone2() { const m = new T.Mesh(new T.ConeGeometry(.12, .3, 18), M(0x4cb0f5, { emissive: 0x2f86d9, emissiveIntensity: .5 })); m.position.y = .19; return m; }
   at(4, s, (t, u, m) => { c.base(t); const T0 = f(4, .72), k = Math.min(1, Math.max(0, (t - T0 + .8) / .8)), q = t - T0; act(c.o, 0, .6, 0, q > 0 ? 'wide' : 'blinkflat', { L: [1.15, .15], R: [.3, .1], h: [q > 0 ? .3 : 0, 0, 0], l: q > 0 ? -1 : 0 }); c.show(c.um, 1.15, .9, 0, .95, .9).rotation.z = -.2; if (q < 0) c.show(drop, -.86, 1.55, 0, lerp(7, 1.95, k * k), 1.3); else c.burst(-.86, 1.95, 1.6, 10, [0x4cb0f5, 0xbfe6ff]).at(q * .7); cam(m, [.1, 3.3, 8.6], [-.05, 2.7, 6.2], [0, 3.4, 0], [-.1, 2.5, .3], ease(u * 1.3)); }, 1560);
-  const rs = (sc, col = 0x8fc0e8) => fall(sc, 380, [.045, .5, .045], col, 12, [16, 13, 15]), grey = sc => { sc.background = new T.Color(0xa9b8c8); if (sc.fog) sc.fog.color.set(0xa9b8c8); sc.sun && (sc.sun.intensity = .9); return sc; };
+  const rs = (sc, col = 0x8fc0e8) => fall(sc, 380, [.045, .5, .045], col, 12, [16, 13, 15]), grey = sc => { setSky(sc, 'grey'); if (sc.fog) sc.fog.color.set(0xa9b8c8); sc.sun && (sc.sun.intensity = .9); return sc; };
   const g = grey(town()), G = mk(g), rg = rs(g);
   at(5, g, (t, u, m) => { G.base(t); rg(t); g.children.forEach(o => { if (o.isInstancedMesh) o.visible = u > .45; }); act(G.o, 0, 1.1, 0, u > .45 ? 'wow' : 'wide', { h: [-.42, 0, 0], a: [.4, .3] }); cam(m, [.2, 4.6, 6.4], [.05, 4.3, 5.2], [0, 2.8, .8], [0, 2.8, .9], u); }, 1560);
   at(6, g, (t, u, m) => { G.base(t); rg(t); g.children.forEach(o => { if (o.isInstancedMesh) o.visible = true; }); const z = lerp(-4.5, 2.4, u); act(G.o, 0, z, 0, 'laugh', { t, w: 15, g: 1, lean: .22 }); hold(G, G.o, 0, z, t); G.um.rotation.x = .25; [[G.a, -2.1, .5, 1.1], [G.b, 2.2, -.4, -1.1]].forEach(([p, x, zz, q]) => act(p, x, zz, q, 'wow', { l: -Math.sign(x), a: [1.9, -.3] })); cam(m, [.3, 2.9, 11.4], [.1, 2.7, 10.6], [.1, 2.6, 0], [.1, 2.6, 0], u); }, 1560);

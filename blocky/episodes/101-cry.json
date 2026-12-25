@@ -16,10 +16,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "When my sister CRIES, it RAINS.",
+   "mus": "sad",
    "sfx": [
     [
-     "whoosh",
-     0.6
+     "thunder",
+     0.2,
+     0.5
+    ],
+    [
+     "rain",
+     0.4
     ]
    ]
   },
@@ -27,7 +33,8 @@
    "t": "So nobody lets her be sad.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So nobody lets her be SAD."
+   "cap": "So nobody lets her be SAD.",
+   "mus": "fun"
   },
   {
    "t": "Clowns. Ice cream. Six puppies.",
@@ -36,15 +43,19 @@
    "cap": "CLOWNS. Ice cream. Six PUPPIES.",
    "sfx": [
     [
-     "pop",
-     0.1
+     "toyhorn",
+     0.05
     ],
     [
      "pop",
-     0.5
+     0.45
     ],
     [
-     "pop",
+     "bark",
+     0.75
+    ],
+    [
+     "bark",
      0.9
     ]
    ]
@@ -53,33 +64,67 @@
    "t": "It was sunny all year.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "It was SUNNY all year."
+   "cap": "It was SUNNY all year.",
+   "sfx": [
+    [
+     "bird",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Then the flowers died.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Then the FLOWERS died.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "leaves",
+     0.5
+    ]
+   ]
   },
   {
    "t": "And the river went away.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "And the RIVER went away."
+   "cap": "And the RIVER went away.",
+   "sfx": [
+    [
+     "drip",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Make her cry!",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "tense",
+   "sfx": [
+    [
+     "chatter",
+     0.0,
+     0.7
+    ]
+   ]
   },
   {
    "t": "I just sat down next to her.",
    "shot": "-",
    "gap": 0.45,
    "cap": "I just sat down NEXT to her.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "cloth",
+     0.5
+    ]
+   ]
   },
   {
    "t": "You don't have to smile, I said.",
@@ -94,8 +139,8 @@
    "cap": "One TEAR.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "drip",
+     0.5
     ]
    ]
   },
@@ -105,10 +150,12 @@
    "gap": 0.35,
    "cap": "And then the whole SKY.",
    "hit": 1,
+   "mus": "epic",
+   "amb": "rain",
    "sfx": [
     [
-     "whoosh",
-     0.5
+     "thunder",
+     0.2
     ]
    ]
   },
@@ -116,7 +163,19 @@
    "t": "She cried. And we danced.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "She cried. And we DANCED."
+   "cap": "She cried. And we DANCED.",
+   "amb": "rain",
+   "sfx": [
+    [
+     "splash",
+     0.5
+    ],
+    [
+     "kidscheer",
+     0.6,
+     0.7
+    ]
+   ]
   }
  ]
 }

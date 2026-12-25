@@ -1,0 +1,178 @@
+{
+ "title": "NEVER Click I AGREE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I clicked I agree. Nobody ever reads it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I clicked, I agree.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I clicked, I AGREE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "click",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Nobody ever reads it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody ever READS it.",
+   "sfx": [
+    [
+     "whip",
+     0.3
+    ],
+    [
+     "whip",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then a man took my left shoe. Page four.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a man took my left SHOE. Page four.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "doorbell",
+     0.0
+    ],
+    [
+     "popout",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Another man took the couch. Page nine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Another man took the COUCH. Page nine.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "slide",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "On Tuesdays, I have to be a chicken.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Tuesdays, I have to be a CHICKEN.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "chicken",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then I saw the mayor. And the police.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I saw the MAYOR. And the POLICE.",
+   "sfx": [
+    [
+     "chicken",
+     0.4
+    ],
+    [
+     "siren",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We all clicked it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We ALL clicked it.",
+   "sfx": [
+    [
+     "chicken",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So I read the whole thing. It took a month.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I read the whole thing. It took a MONTH.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "page",
+     0.2
+    ],
+    [
+     "page",
+     0.5
+    ],
+    [
+     "page",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The very last line said, please call me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The very last line said, please CALL me.",
+   "mus": "stop"
+  },
+  {
+   "t": "I am so lonely. Steve.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I am so LONELY. Steve.",
+   "pitch": -2.0,
+   "mus": "sad"
+  },
+  {
+   "t": "So I called Steve.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I called STEVE.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "phonering",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He is a great chicken.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "He is a great CHICKEN.",
+   "mus": "party",
+   "sfx": [
+    [
+     "chicken",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "title": "My Only WEAPON Is A SPOON... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Everybody got a sword. I got a spoon.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everybody got a sword.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody got a SWORD.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "metal",
+     0.2
+    ],
+    [
+     "metal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I got a spoon.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I got a SPOON.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "ding",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "They laughed at me for forty levels.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They LAUGHED at me for forty levels.",
+   "mus": "play",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then we opened the last door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then we opened the last DOOR.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ],
+    [
+     "rumble",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The fire sword broke. The ice sword melted.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The fire sword BROKE. The ice sword MELTED.",
+   "sfx": [
+    [
+     "glass",
+     0.35
+    ],
+    [
+     "fry",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everybody ran.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "EVERYBODY ran.",
+   "sfx": [
+    [
+     "run",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "It was just me. And my spoon.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was just me. And my SPOON.",
+   "mus": "stop"
+  },
+  {
+   "t": "The monster looked at it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The monster LOOKED at it.",
+   "sfx": [
+    [
+     "growl",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On his table, there was some soup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On his table, there was some SOUP.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "A thousand years. And no spoon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A thousand years. And no SPOON.",
+   "mus": "sad"
+  },
+  {
+   "t": "So I gave him mine.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So I gave him MINE.",
+   "mus": "warm"
+  },
+  {
+   "t": "Level complete.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "LEVEL COMPLETE.",
+   "mus": "party",
+   "sfx": [
+    [
+     "tada",
+     0.2
+    ],
+    [
+     "confetti",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

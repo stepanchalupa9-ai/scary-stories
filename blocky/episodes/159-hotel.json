@@ -1,0 +1,158 @@
+{
+ "title": "This HOTEL Has Only ONE STAR... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This hotel has only one star.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This hotel has only one star.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This hotel has only one STAR.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The bed was hard. The soup was cold.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The bed was hard. The soup was COLD.",
+   "sfx": [
+    [
+     "bonk",
+     0.3
+    ],
+    [
+     "wah",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I was angry. I called the boss.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was ANGRY. I called the boss.",
+   "sfx": [
+    [
+     "ding",
+     0.8
+    ],
+    [
+     "ding",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "And then, the star came in.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And then, the STAR came in.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Sorry about the soup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Sorry about the SOUP.",
+   "pitch": 6.0
+  },
+  {
+   "t": "And he warmed it up.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And he WARMED it up.",
+   "sfx": [
+    [
+     "fry",
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He fell out of the sky a long time ago.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He fell out of the SKY a long time ago.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "faller",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now he makes the beds. He is the night light. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now he makes the BEDS. He is the night light. ~"
+  },
+  {
+   "t": "I gave the hotel five stars.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I gave the hotel FIVE stars.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "write",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He looked up.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "He looked UP.",
+   "mus": "stop"
+  },
+  {
+   "t": "The next night, somebody knocked.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The next night, somebody KNOCKED.",
+   "sfx": [
+    [
+     "knock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Four of them.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "FOUR of them.",
+   "mus": "party",
+   "sfx": [
+    [
+     "shimmer",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

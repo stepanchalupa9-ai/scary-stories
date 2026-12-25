@@ -1,0 +1,125 @@
+{
+ "title": "An Old Lady Calls The WRONG NUMBER Every SUNDAY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Every Sunday, an old lady calls the wrong number.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Every Sunday, the phone rings.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every Sunday, the phone RINGS.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "phonering",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Hi, Danny! It's grandma!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Hi, DANNY! It's grandma!",
+   "pitch": 4.0,
+   "fx": "radio"
+  },
+  {
+   "t": "Wrong number. But she sounded so happy. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Wrong NUMBER. But she sounded so happy. ~"
+  },
+  {
+   "t": "Hi, grandma, I said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Hi, GRANDMA, I said."
+  },
+  {
+   "t": "We talked about her knee. About her cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We talked about her KNEE. About her CAT.",
+   "mus": "play",
+   "sfx": [
+    [
+     "meow",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Every Sunday. For two years. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every SUNDAY. For two years. ~"
+  },
+  {
+   "t": "Then one day, she got very quiet.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then one day, she got very QUIET.",
+   "mus": "stop"
+  },
+  {
+   "t": "I know you are not Danny.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I know you are not DANNY.",
+   "pitch": 4.0,
+   "fx": "radio",
+   "mus": "sad"
+  },
+  {
+   "t": "Danny never calls.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Danny never CALLS.",
+   "pitch": 4.0,
+   "fx": "radio"
+  },
+  {
+   "t": "So I took the bus.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I took the BUS.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "bus",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I knocked on her door.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I knocked on her DOOR.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "knock",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Hi, grandma.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Hi, GRANDMA.",
+   "mus": "warm"
+  }
+ ]
+}

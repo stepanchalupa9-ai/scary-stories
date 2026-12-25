@@ -16,9 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "This machine never gives you what you WANT.",
+   "mus": "play",
    "sfx": [
     [
-     "boom",
+     "coinkit",
+     0.1
+    ],
+    [
+     "clunk",
      0.6
     ]
    ]
@@ -30,11 +35,15 @@
    "cap": "I pressed COLA. I got an UMBRELLA.",
    "sfx": [
     [
-     "pop",
-     0.2
+     "beep",
+     0.15
     ],
     [
-     "step",
+     "clunk",
+     0.55
+    ],
+    [
+     "pop",
      0.8
     ]
    ]
@@ -44,7 +53,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "And then it RAINED.",
-   "hit": 1
+   "hit": 1,
+   "amb": "rain",
+   "sfx": [
+    [
+     "thunder",
+     0.1,
+     0.7
+    ]
+   ]
   },
   {
    "t": "My brother pressed candy. He got a bandage.",
@@ -53,11 +70,15 @@
    "cap": "My brother pressed CANDY. He got a BANDAGE.",
    "sfx": [
     [
-     "pop",
-     0.2
+     "beep",
+     0.15
     ],
     [
-     "step",
+     "clunk",
+     0.6
+    ],
+    [
+     "pop",
      0.8
     ]
    ]
@@ -67,23 +88,46 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "And then he FELL.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "slip",
+     0.15
+    ],
+    [
+     "thud",
+     0.5
+    ]
+   ]
   },
   {
    "t": "It knows what you need.",
    "shot": "-",
    "gap": 0.4,
    "cap": "It knows what you NEED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.4
+    ]
+   ]
   },
   {
    "t": "But one day, it gave me a chair.",
    "shot": "-",
    "gap": 0.35,
    "cap": "But one day, it gave me a CHAIR.",
+   "mus": "sneaky",
    "sfx": [
     [
+     "clunk",
+     0.4
+    ],
+    [
      "boom",
+     0.7,
      0.7
     ]
    ]
@@ -95,15 +139,19 @@
    "cap": "I pressed again. CHAIR. CHAIR. CHAIR.",
    "sfx": [
     [
-     "step",
+     "beep",
+     0.05
+    ],
+    [
+     "clunk",
      0.4
     ],
     [
-     "step",
+     "clunk",
      0.6
     ],
     [
-     "step",
+     "clunk",
      0.8
     ]
    ]
@@ -112,7 +160,14 @@
    "t": "So I sat down.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So I sat DOWN."
+   "cap": "So I sat DOWN.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
   },
   {
    "t": "And I asked it: how was your day?",
@@ -127,10 +182,19 @@
    "gap": 0.35,
    "cap": "All its lights came ON.",
    "hit": 1,
+   "mus": "party",
    "sfx": [
     [
-     "riser",
-     0.1
+     "powerup",
+     0.0
+    ],
+    [
+     "sparkle",
+     0.3
+    ],
+    [
+     "ding",
+     0.5
     ]
    ]
   },
@@ -138,13 +202,21 @@
    "t": "I didn't need a chair.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "I didn't need a CHAIR."
+   "cap": "I didn't need a CHAIR.",
+   "mus": "warm"
   },
   {
    "t": "It needed a friend.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "It needed a FRIEND."
+   "cap": "It needed a FRIEND.",
+   "sfx": [
+    [
+     "shimmer",
+     0.6,
+     0.6
+    ]
+   ]
   }
  ]
 }

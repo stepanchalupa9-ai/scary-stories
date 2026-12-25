@@ -16,23 +16,42 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "NEVER tell this grandma you are HUNGRY.",
-   "hit": 1
+   "hit": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "dinglow",
+     0.5
+    ]
+   ]
   },
   {
    "t": "I said, maybe a little.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "I said, MAYBE a little."
+   "cap": "I said, MAYBE a little.",
+   "sfx": [
+    [
+     "pop",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "She gave me soup.",
    "shot": "-",
    "gap": 0.35,
    "cap": "She gave me SOUP.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.7
+     "clink",
+     0.4
+    ],
+    [
+     "slurp",
+     0.75
     ]
    ]
   },
@@ -43,12 +62,12 @@
    "cap": "Then CAKE. Then a SWEATER.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "plate",
+     0.25
     ],
     [
-     "pop",
-     0.8
+     "cloth",
+     0.75
     ]
    ]
   },
@@ -57,16 +76,29 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "That was TUESDAY.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "clock",
+     0.2
+    ]
+   ]
   },
   {
    "t": "There are nine of us now.",
    "shot": "-",
    "gap": 0.35,
    "cap": "There are NINE of us now.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "boom",
+     "chatter",
+     0.3,
+     0.6
+    ],
+    [
+     "thud",
      0.4
     ]
    ]
@@ -75,21 +107,37 @@
    "t": "The mailman has been here since May.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "The MAILMAN has been here since MAY."
+   "cap": "The MAILMAN has been here since MAY.",
+   "sfx": [
+    [
+     "bikebell",
+     0.2,
+     0.6
+    ],
+    [
+     "slurp",
+     0.7
+    ]
+   ]
   },
   {
    "t": "We tried to leave.",
    "shot": "-",
    "gap": 0.35,
    "cap": "We tried to LEAVE.",
+   "mus": "tense",
    "sfx": [
     [
      "step",
-     0.4
+     0.3
     ],
     [
      "step",
-     0.7
+     0.5
+    ],
+    [
+     "lock",
+     0.8
     ]
    ]
   },
@@ -100,8 +148,12 @@
    "cap": "She packed us LUNCH.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "box",
+     0.4
+    ],
+    [
+     "paper",
+     0.65
     ]
    ]
   },
@@ -110,10 +162,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So we sat DOWN and ate it.",
+   "mus": "fun",
    "sfx": [
     [
-     "step",
-     0.3
+     "crunch",
+     0.4
+    ],
+    [
+     "crunch",
+     0.7
     ]
    ]
   },
@@ -121,19 +178,38 @@
    "t": "We are not locked in.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "We are not LOCKED in."
+   "cap": "We are not LOCKED in.",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
   },
   {
    "t": "We are just really full.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "We are just really FULL."
+   "cap": "We are just really FULL.",
+   "sfx": [
+    [
+     "burp",
+     0.6
+    ]
+   ]
   },
   {
    "t": "More soup?",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "pour",
+     0.2,
+     0.8
+    ]
+   ]
   }
  ]
 }

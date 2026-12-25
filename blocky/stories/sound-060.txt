@@ -1,0 +1,780 @@
+# Music and real sounds for the stories 057-116. One line of the story per row: MOOD (or -) effects "name@place*loudness", amb=background. python3 tools-sound.py stories/sound-060.txt
+# 057-gravity
+tense churchbell@0*.8 riser@.25 bigwhoosh@.85
+- clock@.1 step@.3 step@.7
+play boing@.15 pop@.3 meow@.75
+- creak@.5
+warm
+epic ratchet@.3 whoosh@.75 shimmer@.85
+- whip@.05 spin@.35 whoosh@.6
+tense creak@.2 wind@.5*.5
+-
+party riser@.1 bigwhoosh@.7
+- whoosh@.2 cheer@.6*.6
+warm shimmer@.6*.6
+stop faller@0 boom@.55 clunk@.65
+# 058-bob
+play pop@.8
+- chalk@.1*.6 bark@.75
+- tuba@.5 boom@.6*.5
+- whip@.75 crowdgasp@.8*.4
+- pop@.4 wah@.7*.7
+sneaky step@.4 step@.7
+- pop@.1*.5
+stop amb=night
+sneaky plop@.65
+- boom@.2*.6 boom@.6*.6
+warm shimmer@.6*.6
+party toyhorn@.1 cheer@.3*.6
+- bark@.5
+# 059-chair
+sneaky creak@.5
+- clock@.1*.7
+- click@.6 pop@.7*.6
+magic creak@.1*.6 shimmer@.3
+-
+sneaky pop@.5 pop@.8
+- bird@.2*.5
+- pop@.5 pop@.8
+warm paper@.4 pop@.7*.6
+- sparkle@.6
+- ding@.3*.6
+sad
+warm shimmer@.5*.5
+# 060-things
+march gong@.65*.7
+- write@.3 step@.6
+- pop@.2 bounceball@.45 switch@.8
+- ding@.5*.6
+play pant@.2 bark@.7
+tense denied@.2*.8
+sad slide@.2 whoosh@.6*.6
+- crickets@.3*.6 snore@.6*.5
+tense step@.1 step@.25 knock@.5
+- clock@.3*.7
+warm
+- shimmer@.3*.6
+fun bark@.4 boing@.7
+# 061-rocket
+play hammer@.2 riser@.3*.6
+- box@.2 tape@.7
+- whoosh@.5 sparkle@.6
+sneaky crowdlaugh@.2*.8
+march paper@.3 doorbell@.7
+- step@.3 step@.5 chatter@.5*.6
+tense beep@.02 beep@.35 beep@.68 riser@.2
+stop amb=night
+sad
+warm step@.4 creak@.65
+- step@.2 step@.45 step@.7 step@.85
+epic run@0 bigwhoosh@.55 kidscheer@.65*.7
+fun pop@.6
+# 062-ceiling
+play boing@.6
+- clink@.25 meow@.75
+- slurp@.3 whoosh@.7
+- pop@.2 faller@.5 plop@.92
+sad lock@.4
+- riser@.1 faller@.6*.7
+- bounceball@.3*.5
+fun box@.15 hammer@.4 hammer@.75
+- success@.6*.7
+magic creak@.35 shimmer@.7
+party run@.1 kidlaugh@.5*.8
+- whip@.5 giggle@.7
+- spring@.5*.5
+# 063-seconds
+space switch@.3 subdrop@.45
+- clock@.2
+sneaky crunch@.75
+- gasp@.5*.7
+space subdrop@0 pop@.75
+fun click@.3 ding@.7*.6
+- meow@.15 squeak@.5 zip@.85
+warm
+tense slip@.3 faller@.5
+- denied@.5*.7
+stop heartbeat@.1
+magic thump@.5 shimmer@.65
+- subdrop@.2*.5 sparkle@.6
+# 064-statue
+spooky stone@.4
+- stone@.1 thud@.5 owl@.75*.6
+- giggle@.5*.6
+sneaky step@.4
+- step@.2 step@.4 step@.7
+warm gasp@.1*.6 shimmer@.5
+-
+- stone@.3 clock@.7*.6
+fun phonering@.45
+- engine@.3 hornreal@.7
+- leaves@.5 pop@.6*.6
+warm bird@.3
+- kisses@.4*.6
+# 065-machine
+play coinkit@.1 clunk@.6
+- beep@.15 clunk@.55 pop@.8
+- thunder@.1*.7 amb=rain
+- beep@.15 clunk@.6 pop@.8
+- slip@.15 thud@.5
+magic shimmer@.4
+sneaky clunk@.4 boom@.7*.7
+- beep@.05 clunk@.4 clunk@.6 clunk@.8
+warm creak@.5
+-
+party powerup@0 sparkle@.3 ding@.5
+warm
+- shimmer@.6*.6
+# 066-wish
+magic magicwand@.5
+- ding@.1
+play vroom@.5
+- pophigh@.5 boing@.7
+lullaby clock@.3*.6
+-
+sad cough@.35
+magic shimmer@.1 bird@.6
+sad dinglow@.5*.6
+-
+epic magicwand@.2 riser@.3 burst@.85
+- wings@.2 roar@.5
+fun fire@.5*.6
+# 067-sneeze
+play sneeze@.3 whip@.6
+- sneeze@.2 poof@.5
+- pencil@.4
+- write@.3 ding@.7
+fun sneeze@.35 poof@.6
+- pant@.3 bark@.75
+- trot@.3 typing@.7
+- tada@.3 applause@.5*.6
+tense skid@.1 boomreal@.65 rubble@.75
+party sneeze@.1 sneeze@.35 sneeze@.6
+stop amb=night
+sneaky
+- bark@.6*.7
+# 068-ladder
+magic wind@.2*.5
+- whoosh@.3 shimmer@.6
+- creak@.2*.6 step@.2 step@.5 step@.8
+- bird@.15 wings@.3 whoosh@.7
+island splash@.5*.5 drip@.7
+-
+- squeak@.6
+warm shimmer@.4*.6
+-
+-
+- squeak@.3 pop@.6*.5
+- shimmer@.5
+# 069-hungry
+sneaky dinglow@.5
+- pop@.3*.5
+fun clink@.4 slurp@.75
+- plate@.25 cloth@.75
+stop clock@.2
+sneaky chatter@.3*.6 thud@.4
+- bikebell@.2*.6 slurp@.7
+tense step@.3 step@.5 lock@.8
+- box@.4 paper@.65
+fun crunch@.4 crunch@.7
+- creak@.5
+- burp@.6
+- pour@.2*.8
+# 070-number
+sneaky ding@.5
+- countup@.5
+- dinglow@.7
+play coins@.15 clock@.65
+-
+warm cloth@.5
+- ding@.75
+- sparkle@.4
+sad dinglow@.1
+warm knock@.6
+- ding@.2
+fun countup@.3*.5 ding@.35 ding@.55 ding@.75
+-
+# 071-homework
+epic growl@.2 gulp@.75
+stop
+sneaky growl@.3*.6 step@.4 step@.7
+- crunch@.35 crackwood@.85
+- gulp@.65
+tense heartbeat@.2
+- step@.3 step@.6
+warm
+march pencil@.2 write@.5
+- page@.2 page@.5 success@.75*.7
+party burp@.15 pop@.7 bark@.85
+- chalk@.3 bark@.75
+# 072-goodbye
+sneaky bell@.3*.5
+- wind@.3*.5
+play pop@.6
+- zip@.2 slurp@.7
+sad engine@.5*.6
+-
+- step@.2 run@.6
+party whip@.1 kidlaugh@.5
+sad leaves@.2 wind@.5*.5
+warm run@.2
+- pop@.2 shimmer@.5
+# 073-penguin
+island open@.1 ice@.5
+- knock@.05 clunk@.7
+- creak@.4
+- pop@.6 pop@.75
+party chatter@.2*.6
+- splash@.3 tuba@.7
+sneaky wah@.6
+- ding@.1
+march step@.2 step@.4 step@.6 step@.8
+sad creak@.3 drip@.6
+island knock@.65
+- creak@.1 boing@.5
+- ding@.7*.6
+# 074-hole
+play dig@.3
+- dig@.3 dig@.7
+-
+-
+- crowdlaugh@.3
+warm paper@.5
+- dig@.2 fire@.6*.6
+tense dig@.3 metal@.88
+magic shimmer@.4
+-
+-
+party churchbell@.4 cheer@.5*.5 confetti@.6
+# 075-yawn
+sneaky yawn@.5
+- yawn@.1 thud@.6 thud@.75 snore@.85*.7
+party firework@.6
+- bus@.1*.6 tuba@.3 slide@.7 whoosh@.85
+sneaky step@.4 step@.7
+- chalk@.2
+epic heartbeat@.2
+stop page@.1 yawn@.6*.7
+lullaby snore@.1 rooster@.6
+-
+- babylaugh@.5
+# 076-baddays
+play shopbell@.1 coinkit@.85
+- creak@.3
+- whoosh@.4 zip@.8
+- shimmer@.5
+march step@.2 step@.35 step@.5 step@.65
+- grow@.4 creak@.7
+sad creak@.5 thud@.8
+-
+warm
+- amb=night
+- coinkit@.65
+- creak@.3 step@.6 step@.8
+# 077-duck
+sneaky quack@.2
+- quack@.1*.6 step@.4 step@.7
+- leaves@.2 churchbell@.65
+- run@.3*.7
+march march@0*.6 quack@.75
+stop skid@.1
+sneaky bird@.75
+epic stone@.3 metal@.7
+warm bird@.15 bird@.4 bird@.65
+play quack@.75
+- clock@.6*.5
+# 078-houses
+magic creak@.2 thud@.4 thud@.7
+play rooster@.1*.5 bird@.5
+- roar@.65
+sad wind@.4*.6
+- creak@.6
+- clock@.4*.5
+- gull@.6*.5
+tense thud@.25 thud@.5 thud@.7
+epic creak@.2 stone@.3
+stop creak@.6
+magic gull@.4 amb=waves
+# 079-goldfish
+play bubbles@.1 splash@.75
+- bubble@.5
+- bubble@.3 pop@.6
+- bell@.05 bubble@.8*.5
+- kidscheer@.4*.7
+- bell@.05
+fun toyhorn@.6
+- kidscheer@.5*.5 notes@.6
+warm drip@.2 bubble@.5
+- bubble@.4 pop@.6
+party toyhorn@.3 cheer@.6*.6
+warm shimmer@.4*.6
+# 080-secret
+sneaky stone@.7
+- zip@.3 step@.6
+- creak@.5 boom@.7*.7
+play whoosh@.2*.5
+sad glass@.35
+- stone@.4 creak@.6
+- thud@.7
+warm heartbeat@.2*.6
+- zip@.2 stone@.5
+fun giggle@.7
+# 081-jump
+fun beep@.1 denied@.65
+- boing@.2 boing@.5 boing@.8
+- creak@.4
+stop step@.2 thud@.35*.6 bubbles@.6*.7
+warm sigh@.3
+- creak@.4
+epic boom@.3 growl@.6
+island kettle@.2*.5 pour@.5
+- page@.4 page@.7
+warm
+- dinglow@.3 wah@.6*.6
+party success@.3
+# 082-rent
+play shopbell@.1 ding@.5
+- clock@.2 coins@.7
+- step@.4
+- tap@.35 tap@.5 snap@.8
+sad clock@.4 wind@.6*.4
+- leaves@.3
+-
+warm creak@.5
+-
+- bird@.3
+-
+play tap@.5 giggle@.7*.7
+# 083-potato
+play
+- pop@.2
+- gulp@.2 cry@.65*.6
+epic growl@.4 boom@.7*.7
+- thunder@.2*.6
+warm kisses@.6*.7
+- crickets@.3
+sad crowdlaugh@.2
+epic fanfare@.2*.8
+tense drumroll@.1
+stop heartbeat@.2
+party ding@.4 cheer@.55
+# 084-bottle
+magic waves@.2*.7 shimmer@.6
+-
+sad gull@.4
+tense popout@.7
+epic bigwhoosh@.2 splash@.3 amb=waves
+- hornreal@.2*.6 whalesong@.6 amb=waves
+warm cloth@.5 amb=waves
+island bell@.1 cheer@.6*.6 amb=waves
+- shopbell@.8 amb=waves
+play drip@.4 splash@.6*.5
+- clink@.3 clink@.6
+- giggle@.6
+# 085-lava
+tense alarm@0*.6 bubbles@.5
+- scream@.2*.6 run@.3
+- creak@.3 thud@.5
+- creak@.5 squeak@.7
+sneaky creak@.1 step@.5 step@.8
+epic scream@.3
+stop crickets@.2
+-
+sneaky clock@.3
+-
+party fastclock@.1 bell@.7
+- squeak@.5 creak@.7 giggle@.8*.6
+# 086-loud
+epic boom@.5
+- glass@.75
+-
+sad zip@.2 clock@.4
+tense wind@.2 boat@.5*.6
+- boat@.4
+- waves@.2*.6
+stop suck@.2
+epic boom@.1 bigwhoosh@.2
+warm boat@.3 bell@.6
+- cheer@.3*.6
+# 087-no
+play
+- meow@.5
+- meow@.2 meow@.45 meow@.7 purr@.8*.6
+- keys@.55
+march coins@.2 register@.7
+tense babytalk@.5
+-
+stop
+- crowdgasp@.1
+party riser@.2
+- pop@.05 pop@.4 cheer@.6*.6 pop@.75
+- shimmer@.4
+play meow@.7
+- meow@.4
+# 088-giant
+sneaky wind@.3 rumble@.5*.6
+- boom@.2*.5 gasp@.7*.6
+lullaby snore@.3
+- step@.4*.5 step@.7*.5
+march drumroll@.4*.8
+- boomreal@.1
+tense rumble@.1 creak@.5
+- boom@.1*.6
+stop heartbeat@.2
+warm
+- rumble@.2*.6 cloth@.55 stone@.7*.6
+play bird@.4
+# 089-alien
+space shimmer@.3 radio@.6
+- crickets@.5*.4
+play crunch@.6
+- giggle@.3 grow@.5
+sneaky
+-
+-
+sad owl@.5
+warm sparkle@.3 write@.6 paper@.8
+-
+magic popout@.7 shimmer@.8
+space radio@.3 ding@.5
+# 090-mirror
+fun
+-
+- bird@.2 roar@.65
+sneaky bell@.1 shimmer@.5
+stop dinglow@.4
+-
+sad wind@.4 lock@.7
+warm cloth@.5
+-
+- shimmer@.3
+party slide@.3 whoosh@.5 kidscheer@.6
+# 091-fullname
+tense thunder@.3
+- boom@.1 glass@.6*.5
+- bird@0*.6 skid@.55
+west churchbell@.5*.5
+- clunk@.6
+- step@.1 step@.3 step@.5 wind@.5*.5
+tense creak@.5
+stop heartbeat@.2
+party toyhorn@.3 confetti@.35 cheer@.4
+-
+tense skid@0 thunder@.6
+# 092-cloud
+play bark@.2 poof@.75
+- pop@.4 thunder@.5*.3
+- splash@.25 rain@.5*.6 scream@.7*.5
+sad slam@.5*.5
+epic siren@.4*.6 amb=fire
+- whoosh@.4 amb=fire
+sad amb=rain
+magic kettle@.6
+- kettle@.2 bubbles@.6
+- wind@.2*.5 shimmer@.4
+warm poof@.4
+# 093-twin
+play pop@.5 pop@.7
+sad
+play bikebell@.5
+- snap@.6
+- creak@.3 thud@.6
+fun step@.4 step@.7
+- gasp@.3*.5
+- boing@.2 pophigh@.75
+- rain@.1 bird@.6
+-
+warm
+- boing@.6 giggle@.8
+# 094-respawn
+fun bubbles@.2 fire@.3*.6 poof@.75
+stop
+sneaky bell@0*.5
+- crickets@.3
+warm bubbles@.3
+- plate@.3 clink@.6
+- poof@.5
+- crunch@.6
+fun whoosh@.3 poof@.6
+- page@.4
+- riser@.1 splash@.6 bubbles@.7
+warm fry@.3
+# 095-dogs
+play shopbell@.1 bark@.5
+- squeak@.3
+- bark@.2 pant@.5
+- bark@.2 trot@.6
+sad
+- rain@.1*.7 wind@.6
+warm shopbell@.4 creak@.5*.6
+- pant@.2*.6 step@.4 step@.8
+- cloth@.6 sigh@.7*.6
+-
+- shimmer@.3*.6
+# 096-candy
+fun sparkle@.5
+- crunch@.15 pop@.6
+- rooster@0*.5 slurp@.5
+sneaky dig@.4
+- dig@.2 squeak@.7
+epic fanfare@.2
+march step@.2 step@.4 step@.6 crowdgasp@.8*.5
+- drumroll@.1*.6
+stop crunch@.5 crunch@.7
+sad cry@.5*.7
+lullaby bubbles@.4 slurp@.7
+# 097-umbrella
+play bird@.2
+- cloth@.6 popout@.7
+- step@.2 step@.4 step@.6
+- crowdlaugh@.4
+tense drip@.75
+- thunder@.5*.5
+epic run@.4 amb=rain
+- whoosh@.3 splash@.55 whoosh@.8 amb=rain
+warm shopbell@.5*.5 amb=rain
+- amb=rain
+- amb=rain
+- step@.4 step@.7 amb=rain
+# 098-baby
+lullaby
+-
+sneaky slide@.2*.5 pophigh@.75
+- thump@.3*.6 thump@.5*.6 thump@.7*.6
+- babycry@.3 boom@.6*.5
+tense clink@.25 faller@.5*.6
+- run@.1 bigwhoosh@.6
+stop snap@.45
+lullaby creak@.3
+- shimmer@.3
+- sigh@.4
+stop clap@.65 babycry@.85
+# 099-echo
+fun bigwhoosh@.45
+-
+sneaky subdrop@.4
+- sigh@0*.7
+play
+- rumble@.2*.5
+- giggle@.6
+epic crowdlaugh@.3 rumble@.5
+- stone@.3 laugh@.5 rumble@.6*.6
+play wind@.4
+-
+fun knock@.2 knock@.55
+# 100-king
+march fanfare@.1*.7
+- creak@.2 rooster@.5
+- hammer@.4 bell@.7
+sneaky step@.2 step@.5 creak@.6 step@.8
+stop creak@.2 wah@.55
+warm wind@.3*.6
+- pop@.4 clunk@.6
+-
+-
+-
+march kidscheer@.4
+# 101-cry
+sad thunder@.2*.5 rain@.4
+fun
+- toyhorn@.05 pop@.45 bark@.75 bark@.9
+- bird@.4
+sad leaves@.5
+- drip@.5
+tense chatter@0*.7
+warm cloth@.5
+-
+- drip@.5
+epic thunder@.2 amb=rain
+- splash@.5 kidscheer@.6*.7 amb=rain
+# 102-parents
+sneaky crickets@.1*.6 bell@.6
+- chalk@.5
+play chalk@.2 bounceball@.65
+- write@.2 cloth@.5 ding@.7
+- splash@.5 wah@.75*.6
+- step@.3 step@.6
+tense drumroll@.3*.5
+- clock@.3
+- phonebuzz@.2 clock@.5 phonebuzz@.7
+magic shimmer@.3
+- quack@.6
+party bell@.2 success@.4
+# 103-teddy
+sneaky bird@.1*.5 creak@.4*.5
+- pop@.3 tear@.75
+- clock@.2 owl@.6
+spooky step@.2*.6 creak@.6
+- gasp@.3 growl@.5
+party cheer@.4
+- bell@.2 bell@.35
+tense cheer@.2*.5 thud@.6
+epic fanfare@.3 cheer@.5
+- applause@.3*.6
+warm sewing@.3*.6
+party register@.5 cheer@.7*.6
+# 104-dance
+party latch@.7 creak@.8
+- spin@.3 creak@.8*.6
+- whoosh@.2 whoosh@.6
+- slide@.2 cheer@.5*.5
+sad
+- clock@.4 creak@.7*.5
+sneaky bell@0 run@.4
+stop step@.3 step@.6
+party boing@.3 squeak@.5 shortrumble@.7*.5
+- latch@.3 creak@.45
+- crowdgasp@.2
+- cheer@.3
+# 105-late
+play toyhorn@.6*.7
+epic thud@.3 boom@.6 metal@.75
+play step@.4 step@.8
+- jet@.4
+- cheer@.2*.5 camera@.4 camera@.7
+- wah@.5*.5 clunk@.7
+warm hammer@.2 hammer@.3 meow@.75
+- bubbles@.4 pour@.7*.6
+- bird@.3
+epic whoosh@.2 jet@.4*.7
+warm cheer@.5*.7
+# 106-book
+sneaky page@.3
+- page@.1 babycry@.6*.6
+- page@.2 page@.6
+spooky gasp@.5*.6
+- gasp@.2
+-
+stop creak@.5
+spooky page@.1 riser@.2 page@.3 page@.5
+- wind@.3*.6
+play pencil@.6 click@.65
+- write@.3
+party doorbell@.3
+# 107-mayor
+march fanfare@0*.6 bark@.6
+play bounceball@.7
+- churchbell@.1*.5 snore@.6*.7
+- vacuum@.5 powerdown@.8
+tense step@.4 step@.7
+-
+sad cry@.5*.6
+- squeak@.5 boom@.6*.4
+warm trot@.1*.6 pant@.5
+march paper@.3 paper@.6
+- applause@.5*.6 bark@.6
+# 108-ghost
+spooky wind@.3 creak@.6
+play whine@.3
+- bird@.1*.4 gasp@.5 thud@.85
+lullaby snore@.3*.5 switch@.7
+warm plate@.5
+- write@.3
+- rooster@0*.5 ding@.7
+- paper@.5
+- shimmer@.3
+fun riser@.4 scream@.8*.5
+warm
+# 109-monday
+sad alarmclock@.1
+- alarmclock@0 alarmclock@.35 alarmclock@.68
+- clock@.4
+magic paper@.6
+- shimmer@.1
+- hammer@.2 crowdgasp@.5 cry@.7*.5
+party firework@.5 cheer@.6*.6
+stop bird@.3
+sneaky
+- crickets@.3
+march bell@.1 step@.4 step@.7
+- kidscheer@.4
+# 110-snowball
+fun snowstep@.3 snowstep@.6
+epic rumble@.5
+- clunk@.35 bikebell@.5 scream@.85*.5
+- tubabad@.6 cymbal@.7
+march tuba@.2
+- rumble@.1 bigwhoosh@.4
+stop boomreal@.1 rubble@.3
+- crickets@.3
+sneaky
+- tuba@.6
+warm pour@.5 slurp@.8
+party rumble@.5 cheer@.7*.5
+# 111-laugh
+sneaky bell@0*.5
+- clock@.3
+stop creak@.6
+- tubabad@.6*.6
+tense crickets@.2
+- snap@.3 cloth@.8
+- kettle@.2 riser@.3
+stop laugh@.5
+party laugh@.3 crowdlaugh@.6
+- laugh@.3*.7 clock@.5
+-
+- creak@.5 tubabad@.75*.6 crowdlaugh@.9
+# 112-wind
+sneaky wind@.2
+- whoosh@.2 pop@.8
+play whoosh@.3 whoosh@.8
+- wind@.2*.5 step@.4 step@.7
+magic gasp@.1*.5 shimmer@.4
+-
+- wind@.2 cloth@.5
+- shimmer@.4
+- whoosh@.3*.5 pop@.5
+fun wind@.3 cloth@.5
+- kidscheer@.3
+# 113-backwards
+sneaky step@.2 step@.4 step@.6
+-
+play bonk@.02 bonk@.35 bonk@.68
+tense
+- wind@.3*.6
+- crowdgasp@.5
+-
+stop
+-
+tense step@.3 step@.6
+party chime@.4
+- kidscheer@.5*.7
+# 114-dino
+magic crackwood@.5 pop@.85
+play
+-
+- squeak@.6
+- boom@.5 roar@.6*.6
+- creak@.3 thud@.6
+lullaby whine@.3
+- snore@.5*.6 creak@.7
+play pencil@.5
+warm write@.3
+- pop@.5
+- click@.6
+# 115-back
+fun whoosh@.4
+- whoosh@.25 bounceball@.85
+sneaky plop@.5 whoosh@.7
+- rubble@.5*.8
+sad amb=wind
+- amb=wind
+warm cloth@.5 amb=wind
+- amb=wind
+tense bird@0*.4 knock@.6 creak@.75
+epic cloth@.2 bigwhoosh@.3
+play cloth@.5
+- boing@.6*.6
+# 116-zipper
+magic shimmer@.5
+epic creak@.4 step@.5 step@.8
+- zipper@.3
+spooky rumble@.3
+-
+play tap@.3 hammer@.6
+- switch@.6
+lullaby wind@.3*.5
+sad wind@.4
+warm step@.4 step@.7
+- kidscheer@.2*.5
+- switch@.75

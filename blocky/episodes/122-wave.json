@@ -1,0 +1,147 @@
+{
+ "title": "I WAVED At The WRONG Person... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "He waved at me. So I waved back.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "He waved. So I waved back.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He waved. So I waved BACK.",
+   "mus": "play"
+  },
+  {
+   "t": "He was not waving at me.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "He was not waving at ME.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "wah",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "So I kept my arm up.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I kept my arm UP.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "I am a tree, I thought.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I am a TREE, I thought.",
+   "sfx": [
+    [
+     "leaves",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "That was two years ago.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That was two YEARS ago."
+  },
+  {
+   "t": "I have a bird now. I have a bench.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I have a BIRD now. I have a BENCH.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bird",
+     0.2
+    ],
+    [
+     "thump",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "In winter, somebody gave me a scarf.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In winter, somebody gave me a SCARF.",
+   "amb": "wind",
+   "sfx": [
+    [
+     "cloth",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then, yesterday, a girl waved at the wrong bus.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then, yesterday, a girl waved at the wrong BUS.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bus",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "She looked around. She looked at me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She looked around. She looked at ME.",
+   "mus": "stop"
+  },
+  {
+   "t": "Slowly, she put up her other arm.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Slowly, she put up her other ARM.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "There are nine of us now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There are NINE of us now.",
+   "mus": "party",
+   "sfx": [
+    [
+     "leaves",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "We are a forest.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "We are a FOREST.",
+   "sfx": [
+    [
+     "bird",
+     0.3
+    ],
+    [
+     "owl",
+     0.9,
+     0.6
+    ]
+   ]
+  }
+ ]
+}

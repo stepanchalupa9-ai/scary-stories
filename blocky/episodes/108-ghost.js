@@ -3,7 +3,7 @@ import { note } from '../kit2.js';
 import { cyl } from '../kit4.js';
 import { card, cookie } from '../kit8.js';
 import { tv } from '../kit10.js';
-import { reel, arm, arms, den, plant, floorlamp, bed } from '../kit11.js';
+import { reel, arm, arms, den, plant, floorlamp, bed, nightview } from '../kit11.js';
 import { act, dolly, troupe, grp, orb, mug, heart, words, say, hop, wob } from '../kit13.js';
 import { ghost, teddy } from '../kit14.js';
 import { nightlight, sofa, doodle } from '../kit15.js';
@@ -13,7 +13,7 @@ const H = { ...HERO, shirt: 0x2fa35c, pants: 0x2f3a5c, art: 1 }, PI = Math.PI;
 export default L => {
   const { S, f, at, cut } = reel(L);
   const mk = (s, k = 1) => { const c = troupe(s, { h: H }); c.gh = c.add(ghost()); c.pl = c.add(plant()); c.fl = c.add(floorlamp()); c.rug = c.add(cyl(2.7, 2.7, .05, 0x9a4fd0, 0, .03, 0)); c.pt = c.add(grp(cyl(.62, .5, .08, 0xffffff, 0, .04, 0), cyl(.45, .45, .02, 0xe3e6ec, 0, .085, 0))); c.ck = [0, 1, 2, 3].map(() => c.add(cookie())); const b0 = c.base; c.base = t => { b0(t); c.gh.r.rotation.set(0, 0, 0); c.gh.go(t); c.gh.arm.forEach((a, i) => a.rotation.set(0, 0, (i ? 1 : -1) * .5)); c.show(c.rug, 0, .8, 0, .04); }; void k; return c; };
-  const dark = (col, h = 3.8) => { const s = nightlight(den(col), h, .8); s.glass.color.set(0x141d44); s.glass.emissive.set(0x0d1536); s.lt = new T.PointLight(0xffd9a0, 15, 12, 1.4); s.lt.position.set(3, 4.4, 1.6); s.add(s.lt); return s; };
+  const dark = (col, h = 3.8) => { const s = nightlight(den(col), h, .8); nightview(s); s.lt = new T.PointLight(0xffd9a0, 15, 12, 1.4); s.lt.position.set(3, 4.4, 1.6); s.add(s.lt); return s; };
   const n = dark(0x6a7096), N = mk(n), day = den(0xf3dcb4), D = mk(day);
   at(0, n, (t, u, m) => { N.base(t); N.show(N.fl, 3.3, -3.2); N.show(N.pl, -3.6, -3.4, 0, 0, 1.4); N.show(N.gh, lerp(.35, .6, u), .2 + u * .5, .1, .75, 1.2); N.gh.face(u > .55 ? 'open' : 'smile'); N.gh.arm.forEach((a, i) => { a.rotation.z = (i ? 1 : -1) * (1.6 + wob(t, 5, .3)); }); act(N.h, -1.3, -1.6, .5, 'wide', { l: 1, a: [.3, .1] }); dolly(m, u, [0, 2.4, .3], 8.6, 7, .1, .1); }, 1580);
   at(1, n, (t, u, m) => { N.base(t); const j = wob(t, 38, .035); N.show(N.fl, 3.3, -3.2); N.show(N.pl, -.75, .9, 0, 0, 1.05); N.show(N.gh, -.8 + j, -.4, .35, .15, 1.05); N.gh.face('scared'); N.gh.arm.forEach((a, i) => { a.rotation.set(-2.3, 0, (i ? -1 : 1) * .25); }); act(N.h, 1.35, .3, -.55, u > .55 ? 'laugh' : 'smile', { R: [2.4 + wob(t, 9, .25), .25], l: -1 }); dolly(m, u, [.1, 2.3, .2], 8.2, 7.2, .1, .2); }, 1580);

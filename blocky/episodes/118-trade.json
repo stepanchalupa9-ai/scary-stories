@@ -1,0 +1,153 @@
+{
+ "title": "In This Shop, You Can TRADE Your MOM... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this shop, you can trade your mom for a new one.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this shop, you can trade your mom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this shop, you can trade your MOM.",
+   "mus": "play",
+   "sfx": [
+    [
+     "shopbell",
+     0.05
+    ]
+   ]
+  },
+  {
+   "t": "Mine said, no more candy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Mine said, no more CANDY.",
+   "sfx": [
+    [
+     "denied",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "So I traded her.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So I TRADED her.",
+   "sfx": [
+    [
+     "register",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My new mom gives me ice cream for breakfast.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My new mom gives me ice cream for BREAKFAST.",
+   "mus": "party",
+   "sfx": [
+    [
+     "pop",
+     0.55
+    ]
+   ]
+  },
+  {
+   "t": "No bedtime. No homework.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "No BEDTIME. No HOMEWORK.",
+   "sfx": [
+    [
+     "tear",
+     0.7
+    ],
+    [
+     "cheer",
+     0.8,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "On day three, my tummy hurt.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On day three, my tummy HURT.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "bubble",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She gave me more ice cream.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She gave me more ICE CREAM.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "plop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "So I ran back to the shop.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I ran back to the SHOP.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "run",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "She was still on the shelf.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She was still on the SHELF.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "shopbell",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t": "Forty people wanted her, said the man.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Forty people wanted her, said the MAN.",
+   "mus": "warm"
+  },
+  {
+   "t": "She told every one of them no.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She told every one of them NO."
+  },
+  {
+   "t": "She said, I'm waiting for somebody.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "She said, I'm waiting for SOMEBODY."
+  }
+ ]
+}

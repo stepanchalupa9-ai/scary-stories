@@ -1,0 +1,179 @@
+{
+ "title": "There's A MONSTER In Our LAKE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There is a monster in our lake, and it throws a ball.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a monster in our lake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a MONSTER in our lake.",
+   "mus": "spooky",
+   "sfx": [
+    [
+     "bubble",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Every morning, a ball comes out.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every morning, a ball comes OUT.",
+   "sfx": [
+    [
+     "splash",
+     0.6
+    ],
+    [
+     "whoosh",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "We throw it back in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We throw it back IN.",
+   "mus": "play",
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ],
+    [
+     "plop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It comes out again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It comes out AGAIN.",
+   "sfx": [
+    [
+     "splash",
+     0.4
+    ],
+    [
+     "whoosh",
+     0.55
+    ]
+   ]
+  },
+  {
+   "t": "We named him Rocky. Good boy, Rocky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We named him ROCKY. Good boy, Rocky.",
+   "mus": "fun"
+  },
+  {
+   "t": "He never gets tired.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He never gets TIRED.",
+   "sfx": [
+    [
+     "splash",
+     0.2
+    ],
+    [
+     "plop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "People came from everywhere to see our pet.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "People came from EVERYWHERE to see our pet.",
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But yesterday, I was tired. I just sat down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But yesterday, I was tired. I just sat DOWN.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "thump",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "The water moved.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The water MOVED.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "bubble",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Two big eyes came up.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Two big EYES came up.",
+   "sfx": [
+    [
+     "rumble",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Fetch.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "FETCH.",
+   "pitch": -7.0
+  },
+  {
+   "t": "So I got the ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I got the BALL.",
+   "mus": "play",
+   "sfx": [
+    [
+     "run",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Good boy.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "Good BOY.",
+   "pitch": -7.0
+  }
+ ]
+}

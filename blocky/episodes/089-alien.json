@@ -16,10 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "The new boy is an ALIEN.",
+   "mus": "space",
    "sfx": [
     [
-     "pop",
-     0.7
+     "shimmer",
+     0.3
+    ],
+    [
+     "radio",
+     0.6
     ]
    ]
   },
@@ -27,17 +32,25 @@
    "t": "We all know. We don't say anything.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "We all KNOW. We don't say ANYTHING."
+   "cap": "We all KNOW. We don't say ANYTHING.",
+   "sfx": [
+    [
+     "crickets",
+     0.5,
+     0.4
+    ]
+   ]
   },
   {
    "t": "He ate his pencil.",
    "shot": "-",
    "gap": 0.35,
    "cap": "He ate his PENCIL.",
+   "mus": "play",
    "sfx": [
     [
-     "knock",
-     0.7
+     "crunch",
+     0.6
     ]
    ]
   },
@@ -48,8 +61,12 @@
    "cap": "He FLOATS when he laughs.",
    "sfx": [
     [
+     "giggle",
+     0.3
+    ],
+    [
      "grow",
-     0.2
+     0.5
     ]
    ]
   },
@@ -57,7 +74,8 @@
    "t": "Where are you from?",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Where are you FROM?"
+   "cap": "Where are you FROM?",
+   "mus": "sneaky"
   },
   {
    "t": "Canada.",
@@ -76,16 +94,32 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "But every night, he looked at the SKY.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "owl",
+     0.5
+    ]
+   ]
   },
   {
    "t": "So we found his star. We made him a map.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So we found his STAR. We made him a MAP.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
+     "sparkle",
+     0.3
+    ],
+    [
+     "write",
+     0.6
+    ],
+    [
+     "paper",
      0.8
     ]
    ]
@@ -101,9 +135,14 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Then our teacher took off her HAT.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
+     "popout",
+     0.7
+    ],
+    [
+     "shimmer",
      0.8
     ]
    ]
@@ -112,7 +151,18 @@
    "t": "Me too.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "space",
+   "sfx": [
+    [
+     "radio",
+     0.3
+    ],
+    [
+     "ding",
+     0.5
+    ]
+   ]
   }
  ]
 }

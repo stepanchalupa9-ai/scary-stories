@@ -1,0 +1,125 @@
+{
+ "title": "I Can Finally UNDERSTAND My DOG... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "One morning, I could understand my dog.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "One morning, I could understand my dog.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One morning, I could understand my DOG.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Hey! Hey! Hey!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "HEY! HEY! HEY!",
+   "pitch": 3.0,
+   "mus": "fun",
+   "sfx": [
+    [
+     "bark",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "That was most of it. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "That was MOST of it. ~"
+  },
+  {
+   "t": "The mailman is back! I told you!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The MAILMAN is back! I told you!",
+   "pitch": 3.0,
+   "mus": "tense"
+  },
+  {
+   "t": "I saved us again. You're welcome.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I saved us AGAIN. You're welcome.",
+   "pitch": 3.0,
+   "mus": "fun"
+  },
+  {
+   "t": "Then I put on my shoes.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I put on my SHOES.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "zipper",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So. This is goodbye.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So. This is GOODBYE.",
+   "pitch": 3.0,
+   "mus": "sad"
+  },
+  {
+   "t": "I was at school for six hours.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was at school for six HOURS.",
+   "sfx": [
+    [
+     "clock",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "You're alive! You're alive!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "You're ALIVE! You're ALIVE!",
+   "pitch": 3.0,
+   "mus": "party",
+   "sfx": [
+    [
+     "bark",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Every day, he thinks I'm gone forever.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Every day, he thinks I'm gone FOREVER.",
+   "mus": "warm"
+  },
+  {
+   "t": "And every day, he waits anyway.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And every day, he WAITS anyway."
+  }
+ ]
+}

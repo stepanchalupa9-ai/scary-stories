@@ -1,0 +1,124 @@
+{
+ "title": "The NEW KID In My Class Is EIGHTY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "The new kid in my class is eighty years old.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The new kid in my class is eighty.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The new kid in my class is EIGHTY.",
+   "mus": "play",
+   "sfx": [
+    [
+     "open",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "His chair is too small. His name is Henry.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "His chair is too SMALL. His name is Henry.",
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "He never learned to read.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He never learned to READ.",
+   "mus": "warm"
+  },
+  {
+   "t": "He is bad at jump rope. He is great with bikes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is bad at JUMP ROPE. He is great with bikes.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "whip",
+     0.3
+    ],
+    [
+     "bikebell",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "We taught him one letter every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We taught him one letter every DAY.",
+   "sfx": [
+    [
+     "chalk",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "In his pocket, he had an old envelope.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In his pocket, he had an old ENVELOPE.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "paper",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It was from his wife. He kept it for fifty years.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was from his wife. He kept it for fifty YEARS."
+  },
+  {
+   "t": "Should I read it for you, asked the teacher?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Should I read it for you, asked the TEACHER?"
+  },
+  {
+   "t": "No. I can.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "No. I can.",
+   "pitch": -3.0,
+   "mus": "stop"
+  },
+  {
+   "t": "Dear Henry. Please buy milk.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Dear Henry. Please buy MILK.",
+   "pitch": -3.0,
+   "mus": "sad"
+  },
+  {
+   "t": "He laughed. And then he cried.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "He laughed. And then he CRIED.",
+   "mus": "warm"
+  }
+ ]
+}

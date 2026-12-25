@@ -16,6 +16,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "The STATUE in our park MOVES.",
+   "mus": "spooky",
    "sfx": [
     [
      "stone",
@@ -34,7 +35,12 @@
      0.1
     ],
     [
-     "step",
+     "thud",
+     0.5
+    ],
+    [
+     "owl",
+     0.75,
      0.6
     ]
    ]
@@ -43,14 +49,28 @@
    "t": "We thought it was a joke.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "We thought it was a JOKE."
+   "cap": "We thought it was a JOKE.",
+   "sfx": [
+    [
+     "giggle",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "So I looked where he was going.",
    "shot": "-",
    "gap": 0.4,
    "cap": "So I looked where he was GOING.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Down the street. Over the bridge.",
@@ -77,7 +97,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "And there was another STATUE.",
-   "hit": 1
+   "hit": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "gasp",
+     0.1,
+     0.6
+    ],
+    [
+     "shimmer",
+     0.5
+    ]
+   ]
   },
   {
    "t": "With her arms open.",
@@ -94,7 +126,12 @@
    "sfx": [
     [
      "stone",
-     0.4
+     0.3
+    ],
+    [
+     "clock",
+     0.7,
+     0.6
     ]
    ]
   },
@@ -103,10 +140,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So I called my UNCLE.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.5
+     "phonering",
+     0.45
     ]
    ]
   },
@@ -117,8 +155,12 @@
    "cap": "My uncle has a TRUCK.",
    "sfx": [
     [
-     "boom",
-     0.5
+     "engine",
+     0.3
+    ],
+    [
+     "hornreal",
+     0.7
     ]
    ]
   },
@@ -129,7 +171,12 @@
    "cap": "We even got him some FLOWERS.",
    "sfx": [
     [
+     "leaves",
+     0.5
+    ],
+    [
      "pop",
+     0.6,
      0.6
     ]
    ]
@@ -139,13 +186,27 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Now there is only one STATUE.",
-   "hit": 1
+   "hit": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "bird",
+     0.3
+    ]
+   ]
   },
   {
    "t": "And it never moves.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "And it never MOVES."
+   "cap": "And it never MOVES.",
+   "sfx": [
+    [
+     "kisses",
+     0.4,
+     0.6
+    ]
+   ]
   }
  ]
 }

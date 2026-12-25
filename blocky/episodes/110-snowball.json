@@ -16,9 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "We made the biggest SNOWBALL in the world.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
+     "snowstep",
+     0.3
+    ],
+    [
+     "snowstep",
      0.6
     ]
    ]
@@ -28,10 +33,11 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "And then, it ROLLED.",
+   "mus": "epic",
    "sfx": [
     [
-     "stone",
-     0.6
+     "rumble",
+     0.5
     ]
    ]
   },
@@ -42,12 +48,17 @@
    "cap": "It took the MAILBOX. It took the MAILMAN.",
    "sfx": [
     [
-     "pop",
+     "clunk",
      0.35
     ],
     [
-     "pop",
-     0.85
+     "bikebell",
+     0.5
+    ],
+    [
+     "scream",
+     0.85,
+     0.5
     ]
    ]
   },
@@ -58,8 +69,12 @@
    "cap": "It took the whole school BAND.",
    "sfx": [
     [
-     "boom",
+     "tubabad",
      0.6
+    ],
+    [
+     "cymbal",
+     0.7
     ]
    ]
   },
@@ -67,7 +82,14 @@
    "t": "They kept playing.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "They kept PLAYING."
+   "cap": "They kept PLAYING.",
+   "mus": "march",
+   "sfx": [
+    [
+     "tuba",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Down the mountain. Into the next town.",
@@ -76,12 +98,12 @@
    "cap": "Down the MOUNTAIN. Into the next TOWN.",
    "sfx": [
     [
-     "stone",
-     0.2
+     "rumble",
+     0.1
     ],
     [
-     "boom",
-     0.9
+     "bigwhoosh",
+     0.4
     ]
    ]
   },
@@ -90,37 +112,66 @@
    "shot": "-",
    "gap": 0.55,
    "cap": "CRASH.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "boomreal",
+     0.1
+    ],
+    [
+     "rubble",
+     0.3
+    ]
+   ]
   },
   {
    "t": "We had never met them.",
    "shot": "-",
    "gap": 0.45,
    "cap": "We had never MET them.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "crickets",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Nobody said a word.",
    "shot": "-",
    "gap": 0.5,
    "cap": "Nobody said a WORD.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sneaky"
   },
   {
    "t": "Nice tuba.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "tuba",
+     0.6
+    ]
+   ]
   },
   {
    "t": "They made us hot chocolate.",
    "shot": "-",
    "gap": 0.35,
    "cap": "They made us hot CHOCOLATE.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.7
+     "pour",
+     0.5
+    ],
+    [
+     "slurp",
+     0.8
     ]
    ]
   },
@@ -129,10 +180,16 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Every winter, we roll BACK.",
+   "mus": "party",
    "sfx": [
     [
-     "stone",
-     0.6
+     "rumble",
+     0.5
+    ],
+    [
+     "cheer",
+     0.7,
+     0.5
     ]
    ]
   }

@@ -1,0 +1,696 @@
+# 117-true | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | Mike
+Never turn on the *light* in the car, said dad. ~ gap=0.25 mus=sneaky
+I turned it *on*. ~ gap=0.5 mus=stop click@0.55 siren@0.95*0.8
+In this town, everything your parents say is *true*. ~ mus=play heli@0*0.5
+Too much *TV*, and your eyes get square. ~ pop@0.75 pop@0.85
+Eat your *carrots*, and you see in the dark. ~ crunch@0.25 powerup@0.6
+And mom really has eyes in the *back* of her head. ~ boing@0.7
+Then came the big *storm*. ~ mus=tense amb=rain thunder@0.5
+I was so *scared*. ~ gap=0.4 amb=rain thunder@0.8*0.7
+Mom sat down on my *bed*. ~ mus=warm amb=rain
+There are no *monsters*, she said. ~ gap=0.3 amb=rain
+And there were no *monsters*. ~ poof@0.3 poof@0.55 poof@0.8
+Everything will be *okay*. ~ gap=0.6 pitch=3 quiet
+And it *was*. ~ gap=0.6 mus=warm bird@0.2
+
+# 118-trade | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | Dan
+In this shop, you can trade your *mom*. ~ mus=play shopbell@0.05
+Mine said, no more *candy*. ~ denied@0.75
+So I *traded* her. ~ gap=0.45 register@0.6
+My new mom gives me ice cream for *breakfast*. ~ mus=party pop@0.55
+No *bedtime*. No *homework*. ~ tear@0.7 cheer@0.8*0.4
+On day three, my tummy *hurt*. ~ mus=stop bubble@0.6
+She gave me more *ice cream*. ~ mus=sneaky plop@0.8
+So I ran back to the *shop*. ~ mus=tense run@0.1
+She was still on the *shelf*. ~ gap=0.5 mus=stop shopbell@0
+Forty people wanted her, said the *man*. ~ mus=warm
+She told every one of them *no*. ~ gap=0.45
+She said, I'm waiting for *somebody*. ~ gap=0.7
+
+# 119-lag | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | Mike
+My best friend *lags*. ~ mus=fun glitch@0.6
+How *are* you? ~ gap=1.1 
+*Good*! ~ pitch=3 glitch@0*0.6 pop@0.1
+I threw him the ball on *Monday*. ~ whoosh@0.5
+He caught it on *Tuesday*. ~ glitch@0.3 clap@0.6
+He laughs at jokes from last *week*. ~ giggle@0.3
+Then dad got a new job. Far *away*. ~ gap=0.4 mus=sad
+I'm *moving*, I told him. ~ gap=0.4
+He just *smiled*. ~ gap=0.5
+So I got in the *car*. ~ slam@0.9 engine@1*0.6
+One street. Two *streets*. ~ gap=0.4
+And then, it *arrived*. ~ gap=0.4 mus=stop glitch@0.7
+*Wait*! ~ gap=0.8 pitch=3 mus=epic run@0.2
+
+# 120-sayings | In This Town, Every SAYING Is REAL... | In this town, every saying is real. Word for word. | Dan
+It's raining *cats* and *dogs*. ~ mus=fun amb=rain meow@0.5 bark@0.8
+Here, it really *is*. ~ gap=0.4 amb=rain boing@0.3 meow@0.6
+My phone cost an *arm* and a *leg*. ~ register@0.3 pop@0.65 pop@0.9
+My teacher lost his *head*. ~ popout@0.55 bounce@0.8
+*Again*. ~ gap=0.4 bounce@0.2
+Time *flies*. ~ wings@0.2 tick@0.5
+And never say, break a *leg*. ~ crackwood@0.85
+Then I met *Lucy*. ~ gap=0.4 mus=magic
+I got *butterflies* in my stomach. ~ sparkle@0.4
+You stole my *heart*, she said. ~ gap=0.45 pop@0.5
+I'm so sorry, I said. I gave it *back*. ~ mus=stop plop@0.8
+*Keep* it. ~ gap=0.7 pitch=3 mus=warm
+
+# 121-elevator | This ELEVATOR Goes To Any AGE... | In this elevator, the floors are ages. | Mike
+In this elevator, the floors are *ages*. ~ mus=magic beep@0.5
+I pressed *five*. ~ click@0.4 ding@0.95
+Cake. A balloon. And my old *dog*! ~ mus=fun party@0 bark@0.7
+I pressed *thirty*. ~ click@0.3 ding@0.95
+I had a tie. And no *hair*. ~ mus=play popout@0.8
+I pressed *fifty*. My back made a *noise*. ~ click@0.2 ding@0.4 crackwood@0.95
+Then I pressed *ninety*. ~ gap=0.5 mus=stop click@0.6 dinglow@1
+An old man sat by the *window*. ~ mus=lullaby
+He looked at me for a long *time*. ~ gap=0.5
+You are *early*, he said. ~ gap=0.5
+Go back *down*. ~ pitch=-2 mus=warm
+And this time, take the *stairs*. ~ gap=0.7 pitch=-2
+
+# 122-wave | I WAVED At The WRONG Person... | He waved at me. So I waved back. | Dan
+He waved. So I waved *back*. ~ mus=play
+He was not waving at *me*. ~ gap=0.6 mus=stop wah@0.7
+So I kept my arm *up*. ~ mus=sneaky
+I am a *tree*, I thought. ~ gap=0.4 leaves@0.4
+That was two *years* ago. ~ gap=0.4
+I have a *bird* now. I have a *bench*. ~ mus=play bird@0.2 thump@0.8
+In winter, somebody gave me a *scarf*. ~ amb=wind cloth@0.7
+Then, yesterday, a girl waved at the wrong *bus*. ~ mus=sneaky bus@0.4
+She looked around. She looked at *me*. ~ gap=0.4 mus=stop
+Slowly, she put up her other *arm*. ~ mus=sneaky
+There are *nine* of us now. ~ mus=party leaves@0.2
+We are a *forest*. ~ gap=0.7 bird@0.3 owl@0.9*0.6
+
+# 123-valentine | 30 KIDS. 29 VALENTINES... | Every Valentine's Day, there is a card on every desk. Almost. | Mike
+Every Valentine's Day, there is a card on every *desk*. ~ mus=magic page@0.6
+You are *funny*. You are *brave*. Nice *hat*. ~ paper@0.1 pop@0.35 pop@0.6 pop@0.85
+Nobody knows who *writes* them. ~ write@0.4
+But I *counted*. ~ mus=sneaky
+Thirty *desks*. ~ 
+Twenty-nine *cards*. ~ gap=0.45 mus=stop
+The boy in the back had *nothing*. ~ mus=sad
+He just *smiled*. ~ gap=0.3
+He had ink on his *fingers*. ~ gap=0.5 mus=stop
+I didn't *tell* anybody. ~ mus=warm
+But the next year, there was a box on *his* desk. ~ 
+Twenty-nine *cards*. ~ gap=0.4 mus=epic paper@0.1
+All for *him*. ~ gap=0.7
+
+# 124-hiccups | In This Town, HICCUPS Are Dangerous... | If you get hiccups here, you teleport. | Dan
+If you get hiccups here, you *teleport*. ~ mus=fun
+*Hic*! ~ hiccup@0 poof@0.6
+I drank some *water*. *Hic*! ~ gulp@0.2 poof@0.95 bubbles@1
+I held my *breath*. *Hic*! ~ poof@0.95
+Then, on a *mountain*, I met a girl. ~ mus=warm amb=wind
+Hi! I'm... *Hic*! ~ gap=0.3 poof@0.95
+In the *desert*. Hi! *Hic*! ~ mus=fun poof@0.05 poof@0.95
+In the *lion* cage. Hi! *Hic*! ~ poof@0.05 roar@0.3 poof@0.95
+It took us a whole *week*. ~ poof@0.3*0.6 poof@0.55*0.6 poof@0.8*0.6
+Then we landed on a tiny *island*. ~ mus=island amb=waves poof@0.1
+And the hiccups *stopped*. ~ gap=0.5 mus=stop amb=waves
+So. What's your *name*? ~ gap=0.8 mus=island amb=waves
+
+# 125-hand | My LEFT HAND Does What It WANTS... | My left hand does what it wants. | Mike
+My left hand does what it *wants*. ~ mus=sneaky bonk@0.8*0.6
+It takes my *fries*. It waves at *strangers*. ~ crunch@0.4
+In school, it always goes *up*. ~ mus=play whoosh@0.7
+I never know the *answer*. ~ gap=0.4 wah@0.5
+I tried to *sit* on it. ~ thump@0.5 boing@0.9
+Then, at the movies, I sat next to *Mia*. ~ mus=warm
+I was too scared to say *hello*. ~ 
+My left hand was *not*. ~ gap=0.4 mus=stop
+It took her *hand*. ~ gap=0.5 mus=magic sparkle@0.6
+I'm so sorry. It does what it *wants*. ~ 
+She looked at our *hands*. ~ gap=0.4
+Mine *too*, she said. ~ gap=0.7 mus=warm
+
+# 126-snooze | NEVER Press SNOOZE... | I pressed snooze. And somebody else got up. | Dan
+Never press *snooze*. ~ mus=stop alarmclock@0
+I pressed it. Five more *minutes*. ~ mus=sneaky click@0.1
+And somebody *else* got up. ~ gap=0.45 hit
+He had my *face*. He ate my *pancakes*. ~ plate@0.7
+He went to my *school*. He got an *A*. ~ mus=play ding@0.9
+I pressed it *again*. And *again*. ~ alarmclock@0*0.6 click@0.3 click@0.85
+He made three new *friends*. ~ mus=fun kidlaugh@0.5*0.6
+Even my dog liked him *more*. ~ mus=sad bark@0.5
+So on Friday, I got up *first*. ~ mus=tense whoosh@0.8
+He was standing next to my *bed*. ~ gap=0.5 mus=stop
+*Finally*, he said. ~ gap=0.4 yawn@0.9*0.7
+I am so *tired*. ~ gap=0.8 mus=lullaby thump@0.95 snore@1.1*0.8
+
+# 127-elephant | There's An ELEPHANT In Our ROOM. Nobody TALKS About It... | There is an elephant in our living room, and nobody talks about it. | Mike
+There is an *elephant* in our living room. ~ mus=sneaky tuba@0.35*0.7
+Nobody *talks* about it. ~ gap=0.45
+Dad can't see the *TV*. He says nothing. ~ 
+Mom cleans *around* it. ~ vacuum@0*0.6
+Every day, it gets *bigger*. ~ grow@0.4 rumble@0.6*0.6
+We eat on the *stairs* now. ~ gap=0.4 glass@0.5*0.5
+Then, one night, I *said* it. ~ gap=0.5 mus=stop
+I miss *grandpa*. ~ gap=0.6 pitch=3
+Me *too*, said mom. ~ gap=0.45 mus=sad
+Me *too*, said dad. ~ mus=warm
+And we talked all *night*. ~ 
+In the morning, it was this *small*. ~ mus=magic shrink@0.3 pop@0.85
+Sometimes, we still *pet* it. ~ gap=0.7 mus=warm
+
+# 128-sat | My MOM Sat Down. Everybody PANICKED... | My mom sat down. Nobody has ever seen that before. | Dan
+My mom sat *down*. ~ gap=0.5 mus=stop thump@0.6
+Dad dropped his *fork*. ~ mus=sneaky plate@0.85
+She never sits. Not even to *eat*. ~ mus=sneaky
+The *neighbors* came to look. ~ step@0.2 crowdgasp@0.8
+Then the *news* came. ~ mus=tense heli@0*0.6
+It's true! She is really *sitting*! ~ radio pitch=2 heli@0*0.4
+We brought her *tea*. We didn't breathe. ~ mus=lullaby
+One minute. Two *minutes*. ~ clock@0*0.8
+*Five* minutes! A new world record! ~ mus=party cheer@0.1*0.5 confetti@0.1
+She closed her eyes. The whole street *smiled*. ~ mus=lullaby
+And then, from *upstairs*... ~ gap=0.7 mus=stop
+*Mom*? ~ gap=0.9 pitch=5
+
+# 129-well | This WISHING WELL Talks BACK... | I threw a coin into the wishing well. It said ouch. | Mike
+I threw a coin into the wishing *well*. ~ gap=0.5 mus=magic coin@0.4
+*Ouch*. ~ gap=0.5 pitch=-4 mus=stop bonk@0*0.5
+I wish for a *bike*, I said. ~ mus=play
+Try *walking*. ~ pitch=-4
+The mayor wished for *hair*. ~ coin@0.2
+Try a *hat*. ~ pitch=-4 pop@0.8
+It was always right. People came from *everywhere*. ~ mus=party coins@0.5
+For nine *years*. ~ gap=0.4
+Then I asked, what do *you* wish for? ~ gap=0.5 mus=stop
+It was quiet for a long *time*. ~ gap=0.7 drop@0.6 drop@1.1
+A *ladder*. ~ gap=0.9 pitch=-4 mus=fun
+
+# 130-whistle | NEVER Whistle At NIGHT... | Never whistle at night. Something will whistle back. | Dan
+*Never* whistle at night. ~ mus=spooky amb=crickets
+Something will whistle *back*. ~ gap=0.4 amb=crickets
+So I opened my window. And I *whistled*. ~ gap=1.9 mus=stop amb=crickets creak@0.2*0.6 whistlea@1.02
+*Nothing*. ~ gap=0.7 amb=crickets
+And *then*... ~ gap=1.9 amb=crickets whistleb@1.05
+It came from the old *house* on the hill. ~ mus=spooky amb=crickets owl@0.8
+I took a flashlight. I took my *brother*. ~ mus=sneaky step@0.3 step@0.6 step@0.8
+Behind the window, there was a *boy*. ~ gap=0.4 mus=stop
+He was sick. He could never come *out*. ~ mus=sad
+I only knew the *first* half of the song. ~ mus=warm
+He only knew the *second*. ~ gap=0.5
+Now our whole town whistles at *night*. ~ gap=2 mus=stop whistlec@0.95
+
+# 131-brb | He Said BE RIGHT BACK. 5 YEARS Ago... | Be right back, he said. That was five years ago. | Mike
+*Be right back*, he said. ~ gap=0.4 mus=play
+That was five *years* ago. ~ gap=0.45 mus=stop
+He just stands there. In the middle of the *street*. ~ mus=sneaky hornreal@0.6
+When it rained, we gave him an *umbrella*. ~ amb=rain whoosh@0.7
+Some birds moved in on his *head*. ~ mus=play bird@0.5
+So we built the road *around* him. ~ hammer@0.1 hammer@0.6
+On his birthday, we bring him *cake*. ~ mus=party toyhorn@0.5
+I tell him *everything*. He is a good listener. ~ mus=warm
+Then, on Tuesday, he *moved*. ~ gap=0.5 mus=stop pop@0.8
+The whole town *stopped*. ~ gap=0.7 skid@0.3 
+*Sorry*, he said. ~ gap=0.6
+*Dinner*. ~ gap=0.9 pitch=2 mus=fun
+
+# 132-words | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | Dan
+In this town, every word becomes *real*. ~ mus=play thump@0.85
+*Hello*. You can sit on it. ~ boom@0.1*0.6 thump@0.7
+My sister talks a *lot*. We can't find the door. ~ rubble@0.3 thump@0.5 thump@0.7
+Then I got *angry*. ~ mus=tense
+I said something *bad* to my best friend. ~ gap=0.3 riser@1
+It was *huge*. It fell right between us. ~ gap=0.45 mus=stop boomreal@0.1 shortrumble@0.5
+I pushed it. I *kicked* it. ~ slide@0.2 bonk@0.8
+You can't take it *back*. ~ gap=0.45 mus=sad
+So I said *sorry*. It was very small. ~ pop@0.35 pophigh@0.8
+I said it *again*. And *again*. And *again*. ~ mus=warm thump@0.2 thump@0.55 thump@0.9
+Until it was a *staircase*. ~ mus=epic step@0.6 step@0.8
+And on the other side, he was building one, *too*. ~ gap=0.8
+
+# 133-unlucky | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | Mike
+This is the *unluckiest* boy in the world. ~ mus=fun
+A flower pot. On his *head*. ~ faller@0.3*0.6 bonk@0.75 glass@0.78*0.5
+A *piano*. ~ gap=0.5 mus=stop pianocrash@0.7
+A bird. *Twice*. ~ gap=0.4 mus=fun plop@0.3 plop@0.8
+Nobody wants to stand *next* to him. ~ mus=sad step@0.6 step@0.8
+Then one day, I looked out of my *window*. ~ mus=sneaky
+A big sign was *falling*. ~ mus=tense creak@0.3
+Under it, there was a little *girl*. ~ 
+And he *ran*. ~ gap=0.3 mus=epic run@0
+*Bonk*. ~ gap=0.6 mus=stop bonk@0.1 metal@0.12
+He is not *unlucky*. ~ gap=0.4 mus=warm
+He just gets there *first*. ~ gap=0.8
+
+# 134-toaster | My TOASTER Can See The FUTURE... | My toaster can see the future. | Dan
+My toaster can see the *future*. ~ mus=magic latch@0 ding@0.8 popout@0.8
+On Monday, an *umbrella*. ~ popout@0.5 thunder@0.9
+On Tuesday, a *banana*. ~ mus=play popout@0.5 slip@0.9
+On Wednesday, a *chicken*. We don't have a chicken. ~ popout@0.3
+We have a chicken *now*. ~ gap=0.4 chicken@0.3
+On Thursday, the toast was all *black*. ~ mus=tense popout@0.4 subdrop@0.9
+We hid under the table for *hours*. ~ clock@0.2
+It was just *burnt*. ~ gap=0.5 mus=stop wah@0.6
+Then, on Sunday, four *people*. ~ mus=magic popout@0.6
+A dad. A mom. *Me*. ~ gap=0.4 pop@0.05 pop@0.4 pop@0.75
+And somebody very *small*. ~ gap=0.5 pophigh@0.8
+We all looked at *mom*. ~ gap=0.9 mus=warm
+
+# 135-cracks | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | Mike
+Never step on a *crack*. ~ mus=sneaky step@0.2 step@0.6
+I *did*. ~ gap=0.45 mus=stop crackwood@0.6
+A little man came *out*. ~ gap=0.35 mus=sneaky pophigh@0.6
+Excuse me. That is my *roof*. ~ gap=0.4 pitch=6
+There is a whole *town* under our street. ~ mus=magic
+When we jump, their lamps fall *down*. ~ thump@0.2 glass@0.7*0.6
+So they hit the ceiling with a *broom*. ~ mus=play knock@0.5
+We always thought those were *earthquakes*. ~ rumble@0.4
+Now we all wear *slippers*. Even the horse. ~ mus=sneaky horse@0.9
+Then, on Saturday, they had a *party*. ~ mus=party thump@0.5 thump@0.75
+I knocked on the *road*. ~ gap=0.5 mus=stop knock@0.6
+Excuse me. That is my *floor*. ~ gap=0.8
+
+# 136-future | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | Dan
+An old man fell out of my *closet*. ~ mus=stop powerup@0 thump@0.6 clunk@0.65
+I am *you*! From the future! ~ pitch=-3 mus=tense
+I have to *warn* you! ~ pitch=-3
+Never, *ever*, go to the... ~ gap=0.5 pitch=-3
+He stopped. He *smelled* something. ~ gap=0.4 mus=stop
+*Pancakes*. ~ gap=0.5 pitch=-3 fry@0*0.7
+He walked into the *kitchen*. ~ mus=warm step@0.3 step@0.6
+There was my *mom*. ~ gap=0.5
+Are you *hungry*, she asked him? ~ 
+He couldn't talk. He just *nodded*. ~ gap=0.4
+He ate very, very *slowly*. ~ gap=0.4 plate@0.2*0.5
+He never told me the *warning*. ~ quiet
+But now, I always stay for *breakfast*. ~ gap=0.8 mus=warm
+
+# 137-spoon | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | Mike
+Everybody got a *sword*. ~ mus=epic metal@0.2 metal@0.7
+I got a *spoon*. ~ gap=0.5 mus=stop ding@0.7
+They *laughed* at me for forty levels. ~ mus=play crowdlaugh@0.2*0.7
+Then we opened the last *door*. ~ mus=tense creak@0.4 rumble@0.8
+The fire sword *broke*. The ice sword *melted*. ~ glass@0.35 fry@0.8
+*Everybody* ran. ~ run@0.2
+It was just me. And my *spoon*. ~ gap=0.5 mus=stop
+The monster *looked* at it. ~ gap=0.5 growl@0.2*0.6
+On his table, there was some *soup*. ~ mus=sneaky
+A thousand years. And no *spoon*. ~ mus=sad
+So I gave him *mine*. ~ gap=0.5 mus=warm
+*Level complete*. ~ gap=0.9 mus=party tada@0.2 confetti@0.5
+
+# 138-battery | In This World, PEOPLE Run On BATTERIES... | In this world, everybody has a battery. | Dan
+In this world, everybody has a *battery*. ~ mus=play powerup@0.6
+Kids are always at a *hundred*. ~ mus=fun boing@0.3 boing@0.7
+Dad is at *forty*. He needs a nap. ~ snore@0.7*0.6
+Mom is always at *one*. ~ gap=0.4 mus=stop beep@0.5 beep@0.8
+We told her to *rest*. She laughed. ~ mus=play
+Then I saw *why*. ~ gap=0.35 mus=magic
+When she hugs us, ours goes *up*. ~ powerup@0.6
+And hers goes *down*. ~ gap=0.45 powerdown@0.4
+Every night, she reads me a *story*. ~ mus=lullaby page@0.6
+At one *percent*. ~ gap=0.4 beep@0.6*0.6
+So tonight, I read one to *her*. ~ gap=0.4 mus=warm page@0.6
+*Two*. *Three*. *Four*. ~ gap=0.9 ding@0.15 ding@0.5 ding@0.85
+
+# 139-agree | NEVER Click I AGREE... | I clicked I agree. Nobody ever reads it. | Mike
+I clicked, I *agree*. ~ mus=play click@0.4
+Nobody ever *reads* it. ~ whip@0.3 whip@0.6
+Then a man took my left *shoe*. Page four. ~ mus=stop doorbell@0 popout@0.6
+Another man took the *couch*. Page nine. ~ mus=sneaky slide@0.3
+On Tuesdays, I have to be a *chicken*. ~ mus=fun chicken@0.8
+Then I saw the *mayor*. And the *police*. ~ chicken@0.4 siren@0.7*0.5
+We *all* clicked it. ~ gap=0.4 chicken@0.5
+So I read the whole thing. It took a *month*. ~ mus=sneaky page@0.2 page@0.5 page@0.8
+The very last line said, please *call* me. ~ gap=0.4 mus=stop
+I am so *lonely*. Steve. ~ gap=0.5 pitch=-2 mus=sad
+So I called *Steve*. ~ mus=warm phonering@0.4
+He is a great *chicken*. ~ gap=0.8 mus=party chicken@0.7
+
+# 140-eighty | The NEW KID In My Class Is EIGHTY... | The new kid in my class is eighty years old. | Dan
+The new kid in my class is *eighty*. ~ mus=play open@0.1
+His chair is too *small*. His name is Henry. ~ creak@0.2
+He never learned to *read*. ~ gap=0.4 mus=warm
+He is bad at *jump rope*. He is great with bikes. ~ mus=fun whip@0.3 bikebell@0.9
+We taught him one letter every *day*. ~ chalk@0.4
+In his pocket, he had an old *envelope*. ~ mus=warm paper@0.6
+It was from his wife. He kept it for fifty *years*. ~ gap=0.45
+Should I read it for you, asked the *teacher*? ~ gap=0.5
+No. *I* can. ~ gap=0.6 pitch=-3 mus=stop
+Dear Henry. Please buy *milk*. ~ gap=0.5 pitch=-3 mus=sad
+He laughed. And then he *cried*. ~ gap=0.9 mus=warm
+
+# 141-lake | There's A MONSTER In Our LAKE... | There is a monster in our lake, and it throws a ball. | Mike
+There is a *monster* in our lake. ~ mus=spooky bubble@0.4
+Every morning, a ball comes *out*. ~ splash@0.6 whoosh@0.75
+We throw it back *in*. ~ mus=play whoosh@0.4 plop@0.9
+It comes out *again*. ~ splash@0.4 whoosh@0.55
+We named him *Rocky*. Good boy, Rocky. ~ mus=fun
+He never gets *tired*. ~ splash@0.2 plop@0.7
+People came from *everywhere* to see our pet. ~ mus=party cheer@0.4*0.5
+But yesterday, I was tired. I just sat *down*. ~ mus=sneaky thump@0.95
+The water *moved*. ~ gap=0.4 mus=stop bubble@0.3
+Two big *eyes* came up. ~ gap=0.5 rumble@0.3
+*Fetch*. ~ gap=0.7 pitch=-7
+So I got the *ball*. ~ mus=play run@0.2
+Good *boy*. ~ gap=0.8 pitch=-7
+
+# 142-seven | Somebody STOLE The Number SEVEN... | Somebody stole the number seven. | Dan
+Somebody stole the number *seven*. ~ mus=sneaky popout@0.75
+It was *six* o'clock. Then it was *eight*. ~ dinglow@0.2 dinglow@0.8
+Everybody was *late*. ~ mus=fun run@0.1
+The *police* looked everywhere. ~ siren@0.1*0.6
+I looked under my sister's *bed*. ~ gap=0.45 mus=stop
+*Why*, I asked? ~ gap=0.4
+Tomorrow is my *birthday*. ~ pitch=4 mus=lullaby
+Dad says at seven, I'm too big to be *carried*. ~ gap=0.5 pitch=4 mus=sad
+Dad didn't say *anything*. ~ gap=0.5
+He just picked her *up*. ~ gap=0.45 mus=warm
+That was thirty *years* ago. ~ gap=0.4
+He *still* does. ~ gap=0.9 mus=fun crackwood@0.5*0.7
+
+# 143-dad | My DAD Joined My GAME. He Is TERRIBLE... | My dad joined my game. He walked into a wall for ten minutes. | Mike
+My dad joined my *game*. ~ mus=play powerup@0.3
+He walked into a wall. For ten *minutes*. ~ bonk@0.3*0.6 bonk@0.6*0.6 bonk@0.9*0.6
+He fell into the *lava*. Nine times. ~ fry@0.4 popout@0.8
+He said hello to a *zombie*. ~ zombie@0.7
+Do you *know* him, my friends asked? ~ gap=0.4 mus=stop crowdlaugh@0*0.4
+*No*, I said. ~ gap=0.5
+He was standing right *behind* me. ~ gap=0.5 mus=sad
+The next morning, there was a new *house* next to mine. ~ mus=warm rooster@0.1*0.6
+The door was upside *down*. ~ creak@0.7
+Inside, there were two *chairs*. ~ gap=0.4
+So. How do I *jump*? ~ gap=0.8 pitch=-3 mus=fun
+
+# 144-wrong | An Old Lady Calls The WRONG NUMBER Every SUNDAY... | Every Sunday, an old lady calls the wrong number. | Dan
+Every Sunday, the phone *rings*. ~ mus=warm phonering@0.3
+Hi, *Danny*! It's grandma! ~ pitch=4 radio
+Wrong *number*. But she sounded so happy. ~ 
+Hi, *grandma*, I said. ~ gap=0.4
+We talked about her *knee*. About her *cat*. ~ mus=play meow@0.9
+Every *Sunday*. For two years. ~ 
+Then one day, she got very *quiet*. ~ gap=0.5 mus=stop
+I know you are not *Danny*. ~ gap=0.4 pitch=4 radio mus=sad
+Danny never *calls*. ~ gap=0.6 pitch=4 radio
+So I took the *bus*. ~ mus=warm bus@0.3*0.7
+I knocked on her *door*. ~ gap=0.5 mus=stop knock@0.4
+Hi, *grandma*. ~ gap=0.9 mus=warm
+
+# 145-hold | He Held The DOOR For 3 YEARS... | He held the door for a lady. Then there was one more. | Mike
+He held the door for a *lady*. ~ mus=play open@0.3
+Then for one *more*. And one *more*. ~ step@0.3 step@0.6 step@0.9
+A school class. A *band*. A *marathon*. ~ mus=march run@0.6
+He is too *polite* to let go. ~ mus=sneaky
+That was three *years* ago. ~ gap=0.4
+We bring him *soup*. ~ 
+He got *married* there. ~ mus=magic churchbell@0.2*0.7
+His wife walked in. He *held* the door. ~ gap=0.4 mus=play
+His phone rings. He can't *reach* it. ~ mus=sneaky phonering@0.2
+Then, this morning, a little girl *stopped*. ~ gap=0.45 mus=stop
+She took the *door*. ~ gap=0.5
+*After you*. ~ gap=0.9 pitch=5 mus=epic
+
+# 146-included | We Bought A HOUSE With A GRANDPA In It... | Our new house was very cheap. It came with a grandpa. | Dan
+Our new house was very *cheap*. ~ mus=play open@0.6
+It came with a *grandpa*. ~ gap=0.5 mus=stop pop@0.8
+He is in the *contract*. ~ mus=sneaky page@0.4
+He ate our cheese. He told dad how to *park*. ~ hornreal@0.7 clunk@0.95
+But he fixed the *roof*. ~ mus=fun hammer@0.4
+And he taught me to ride a *bike*. ~ bikebell@0.7
+Then we had to *move* again. ~ mus=sad tape@0.4
+A new family came to see the *house*. ~ dingdong@0.1
+What stays *here*, they asked? ~ 
+The oven, said mom. The *lamps*. ~ 
+And the *grandpa*? ~ gap=0.6 mus=stop
+No. He is *ours*. ~ gap=0.9 pitch=2 mus=warm
+
+# 147-face | If You Make A FACE Here, It STAYS FOREVER... | If you make a face here, it stays. | Mike
+If you make a *face* here, it stays. ~ mus=fun boing@0.4
+My brother did *this*. ~ gap=0.4 boing@0.7
+He is forty now. He is a *judge*. ~ knock@0.9
+This man was about to *sneeze*. ~ gap=0.4 mus=sneaky
+For thirty *years*. ~ gap=0.4 clock@0
+So everybody here is very *careful*. ~ 
+Nobody laughs. Nobody *cries*. ~ gap=0.4
+Then mom gave me something very *small*. ~ mus=lullaby
+My baby *sister*. ~ gap=0.4 babytalk@0.6
+I looked at her. And I forgot to be *careful*. ~ gap=0.4 mus=magic
+I am *seventy* now. ~ mus=warm
+I still look like *this*. ~ gap=0.9
+
+# 148-bear | Nobody BOUGHT This TOY For 50 YEARS... | Nobody wants this bear. He has been here for fifty years. | Dan
+Nobody wants this *bear*. ~ mus=sad
+He has one *eye*. He has been here for fifty years. ~ 
+Ten coins. Five coins. *Free*. ~ page@0.1 page@0.45 page@0.8
+Kids took the *robot*. Kids took the *train*. ~ mus=play shopbell@0.1 trainhorn@0.8*0.6
+Every night, he looked at the *street*. ~ mus=lullaby
+Then an old man came *in*. ~ mus=warm shopbell@0.7
+He walked past the trains. Past the *robots*. ~ step@0.2 step@0.4 step@0.7 step@0.9
+And he *stopped*. ~ gap=0.5 mus=stop
+I was six. I had no *money*. ~ pitch=-3 mus=sad
+He put ten coins on the *table*. ~ coins@0.7
+He picked him *up*. ~ gap=0.5 mus=warm
+Sorry I'm *late*. ~ gap=0.9 pitch=-3
+
+# 149-attic | Somebody LIVES In Our ATTIC... | Somebody lives in our attic. Every night, I hear steps. | Mike
+Somebody lives in our *attic*. ~ mus=spooky creak@0.5
+Every night, I hear *steps*. ~ step@0.3 step@0.6 step@0.9
+Every morning, some *cake* is gone. ~ 
+So I took a flashlight. And a *spoon*. ~ mus=sneaky click@0.4
+I opened the *door*. ~ gap=0.4 creak@0.4
+*Dad*? ~ gap=0.45 mus=stop
+Don't tell your *mother*. ~ pitch=-3 mus=fun
+He had a chair. A TV. And a whole *cake*. ~ 
+Then we heard something. Behind the *wall*. ~ mus=stop splash@0.8*0.5
+There was another little *door*. ~ mus=sneaky creak@0.6
+A bathtub. And forty *candles*. ~ gap=0.4 mus=lullaby bubbles@0.3
+*Mom*? ~ gap=0.45 mus=stop
+Don't tell your *father*. ~ gap=0.9 pitch=3 mus=fun
+
+# 150-sunboy | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | Dan
+The *sun* follows this boy everywhere. ~ mus=magic
+When it rains, we all stand next to *Sam*. ~ mus=play amb=rain
+In winter, he is very *popular*. ~ mus=fun
+But for Sam, it never gets *dark*. ~ mus=sad
+He sleeps with a *bucket* on his head. ~ bonk@0.6*0.6
+What are *stars*, he asked me? ~ gap=0.5
+How do you explain a *star*? ~ gap=0.4
+So we got all our *blankets*. ~ mus=sneaky cloth@0.6
+The whole town *sewed* them together. ~ mus=epic
+We held it over Sam. And it was *dark*. ~ gap=0.5 mus=stop bigwhoosh@0.3
+Then I poked some *holes*. ~ mus=magic pophigh@0.4 pophigh@0.6 pophigh@0.75 pophigh@0.9
+*Oh*, said Sam. ~ gap=0.9 shimmer@0.1
+
+# 151-jokes | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | Mike
+In this town, you pay with *jokes*. ~ mus=fun register@0.8
+Bread is one joke. A car is a *hundred*. ~ ding@0.35 hornreal@0.9
+The richest man here is *hilarious*. ~ mus=party crowdlaugh@0.5
+But old Pete only knows *one*. ~ mus=sneaky
+*Knock knock*. ~ gap=0.4 pitch=-2 knock@0.2
+Every morning. The *same* joke. ~ rooster@0*0.5
+And every morning, the baker laughs until he *cries*. ~ mus=play laugh@0.4
+He has heard it four *thousand* times. ~ 
+I asked him, is it really that *funny*? ~ gap=0.5 mus=stop
+*No*, he said. ~ gap=0.7
+But he is *hungry*. ~ gap=0.9 mus=warm
+
+# 152-vacuum | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | Dan
+Our robot vacuum ran *away*. ~ mus=sneaky vacuum@0*0.7
+Somebody left the *door* open. ~ creak@0.5
+We put up *posters*. ~ mus=sad hammer@0.4
+Then we got a *postcard*. From Paris. ~ mus=fun page@0.4
+Then one from the *beach*. ~ mus=island
+So much sand. He was so *happy*. ~ mus=island vacuum@0.2*0.5
+A whole *year* went by. ~ mus=sad
+Then something bumped into our *door*. ~ gap=0.5 mus=stop bonk@0.6*0.5 bonk@0.95*0.5
+It was him. He was very *full*. ~ mus=warm burp@0.9*0.7
+He drove to the carpet. And he *opened* up. ~ latch@0.85
+Sand. Confetti. A little bit of *snow*. ~ gap=0.45 mus=magic confetti@0.35*0.7 sparkle@0.7
+We never cleaned it *up*. ~ gap=0.9 mus=warm
+
+# 153-blanket | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | Mike
+My little brother has a magic *blanket*. ~ mus=magic
+It makes him *invisible*. ~ gap=0.45 magic@0.5
+It *doesn't*. ~ gap=0.4 mus=stop wah@0.4
+But nobody *tells* him. ~ mus=sneaky
+A flying *cookie*, yelled mom! ~ mus=fun gasp@0.6
+He walked into the *bank*. The guard looked at the ceiling. ~ mus=sneaky step@0.2 step@0.4
+The whole town plays *along*. ~ mus=play gasp@0.5
+Then one night, I heard him *cry*. ~ mus=sad whine@0.7*0.4
+What if nobody can ever *see* me? ~ gap=0.5 pitch=5
+I sat down *next* to him. ~ gap=0.5 mus=stop
+I can always *see* you. ~ gap=0.9 mus=warm
+
+# 154-hide | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | Dan
+We played hide and *seek*. ~ mus=play kidlaugh@0.3*0.6
+Nobody could find *Ben*. ~ mus=sneaky
+That was thirty *years* ago. ~ gap=0.5 mus=stop
+We got older. We got *jobs*. ~ mus=play typing@0.6
+But every Sunday, we still *look*. ~ mus=sneaky
+Then they took down the old *school*. ~ mus=tense boomreal@0.6
+Behind the curtain, there were two *shoes*. ~ gap=0.5 mus=stop
+*Ben*? ~ gap=0.5
+Did I *win*? ~ gap=0.5 pitch=2
+Yes, Ben. You *won*. ~ mus=warm
+Okay. Now *I* count. ~ gap=0.35 pitch=2 mus=fun
+And forty grown ups *ran*. ~ gap=0.9 run@0.3 kidlaugh@0.9*0.6
+
+# 155-feelings | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | Mike
+This store sells *feelings*. ~ mus=play shopbell@0
+Joy is sold *out*. ~ gap=0.4 denied@0.7
+Somebody dropped a box of *giggles*. ~ mus=fun rubble@0.4*0.4 giggle@0.7
+The line for *patience* is very long. ~ mus=sneaky clock@0.3
+I needed some *courage*. ~ mus=tense
+There was only one can *left*. ~ shimmer@0.4*0.7
+Then a little girl reached for it, *too*. ~ gap=0.45 mus=stop
+Her hands were *shaking*. ~ mus=sad
+I really *needed* it. ~ gap=0.5
+I gave it to *her*. ~ gap=0.5 mus=warm
+The cashier looked at my empty *cart*. ~ beep@0.3
+You already *have* some, she said. ~ gap=0.9 mus=magic sparkle@0.4
+
+# 156-tree | I Swallowed A SEED. Now I Have A TREE... | I swallowed an apple seed. On Friday, I had a tree. | Dan
+I swallowed an apple *seed*. ~ mus=sneaky gulp@0.6
+On Monday, I had a *leaf*. ~ mus=play pophigh@0.75
+On Friday, I had a *tree*. ~ grow@0.4 leaves@0.8
+Now I can't go through *doors*. ~ bonk@0.85
+Some *birds* moved in. They don't pay rent. ~ bird@0.4
+In summer, the whole class sat under *me*. ~ mus=warm
+Everybody loved my *apples*. ~ mus=party crunch@0.8
+Then came *autumn*. ~ gap=0.5 mus=sad leaves@0.5
+I looked in the *mirror*. ~ gap=0.5 mus=stop
+My dad took off his *hat*. ~ gap=0.5
+It happens to *all* of us. ~ gap=0.9 pitch=-3 mus=warm
+
+# 157-taxi | This TAXI Takes You Where You Were HAPPY... | This taxi never asks where you want to go. | Mike
+This taxi never asks *where* you want to go. ~ mus=play engine@0*0.6
+It takes you where you were *happy*. ~ mus=magic
+The boss got out at a *tree house*. ~ mus=fun
+The mean lady got out at a *swing*. ~ swing@0.5 kidlaugh@0.9*0.5
+An old man got out at an empty *parking lot*. ~ gap=0.45 mus=stop slam@0.4*0.6
+This was our *dance hall*, he said. ~ gap=0.45 mus=sad
+So the driver turned on the lights. And the *radio*. ~ mus=stop switch@0.4 static@0.8*0.6
+And he *danced*. ~ gap=0.9 mus=dance
+Last night, I got in with my *mom*. ~ mus=warm slam@0.9*0.6
+The taxi didn't *move*. ~ gap=0.5 mus=stop powerdown@0.3*0.5
+We *waited*. And waited. ~ gap=0.5
+And then, I *understood*. ~ gap=1 mus=warm
+
+# 158-woof | I Can Finally UNDERSTAND My DOG... | One morning, I could understand my dog. | Dan
+One morning, I could understand my *dog*. ~ mus=magic shimmer@0.3*0.6
+*Hey*! *Hey*! *Hey*! ~ gap=0.4 pitch=3 mus=fun bark@1
+That was *most* of it. ~ 
+The *mailman* is back! I told you! ~ pitch=3 mus=tense
+I saved us *again*. You're welcome. ~ gap=0.4 pitch=3 mus=fun
+Then I put on my *shoes*. ~ gap=0.4 mus=stop zipper@0.6
+So. This is *goodbye*. ~ gap=0.5 pitch=3 mus=sad
+I was at school for six *hours*. ~ clock@0.4
+You're *alive*! You're *alive*! ~ gap=0.4 pitch=3 mus=party bark@0.9
+Every day, he thinks I'm gone *forever*. ~ gap=0.4 mus=warm
+And every day, he *waits* anyway. ~ gap=0.9
+
+# 159-hotel | This HOTEL Has Only ONE STAR... | This hotel has only one star. | Mike
+This hotel has only one *star*. ~ mus=sneaky creak@0.6
+The bed was hard. The soup was *cold*. ~ bonk@0.3 wah@0.8
+I was *angry*. I called the boss. ~ ding@0.8 ding@0.95
+And then, the *star* came in. ~ gap=0.45 mus=magic shimmer@0.4
+Sorry about the *soup*. ~ gap=0.35 pitch=6
+And he *warmed* it up. ~ fry@0.4*0.6
+He fell out of the *sky* a long time ago. ~ mus=lullaby faller@0.2*0.6
+Now he makes the *beds*. He is the night light. ~ 
+I gave the hotel *five* stars. ~ mus=warm write@0.4
+He looked *up*. ~ gap=0.6 mus=stop
+The next night, somebody *knocked*. ~ gap=0.5 knock@0.7
+*Four* of them. ~ gap=1 mus=party shimmer@0.2
+
+# 160-sing | She Can't SING If Anybody LOOKS... | Lily sings like an angel. But only if nobody looks. | Dan
+Lily sings like an *angel*. ~ mus=song
+But if somebody *looks*, it's gone. ~ gap=0.4 mus=stop powerdown@0.6*0.6
+So she sings in the *closet*. For her cat. ~ mus=song meow@0.95
+Then came the big *show*. Five hundred people. ~ mus=tense applause@0.3*0.6
+She opened her mouth. *Nothing*. ~ gap=0.6 mus=stop
+Somebody *laughed*. ~ gap=0.4 mus=sad giggle@0.5
+Then a boy in the front row stood *up*. ~ 
+He turned his chair *around*. ~ gap=0.4 mus=warm slide@0.5
+Then the *next* one. And the *next*. ~ slide@0.2 slide@0.6 slide@0.9
+Five hundred *backs*. ~ gap=0.5 mus=stop
+And Lily *sang*. ~ gap=2.2 mus=song
+
+# 161-puzzle | This PUZZLE Is Missing ONE PIECE... | This puzzle took our town twenty years. One piece is missing. | Mike
+This puzzle took our town twenty *years*. ~ mus=play tap@0.8
+Every evening, *everybody* came. ~ mus=warm
+There was soup. There was *music*. ~ mus=fun
+Last night, we were *done*. ~ mus=epic
+Almost. One piece was *missing*. ~ gap=0.5 mus=stop wah@0.3
+We looked under the tables. We looked in the *dog*. ~ mus=sneaky bark@0.9
+Then old Ida opened her *hand*. ~ gap=0.5 mus=stop
+When it's finished, you all go *home*. ~ gap=0.6 pitch=2 mus=sad
+Nobody said a *word*. ~ gap=0.4
+Then the mayor leaned on the *table*. ~ mus=sneaky creak@0.8
+*Oops*. ~ gap=0.8 mus=stop rubble@0.1 thump@0.2
+Same time *tomorrow*? ~ gap=0.9 mus=party cheer@0.6*0.5
+
+# 162-whale | Once A Year, A WHALE Flies Over Our TOWN... | Once a year, a whale flies over our town. He sings, and he waits. | Dan
+Once a year, a *whale* flies over our town. ~ mus=magic whalesong@0.3*0.7
+He is bigger than the *school*. ~ bigwhoosh@0.3
+He sings one song. And he *waits*. ~ gap=0.45 whalesong@0.2
+And then, he *leaves*. ~ gap=0.4 mus=sad
+My sister plays the *tuba*. ~ mus=fun tubabad@0.6
+She is really, really *bad*. ~ tubabad@0.5
+This year, the whale sang his *song*. ~ gap=0.5 mus=stop whalesong@0.5
+And he *waited*. ~ gap=0.7
+And my sister played one *note*. ~ gap=1 tuba@1
+He turned *around*. ~ mus=epic whalesong@0.8
+Nobody ever *answered* him before. ~ gap=0.45 mus=warm
+The next year, he brought his whole *family*. ~ gap=1 mus=epic whalesong@0.3 whalesong@0.9
+
+# 163-prints | In This Town, FOOTPRINTS Never Disappear... | In this town, footprints never disappear. | Mike
+In this town, footprints never *disappear*. ~ mus=magic step@0.3 step@0.6
+So we always know who took the *cake*. ~ mus=fun whine@0.9*0.7
+Every morning, grandma walks to the *lake*. ~ mus=warm
+She takes very *big* steps. ~ 
+They are not hers. They are *grandpa's*. ~ gap=0.4
+He is gone. But his *steps* are not. ~ gap=0.5 mus=sad
+Last night, it *snowed*. ~ amb=wind
+Everything was white. She just *stood* there. ~ gap=0.5 mus=stop amb=wind
+So I took my *shovel*. ~ mus=warm dig@0.7
+Then the neighbors took *theirs*. ~ mus=epic dig@0.4 dig@0.7 dig@0.95
+We found every single *one*. ~ gap=1 mus=warm
+
+# 164-pip | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | Dan
+When I was six, my best friend was *Pip*. ~ mus=fun pop@0.8
+Three eyes. A tall hat. Only I could *see* him. ~ boing@0.1 pop@0.35
+We fought pirates. We shared every *cookie*. ~ mus=epic metal@0.2 crunch@0.9
+Then I got *bigger*. ~ mus=warm
+One day, I forgot to *wait* for him. ~ gap=0.4 mus=sad
+And then, I forgot *him*. ~ gap=0.5
+Now I am a *dad*. ~ mus=play
+Last night, my daughter put out one more *plate*. ~ mus=magic plate@0.9
+Who is that *for*? ~ gap=0.5 mus=stop
+He has three eyes. And a *hat*. ~ gap=0.6 pitch=4
+He says, you owe him a *cookie*. ~ gap=1 pitch=4 mus=warm
+
+# 165-party | NOBODY Came To His BIRTHDAY... | Nobody came to his birthday. Then the pizza man made one call. | Mike
+Nobody came to his *birthday*. ~ mus=sad
+Twenty chairs. Twenty *hats*. ~ gap=0.4
+He looked at the door for three *hours*. ~ clock@0.3
+Maybe they are *late*. ~ gap=0.5 pitch=4
+Then the doorbell *rang*! ~ mus=stop doorbell@0.7
+It was only the *pizza man*. ~ gap=0.45 wah@0.8
+He looked at the *chairs*. ~ gap=0.45 mus=sad
+He took off his helmet. He made one *call*. ~ gap=0.4 mus=warm beep@0.8
+And then, we *heard* them. ~ gap=0.4 mus=tense scooter@0.5
+Forty pizza *scooters*. ~ mus=party hornreal@0.3 hornreal@0.7
+He is thirty *now*. ~ mus=warm
+They still *come*. ~ gap=1 confetti@0.5
+
+# 166-swipe | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | Dan
+Wait! Don't *swipe*! ~ gap=0.3 hit mus=tense
+When you swipe, it gets *dark* here. ~ gap=0.4 mus=stop powerdown@0.7
+We never see the *end*. ~ mus=sneaky
+That's my dog. That's my *mom*. ~ mus=play bark@0.3
+She has been holding that *cake* for three years. ~ creak@0.8*0.5
+Everybody always *leaves*. ~ gap=0.4 mus=sad
+But you are still *here*! ~ mus=fun pop@0.8
+Nobody ever stayed this *long*! ~ gasp@0.5
+Quick! The *candles*! ~ mus=tense run@0.2
+*Happy birthday* to me. ~ mus=party confetti@0.4 toyhorn@0.7
+Thank you for *staying*. ~ gap=0.5 mus=warm
+See you *tomorrow*? ~ gap=0.9 quiet

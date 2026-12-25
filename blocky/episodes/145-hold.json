@@ -1,0 +1,135 @@
+{
+ "title": "He Held The DOOR For 3 YEARS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "He held the door for a lady. Then there was one more.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "He held the door for a lady.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He held the door for a LADY.",
+   "mus": "play",
+   "sfx": [
+    [
+     "open",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Then for one more. And one more.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then for one MORE. And one MORE.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "A school class. A band. A marathon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A school class. A BAND. A MARATHON.",
+   "mus": "march",
+   "sfx": [
+    [
+     "run",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He is too polite to let go.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He is too POLITE to let go.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "That was three years ago.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That was three YEARS ago."
+  },
+  {
+   "t": "We bring him soup. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We bring him SOUP. ~"
+  },
+  {
+   "t": "He got married there.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He got MARRIED there.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "churchbell",
+     0.2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "His wife walked in. He held the door.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "His wife walked in. He HELD the door.",
+   "mus": "play"
+  },
+  {
+   "t": "His phone rings. He can't reach it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "His phone rings. He can't REACH it.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "phonering",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Then, this morning, a little girl stopped.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then, this morning, a little girl STOPPED.",
+   "mus": "stop"
+  },
+  {
+   "t": "She took the door.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She took the DOOR."
+  },
+  {
+   "t": "After you.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "AFTER YOU.",
+   "pitch": 5.0,
+   "mus": "epic"
+  }
+ ]
+}

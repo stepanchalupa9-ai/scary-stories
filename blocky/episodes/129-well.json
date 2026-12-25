@@ -1,0 +1,132 @@
+{
+ "title": "This WISHING WELL Talks BACK... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "I threw a coin into the wishing well. It said ouch.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I threw a coin into the wishing well.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I threw a coin into the wishing WELL.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "coin",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Ouch.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "OUCH.",
+   "pitch": -4.0,
+   "mus": "stop",
+   "sfx": [
+    [
+     "bonk",
+     0.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I wish for a bike, I said.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wish for a BIKE, I said.",
+   "mus": "play"
+  },
+  {
+   "t": "Try walking.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Try WALKING.",
+   "pitch": -4.0
+  },
+  {
+   "t": "The mayor wished for hair.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The mayor wished for HAIR.",
+   "sfx": [
+    [
+     "coin",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Try a hat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Try a HAT.",
+   "pitch": -4.0,
+   "sfx": [
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It was always right. People came from everywhere.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was always right. People came from EVERYWHERE.",
+   "mus": "party",
+   "sfx": [
+    [
+     "coins",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "For nine years.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "For nine YEARS."
+  },
+  {
+   "t": "Then I asked, what do you wish for?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then I asked, what do YOU wish for?",
+   "mus": "stop"
+  },
+  {
+   "t": "It was quiet for a long time.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "It was quiet for a long TIME.",
+   "sfx": [
+    [
+     "drop",
+     0.6
+    ],
+    [
+     "drop",
+     1.1
+    ]
+   ]
+  },
+  {
+   "t": "A ladder.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "A LADDER.",
+   "pitch": -4.0,
+   "mus": "fun"
+  }
+ ]
+}

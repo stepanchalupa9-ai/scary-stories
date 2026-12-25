@@ -17,10 +17,11 @@
    "gap": 0.35,
    "cap": "If this DUCK looks at you, don't FOLLOW it.",
    "hit": 1,
+   "mus": "sneaky",
    "sfx": [
     [
-     "pop",
-     0.3
+     "quack",
+     0.2
     ]
    ]
   },
@@ -30,6 +31,11 @@
    "gap": 0.4,
    "cap": "I FOLLOWED it.",
    "sfx": [
+    [
+     "quack",
+     0.1,
+     0.6
+    ],
     [
      "step",
      0.4
@@ -47,8 +53,12 @@
    "cap": "Through the park. Through a WEDDING.",
    "sfx": [
     [
-     "whoosh",
-     0.7
+     "leaves",
+     0.2
+    ],
+    [
+     "churchbell",
+     0.65
     ]
    ]
   },
@@ -59,12 +69,9 @@
    "cap": "The BAKER came too. Then the MAYOR.",
    "sfx": [
     [
-     "step",
-     0.3
-    ],
-    [
-     "step",
-     0.8
+     "run",
+     0.3,
+     0.7
     ]
    ]
   },
@@ -73,10 +80,16 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "FORTY people. One DUCK.",
+   "mus": "march",
    "sfx": [
     [
-     "boom",
-     0.2
+     "march",
+     0.0,
+     0.6
+    ],
+    [
+     "quack",
+     0.75
     ]
    ]
   },
@@ -85,17 +98,25 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Then she STOPPED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "skid",
+     0.1
+    ]
+   ]
   },
   {
    "t": "Under the street, something peeped.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Under the street, something PEEPED.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "pop",
-     0.8
+     "bird",
+     0.75
     ]
    ]
   },
@@ -104,10 +125,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "We lifted the LID. All FORTY of us.",
+   "mus": "epic",
    "sfx": [
     [
      "stone",
      0.3
+    ],
+    [
+     "metal",
+     0.7
     ]
    ]
   },
@@ -116,18 +142,19 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "SIX tiny ducklings.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.2
+     "bird",
+     0.15
     ],
     [
-     "pop",
-     0.45
+     "bird",
+     0.4
     ],
     [
-     "pop",
-     0.7
+     "bird",
+     0.65
     ]
    ]
   },
@@ -136,10 +163,11 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "She looked at us. QUACK.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.8
+     "quack",
+     0.75
     ]
    ]
   },
@@ -147,7 +175,14 @@
    "t": "I think that means you're late.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "I think that means you're LATE."
+   "cap": "I think that means you're LATE.",
+   "sfx": [
+    [
+     "clock",
+     0.6,
+     0.5
+    ]
+   ]
   }
  ]
 }

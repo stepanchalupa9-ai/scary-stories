@@ -1,11 +1,13 @@
 // Posing and camera helpers, animals, food, furniture and street props for episodes 067 on. See kit.js and kit11.js.
-import { T, M, box, tex, person, put, rng, ease, lerp, cam, burst } from './engine.js';
+import { T, M, box, tex, person, put, rng, ease, lerp, cam, burst, loud } from './engine.js';
 import { cyl } from './kit4.js';
 import { card, cast } from './kit8.js';
 import { arm, arms } from './kit11.js';
 const PI = Math.PI;
 export const grp = (...c) => { const g = new T.Group(); if (c.length) g.add(...c); return g; };
-export const orb = (r, c, x = 0, y = 0, z = 0, o = {}) => { const m = new T.Mesh(new T.SphereGeometry(r, 26, 20), typeof c === 'object' ? c : M(c, o)); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; return m; };
+// see-through balls are smoke, dust or steam: soft at the edge, no shadow, no hard outline
+export const puffy = m => { if (m.isMeshStandardMaterial && !m.userData.puffy) { m.userData.puffy = 1; m.depthWrite = false; m.roughness = 1; m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', 'diffuseColor.a *= pow( clamp( dot( normal, normalize( vViewPosition ) ), 0., 1. ), 1.7 ) * 1.35;\n#include <opaque_fragment>'); }; m.customProgramCacheKey = () => 'puffy'; } return m; };
+export const orb = (r, c, x = 0, y = 0, z = 0, o = {}) => { const m = new T.Mesh(new T.SphereGeometry(r, 26, 20), typeof c === 'object' ? c : M(c, o)); if (m.material.transparent) { puffy(m.material); m.position.set(x, y, z); return m; } m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; return m; };
 export const cone = (r, h, c, x = 0, y = 0, z = 0, n = 20) => { const m = new T.Mesh(new T.ConeGeometry(r, h, n), typeof c === 'object' ? c : M(c)); m.position.set(x, y, z); m.castShadow = true; return m; };
 export const ringm = (R, r, c, x = 0, y = 0, z = 0) => { const m = new T.Mesh(new T.TorusGeometry(R, r, 12, 36), typeof c === 'object' ? c : M(c)); m.position.set(x, y, z); m.castShadow = true; return m; };
 // one figure in one call: act(p, x, z, turn, face, { y, l look, a [up, out] both arms, L, R one arm, h head turn, w walking speed with t, g step size, sit, lean })
@@ -100,7 +102,7 @@ export function clothpile(n = 12, r = 1.4, seed = 4) { const g = grp(), q = rng(
 export function pep() { return grp(cyl(.62, .7, 1.7, M(0xe8eef4, { roughness: .15 }), 0, .85, 0), cyl(.58, .66, 1.1, 0x3a3330, 0, .62, 0), cyl(.5, .64, .5, 0xb9c0ca, 0, 1.95, 0, { metalness: .4, roughness: .3 }), ...[...Array(5)].map((_, i) => orb(.06, 0x23252b, Math.cos(i * 1.26) * .24, 2.2, Math.sin(i * 1.26) * .24))); } // pepper shaker 2.2 tall
 void put; void ease; void person;
 // moving mouth while somebody talks; hands and knees; flight along an arc; drawing on the classroom board; round belly; heart
-export const say = (p, t, l = 0, base = 'open') => p.face(Math.sin(t * 19) + Math.sin(t * 12.3) > -.2 ? 'talk' : base, l);
+export const say = (p, t, l = 0, base = 'open') => { const v = loud(t); p.face(v < .16 ? base : v < .42 ? 'say1' : v < .78 ? 'talk' : 'say3', l); }; // follows the recorded voice
 export const fours = (p, x, z, r = 0, t = 0, k = 0, s = 1) => { p.visible = true; p.rotation.order = 'YXZ'; p.rotation.set(PI / 2, r, 0); p.position.set(x - Math.sin(r) * 1.4 * s, s, z - Math.cos(r) * 1.4 * s); const q = Math.sin(t * 11) * .5 * k; p.part.legL.rotation.x = -PI / 2 + q; p.part.legR.rotation.x = -PI / 2 - q; p.part.armL.rotation.set(-PI / 2 - q, 0, 0); p.part.armR.rotation.set(-PI / 2 + q, 0, 0); p.part.head.rotation.set(-1.35, 0, 0); return p; };
 export const fly = (o, a, b, k, h = 1) => { o.position.set(lerp(a[0], b[0], k), lerp(a[1], b[1], k) + Math.sin(k * PI) * h, lerp(a[2], b[2], k)); return o; };
 export const blackboard = (s, f) => { const m = card(8.5, 3.5, (g, W, H) => { g.fillStyle = '#23624a'; g.fillRect(0, 0, W, H); g.fillStyle = g.strokeStyle = '#f5f7f0'; g.lineCap = g.lineJoin = 'round'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 9; f(g, W, H); }, 1024); m.position.set(0, 4, -6.63); s.add(m); return m; };

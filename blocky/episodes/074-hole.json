@@ -16,9 +16,10 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "He has been DIGGING for twenty YEARS.",
+   "mus": "play",
    "sfx": [
     [
-     "stone",
+     "dig",
      0.3
     ]
    ]
@@ -30,8 +31,12 @@
    "cap": "The same HOLE. Every DAY.",
    "sfx": [
     [
-     "stone",
-     0.5
+     "dig",
+     0.3
+    ],
+    [
+     "dig",
+     0.7
     ]
    ]
   },
@@ -54,8 +59,8 @@
    "cap": "Everybody LAUGHED.",
    "sfx": [
     [
-     "pop",
-     0.4
+     "crowdlaugh",
+     0.3
     ]
    ]
   },
@@ -64,10 +69,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I brought him a SANDWICH.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.7
+     "paper",
+     0.5
     ]
    ]
   },
@@ -76,17 +82,33 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "We went so DEEP, it got warm.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "dig",
+     0.2
+    ],
+    [
+     "fire",
+     0.6,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Then his shovel hit something hard.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Then his shovel hit something HARD.",
+   "mus": "tense",
    "sfx": [
     [
-     "knock",
-     0.9
+     "dig",
+     0.3
+    ],
+    [
+     "metal",
+     0.88
     ]
    ]
   },
@@ -95,7 +117,14 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "It was another SHOVEL.",
-   "hit": 1
+   "hit": 1,
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Hello?",
@@ -114,9 +143,19 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "They got married in the MIDDLE.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
+     "churchbell",
+     0.4
+    ],
+    [
+     "cheer",
+     0.5,
+     0.5
+    ],
+    [
+     "confetti",
      0.6
     ]
    ]

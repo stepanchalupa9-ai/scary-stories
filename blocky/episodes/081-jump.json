@@ -17,10 +17,15 @@
    "gap": 0.35,
    "cap": "I pressed JUMP. He said NO.",
    "hit": 1,
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.2
+     "beep",
+     0.1
+    ],
+    [
+     "denied",
+     0.65
     ]
    ]
   },
@@ -28,23 +33,54 @@
    "t": "I jumped forty thousand times today.",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "boing",
+     0.2
+    ],
+    [
+     "boing",
+     0.5
+    ],
+    [
+     "boing",
+     0.8
+    ]
+   ]
   },
   {
    "t": "My knees hurt.",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ]
+   ]
   },
   {
    "t": "He sat down. Next to the lava.",
    "shot": "-",
    "gap": 0.35,
    "cap": "He sat DOWN. Next to the LAVA.",
+   "mus": "stop",
    "sfx": [
     [
      "step",
-     0.3
+     0.2
+    ],
+    [
+     "thud",
+     0.35,
+     0.6
+    ],
+    [
+     "bubbles",
+     0.6,
+     0.7
     ]
    ]
   },
@@ -53,7 +89,14 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "So I let him REST.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "sigh",
+     0.3
+    ]
+   ]
   },
   {
    "t": "He showed me his house. Behind the level.",
@@ -72,10 +115,15 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "The final BOSS was there.",
+   "mus": "epic",
    "sfx": [
     [
      "boom",
-     0.4
+     0.3
+    ],
+    [
+     "growl",
+     0.6
     ]
    ]
   },
@@ -84,10 +132,16 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He was making TEA.",
+   "mus": "island",
    "sfx": [
     [
-     "pop",
-     0.7
+     "kettle",
+     0.2,
+     0.5
+    ],
+    [
+     "pour",
+     0.5
     ]
    ]
   },
@@ -98,8 +152,12 @@
    "cap": "He showed us photos of his KIDS.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "page",
+     0.4
+    ],
+    [
+     "page",
+     0.7
     ]
    ]
   },
@@ -107,7 +165,8 @@
    "t": "We didn't win anything.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "We didn't win ANYTHING."
+   "cap": "We didn't win ANYTHING.",
+   "mus": "warm"
   },
   {
    "t": "Final score. Zero.",
@@ -116,8 +175,13 @@
    "cap": "Final score. ZERO.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "dinglow",
+     0.3
+    ],
+    [
+     "wah",
+     0.6,
+     0.6
     ]
    ]
   },
@@ -125,7 +189,14 @@
    "t": "Best game ever.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Best game EVER."
+   "cap": "Best game EVER.",
+   "mus": "party",
+   "sfx": [
+    [
+     "success",
+     0.3
+    ]
+   ]
   }
  ]
 }

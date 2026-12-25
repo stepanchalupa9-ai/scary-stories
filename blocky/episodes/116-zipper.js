@@ -1,7 +1,7 @@
 import { T, HERO, LOOKS, M, cam, town, world, box, put, ease, lerp, rng } from '../engine.js';
 import { clouds } from '../kit.js';
 import { sun } from '../kit9.js';
-import { reel, arm, arms, bed, den } from '../kit11.js';
+import { reel, arm, arms, bed, den, nightview } from '../kit11.js';
 import { act, dolly, troupe, grp, orb, ladder, table, say, hop, wob } from '../kit13.js';
 import { shout, swirl, zipper } from '../kit14.js';
 import { nightlight, starsky, sunlamp, toytown } from '../kit15.js';
@@ -31,7 +31,7 @@ export default L => {
   const sn = c.add(sun()), t6 = f(6, .45);
   at(6, s, (t, u, m) => { c.base(t); c.show(sn, 0, -26, 0, 11.6, 1.5); sn.face('smile'); sn.ray.rotation.z = t * .5; [['h', 0, 1.2], ['a', -1.6, .3], ['b', 1.65, .2]].forEach(([k, x, z], i) => act(c[k], x, z, 0, 'smile', { [i === 1 ? 'L' : 'R']: [2.7, .2], h: [-.1, 0, 0] })); cam(m, [.3, 2.6, 10.6], [.1, 2.6, 10], [0, 4.1, 0], [0, 4.2, 0], u); }, 1620);
   cut(t6, rm, (t, u, m) => { R.base(t); R.set(t); R.show(R.lp, .6, .9, 0, 3.1, .92); act(R.by, -1.05, -.5, .35, u > .4 ? 'laugh' : 'smile', { R: [2.35, -.1], L: [.3, .1], l: 1, h: [-.06, 0, 0] }); cam(m, [.3, 4.8, 9], [.1, 4.4, 8.2], [0, 2.7, .3], [0, 2.7, .3], u); }, 1600);
-  const rn = nightlight(den(0x5f6a94), 4.4, .6); rn.glass.color.set(0x141d44); rn.glass.emissive.set(0x0d1536); const Q = mkr(rn, 1), wl = new T.PointLight(0xffc87a, 9, 7, 1.3), sw = Q.add(swirl(2)); wl.position.set(0, 2.6, 3); rn.add(wl);
+  const rn = nightlight(den(0x5f6a94), 4.4, .6); nightview(rn); const Q = mkr(rn, 1), wl = new T.PointLight(0xffc87a, 9, 7, 1.3), sw = Q.add(swirl(2)); wl.position.set(0, 2.6, 3); rn.add(wl);
   at(7, rn, (t, u, m) => { Q.base(t); Q.set(t, 0); act(Q.by, -.1, -.6, 0, 'talk', { a: [.6, .25], lean: .3, h: [.12, 0, 0] }); say(Q.by, t * .7, 0, 'smile'); Q.show(sw, .2, 1.9, 0, 1.95, .48); sw.go(t, .9, 5); cam(m, [.3, 3.9, 8.2], [.1, 3.5, 6.8], [0, 2.1, .4], [0, 2.1, .4], u); }, 1600);
   // the town at night
   const nt = town(1), pj = {}; ['h', 'a', 'b', 'd', 'e', 'w', 'g'].forEach((k, i) => { pj[k] = { ...cast[k], art: 0, shirt: PJ[i % 6], pants: PJ[i % 6] }; }); const N = troupe(nt, { ...pj, h: H }), w1 = N.add(swirl(3)), w2 = N.add(swirl(2)), lf = [...Array(14)].map((_, i) => N.add(box(.2, .03, .14, [0xd98a2f, 0xb5542b, 0x8fae3f][i % 3]))), sh = N.add(shout(0xffffff, 4)), nl = new T.PointLight(0xffe0b0, 20, 16, 1.3), st = N.add(starsky(90, 4, -60)); nl.position.set(0, 5.5, 5); nt.add(nl);

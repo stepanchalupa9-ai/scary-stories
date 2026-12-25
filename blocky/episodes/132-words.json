@@ -1,0 +1,184 @@
+{
+ "title": "In This Town, Every WORD Becomes REAL... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, every word you say becomes real.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, every word becomes real.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, every word becomes REAL.",
+   "mus": "play",
+   "sfx": [
+    [
+     "thump",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Hello. You can sit on it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "HELLO. You can sit on it.",
+   "sfx": [
+    [
+     "boom",
+     0.1,
+     0.6
+    ],
+    [
+     "thump",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "My sister talks a lot. We can't find the door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My sister talks a LOT. We can't find the door.",
+   "sfx": [
+    [
+     "rubble",
+     0.3
+    ],
+    [
+     "thump",
+     0.5
+    ],
+    [
+     "thump",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then I got angry.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I got ANGRY.",
+   "mus": "tense"
+  },
+  {
+   "t": "I said something bad to my best friend.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "I said something BAD to my best friend.",
+   "sfx": [
+    [
+     "riser",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "It was huge. It fell right between us.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was HUGE. It fell right between us.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "boomreal",
+     0.1
+    ],
+    [
+     "shortrumble",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I pushed it. I kicked it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I pushed it. I KICKED it.",
+   "sfx": [
+    [
+     "slide",
+     0.2
+    ],
+    [
+     "bonk",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "You can't take it back.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "You can't take it BACK.",
+   "mus": "sad"
+  },
+  {
+   "t": "So I said sorry. It was very small.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I said SORRY. It was very small.",
+   "sfx": [
+    [
+     "pop",
+     0.35
+    ],
+    [
+     "pophigh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I said it again. And again. And again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I said it AGAIN. And AGAIN. And AGAIN.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "thump",
+     0.2
+    ],
+    [
+     "thump",
+     0.55
+    ],
+    [
+     "thump",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Until it was a staircase.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Until it was a STAIRCASE.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And on the other side, he was building one, too.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "And on the other side, he was building one, TOO."
+  }
+ ]
+}

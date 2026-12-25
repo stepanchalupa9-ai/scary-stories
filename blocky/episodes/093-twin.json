@@ -16,6 +16,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Everybody here has a TWIN.",
+   "mus": "play",
    "sfx": [
     [
      "pop",
@@ -32,17 +33,19 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Except ME.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad"
   },
   {
    "t": "Every bike has two seats.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Every bike has two SEATS.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.7
+     "bikebell",
+     0.5
     ]
    ]
   },
@@ -53,7 +56,7 @@
    "cap": "Every sandwich is cut in TWO.",
    "sfx": [
     [
-     "knock",
+     "snap",
      0.6
     ]
    ]
@@ -65,7 +68,11 @@
    "cap": "On the SEESAW, I just sit.",
    "sfx": [
     [
-     "step",
+     "creak",
+     0.3
+    ],
+    [
+     "thud",
      0.6
     ]
    ]
@@ -75,6 +82,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Then a new girl moved IN.",
+   "mus": "fun",
    "sfx": [
     [
      "step",
@@ -91,7 +99,14 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Only ONE.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "gasp",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "She is tall. I am small.",
@@ -100,12 +115,12 @@
    "cap": "She is TALL. I am SMALL.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "boing",
+     0.2
     ],
     [
-     "pop",
-     0.8
+     "pophigh",
+     0.75
     ]
    ]
   },
@@ -116,8 +131,12 @@
    "cap": "She likes RAIN. I like SUN.",
    "sfx": [
     [
-     "whoosh",
-     0.3
+     "rain",
+     0.1
+    ],
+    [
+     "bird",
+     0.6
     ]
    ]
   },
@@ -132,7 +151,8 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "We looked at each OTHER.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm"
   },
   {
    "t": "Yes. We have the same hat.",
@@ -141,8 +161,12 @@
    "cap": "YES. We have the same HAT.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "boing",
+     0.6
+    ],
+    [
+     "giggle",
+     0.8
     ]
    ]
   }

@@ -16,24 +16,39 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this school, nobody may LAUGH.",
-   "hit": 1
+   "hit": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bell",
+     0.0,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Not for thirty years.",
    "shot": "-",
    "gap": 0.4,
    "cap": "Not for thirty YEARS.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "clock",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Then a chair made a sound.",
    "shot": "-",
    "gap": 0.55,
    "cap": "Then a CHAIR made a sound.",
+   "mus": "stop",
    "sfx": [
     [
      "creak",
-     0.8
+     0.6
     ]
    ]
   },
@@ -42,13 +57,27 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "A very BAD sound.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "tubabad",
+     0.6,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Nobody moved.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "Nobody MOVED."
+   "cap": "Nobody MOVED.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "crickets",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Tim bit his pencil. Anna ate her scarf.",
@@ -57,12 +86,12 @@
    "cap": "Tim bit his PENCIL. Anna ate her SCARF.",
    "sfx": [
     [
-     "knock",
-     0.35
+     "snap",
+     0.3
     ],
     [
-     "pop",
-     0.85
+     "cloth",
+     0.8
     ]
    ]
   },
@@ -72,6 +101,10 @@
    "gap": 0.4,
    "cap": "The teacher turned RED. Then PURPLE.",
    "sfx": [
+    [
+     "kettle",
+     0.2
+    ],
     [
      "riser",
      0.3
@@ -83,17 +116,29 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Then we heard a LAUGH.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "laugh",
+     0.5
+    ]
+   ]
   },
   {
    "t": "From the principal's office.",
    "shot": "-",
    "gap": 0.4,
    "cap": "From the PRINCIPAL'S office.",
+   "mus": "party",
    "sfx": [
     [
-     "boom",
-     0.7
+     "laugh",
+     0.3
+    ],
+    [
+     "crowdlaugh",
+     0.6
     ]
    ]
   },
@@ -101,7 +146,18 @@
    "t": "He laughed until Thursday.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "He laughed until THURSDAY."
+   "cap": "He laughed until THURSDAY.",
+   "sfx": [
+    [
+     "laugh",
+     0.3,
+     0.7
+    ],
+    [
+     "clock",
+     0.5
+    ]
+   ]
   },
   {
    "t": "New rule, he said.",
@@ -117,7 +173,16 @@
    "sfx": [
     [
      "creak",
-     0.7
+     0.5
+    ],
+    [
+     "tubabad",
+     0.75,
+     0.6
+    ],
+    [
+     "crowdlaugh",
+     0.9
     ]
    ]
   }

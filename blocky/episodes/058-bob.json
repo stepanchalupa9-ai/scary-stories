@@ -16,6 +16,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Everybody in this town is named BOB.",
+   "mus": "play",
    "sfx": [
     [
      "pop",
@@ -30,12 +31,13 @@
    "cap": "The teacher is BOB. The dog is BOB.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "chalk",
+     0.1,
+     0.6
     ],
     [
-     "pop",
-     0.8
+     "bark",
+     0.75
     ]
    ]
   },
@@ -46,8 +48,13 @@
    "cap": "The mayor is BOB. BIG Bob.",
    "sfx": [
     [
+     "tuba",
+     0.5
+    ],
+    [
      "boom",
-     0.6
+     0.6,
+     0.5
     ]
    ]
   },
@@ -59,8 +66,13 @@
    "hit": 1,
    "sfx": [
     [
-     "whoosh",
-     0.7
+     "whip",
+     0.75
+    ],
+    [
+     "crowdgasp",
+     0.8,
+     0.4
     ]
    ]
   },
@@ -72,7 +84,12 @@
    "sfx": [
     [
      "pop",
-     0.6
+     0.4
+    ],
+    [
+     "wah",
+     0.7,
+     0.7
     ]
    ]
   },
@@ -81,6 +98,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Then a new girl moved IN.",
+   "mus": "sneaky",
    "sfx": [
     [
      "step",
@@ -96,24 +114,34 @@
    "t": "Hi. I'm Emma.",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "pop",
+     0.1,
+     0.5
+    ]
+   ]
   },
   {
    "t": "The whole town went silent.",
    "shot": "-",
    "gap": 0.4,
    "cap": "The whole town went SILENT.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "amb": "night"
   },
   {
    "t": "Somebody dropped a sandwich.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Somebody dropped a SANDWICH.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "step",
-     0.7
+     "plop",
+     0.65
     ]
    ]
   },
@@ -125,10 +153,12 @@
    "sfx": [
     [
      "boom",
-     0.2
+     0.2,
+     0.6
     ],
     [
      "boom",
+     0.6,
      0.6
     ]
    ]
@@ -137,14 +167,34 @@
    "t": "Emma, he said. What a beautiful name.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Emma, he said. What a BEAUTIFUL name."
+   "cap": "Emma, he said. What a BEAUTIFUL name.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "shimmer",
+     0.6,
+     0.6
+    ]
+   ]
   },
   {
    "t": "The next day, everybody was named Emma.",
    "shot": "-",
    "gap": 0.35,
    "cap": "The next day, everybody was named EMMA.",
-   "hit": 1
+   "hit": 1,
+   "mus": "party",
+   "sfx": [
+    [
+     "toyhorn",
+     0.1
+    ],
+    [
+     "cheer",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Even the dog.",
@@ -153,8 +203,8 @@
    "cap": "Even the DOG.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "bark",
+     0.5
     ]
    ]
   }

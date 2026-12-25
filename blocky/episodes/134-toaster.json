@@ -1,0 +1,187 @@
+{
+ "title": "My TOASTER Can See The FUTURE... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My toaster can see the future.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My toaster can see the future.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My toaster can see the FUTURE.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "latch",
+     0.0
+    ],
+    [
+     "ding",
+     0.8
+    ],
+    [
+     "popout",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "On Monday, an umbrella.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Monday, an UMBRELLA.",
+   "sfx": [
+    [
+     "popout",
+     0.5
+    ],
+    [
+     "thunder",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "On Tuesday, a banana.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Tuesday, a BANANA.",
+   "mus": "play",
+   "sfx": [
+    [
+     "popout",
+     0.5
+    ],
+    [
+     "slip",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "On Wednesday, a chicken. We don't have a chicken.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Wednesday, a CHICKEN. We don't have a chicken.",
+   "sfx": [
+    [
+     "popout",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "We have a chicken now.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We have a chicken NOW.",
+   "sfx": [
+    [
+     "chicken",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "On Thursday, the toast was all black.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Thursday, the toast was all BLACK.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "popout",
+     0.4
+    ],
+    [
+     "subdrop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "We hid under the table for hours.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We hid under the table for HOURS.",
+   "sfx": [
+    [
+     "clock",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "It was just burnt.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was just BURNT.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "wah",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then, on Sunday, four people.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then, on Sunday, four PEOPLE.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "popout",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "A dad. A mom. Me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "A dad. A mom. ME.",
+   "sfx": [
+    [
+     "pop",
+     0.05
+    ],
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "And somebody very small.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And somebody very SMALL.",
+   "sfx": [
+    [
+     "pophigh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "We all looked at mom.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "We all looked at MOM.",
+   "mus": "warm"
+  }
+ ]
+}

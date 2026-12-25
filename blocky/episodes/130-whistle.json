@@ -1,0 +1,144 @@
+{
+ "title": "NEVER Whistle At NIGHT... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Never whistle at night. Something will whistle back.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never whistle at night.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "NEVER whistle at night.",
+   "mus": "spooky",
+   "amb": "crickets"
+  },
+  {
+   "t": "Something will whistle back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Something will whistle BACK.",
+   "amb": "crickets"
+  },
+  {
+   "t": "So I opened my window. And I whistled.",
+   "shot": "-",
+   "gap": 1.9,
+   "cap": "So I opened my window. And I WHISTLED.",
+   "mus": "stop",
+   "amb": "crickets",
+   "sfx": [
+    [
+     "creak",
+     0.2,
+     0.6
+    ],
+    [
+     "whistlea",
+     1.02
+    ]
+   ]
+  },
+  {
+   "t": "Nothing.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "NOTHING.",
+   "amb": "crickets"
+  },
+  {
+   "t": "And then...",
+   "shot": "-",
+   "gap": 1.9,
+   "cap": "And THEN...",
+   "amb": "crickets",
+   "sfx": [
+    [
+     "whistleb",
+     1.05
+    ]
+   ]
+  },
+  {
+   "t": "It came from the old house on the hill.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It came from the old HOUSE on the hill.",
+   "mus": "spooky",
+   "amb": "crickets",
+   "sfx": [
+    [
+     "owl",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I took a flashlight. I took my brother.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I took a flashlight. I took my BROTHER.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Behind the window, there was a boy.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Behind the window, there was a BOY.",
+   "mus": "stop"
+  },
+  {
+   "t": "He was sick. He could never come out.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was sick. He could never come OUT.",
+   "mus": "sad"
+  },
+  {
+   "t": "I only knew the first half of the song.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I only knew the FIRST half of the song.",
+   "mus": "warm"
+  },
+  {
+   "t": "He only knew the second.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He only knew the SECOND."
+  },
+  {
+   "t": "Now our whole town whistles at night.",
+   "shot": "-",
+   "gap": 2.0,
+   "cap": "Now our whole town whistles at NIGHT.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "whistlec",
+     0.95
+    ]
+   ]
+  }
+ ]
+}

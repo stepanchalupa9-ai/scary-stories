@@ -1,0 +1,147 @@
+{
+ "title": "This TAXI Takes You Where You Were HAPPY... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "This taxi never asks where you want to go.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This taxi never asks where you want to go.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This taxi never asks WHERE you want to go.",
+   "mus": "play",
+   "sfx": [
+    [
+     "engine",
+     0.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It takes you where you were happy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It takes you where you were HAPPY.",
+   "mus": "magic"
+  },
+  {
+   "t": "The boss got out at a tree house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The boss got out at a TREE HOUSE.",
+   "mus": "fun"
+  },
+  {
+   "t": "The mean lady got out at a swing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The mean lady got out at a SWING.",
+   "sfx": [
+    [
+     "swing",
+     0.5
+    ],
+    [
+     "kidlaugh",
+     0.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "An old man got out at an empty parking lot.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "An old man got out at an empty PARKING LOT.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "slam",
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "This was our dance hall, he said.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "This was our DANCE HALL, he said.",
+   "mus": "sad"
+  },
+  {
+   "t": "So the driver turned on the lights. And the radio.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So the driver turned on the lights. And the RADIO.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "switch",
+     0.4
+    ],
+    [
+     "static",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And he danced.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And he DANCED.",
+   "mus": "dance"
+  },
+  {
+   "t": "Last night, I got in with my mom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Last night, I got in with my MOM.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "slam",
+     0.9,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The taxi didn't move.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The taxi didn't MOVE.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "powerdown",
+     0.3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We waited. And waited.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "We WAITED. And waited."
+  },
+  {
+   "t": "And then, I understood.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And then, I UNDERSTOOD.",
+   "mus": "warm"
+  }
+ ]
+}

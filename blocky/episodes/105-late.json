@@ -16,17 +16,34 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "This is CAPTAIN Late.",
-   "hit": 1
+   "hit": 1,
+   "mus": "play",
+   "sfx": [
+    [
+     "toyhorn",
+     0.6,
+     0.7
+    ]
+   ]
   },
   {
    "t": "The robot came on Monday.",
    "shot": "-",
    "gap": 0.35,
    "cap": "The robot came on MONDAY.",
+   "mus": "epic",
    "sfx": [
+    [
+     "thud",
+     0.3
+    ],
     [
      "boom",
      0.6
+    ],
+    [
+     "metal",
+     0.75
     ]
    ]
   },
@@ -35,6 +52,7 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He came on THURSDAY.",
+   "mus": "play",
    "sfx": [
     [
      "step",
@@ -53,8 +71,8 @@
    "cap": "The other heroes were long GONE.",
    "sfx": [
     [
-     "whoosh",
-     0.6
+     "jet",
+     0.4
     ]
    ]
   },
@@ -65,7 +83,16 @@
    "cap": "They got the PHOTOS.",
    "sfx": [
     [
-     "pop",
+     "cheer",
+     0.2,
+     0.5
+    ],
+    [
+     "camera",
+     0.4
+    ],
+    [
+     "camera",
      0.7
     ]
    ]
@@ -77,7 +104,12 @@
    "cap": "He got a BROOM.",
    "sfx": [
     [
-     "pop",
+     "wah",
+     0.5,
+     0.5
+    ],
+    [
+     "clunk",
      0.7
     ]
    ]
@@ -87,14 +119,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "He fixed my WINDOW. He found my CAT.",
+   "mus": "warm",
    "sfx": [
     [
-     "knock",
+     "hammer",
+     0.2
+    ],
+    [
+     "hammer",
      0.3
     ],
     [
-     "pop",
-     0.8
+     "meow",
+     0.75
     ]
    ]
   },
@@ -102,24 +139,47 @@
    "t": "He made soup for the whole street.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "He made SOUP for the whole street."
+   "cap": "He made SOUP for the whole street.",
+   "sfx": [
+    [
+     "bubbles",
+     0.4
+    ],
+    [
+     "pour",
+     0.7,
+     0.6
+    ]
+   ]
   },
   {
    "t": "And he stayed until Sunday.",
    "shot": "-",
    "gap": 0.45,
    "cap": "And he stayed until SUNDAY.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "bird",
+     0.3
+    ]
+   ]
   },
   {
    "t": "The fast ones saved the day.",
    "shot": "-",
    "gap": 0.4,
    "cap": "The fast ones saved the DAY.",
+   "mus": "epic",
    "sfx": [
     [
      "whoosh",
-     0.4
+     0.2
+    ],
+    [
+     "jet",
+     0.4,
+     0.7
     ]
    ]
   },
@@ -128,7 +188,15 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "HE saved the WEEK.",
-   "hit": 1
+   "hit": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "cheer",
+     0.5,
+     0.7
+    ]
+   ]
   }
  ]
 }

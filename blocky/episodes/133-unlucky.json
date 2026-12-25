@@ -1,0 +1,160 @@
+{
+ "title": "The UNLUCKIEST Boy In The WORLD... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Everything falls on this boy. Every single day.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This is the unluckiest boy in the world.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This is the UNLUCKIEST boy in the world.",
+   "mus": "fun"
+  },
+  {
+   "t": "A flower pot. On his head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A flower pot. On his HEAD.",
+   "sfx": [
+    [
+     "faller",
+     0.3,
+     0.6
+    ],
+    [
+     "bonk",
+     0.75
+    ],
+    [
+     "glass",
+     0.78,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "A piano.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "A PIANO.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "pianocrash",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "A bird. Twice.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "A bird. TWICE.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "plop",
+     0.3
+    ],
+    [
+     "plop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Nobody wants to stand next to him.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nobody wants to stand NEXT to him.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then one day, I looked out of my window.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then one day, I looked out of my WINDOW.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "A big sign was falling.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A big sign was FALLING.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Under it, there was a little girl. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Under it, there was a little GIRL. ~"
+  },
+  {
+   "t": "And he ran.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "And he RAN.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "run",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t": "Bonk.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "BONK.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "bonk",
+     0.1
+    ],
+    [
+     "metal",
+     0.12
+    ]
+   ]
+  },
+  {
+   "t": "He is not unlucky.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He is not UNLUCKY.",
+   "mus": "warm"
+  },
+  {
+   "t": "He just gets there first.",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "He just gets there FIRST."
+  }
+ ]
+}

@@ -16,7 +16,8 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Nobody here makes a SOUND.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby"
   },
   {
    "t": "The baby is asleep.",
@@ -29,14 +30,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "We PUSH our cars. The dog wears SOCKS.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "stone",
-     0.2
+     "slide",
+     0.2,
+     0.5
     ],
     [
-     "pop",
-     0.8
+     "pophigh",
+     0.75
     ]
    ]
   },
@@ -47,7 +50,18 @@
    "cap": "The band plays on PILLOWS.",
    "sfx": [
     [
-     "pop",
+     "thump",
+     0.3,
+     0.6
+    ],
+    [
+     "thump",
+     0.5,
+     0.6
+    ],
+    [
+     "thump",
+     0.7,
      0.6
     ]
    ]
@@ -59,7 +73,12 @@
    "cap": "She was awake for NINE days.",
    "sfx": [
     [
+     "babycry",
+     0.3
+    ],
+    [
      "boom",
+     0.6,
      0.5
     ]
    ]
@@ -69,10 +88,16 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "Then somebody dropped a SPOON.",
+   "mus": "tense",
    "sfx": [
     [
-     "riser",
-     0.3
+     "clink",
+     0.25
+    ],
+    [
+     "faller",
+     0.5,
+     0.6
     ]
    ]
   },
@@ -83,8 +108,12 @@
    "cap": "We RAN. We JUMPED.",
    "sfx": [
     [
-     "whoosh",
-     0.4
+     "run",
+     0.1
+    ],
+    [
+     "bigwhoosh",
+     0.6
     ]
    ]
   },
@@ -93,40 +122,67 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "The mayor caught it. With his TEETH.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "snap",
+     0.45
+    ]
+   ]
   },
   {
    "t": "She moved.",
    "shot": "-",
    "gap": 0.6,
    "cap": "She MOVED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
   },
   {
    "t": "She smiled.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "She SMILED."
+   "cap": "She SMILED.",
+   "sfx": [
+    [
+     "shimmer",
+     0.3
+    ]
+   ]
   },
   {
    "t": "We really did it.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "We really DID it."
+   "cap": "We really DID it.",
+   "sfx": [
+    [
+     "sigh",
+     0.4
+    ]
+   ]
   },
   {
    "t": "And then somebody clapped.",
    "shot": "-",
    "gap": 0.6,
    "cap": "And then somebody CLAPPED.",
+   "mus": "stop",
    "sfx": [
     [
-     "pop",
-     0.8
+     "clap",
+     0.65
     ],
     [
-     "boom",
-     0.9
+     "babycry",
+     0.85
     ]
    ]
   }

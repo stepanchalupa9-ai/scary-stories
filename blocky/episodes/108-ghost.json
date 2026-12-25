@@ -16,10 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "There is a GHOST in my house.",
+   "mus": "spooky",
    "sfx": [
     [
-     "whoosh",
-     0.5
+     "wind",
+     0.3
+    ],
+    [
+     "creak",
+     0.6
     ]
    ]
   },
@@ -28,7 +33,14 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He is TERRIFIED. Of ME.",
-   "hit": 1
+   "hit": 1,
+   "mus": "play",
+   "sfx": [
+    [
+     "whine",
+     0.3
+    ]
+   ]
   },
   {
    "t": "I said good morning. He fainted.",
@@ -37,7 +49,16 @@
    "cap": "I said good MORNING. He FAINTED.",
    "sfx": [
     [
-     "step",
+     "bird",
+     0.1,
+     0.4
+    ],
+    [
+     "gasp",
+     0.5
+    ],
+    [
+     "thud",
      0.85
     ]
    ]
@@ -47,17 +68,30 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "He sleeps with the LIGHT on.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "snore",
+     0.3,
+     0.5
+    ],
+    [
+     "switch",
+     0.7
+    ]
+   ]
   },
   {
    "t": "So I left him some cookies.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So I left him some COOKIES.",
+   "mus": "warm",
    "sfx": [
     [
-     "pop",
-     0.6
+     "plate",
+     0.5
     ]
    ]
   },
@@ -65,7 +99,13 @@
    "t": "And a note. I am nice.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "And a note. I am NICE."
+   "cap": "And a note. I am NICE.",
+   "sfx": [
+    [
+     "write",
+     0.3
+    ]
+   ]
   },
   {
    "t": "In the morning, the plate was empty.",
@@ -74,8 +114,13 @@
    "cap": "In the morning, the plate was EMPTY.",
    "sfx": [
     [
-     "pop",
-     0.8
+     "rooster",
+     0.0,
+     0.5
+    ],
+    [
+     "ding",
+     0.7
     ]
    ]
   },
@@ -83,22 +128,40 @@
    "t": "And he wrote back.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "And he wrote BACK."
+   "cap": "And he wrote BACK.",
+   "sfx": [
+    [
+     "paper",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Me too.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "shimmer",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Now we watch movies. The scary ones.",
    "shot": "-",
    "gap": 0.4,
    "cap": "Now we watch MOVIES. The SCARY ones.",
+   "mus": "fun",
    "sfx": [
     [
      "riser",
+     0.4
+    ],
+    [
+     "scream",
+     0.8,
      0.5
     ]
    ]
@@ -107,7 +170,8 @@
    "t": "He holds my hand.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "He holds my HAND."
+   "cap": "He holds my HAND.",
+   "mus": "warm"
   }
  ]
 }

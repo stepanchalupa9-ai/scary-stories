@@ -15,7 +15,14 @@
    "t": "It never rains in our town.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "It NEVER rains in our town."
+   "cap": "It NEVER rains in our town.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bird",
+     0.2
+    ]
+   ]
   },
   {
    "t": "But he always has an umbrella.",
@@ -24,7 +31,11 @@
    "cap": "But he always has an UMBRELLA.",
    "sfx": [
     [
-     "pop",
+     "cloth",
+     0.6
+    ],
+    [
+     "popout",
      0.7
     ]
    ]
@@ -37,7 +48,11 @@
    "sfx": [
     [
      "step",
-     0.3
+     0.2
+    ],
+    [
+     "step",
+     0.4
     ],
     [
      "step",
@@ -49,20 +64,40 @@
    "t": "Everybody laughed at him.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Everybody LAUGHED at him."
+   "cap": "Everybody LAUGHED at him.",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Then, on Sunday, one drop.",
    "shot": "-",
    "gap": 0.6,
    "cap": "Then, on Sunday, one DROP.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "tense",
+   "sfx": [
+    [
+     "drip",
+     0.75
+    ]
+   ]
   },
   {
    "t": "He looked up.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "He looked UP."
+   "cap": "He looked UP.",
+   "sfx": [
+    [
+     "thunder",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "And he started to run.",
@@ -70,14 +105,12 @@
    "gap": 0.35,
    "cap": "And he started to RUN.",
    "hit": 1,
+   "mus": "epic",
+   "amb": "rain",
    "sfx": [
     [
-     "step",
-     0.5
-    ],
-    [
-     "step",
-     0.7
+     "run",
+     0.4
     ]
    ]
   },
@@ -86,10 +119,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Past the BANK. Past the SCHOOL.",
+   "amb": "rain",
    "sfx": [
     [
      "whoosh",
      0.3
+    ],
+    [
+     "splash",
+     0.55
     ],
     [
      "whoosh",
@@ -101,25 +139,47 @@
    "t": "To the lady who sells flowers.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "To the lady who sells FLOWERS."
+   "cap": "To the lady who sells FLOWERS.",
+   "mus": "warm",
+   "amb": "rain",
+   "sfx": [
+    [
+     "shopbell",
+     0.5,
+     0.5
+    ]
+   ]
   },
   {
    "t": "You said, when it rains.",
    "shot": "-",
    "gap": 0.55,
-   "fx": "radio"
+   "fx": "radio",
+   "amb": "rain"
   },
   {
    "t": "I did say that.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "I DID say that."
+   "cap": "I DID say that.",
+   "amb": "rain"
   },
   {
    "t": "And he walked her home. Very slowly.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "And he walked her HOME. Very SLOWLY."
+   "cap": "And he walked her HOME. Very SLOWLY.",
+   "amb": "rain",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.7
+    ]
+   ]
   }
  ]
 }

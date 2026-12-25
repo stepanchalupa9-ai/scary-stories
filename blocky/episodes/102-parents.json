@@ -16,9 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "At night, our PARENTS go to school.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "step",
+     "crickets",
+     0.1,
+     0.6
+    ],
+    [
+     "bell",
      0.6
     ]
    ]
@@ -28,17 +34,28 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "And WE are the teachers.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "chalk",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Lesson one. How to play.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Lesson one. How to PLAY.",
+   "mus": "play",
    "sfx": [
     [
-     "pop",
-     0.7
+     "chalk",
+     0.2
+    ],
+    [
+     "bounceball",
+     0.65
     ]
    ]
   },
@@ -49,8 +66,16 @@
    "cap": "My mom got an A in pillow forts.",
    "sfx": [
     [
-     "pop",
-     0.4
+     "write",
+     0.2
+    ],
+    [
+     "cloth",
+     0.5
+    ],
+    [
+     "ding",
+     0.7
     ]
    ]
   },
@@ -61,7 +86,12 @@
    "cap": "The principal failed PUDDLES.",
    "sfx": [
     [
-     "whoosh",
+     "splash",
+     0.5
+    ],
+    [
+     "wah",
+     0.75,
      0.6
     ]
    ]
@@ -70,19 +100,43 @@
    "t": "He walked around it.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "He walked AROUND it."
+   "cap": "He walked AROUND it.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
   },
   {
    "t": "My dad had the hardest test.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "My dad had the hardest TEST."
+   "cap": "My dad had the hardest TEST.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "drumroll",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Do nothing. For one minute.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "clock",
+     0.3
+    ]
+   ]
   },
   {
    "t": "He looked at his phone. Twice.",
@@ -91,8 +145,16 @@
    "cap": "He looked at his PHONE. Twice.",
    "sfx": [
     [
-     "pop",
+     "phonebuzz",
+     0.2
+    ],
+    [
+     "clock",
      0.5
+    ],
+    [
+     "phonebuzz",
+     0.7
     ]
    ]
   },
@@ -101,22 +163,40 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "So we looked at the STARS.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.3
+    ]
+   ]
   },
   {
    "t": "That one looks like a duck.",
    "shot": "-",
    "gap": 0.5,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "quack",
+     0.6
+    ]
+   ]
   },
   {
    "t": "He passed.",
    "shot": "-",
    "gap": 0.5,
    "cap": "He PASSED.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
+     "bell",
+     0.2
+    ],
+    [
+     "success",
      0.4
     ]
    ]

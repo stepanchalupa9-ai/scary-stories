@@ -16,9 +16,10 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Everybody has a NUMBER over their head.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "pop",
+     "ding",
      0.5
     ]
    ]
@@ -30,8 +31,8 @@
    "cap": "My mom has nine THOUSAND.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "countup",
+     0.5
     ]
    ]
   },
@@ -40,13 +41,30 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "The old man next door has THREE.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "dinglow",
+     0.7
+    ]
+   ]
   },
   {
    "t": "Is it money? Is it years?",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Is it MONEY? Is it YEARS?"
+   "cap": "Is it MONEY? Is it YEARS?",
+   "mus": "play",
+   "sfx": [
+    [
+     "coins",
+     0.15
+    ],
+    [
+     "clock",
+     0.65
+    ]
+   ]
   },
   {
    "t": "Nobody knew.",
@@ -59,10 +77,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Then I HUGGED my mom.",
+   "mus": "warm",
    "sfx": [
     [
-     "whoosh",
-     0.4
+     "cloth",
+     0.5
     ]
    ]
   },
@@ -74,8 +93,8 @@
    "hit": 1,
    "sfx": [
     [
-     "pop",
-     0.8
+     "ding",
+     0.75
     ]
    ]
   },
@@ -83,28 +102,38 @@
    "t": "It was hugs.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "It was HUGS."
+   "cap": "It was HUGS.",
+   "sfx": [
+    [
+     "sparkle",
+     0.4
+    ]
+   ]
   },
   {
    "t": "Three. In his whole life.",
    "shot": "-",
    "gap": 0.5,
    "cap": "Three. In his whole LIFE.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "dinglow",
+     0.1
+    ]
+   ]
   },
   {
    "t": "So I knocked on his door.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So I knocked on his DOOR.",
+   "mus": "warm",
    "sfx": [
     [
      "knock",
-     0.5
-    ],
-    [
-     "knock",
-     0.7
+     0.6
     ]
    ]
   },
@@ -115,7 +144,7 @@
    "cap": "FOUR.",
    "sfx": [
     [
-     "pop",
+     "ding",
      0.2
     ]
    ]
@@ -125,18 +154,24 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Now he has NINETY.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.4
+     "countup",
+     0.3,
+     0.5
     ],
     [
-     "pop",
-     0.6
+     "ding",
+     0.35
     ],
     [
-     "pop",
-     0.8
+     "ding",
+     0.55
+    ],
+    [
+     "ding",
+     0.75
     ]
    ]
   },

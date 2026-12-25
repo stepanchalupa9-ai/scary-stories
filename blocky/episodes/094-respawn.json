@@ -16,14 +16,20 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I fell into LAVA. I RESPAWNED.",
+   "mus": "fun",
    "sfx": [
     [
-     "boom",
-     0.3
+     "bubbles",
+     0.2
     ],
     [
-     "pop",
-     0.8
+     "fire",
+     0.3,
+     0.6
+    ],
+    [
+     "poof",
+     0.75
     ]
    ]
   },
@@ -32,26 +38,48 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "In the WRONG house.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop"
   },
   {
    "t": "Dinner is ready!",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bell",
+     0.0,
+     0.5
+    ]
+   ]
   },
   {
    "t": "That was not my mom.",
    "shot": "-",
    "gap": 0.45,
    "cap": "That was not my MOM.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "crickets",
+     0.3
+    ]
+   ]
   },
   {
    "t": "But the soup smelled good.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "But the soup smelled GOOD."
+   "cap": "But the soup smelled GOOD.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "bubbles",
+     0.3
+    ]
+   ]
   },
   {
    "t": "So I stayed. They asked about my day.",
@@ -60,8 +88,12 @@
    "cap": "So I STAYED. They asked about my DAY.",
    "sfx": [
     [
-     "pop",
+     "plate",
      0.3
+    ],
+    [
+     "clink",
+     0.6
     ]
    ]
   },
@@ -72,8 +104,8 @@
    "cap": "Their son was at MY house.",
    "sfx": [
     [
-     "pop",
-     0.7
+     "poof",
+     0.5
     ]
    ]
   },
@@ -84,7 +116,7 @@
    "cap": "He was eating my DESSERT.",
    "sfx": [
     [
-     "knock",
+     "crunch",
      0.6
     ]
    ]
@@ -94,10 +126,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "We both went HOME again.",
+   "mus": "fun",
    "sfx": [
     [
      "whoosh",
-     0.5
+     0.3
+    ],
+    [
+     "poof",
+     0.6
     ]
    ]
   },
@@ -108,8 +145,8 @@
    "cap": "But now, every FRIDAY.",
    "sfx": [
     [
-     "riser",
-     0.2
+     "page",
+     0.4
     ]
    ]
   },
@@ -120,8 +157,16 @@
    "cap": "We jump in the LAVA.",
    "sfx": [
     [
-     "boom",
+     "riser",
+     0.1
+    ],
+    [
+     "splash",
      0.6
+    ],
+    [
+     "bubbles",
+     0.7
     ]
    ]
   },
@@ -129,7 +174,14 @@
    "t": "His mom makes pancakes.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "His mom makes PANCAKES."
+   "cap": "His mom makes PANCAKES.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "fry",
+     0.3
+    ]
+   ]
   }
  ]
 }

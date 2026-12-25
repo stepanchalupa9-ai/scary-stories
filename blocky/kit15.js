@@ -1,5 +1,5 @@
 // Third drawer of props for batch 7: worn bags, stones, small helpers. Sizes in studs, people are 3 tall.
-import { M, box, lerp, ease, world } from './engine.js';
+import { M, box, lerp, ease, world, setSky } from './engine.js';
 import { cyl } from './kit4.js';
 import { note } from './kit2.js';
 import { doorway } from './kit5.js';
@@ -40,7 +40,7 @@ export function glove(c = 0xffffff, cuff = 0xd62839) { // king's glove, 1.1 tall
 export function tower(h = 15, c = '#aeb3bf') { // round castle tower, front +z, window (1.7 x 2.2) centred at y h-4; g.win = z of the window
   const st = M(0xffffff, { map: tex(256, 256, g => { g.fillStyle = c; g.fillRect(0, 0, 256, 256); g.strokeStyle = 'rgba(0,0,0,.22)'; g.lineWidth = 5; for (let r = 0; r < 4; r++) for (let i = -1; i < 3; i++) g.strokeRect(i * 128 + (r % 2) * 64, r * 64, 128, 64); }, [7, 6]), roughness: .9 }), b = cyl(3, 3.2, h, 0xaeb3bf, 0, h / 2, 0), t = cyl(3.5, 3.5, .8, 0xaeb3bf, 0, h + .2, 0), g = grp(b, t); b.material = st; for (let i = 0; i < 12; i++) { const a = i * PI / 6, q = box(1, .9, .6, st, Math.sin(a) * 3.2, h + 1, Math.cos(a) * 3.2); q.rotation.y = a; g.add(q); } g.add(box(2.3, 2.8, .5, 0xe3e6ec, 0, h - 4, 2.95), box(1.7, 2.2, .12, new T.MeshBasicMaterial({ color: 0x2a2233 }), 0, h - 4, 3.2), box(2.6, .26, .9, 0xe3e6ec, 0, h - 5.45, 3.2)); for (const q of [-1, 1]) g.add(box(.9, 3.4, .08, 0xd62839, q * 1.95, h - 4.3, 2.75)); g.add(cyl(.07, .07, 3, 0x2f3440, 0, h + 2.2, 0), box(1.6, .9, .06, 0xffd61f, .8, h + 3.2, 0)); g.win = 3.3; return g; }
 export function night(sc, k = 1, c = 0x17224d) { // turns a day scene (front, world with ground) into a clear night
-  sc.background = new T.Color(c); if (sc.fog) sc.fog.color.set(c); if (sc.sun) { sc.sun.color.set(0xb4c4ff); sc.sun.intensity *= .5 * k; } sc.children.forEach(o => { if (o.isHemisphereLight) o.intensity *= .62 * k; }); return sc; }
+  setSky(sc, 'night'); if (sc.fog) sc.fog.color.set(c); if (sc.sun) { sc.sun.color.set(0xb4c4ff); sc.sun.intensity *= .5 * k; } sc.children.forEach(o => { if (o.isHemisphereLight) o.intensity *= .62 * k; }); return sc; }
 export function starsky(n = 70, seed = 4, z = -46) { // group of stars far away, x -30..30, y 9..50; seen by the camera only through a dark sky
   const g = grp(), r = rng(seed); for (let i = 0; i < n; i++) { const o = new T.Mesh(new T.SphereGeometry(.1 + r() * .16, 10, 8), new T.MeshBasicMaterial({ color: i % 5 ? 0xffffff : 0xffe9a8, fog: false })); o.position.set((r() - .5) * 62, 9 + r() * 42, z - r() * 4); g.add(o); } return g; }
 export function mob(n = 120, per = 15, W = 26, dz = 1.5, up = .62) { // rows of small cheering monsters, front row at z 0 going back; g.go(t, k)

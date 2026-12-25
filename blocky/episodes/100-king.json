@@ -15,7 +15,15 @@
    "t": "Nobody has ever seen our king.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Nobody has ever SEEN our king."
+   "cap": "Nobody has ever SEEN our king.",
+   "mus": "march",
+   "sfx": [
+    [
+     "fanfare",
+     0.1,
+     0.7
+    ]
+   ]
   },
   {
    "t": "Only his hand. Every morning.",
@@ -24,8 +32,12 @@
    "cap": "Only his HAND. Every MORNING.",
    "sfx": [
     [
-     "pop",
-     0.3
+     "creak",
+     0.2
+    ],
+    [
+     "rooster",
+     0.5
     ]
    ]
   },
@@ -36,7 +48,11 @@
    "cap": "And everything WORKS. The roads. The SCHOOL.",
    "sfx": [
     [
-     "pop",
+     "hammer",
+     0.4
+    ],
+    [
+     "bell",
      0.7
     ]
    ]
@@ -46,6 +62,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "I climbed up to say THANK you.",
+   "mus": "sneaky",
    "sfx": [
     [
      "step",
@@ -54,6 +71,10 @@
     [
      "step",
      0.5
+    ],
+    [
+     "creak",
+     0.6
     ],
     [
      "step",
@@ -66,14 +87,33 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "It was a GLOVE. On a BROOM.",
-   "hit": 1
+   "hit": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ],
+    [
+     "wah",
+     0.55
+    ]
+   ]
   },
   {
    "t": "The king left thirty years ago.",
    "shot": "-",
    "gap": 0.45,
    "cap": "The king left thirty years AGO.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "wind",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "It was the cleaning lady.",
@@ -83,6 +123,10 @@
    "sfx": [
     [
      "pop",
+     0.4
+    ],
+    [
+     "clunk",
      0.6
     ]
    ]
@@ -109,7 +153,14 @@
    "t": "The next day, we all waved back.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "The next day, we all waved BACK."
+   "cap": "The next day, we all waved BACK.",
+   "mus": "march",
+   "sfx": [
+    [
+     "kidscheer",
+     0.4
+    ]
+   ]
   }
  ]
 }

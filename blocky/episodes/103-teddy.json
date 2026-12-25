@@ -15,7 +15,20 @@
    "t": "Every morning, my teddy is a little broken.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Every morning, my TEDDY is a little BROKEN."
+   "cap": "Every morning, my TEDDY is a little BROKEN.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bird",
+     0.1,
+     0.5
+    ],
+    [
+     "creak",
+     0.4,
+     0.5
+    ]
+   ]
   },
   {
    "t": "A lost eye. A ripped ear.",
@@ -28,8 +41,8 @@
      0.3
     ],
     [
-     "pop",
-     0.8
+     "tear",
+     0.75
     ]
    ]
   },
@@ -38,21 +51,33 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "So one night, I stayed AWAKE.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "clock",
+     0.2
+    ],
+    [
+     "owl",
+     0.6
+    ]
+   ]
   },
   {
    "t": "He climbed down. Under the bed.",
    "shot": "-",
    "gap": 0.35,
    "cap": "He climbed DOWN. UNDER the bed.",
+   "mus": "spooky",
    "sfx": [
     [
      "step",
-     0.2
+     0.2,
+     0.6
     ],
     [
      "creak",
-     0.7
+     0.6
     ]
    ]
   },
@@ -61,17 +86,28 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "I looked. MONSTERS!",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "gasp",
+     0.3
+    ],
+    [
+     "growl",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Hundreds of them. Cheering.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Hundreds of them. CHEERING.",
+   "mus": "party",
    "sfx": [
     [
-     "boom",
-     0.6
+     "cheer",
+     0.4
     ]
    ]
   },
@@ -82,8 +118,12 @@
    "cap": "It was WRESTLING.",
    "sfx": [
     [
-     "pop",
-     0.5
+     "bell",
+     0.2
+    ],
+    [
+     "bell",
+     0.35
     ]
    ]
   },
@@ -92,10 +132,16 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "And my teddy was in the RING.",
+   "mus": "tense",
    "sfx": [
     [
-     "step",
+     "cheer",
+     0.2,
      0.5
+    ],
+    [
+     "thud",
+     0.6
     ]
    ]
   },
@@ -104,30 +150,62 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "He is the CHAMPION.",
-   "hit": 1
+   "hit": 1,
+   "mus": "epic",
+   "sfx": [
+    [
+     "fanfare",
+     0.3
+    ],
+    [
+     "cheer",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Undefeated. Nine years.",
    "shot": "-",
    "gap": 0.45,
-   "cap": "Undefeated. Nine YEARS."
+   "cap": "Undefeated. Nine YEARS.",
+   "sfx": [
+    [
+     "applause",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "So I fixed his ear.",
    "shot": "-",
    "gap": 0.4,
    "cap": "So I fixed his EAR.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "warm",
+   "sfx": [
+    [
+     "sewing",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "And I bought a ticket.",
    "shot": "-",
    "gap": 0.5,
    "cap": "And I bought a TICKET.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
-     0.7
+     "register",
+     0.5
+    ],
+    [
+     "cheer",
+     0.7,
+     0.6
     ]
    ]
   }

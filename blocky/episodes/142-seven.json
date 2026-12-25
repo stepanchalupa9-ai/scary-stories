@@ -1,0 +1,132 @@
+{
+ "title": "Somebody STOLE The Number SEVEN... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Somebody stole the number seven.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Somebody stole the number seven.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody stole the number SEVEN.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "popout",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "It was six o'clock. Then it was eight.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was SIX o'clock. Then it was EIGHT.",
+   "sfx": [
+    [
+     "dinglow",
+     0.2
+    ],
+    [
+     "dinglow",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everybody was late.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody was LATE.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "run",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "The police looked everywhere.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The POLICE looked everywhere.",
+   "sfx": [
+    [
+     "siren",
+     0.1,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I looked under my sister's bed.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I looked under my sister's BED.",
+   "mus": "stop"
+  },
+  {
+   "t": "Why, I asked?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "WHY, I asked?"
+  },
+  {
+   "t": "Tomorrow is my birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Tomorrow is my BIRTHDAY.",
+   "pitch": 4.0,
+   "mus": "lullaby"
+  },
+  {
+   "t": "Dad says at seven, I'm too big to be carried.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Dad says at seven, I'm too big to be CARRIED.",
+   "pitch": 4.0,
+   "mus": "sad"
+  },
+  {
+   "t": "Dad didn't say anything.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Dad didn't say ANYTHING."
+  },
+  {
+   "t": "He just picked her up.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He just picked her UP.",
+   "mus": "warm"
+  },
+  {
+   "t": "That was thirty years ago.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That was thirty YEARS ago."
+  },
+  {
+   "t": "He still does.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "He STILL does.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "crackwood",
+     0.5,
+     0.7
+    ]
+   ]
+  }
+ ]
+}

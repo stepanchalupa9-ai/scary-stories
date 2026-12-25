@@ -1,0 +1,180 @@
+{
+ "title": "In This Town, HICCUPS Are Dangerous... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "If you get hiccups here, you teleport.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "If you get hiccups here, you teleport.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "If you get hiccups here, you TELEPORT.",
+   "mus": "fun"
+  },
+  {
+   "t": "Hic!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "HIC!",
+   "sfx": [
+    [
+     "hiccup",
+     0.0
+    ],
+    [
+     "poof",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I drank some water. Hic!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I drank some WATER. HIC!",
+   "sfx": [
+    [
+     "gulp",
+     0.2
+    ],
+    [
+     "poof",
+     0.95
+    ],
+    [
+     "bubbles",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "I held my breath. Hic!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I held my BREATH. HIC!",
+   "sfx": [
+    [
+     "poof",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Then, on a mountain, I met a girl.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then, on a MOUNTAIN, I met a girl.",
+   "mus": "warm",
+   "amb": "wind"
+  },
+  {
+   "t": "Hi! I'm... Hic!",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Hi! I'm... HIC!",
+   "sfx": [
+    [
+     "poof",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "In the desert. Hi! Hic!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the DESERT. Hi! HIC!",
+   "mus": "fun",
+   "sfx": [
+    [
+     "poof",
+     0.05
+    ],
+    [
+     "poof",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "In the lion cage. Hi! Hic!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the LION cage. Hi! HIC!",
+   "sfx": [
+    [
+     "poof",
+     0.05
+    ],
+    [
+     "roar",
+     0.3
+    ],
+    [
+     "poof",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "It took us a whole week.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It took us a whole WEEK.",
+   "sfx": [
+    [
+     "poof",
+     0.3,
+     0.6
+    ],
+    [
+     "poof",
+     0.55,
+     0.6
+    ],
+    [
+     "poof",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then we landed on a tiny island.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then we landed on a tiny ISLAND.",
+   "mus": "island",
+   "amb": "waves",
+   "sfx": [
+    [
+     "poof",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "And the hiccups stopped.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the hiccups STOPPED.",
+   "mus": "stop",
+   "amb": "waves"
+  },
+  {
+   "t": "So. What's your name?",
+   "shot": "-",
+   "gap": 0.8,
+   "cap": "So. What's your NAME?",
+   "mus": "island",
+   "amb": "waves"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "title": "There's An ELEPHANT In Our ROOM. Nobody TALKS About It... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "There is an elephant in our living room, and nobody talks about it.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is an elephant in our living room.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is an ELEPHANT in our living room.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "tuba",
+     0.35,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Nobody talks about it.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody TALKS about it."
+  },
+  {
+   "t": "Dad can't see the TV. He says nothing. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad can't see the TV. He says nothing. ~"
+  },
+  {
+   "t": "Mom cleans around it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Mom cleans AROUND it.",
+   "sfx": [
+    [
+     "vacuum",
+     0.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Every day, it gets bigger.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every day, it gets BIGGER.",
+   "sfx": [
+    [
+     "grow",
+     0.4
+    ],
+    [
+     "rumble",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We eat on the stairs now.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We eat on the STAIRS now.",
+   "sfx": [
+    [
+     "glass",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then, one night, I said it.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then, one night, I SAID it.",
+   "mus": "stop"
+  },
+  {
+   "t": "I miss grandpa.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "I miss GRANDPA.",
+   "pitch": 3.0
+  },
+  {
+   "t": "Me too, said mom.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Me TOO, said mom.",
+   "mus": "sad"
+  },
+  {
+   "t": "Me too, said dad.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Me TOO, said dad.",
+   "mus": "warm"
+  },
+  {
+   "t": "And we talked all night. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And we talked all NIGHT. ~"
+  },
+  {
+   "t": "In the morning, it was this small.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the morning, it was this SMALL.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shrink",
+     0.3
+    ],
+    [
+     "pop",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Sometimes, we still pet it.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "Sometimes, we still PET it.",
+   "mus": "warm"
+  }
+ ]
+}

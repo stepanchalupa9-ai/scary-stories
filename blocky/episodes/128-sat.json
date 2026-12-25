@@ -1,0 +1,152 @@
+{
+ "title": "My MOM Sat Down. Everybody PANICKED... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "My mom sat down. Nobody has ever seen that before.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My mom sat down.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "My mom sat DOWN.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "thump",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Dad dropped his fork.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad dropped his FORK.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "plate",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "She never sits. Not even to eat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She never sits. Not even to EAT.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "The neighbors came to look.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The NEIGHBORS came to look.",
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "crowdgasp",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then the news came.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the NEWS came.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "heli",
+     0.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It's true! She is really sitting!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It's true! She is really SITTING!",
+   "fx": "radio",
+   "pitch": 2.0,
+   "sfx": [
+    [
+     "heli",
+     0.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "We brought her tea. We didn't breathe.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We brought her TEA. We didn't breathe.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "One minute. Two minutes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One minute. Two MINUTES.",
+   "sfx": [
+    [
+     "clock",
+     0.0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Five minutes! A new world record!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "FIVE minutes! A new world record!",
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.1,
+     0.5
+    ],
+    [
+     "confetti",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "She closed her eyes. The whole street smiled.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She closed her eyes. The whole street SMILED.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "And then, from upstairs...",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "And then, from UPSTAIRS...",
+   "mus": "stop"
+  },
+  {
+   "t": "Mom?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "MOM?",
+   "pitch": 5.0
+  }
+ ]
+}

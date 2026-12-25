@@ -16,10 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this town, everything is CANDY.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
-     0.6
+     "sparkle",
+     0.5
     ]
    ]
   },
@@ -30,8 +31,8 @@
    "cap": "COOKIE houses. LOLLIPOP trees.",
    "sfx": [
     [
-     "pop",
-     0.2
+     "crunch",
+     0.15
     ],
     [
      "pop",
@@ -43,16 +44,28 @@
    "t": "Chocolate for breakfast. Every day.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Chocolate for BREAKFAST. Every DAY."
+   "cap": "Chocolate for BREAKFAST. Every DAY.",
+   "sfx": [
+    [
+     "rooster",
+     0.0,
+     0.5
+    ],
+    [
+     "slurp",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then I found something strange.",
    "shot": "-",
    "gap": 0.4,
    "cap": "Then I found something STRANGE.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "stone",
+     "dig",
      0.4
     ]
    ]
@@ -64,8 +77,12 @@
    "cap": "It was ORANGE. In the GROUND.",
    "sfx": [
     [
-     "stone",
-     0.6
+     "dig",
+     0.2
+    ],
+    [
+     "squeak",
+     0.7
     ]
    ]
   },
@@ -74,21 +91,38 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "A CARROT.",
-   "hit": 1
+   "hit": 1,
+   "mus": "epic",
+   "sfx": [
+    [
+     "fanfare",
+     0.2
+    ]
+   ]
   },
   {
    "t": "The whole town came to look.",
    "shot": "-",
    "gap": 0.35,
    "cap": "The whole town came to LOOK.",
+   "mus": "march",
    "sfx": [
     [
      "step",
-     0.3
+     0.2
+    ],
+    [
+     "step",
+     0.4
     ],
     [
      "step",
      0.6
+    ],
+    [
+     "crowdgasp",
+     0.8,
+     0.5
     ]
    ]
   },
@@ -99,8 +133,9 @@
    "cap": "The mayor took one BITE.",
    "sfx": [
     [
-     "knock",
-     0.8
+     "drumroll",
+     0.1,
+     0.6
     ]
    ]
   },
@@ -108,20 +143,50 @@
    "t": "It goes crunch!",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "stop",
+   "sfx": [
+    [
+     "crunch",
+     0.5
+    ],
+    [
+     "crunch",
+     0.7
+    ]
+   ]
   },
   {
    "t": "He cried. Everybody cried.",
    "shot": "-",
    "gap": 0.4,
    "cap": "He CRIED. Everybody cried.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "cry",
+     0.5,
+     0.7
+    ]
+   ]
   },
   {
    "t": "Now I dream about soup.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Now I dream about SOUP."
+   "cap": "Now I dream about SOUP.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "bubbles",
+     0.4
+    ],
+    [
+     "slurp",
+     0.7
+    ]
+   ]
   }
  ]
 }

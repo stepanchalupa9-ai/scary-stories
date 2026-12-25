@@ -1,0 +1,155 @@
+{
+ "title": "Somebody LIVES In Our ATTIC... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Somebody lives in our attic. Every night, I hear steps.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Mike from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Somebody lives in our attic.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody lives in our ATTIC.",
+   "mus": "spooky",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Every night, I hear steps.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every night, I hear STEPS.",
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "step",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Every morning, some cake is gone. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every morning, some CAKE is gone. ~"
+  },
+  {
+   "t": "So I took a flashlight. And a spoon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I took a flashlight. And a SPOON.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "click",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "I opened the door.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I opened the DOOR.",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Dad?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "DAD?",
+   "mus": "stop"
+  },
+  {
+   "t": "Don't tell your mother.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Don't tell your MOTHER.",
+   "pitch": -3.0,
+   "mus": "fun"
+  },
+  {
+   "t": "He had a chair. A TV. And a whole cake. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He had a chair. A TV. And a whole CAKE. ~"
+  },
+  {
+   "t": "Then we heard something. Behind the wall.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then we heard something. Behind the WALL.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "splash",
+     0.8,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "There was another little door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There was another little DOOR.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "A bathtub. And forty candles.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "A bathtub. And forty CANDLES.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "bubbles",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Mom?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "MOM?",
+   "mus": "stop"
+  },
+  {
+   "t": "Don't tell your father.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Don't tell your FATHER.",
+   "pitch": 3.0,
+   "mus": "fun"
+  }
+ ]
+}

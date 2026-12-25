@@ -16,9 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this town, you can only own TEN things.",
+   "mus": "march",
    "sfx": [
     [
-     "boom",
+     "gong",
+     0.65,
      0.7
     ]
    ]
@@ -29,6 +31,10 @@
    "gap": 0.35,
    "cap": "Not ELEVEN. Somebody COUNTS them.",
    "sfx": [
+    [
+     "write",
+     0.3
+    ],
     [
      "step",
      0.6
@@ -46,11 +52,11 @@
      0.2
     ],
     [
-     "pop",
-     0.5
+     "bounceball",
+     0.45
     ],
     [
-     "pop",
+     "switch",
      0.8
     ]
    ]
@@ -59,25 +65,29 @@
    "t": "Ten things. I was fine.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "Ten things. I was FINE."
+   "cap": "Ten things. I was FINE.",
+   "sfx": [
+    [
+     "ding",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Then a dog followed me home.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then a DOG followed me home.",
+   "mus": "play",
    "sfx": [
     [
-     "step",
-     0.4
+     "pant",
+     0.2
     ],
     [
-     "step",
-     0.6
-    ],
-    [
-     "step",
-     0.8
+     "bark",
+     0.7
     ]
    ]
   },
@@ -86,16 +96,30 @@
    "shot": "-",
    "gap": 0.5,
    "cap": "ELEVEN.",
-   "hit": 1
+   "hit": 1,
+   "mus": "tense",
+   "sfx": [
+    [
+     "denied",
+     0.2,
+     0.8
+    ]
+   ]
   },
   {
    "t": "So I gave away my bed.",
    "shot": "-",
    "gap": 0.35,
    "cap": "So I gave away my BED.",
+   "mus": "sad",
    "sfx": [
     [
+     "slide",
+     0.2
+    ],
+    [
      "whoosh",
+     0.6,
      0.6
     ]
    ]
@@ -105,21 +129,38 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "We slept on the FLOOR. Both of us.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "crickets",
+     0.3,
+     0.6
+    ],
+    [
+     "snore",
+     0.6,
+     0.5
+    ]
+   ]
   },
   {
    "t": "In the morning, the counter came.",
    "shot": "-",
    "gap": 0.35,
    "cap": "In the morning, the COUNTER came.",
+   "mus": "tense",
    "sfx": [
     [
-     "knock",
-     0.4
+     "step",
+     0.1
+    ],
+    [
+     "step",
+     0.25
     ],
     [
      "knock",
-     0.6
+     0.5
     ]
    ]
   },
@@ -128,29 +169,49 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "He looked at the DOG. For a long TIME.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "clock",
+     0.3,
+     0.7
+    ]
+   ]
   },
   {
    "t": "That is not a thing.",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "warm"
   },
   {
    "t": "That is a friend.",
    "shot": "-",
    "gap": 0.4,
    "cap": "That is a FRIEND.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "shimmer",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "And he gave me back my bed.",
    "shot": "-",
    "gap": 0.5,
    "cap": "And he gave me back my BED.",
+   "mus": "fun",
    "sfx": [
     [
-     "pop",
+     "bark",
+     0.4
+    ],
+    [
+     "boing",
      0.7
     ]
    ]

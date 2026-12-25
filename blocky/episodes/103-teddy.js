@@ -1,7 +1,7 @@
 import { T, HERO, LOOKS, M, cam, world, box, put, ease, lerp } from '../engine.js';
 import { crown } from '../kit5.js';
 import { cyl } from '../kit4.js';
-import { reel, arm, arms, den, bed, floorlamp, carton } from '../kit11.js';
+import { reel, arm, arms, den, bed, floorlamp, carton, nightview } from '../kit11.js';
 import { act, dolly, troupe, grp, orb, signs, confetti, table, say, hop, wob } from '../kit13.js';
 import { teddy, monster, wring } from '../kit14.js';
 import { note } from '../kit2.js';
@@ -16,7 +16,7 @@ export default L => {
   const day = den(0xbfe0f5), D = mk(day), fluff = (c, t, x, y, z, k = 1) => c.fl.forEach((o, i) => { const q = (t * .45 + i / 7) % 1; c.show(o, x + Math.sin(i * 2.6 + q * 3) * .7 * k, z + .2, 0, y - q * 1.3 * k, (.6 + (i % 3) * .3) * k); });
   at(0, day, (t, u, m) => { D.base(t); D.show(D.lb, 0, -2.4); act(D.h, .72, .4, -.2, 'sad', { L: [1.15, -.1], R: [.4, .1], h: [.12, 0, 0], l: -1 }); D.show(D.td, -.5, 1.35, .1, .95, .86); D.td.torn(2); D.td.pose(.2, .25); D.td.head.rotation.z = -.12; fluff(D, t, -.15, 2.4, 1.6, .7); dolly(m, u, [0, 2.3, .6], 7.6, 6.2, .1, .1); }, 1580);
   at(1, day, (t, u, m) => { D.base(t); D.show(D.lb, 0, -2.4); const k = t > f(1, .5); D.show(D.td, 0, .6, k ? .25 : -.2, .4, 1.5); D.td.torn(k ? 2 : 1); D.td.pose(.2, .25); D.td.head.rotation.z = k ? -.18 : .12; if (k) fluff(D, t, .75, 3.6, 1, 1); dolly(m, u, [0, 2.6, .6], 5.4, 4.7, k ? .5 : -.5, .1); }, 1600);
-  const ni = nightlight(den(0x4a5488), 3.4, .7), N = mk(ni); ni.glass.color.set(0x141d44); ni.glass.emissive.set(0x0d1536); const nl = new T.PointLight(0xffd9a0, 13, 11, 1.4), gl = new T.PointLight(0xa86bff, 0, 9, 1.4); nl.position.set(2.6, 4.4, 2.4); ni.add(nl); gl.position.set(0, .8, 1.4); ni.add(gl); ni.children.forEach(o => { if (o.isMesh && o.material.color && o.material.type === 'MeshBasicMaterial') o.material.color.set(0x1b2550); });
+  const ni = nightlight(den(0x4a5488), 3.4, .7), N = mk(ni); nightview(ni); const nl = new T.PointLight(0xffd9a0, 13, 11, 1.4), gl = new T.PointLight(0xa86bff, 0, 9, 1.4); nl.position.set(2.6, 4.4, 2.4); ni.add(nl); gl.position.set(0, .8, 1.4); ni.add(gl); ni.children.forEach(o => { if (o.isMesh && o.material.color && o.material.type === 'MeshBasicMaterial') o.material.color.set(0x1b2550); });
   const dk = N.add(box(4.3, 1, .05, 0x120c22, 0, .5, 0)), sh = N.add(box(.5, 1.6, .06, 0xffffff, 0, 0, 0, .02)), fl = N.add(floorlamp());
   // hero in bed, head on the left, lying along x, face turned to the camera
   const sleeper = (p, F, y = 1.95) => { p.visible = true; p.rotation.order = 'YXZ'; p.rotation.set(-1.18, PI / 2 + .0, 0); p.position.set(.55, y - .18, -.95); p.rotation.set(-1.25, 1.25, 0); p.face(F); p.part.armL.rotation.set(-.5, 0, -.1); p.part.armR.rotation.set(-.5, 0, .1); p.part.legL.rotation.x = p.part.legR.rotation.x = 0; p.part.head.rotation.set(.6, -.5, 0); };

@@ -16,10 +16,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "My little brother built a ROCKET.",
+   "mus": "play",
    "sfx": [
     [
-     "riser",
+     "hammer",
      0.2
+    ],
+    [
+     "riser",
+     0.3,
+     0.6
     ]
    ]
   },
@@ -30,11 +36,11 @@
    "cap": "Out of BOXES. And a lot of TAPE.",
    "sfx": [
     [
-     "pop",
+     "box",
      0.2
     ],
     [
-     "pop",
+     "tape",
      0.7
     ]
    ]
@@ -48,6 +54,10 @@
     [
      "whoosh",
      0.5
+    ],
+    [
+     "sparkle",
+     0.6
     ]
    ]
   },
@@ -56,21 +66,30 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Everybody LAUGHED.",
-   "hit": 1
+   "hit": 1,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.2,
+     0.8
+    ]
+   ]
   },
   {
    "t": "But he invited them. The whole street.",
    "shot": "-",
    "gap": 0.35,
    "cap": "But he INVITED them. The whole STREET.",
+   "mus": "march",
    "sfx": [
     [
-     "pop",
+     "paper",
      0.3
     ],
     [
-     "pop",
-     0.8
+     "doorbell",
+     0.7
     ]
    ]
   },
@@ -82,11 +101,16 @@
    "sfx": [
     [
      "step",
-     0.4
+     0.3
     ],
     [
      "step",
-     0.7
+     0.5
+    ],
+    [
+     "chatter",
+     0.5,
+     0.6
     ]
    ]
   },
@@ -95,18 +119,23 @@
    "shot": "-",
    "gap": 0.3,
    "cap": "Three. Two. ONE.",
+   "mus": "tense",
    "sfx": [
     [
-     "step",
-     0.1
+     "beep",
+     0.02
     ],
     [
-     "step",
-     0.4
+     "beep",
+     0.35
+    ],
+    [
+     "beep",
+     0.68
     ],
     [
      "riser",
-     0.3
+     0.2
     ]
    ]
   },
@@ -115,24 +144,32 @@
    "shot": "-",
    "gap": 0.6,
    "cap": "NOTHING.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "amb": "night"
   },
   {
    "t": "He just looked at his shoes.",
    "shot": "-",
    "gap": 0.4,
    "cap": "He just looked at his SHOES.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad"
   },
   {
    "t": "Then my dad picked up one corner.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then my dad picked up one CORNER.",
+   "mus": "warm",
    "sfx": [
     [
      "step",
-     0.6
+     0.4
+    ],
+    [
+     "creak",
+     0.65
     ]
    ]
   },
@@ -148,11 +185,15 @@
     ],
     [
      "step",
-     0.5
+     0.45
     ],
     [
      "step",
-     0.8
+     0.7
+    ],
+    [
+     "step",
+     0.85
     ]
    ]
   },
@@ -162,10 +203,20 @@
    "gap": 0.35,
    "cap": "We RAN. And it FLEW.",
    "hit": 1,
+   "mus": "epic",
    "sfx": [
     [
-     "whoosh",
-     0.6
+     "run",
+     0.0
+    ],
+    [
+     "bigwhoosh",
+     0.55
+    ],
+    [
+     "kidscheer",
+     0.65,
+     0.7
     ]
    ]
   },
@@ -173,7 +224,14 @@
    "t": "Tomorrow, he wants to see Mars.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Tomorrow, he wants to see MARS."
+   "cap": "Tomorrow, he wants to see MARS.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
   }
  ]
 }

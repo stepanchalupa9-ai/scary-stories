@@ -16,7 +16,14 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "My neighbors live on the CEILING.",
-   "hit": 1
+   "hit": 1,
+   "mus": "play",
+   "sfx": [
+    [
+     "boing",
+     0.6
+    ]
+   ]
   },
   {
    "t": "Their table is up there. Their cat is up there.",
@@ -25,12 +32,12 @@
    "cap": "Their TABLE is up there. Their CAT is up there.",
    "sfx": [
     [
-     "pop",
-     0.2
+     "clink",
+     0.25
     ],
     [
-     "pop",
-     0.7
+     "meow",
+     0.75
     ]
    ]
   },
@@ -40,6 +47,10 @@
    "gap": 0.35,
    "cap": "They gave me SOUP. It fell UP.",
    "sfx": [
+    [
+     "slurp",
+     0.3
+    ],
     [
      "whoosh",
      0.7
@@ -53,12 +64,16 @@
    "cap": "I gave them CAKE. It fell DOWN.",
    "sfx": [
     [
-     "whoosh",
+     "pop",
+     0.2
+    ],
+    [
+     "faller",
      0.5
     ],
     [
-     "step",
-     0.9
+     "plop",
+     0.92
     ]
    ]
   },
@@ -67,7 +82,14 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "They never go OUTSIDE.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "lock",
+     0.4
+    ]
+   ]
   },
   {
    "t": "They would fall into the sky.",
@@ -80,7 +102,8 @@
      0.1
     ],
     [
-     "whoosh",
+     "faller",
+     0.6,
      0.7
     ]
    ]
@@ -90,25 +113,33 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "So their son just WATCHED us play.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "bounceball",
+     0.3,
+     0.5
+    ]
+   ]
   },
   {
    "t": "One day, we got some wood. And some nails.",
    "shot": "-",
    "gap": 0.35,
    "cap": "One day, we got some WOOD. And some NAILS.",
+   "mus": "fun",
    "sfx": [
     [
-     "knock",
+     "box",
+     0.15
+    ],
+    [
+     "hammer",
      0.4
     ],
     [
-     "knock",
-     0.7
-    ],
-    [
-     "knock",
-     0.9
+     "hammer",
+     0.75
     ]
    ]
   },
@@ -117,17 +148,29 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "We built a CEILING. Over the whole STREET.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "success",
+     0.6,
+     0.7
+    ]
+   ]
   },
   {
    "t": "And he opened the door.",
    "shot": "-",
    "gap": 0.4,
    "cap": "And he opened the DOOR.",
+   "mus": "magic",
    "sfx": [
     [
      "creak",
-     0.4
+     0.35
+    ],
+    [
+     "shimmer",
+     0.7
     ]
    ]
   },
@@ -136,18 +179,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Now he plays TAG with us.",
+   "mus": "party",
    "sfx": [
     [
-     "step",
-     0.3
+     "run",
+     0.1
     ],
     [
-     "step",
-     0.5
-    ],
-    [
-     "step",
-     0.7
+     "kidlaugh",
+     0.5,
+     0.8
     ]
    ]
   },
@@ -158,8 +199,12 @@
    "cap": "He is really GOOD at it.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "whip",
+     0.5
+    ],
+    [
+     "giggle",
+     0.7
     ]
    ]
   },
@@ -167,7 +212,14 @@
    "t": "He never falls down.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "He never falls DOWN."
+   "cap": "He never falls DOWN.",
+   "sfx": [
+    [
+     "spring",
+     0.5,
+     0.5
+    ]
+   ]
   }
  ]
 }

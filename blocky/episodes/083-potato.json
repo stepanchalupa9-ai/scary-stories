@@ -15,13 +15,20 @@
    "t": "My brother can only say one word.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "My brother can only say one WORD."
+   "cap": "My brother can only say one WORD.",
+   "mus": "play"
   },
   {
    "t": "Potato.",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "pop",
+     0.2
+    ]
+   ]
   },
   {
    "t": "When he is hungry. When he is sad.",
@@ -30,8 +37,13 @@
    "cap": "When he is HUNGRY. When he is SAD.",
    "sfx": [
     [
-     "pop",
-     0.4
+     "gulp",
+     0.2
+    ],
+    [
+     "cry",
+     0.65,
+     0.6
     ]
    ]
   },
@@ -40,10 +52,16 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "When he is very ANGRY.",
+   "mus": "epic",
    "sfx": [
     [
+     "growl",
+     0.4
+    ],
+    [
      "boom",
-     0.6
+     0.7,
+     0.7
     ]
    ]
   },
@@ -51,43 +69,80 @@
    "t": "Potato!",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "sfx": [
+    [
+     "thunder",
+     0.2,
+     0.6
+    ]
+   ]
   },
   {
    "t": "He told a girl that he loves her.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "He told a girl that he LOVES her."
+   "cap": "He told a girl that he LOVES her.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "kisses",
+     0.6,
+     0.7
+    ]
+   ]
   },
   {
    "t": "She is still thinking about it.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "She is still THINKING about it."
+   "cap": "She is still THINKING about it.",
+   "sfx": [
+    [
+     "crickets",
+     0.3
+    ]
+   ]
   },
   {
    "t": "Everybody laughed at him.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Everybody LAUGHED at him.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Then came the spelling contest.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Then came the spelling CONTEST.",
-   "hit": 1
+   "hit": 1,
+   "mus": "epic",
+   "sfx": [
+    [
+     "fanfare",
+     0.2,
+     0.8
+    ]
+   ]
   },
   {
    "t": "Last round. A million coins.",
    "shot": "-",
    "gap": 0.35,
    "cap": "Last ROUND. A million COINS.",
+   "mus": "tense",
    "sfx": [
     [
-     "riser",
-     0.2
+     "drumroll",
+     0.1
     ]
    ]
   },
@@ -95,13 +150,31 @@
    "t": "And your word is.",
    "shot": "-",
    "gap": 0.75,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "stop",
+   "sfx": [
+    [
+     "heartbeat",
+     0.2
+    ]
+   ]
   },
   {
    "t": "He smiled.",
    "shot": "-",
    "gap": 0.6,
-   "cap": "He SMILED."
+   "cap": "He SMILED.",
+   "mus": "party",
+   "sfx": [
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "cheer",
+     0.55
+    ]
+   ]
   }
  ]
 }

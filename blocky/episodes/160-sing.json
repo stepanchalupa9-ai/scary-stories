@@ -1,0 +1,136 @@
+{
+ "title": "She Can't SING If Anybody LOOKS... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "Lily sings like an angel. But only if nobody looks.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Lily sings like an angel.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Lily sings like an ANGEL.",
+   "mus": "song"
+  },
+  {
+   "t": "But if somebody looks, it's gone.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But if somebody LOOKS, it's gone.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "powerdown",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So she sings in the closet. For her cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So she sings in the CLOSET. For her cat.",
+   "mus": "song",
+   "sfx": [
+    [
+     "meow",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Then came the big show. Five hundred people.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then came the big SHOW. Five hundred people.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "applause",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She opened her mouth. Nothing.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "She opened her mouth. NOTHING.",
+   "mus": "stop"
+  },
+  {
+   "t": "Somebody laughed.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Somebody LAUGHED.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "giggle",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then a boy in the front row stood up. ~",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a boy in the front row stood UP. ~"
+  },
+  {
+   "t": "He turned his chair around.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He turned his chair AROUND.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "slide",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then the next one. And the next.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the NEXT one. And the NEXT.",
+   "sfx": [
+    [
+     "slide",
+     0.2
+    ],
+    [
+     "slide",
+     0.6
+    ],
+    [
+     "slide",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Five hundred backs.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Five hundred BACKS.",
+   "mus": "stop"
+  },
+  {
+   "t": "And Lily sang.",
+   "shot": "-",
+   "gap": 2.2,
+   "cap": "And Lily SANG.",
+   "mus": "song"
+  }
+ ]
+}

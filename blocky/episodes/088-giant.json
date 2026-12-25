@@ -16,9 +16,15 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "The HILL behind our town is BREATHING.",
+   "mus": "sneaky",
    "sfx": [
     [
-     "whoosh",
+     "wind",
+     0.3
+    ],
+    [
+     "rumble",
+     0.5,
      0.6
     ]
    ]
@@ -28,29 +34,62 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "It is not a hill. It is a GIANT.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "boom",
+     0.2,
+     0.5
+    ],
+    [
+     "gasp",
+     0.7,
+     0.6
+    ]
+   ]
   },
   {
    "t": "He has been asleep for a thousand years.",
    "shot": "-",
    "gap": 0.4,
    "cap": "He has been asleep for a thousand YEARS.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "snore",
+     0.3
+    ]
+   ]
   },
   {
    "t": "So we are very quiet.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "So we are very QUIET."
+   "cap": "So we are very QUIET.",
+   "sfx": [
+    [
+     "step",
+     0.4,
+     0.5
+    ],
+    [
+     "step",
+     0.7,
+     0.5
+    ]
+   ]
   },
   {
    "t": "Then my sister got a drum.",
    "shot": "-",
    "gap": 0.45,
    "cap": "Then my sister got a DRUM.",
+   "mus": "march",
    "sfx": [
     [
-     "pop",
+     "drumroll",
+     0.4,
      0.8
     ]
    ]
@@ -62,7 +101,7 @@
    "cap": "BOOM!",
    "sfx": [
     [
-     "boom",
+     "boomreal",
      0.1
     ]
    ]
@@ -72,10 +111,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "One EYE opened.",
+   "mus": "tense",
    "sfx": [
     [
-     "riser",
+     "rumble",
      0.1
+    ],
+    [
+     "creak",
+     0.5
     ]
    ]
   },
@@ -87,7 +131,8 @@
    "sfx": [
     [
      "boom",
-     0.2
+     0.1,
+     0.6
     ]
    ]
   },
@@ -96,13 +141,21 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Nobody MOVED.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "stop",
+   "sfx": [
+    [
+     "heartbeat",
+     0.2
+    ]
+   ]
   },
   {
    "t": "Five more minutes, she said.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "Five more MINUTES, she said."
+   "cap": "Five more MINUTES, she said.",
+   "mus": "warm"
   },
   {
    "t": "He smiled. He pulled up his blanket.",
@@ -111,7 +164,17 @@
    "cap": "He smiled. He pulled up his BLANKET.",
    "sfx": [
     [
+     "rumble",
+     0.2,
+     0.6
+    ],
+    [
+     "cloth",
+     0.55
+    ],
+    [
      "stone",
+     0.7,
      0.6
     ]
    ]
@@ -120,7 +183,14 @@
    "t": "That was our park.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "That was our PARK."
+   "cap": "That was our PARK.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bird",
+     0.4
+    ]
+   ]
   }
  ]
 }

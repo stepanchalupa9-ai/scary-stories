@@ -16,10 +16,11 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this town, everybody gets one WISH.",
+   "mus": "magic",
    "sfx": [
     [
-     "pop",
-     0.8
+     "magicwand",
+     0.5
     ]
    ]
   },
@@ -28,17 +29,24 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "Just ONE. In your whole LIFE.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
   },
   {
    "t": "My dad wished for a fast car.",
    "shot": "-",
    "gap": 0.35,
    "cap": "My dad wished for a fast CAR.",
+   "mus": "play",
    "sfx": [
     [
-     "whoosh",
-     0.6
+     "vroom",
+     0.5
     ]
    ]
   },
@@ -49,8 +57,12 @@
    "cap": "My teacher wished for HAIR.",
    "sfx": [
     [
-     "pop",
-     0.6
+     "pophigh",
+     0.5
+    ],
+    [
+     "boing",
+     0.7
     ]
    ]
   },
@@ -58,7 +70,15 @@
    "t": "But Grandma never used hers.",
    "shot": "-",
    "gap": 0.4,
-   "cap": "But Grandma never used HERS."
+   "cap": "But Grandma never used HERS.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "clock",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "I am saving it.",
@@ -71,7 +91,14 @@
    "shot": "-",
    "gap": 0.4,
    "cap": "Then I got SICK. Really SICK.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "cough",
+     0.35
+    ]
+   ]
   },
   {
    "t": "And one morning, I was fine.",
@@ -79,10 +106,15 @@
    "gap": 0.35,
    "cap": "And one morning, I was FINE.",
    "hit": 1,
+   "mus": "magic",
    "sfx": [
     [
-     "riser",
+     "shimmer",
      0.1
+    ],
+    [
+     "bird",
+     0.6
     ]
    ]
   },
@@ -91,7 +123,15 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "Grandma's wish was GONE.",
-   "quiet": 1
+   "quiet": 1,
+   "mus": "sad",
+   "sfx": [
+    [
+     "dinglow",
+     0.5,
+     0.6
+    ]
+   ]
   },
   {
    "t": "She never said a word.",
@@ -104,14 +144,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So I used MINE.",
+   "mus": "epic",
    "sfx": [
     [
-     "riser",
+     "magicwand",
      0.2
     ],
     [
-     "pop",
-     0.8
+     "riser",
+     0.3
+    ],
+    [
+     "burst",
+     0.85
     ]
    ]
   },
@@ -123,8 +168,12 @@
    "hit": 1,
    "sfx": [
     [
-     "boom",
-     0.6
+     "wings",
+     0.2
+    ],
+    [
+     "roar",
+     0.5
     ]
    ]
   },
@@ -132,7 +181,15 @@
    "t": "She always wanted one.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "She always WANTED one."
+   "cap": "She always WANTED one.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "fire",
+     0.5,
+     0.6
+    ]
+   ]
   }
  ]
 }

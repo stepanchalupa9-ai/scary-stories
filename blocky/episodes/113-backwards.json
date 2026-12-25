@@ -16,14 +16,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "In this town, we all walk BACKWARDS.",
+   "mus": "sneaky",
    "sfx": [
+    [
+     "step",
+     0.2
+    ],
     [
      "step",
      0.4
     ],
     [
      "step",
-     0.7
+     0.6
     ]
    ]
   },
@@ -38,18 +43,19 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "SORRY. Sorry. SORRY.",
+   "mus": "play",
    "sfx": [
     [
-     "boom",
-     0.05
+     "bonk",
+     0.02
     ],
     [
-     "boom",
-     0.4
+     "bonk",
+     0.35
     ],
     [
-     "boom",
-     0.75
+     "bonk",
+     0.68
     ]
    ]
   },
@@ -57,21 +63,35 @@
    "t": "Never turn around!",
    "shot": "-",
    "gap": 0.4,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "tense"
   },
   {
    "t": "It could be something bad.",
    "shot": "-",
    "gap": 0.45,
    "cap": "It could be something BAD.",
-   "quiet": 1
+   "quiet": 1,
+   "sfx": [
+    [
+     "wind",
+     0.3,
+     0.6
+    ]
+   ]
   },
   {
    "t": "Then a little girl turned around.",
    "shot": "-",
    "gap": 0.5,
    "cap": "Then a little girl turned AROUND.",
-   "hit": 1
+   "hit": 1,
+   "sfx": [
+    [
+     "crowdgasp",
+     0.5
+    ]
+   ]
   },
   {
    "t": "Her mouth fell open.",
@@ -84,7 +104,8 @@
    "t": "What do you see?",
    "shot": "-",
    "gap": 0.45,
-   "fx": "radio"
+   "fx": "radio",
+   "mus": "stop"
   },
   {
    "t": "She just pointed.",
@@ -97,6 +118,7 @@
    "shot": "-",
    "gap": 0.35,
    "cap": "So we turned around, one by ONE.",
+   "mus": "tense",
    "sfx": [
     [
      "step",
@@ -113,10 +135,11 @@
    "shot": "-",
    "gap": 0.45,
    "cap": "It was an ICE cream truck.",
+   "mus": "party",
    "sfx": [
     [
-     "pop",
-     0.5
+     "chime",
+     0.4
     ]
    ]
   },
@@ -124,7 +147,14 @@
    "t": "It was there the whole time.",
    "shot": "-",
    "gap": 0.5,
-   "cap": "It was there the whole TIME."
+   "cap": "It was there the whole TIME.",
+   "sfx": [
+    [
+     "kidscheer",
+     0.5,
+     0.7
+    ]
+   ]
   }
  ]
 }

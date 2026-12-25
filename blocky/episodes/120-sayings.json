@@ -1,0 +1,178 @@
+{
+ "title": "In This Town, Every SAYING Is REAL... #shorts (voice: elevenlabs.io)",
+ "mood": "blocky",
+ "description": "In this town, every saying is real. Word for word.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Dan from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "It's raining cats and dogs.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It's raining CATS and DOGS.",
+   "mus": "fun",
+   "amb": "rain",
+   "sfx": [
+    [
+     "meow",
+     0.5
+    ],
+    [
+     "bark",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Here, it really is.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Here, it really IS.",
+   "amb": "rain",
+   "sfx": [
+    [
+     "boing",
+     0.3
+    ],
+    [
+     "meow",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My phone cost an arm and a leg.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My phone cost an ARM and a LEG.",
+   "sfx": [
+    [
+     "register",
+     0.3
+    ],
+    [
+     "pop",
+     0.65
+    ],
+    [
+     "pop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "My teacher lost his head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My teacher lost his HEAD.",
+   "sfx": [
+    [
+     "popout",
+     0.55
+    ],
+    [
+     "bounce",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Again.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "AGAIN.",
+   "sfx": [
+    [
+     "bounce",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "Time flies.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Time FLIES.",
+   "sfx": [
+    [
+     "wings",
+     0.2
+    ],
+    [
+     "tick",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And never say, break a leg.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And never say, break a LEG.",
+   "sfx": [
+    [
+     "crackwood",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Then I met Lucy.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I met LUCY.",
+   "mus": "magic"
+  },
+  {
+   "t": "I got butterflies in my stomach.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I got BUTTERFLIES in my stomach.",
+   "sfx": [
+    [
+     "sparkle",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "You stole my heart, she said.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "You stole my HEART, she said.",
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I'm so sorry, I said. I gave it back.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I'm so sorry, I said. I gave it BACK.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "plop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Keep it.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "KEEP it.",
+   "pitch": 3.0,
+   "mus": "warm"
+  }
+ ]
+}
