@@ -32,10 +32,10 @@
    "cap": "Nobody TALKS about it."
   },
   {
-   "t": "Dad can't see the TV. He says nothing. ~",
+   "t": "Dad can't see the TV. He says nothing.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "Dad can't see the TV. He says nothing. ~"
+   "cap": "Dad can't see the TV. He says nothing."
   },
   {
    "t": "Mom cleans around it.",
@@ -109,10 +109,10 @@
    "mus": "warm"
   },
   {
-   "t": "And we talked all night. ~",
+   "t": "And we talked all night.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "And we talked all NIGHT. ~"
+   "cap": "And we talked all NIGHT."
   },
   {
    "t": "In the morning, it was this small.",

@@ -8,7 +8,7 @@ out = None
 def save():
     if out: json.dump(out[1], open(f'episodes/{out[0]}.json', 'w'), indent=1); print(out[0], len(out[1]['lines']))
 for r in open(sys.argv[1]):
-    r = r.strip()
+    r = re.sub(r'\s*~$', '', r.strip())
     if r.startswith('# '):
         save(); n, t, d, v = [x.strip() for x in r[2:].split('|')]; assert v in ('Dan', 'Mike', 'free'), v
         out = (n, dict(title=t + ' #shorts' + (CREDIT if v != 'free' else ''), mood='blocky', description=d + f'\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice ({v + " from ElevenLabs, elevenlabs.io" if v != "free" else "Kokoro"}). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts', tags=['roblox', 'roblox stories', 'roblox story', 'blocky animation', 'storytime', 'shorts'], lines=[]))

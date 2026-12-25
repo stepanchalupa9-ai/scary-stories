@@ -80,10 +80,10 @@
    ]
   },
   {
-   "t": "Then a boy in the front row stood up. ~",
+   "t": "Then a boy in the front row stood up.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "Then a boy in the front row stood UP. ~"
+   "cap": "Then a boy in the front row stood UP."
   },
   {
    "t": "He turned his chair around.",

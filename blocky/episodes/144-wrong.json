@@ -33,10 +33,10 @@
    "fx": "radio"
   },
   {
-   "t": "Wrong number. But she sounded so happy. ~",
+   "t": "Wrong number. But she sounded so happy.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "Wrong NUMBER. But she sounded so happy. ~"
+   "cap": "Wrong NUMBER. But she sounded so happy."
   },
   {
    "t": "Hi, grandma, I said.",
@@ -58,10 +58,10 @@
    ]
   },
   {
-   "t": "Every Sunday. For two years. ~",
+   "t": "Every Sunday. For two years.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "Every SUNDAY. For two years. ~"
+   "cap": "Every SUNDAY. For two years."
   },
   {
    "t": "Then one day, she got very quiet.",

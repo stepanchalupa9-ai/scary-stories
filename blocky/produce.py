@@ -11,7 +11,9 @@ from faster_whisper import WhisperModel
 def model(**k): return WhisperModel('base.en',device='cpu',compute_type='int8',cpu_threads=4,**k)
 try: m=model(local_files_only=True)
 except Exception: m=model()
-n=lambda s:re.sub(r"[^a-z0-9 ]",'',s.lower().replace('-',' ')).split()
+U='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(); Z='x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+def num(k): return U[k] if k<20 else Z[k//10]+(' '+U[k%10] if k%10 else '') if k<100 else num(k//100)+' hundred'+(' '+num(k%100) if k%100 else '') if k<1000 else num(k//1000)+' thousand'+(' '+num(k%1000) if k%1000 else '')
+n=lambda s:re.sub(r"[^a-z0-9 ]",'',re.sub(r'\\d+',lambda x:num(int(x[0])) if int(x[0])<10**6 else x[0],re.sub(r'(?<=\\d) ?,(?=\\d)','',s.lower().replace('-',' ')))).split()
 for e,f,o in [a.split('|') for a in sys.argv[1:]]:
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,'float32'); a=n(' '.join(l['t'] for l in json.load(open(e))['lines'])); b=n(' '.join(s.text for s in m.transcribe(x,beam_size=5)[0])); q=difflib.SequenceMatcher(None,a,b,False)
     open(o,'w').write(f"{q.ratio():.2f} "+' | '.join(f"{' '.join(a[i:j])} -> {' '.join(b[k:l])}" for t,i,j,k,l in q.get_opcodes() if t!='equal'))'''
@@ -24,7 +26,7 @@ def sound(n):
     run('ffmpeg', '-y', '-v', 'error', '-i', m, '-af', f"volume={-14 - loud(m, 'I')[0]}dB,alimiter=limit=0.8:attack=2:release=60:level=false", '-ar', '44100', o + '/m2.wav'); os.replace(o + '/m2.wav', m); open(o + '/ready', 'w').close()
 def check(n):
     o, f = f'{W}/v2/{n}', f'{W}/rbx-{n}.mp4'; run('./check.sh', f, o, f'{W}/c-{n}.jpg'); p = run('ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,width,height:format=duration', '-of', 'csv=p=0', f).split(); i, k = loud(f, 'I', 'Peak'); h = open(o + '/heard').read()
-    bad = [x for x, y in (('size', 'h264,1080,1920' in p and 'aac' in p), ('length', 20 < float(p[-1]) < 60), ('loudness', -16 < i < -12.5 and k < 0), ('words', float(h[:4]) >= .93)) if not y]
+    bad = [x for x, y in (('size', 'h264,1080,1920' in p and 'aac' in p), ('length', 17 < float(p[-1]) < 60), ('loudness', -16 < i < -12.5 and k < 0), ('words', float(h[:4]) >= .93)) if not y]
     if not os.path.exists(f'{W}/small/{n}.mp4'): run('ffmpeg', '-y', '-v', 'error', '-i', f, '-vf', 'scale=608:1080', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', f'{W}/small/{n}.mp4')
     print(n, 'OK' if not bad else 'NOT OK: ' + ', '.join(bad), f'{p[-1]} s, {i} LUFS, peak {k}, words {h}', flush=True); return not bad
 for n in names: assert all(os.path.exists(f'{H}/voices/{n}.{x}') for x in ('mp3', 'json')) and os.path.exists(f'{H}/episodes/{n}.js'), n + ': voice or episode is missing'

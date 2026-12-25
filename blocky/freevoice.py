@@ -19,8 +19,8 @@ for n in sys.argv[2:]:
     v, sp = V[plan.index(n) % 2]; parts, words, t, bad = [], [], 0, []; L = json.load(open(f'{H}/episodes/{n}.json'))['lines']
     for i, l in enumerate(L):
         a, sr = k.create(SAY.get(n, {}).get(str(i), l['t']), voice=v, speed=sp, lang='en-us'); a = np.asarray(a, 'float32'); e = np.convolve(np.abs(a), np.ones(240) / 240, 'same'); q = np.where(e > e.max() * .03)[0]; a = a[max(0, q[0] - 480):q[-1] + 1200]; d = len(a) / sr; T = l['t'].split()
-        h = [w for s in m.transcribe(resample_poly(a, 2, 3).astype('float32'), word_timestamps=True, beam_size=5)[0] for w in s.words]
-        if [nz(w.word) for w in h] == [nz(w) for w in T]: q = [(w.start, min(w.end, d)) for w in h]
+        h = [w for s in m.transcribe(resample_poly(np.pad(a, 12000), 2, 3).astype('float32'), word_timestamps=True, beam_size=5)[0] for w in s.words]
+        if [nz(w.word) for w in h] == [nz(w) for w in T]: q = [(max(0, w.start - .5), min(max(.05, w.end - .5), d)) for w in h]
         else:  # heard differently: word times from the word lengths; look at these lines
             bad.append(f"{i}: {l['t']} | {' '.join(w.word.strip() for w in h)}"); c = np.cumsum([0] + [len(nz(w)) + 1.5 + 3 * w.endswith(('.', ',', '!', '?')) for w in T]); q = [(c[j] / c[-1] * d, c[j + 1] / c[-1] * d - .02) for j in range(len(T))]
         words += [{'text': w, 'type': 'word', 'start': round(float(t + x), 3), 'end': round(float(t + y), 3)} for w, (x, y) in zip(T, q)]; parts += [a, np.zeros(int(sr * .4), 'float32')]; t += d + int(sr * .4) / sr

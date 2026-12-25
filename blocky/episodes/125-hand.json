@@ -86,10 +86,10 @@
    "mus": "warm"
   },
   {
-   "t": "I was too scared to say hello. ~",
+   "t": "I was too scared to say hello.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "I was too scared to say HELLO. ~"
+   "cap": "I was too scared to say HELLO."
   },
   {
    "t": "My left hand was not.",
@@ -112,10 +112,10 @@
    ]
   },
   {
-   "t": "I'm so sorry. It does what it wants. ~",
+   "t": "I'm so sorry. It does what it wants.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "I'm so sorry. It does what it WANTS. ~"
+   "cap": "I'm so sorry. It does what it WANTS."
   },
   {
    "t": "She looked at our hands.",

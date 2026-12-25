@@ -117,16 +117,16 @@
    ]
   },
   {
-   "t": "What stays here, they asked? ~",
+   "t": "What stays here, they asked?",
    "shot": "-",
    "gap": 0.35,
-   "cap": "What stays HERE, they asked? ~"
+   "cap": "What stays HERE, they asked?"
   },
   {
-   "t": "The oven, said mom. The lamps. ~",
+   "t": "The oven, said mom. The lamps.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "The oven, said mom. The LAMPS. ~"
+   "cap": "The oven, said mom. The LAMPS."
   },
   {
    "t": "And the grandpa?",

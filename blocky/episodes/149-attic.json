@@ -45,10 +45,10 @@
    ]
   },
   {
-   "t": "Every morning, some cake is gone. ~",
+   "t": "Every morning, some cake is gone.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "Every morning, some CAKE is gone. ~"
+   "cap": "Every morning, some CAKE is gone."
   },
   {
    "t": "So I took a flashlight. And a spoon.",
@@ -91,10 +91,10 @@
    "mus": "fun"
   },
   {
-   "t": "He had a chair. A TV. And a whole cake. ~",
+   "t": "He had a chair. A TV. And a whole cake.",
    "shot": "-",
    "gap": 0.35,
-   "cap": "He had a chair. A TV. And a whole CAKE. ~"
+   "cap": "He had a chair. A TV. And a whole CAKE."
   },
   {
    "t": "Then we heard something. Behind the wall.",
@@ -137,10 +137,10 @@
    ]
   },
   {
-   "t": "Mom?",
+   "t": "Mommy?",
    "shot": "-",
    "gap": 0.45,
-   "cap": "MOM?",
+   "cap": "MOMMY?",
    "mus": "stop"
   },
   {
