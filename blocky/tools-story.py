@@ -1,5 +1,5 @@
 """Writes an episode JSON from a plain text story. Usage: python tools-story.py stories.txt
-Blocks: `# NAME | Title | first description line | Dan or Mike`, then one spoken line per row. *word* = highlighted caption word.
+Blocks: `# NAME | Title | first description line | free` (Dan or Mike = ElevenLabs), then one spoken line per row. *word* = highlighted caption word.
 Row suffixes after ` ~ `: gap=0.6 hit quiet radio, pitch=-3 (semitones, a character speaks), mus=play (music from this line on, see music.py), amb=rain (background sound of this line)
 and effects such as knock@0.5 (place in the line, 0..1) or knock@0.5*0.6 (with its loudness)"""
 import json, re, sys
@@ -10,8 +10,8 @@ def save():
 for r in open(sys.argv[1]):
     r = r.strip()
     if r.startswith('# '):
-        save(); n, t, d, v = [x.strip() for x in r[2:].split('|')]; assert v in ('Dan', 'Mike'), v
-        out = (n, dict(title=t + ' #shorts' + CREDIT, mood='blocky', description=d + f'\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice ({v} from ElevenLabs, elevenlabs.io). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts', tags=['roblox', 'roblox stories', 'roblox story', 'blocky animation', 'storytime', 'shorts'], lines=[]))
+        save(); n, t, d, v = [x.strip() for x in r[2:].split('|')]; assert v in ('Dan', 'Mike', 'free'), v
+        out = (n, dict(title=t + ' #shorts' + (CREDIT if v != 'free' else ''), mood='blocky', description=d + f'\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice ({v + " from ElevenLabs, elevenlabs.io" if v != "free" else "Kokoro"}). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts', tags=['roblox', 'roblox stories', 'roblox story', 'blocky animation', 'storytime', 'shorts'], lines=[]))
     elif r:
         x, _, o = r.partition(' ~ '); L = dict(t=x.replace('*', ''), shot='-', gap=.35); fx = []
         if '*' in x: L['cap'] = re.sub(r'\*(.+?)\*', lambda m: m[1].upper(), x)

@@ -58,115 +58,115 @@
 | - | - | Roblox-style | In This Town, GRASS Is Dangerous... | Tall grass takes people / the grass was hiding them from a giant | - | not planned, scary and old voice (008-grass) |
 | - | - | Roblox-style | NEVER Get Out At FLOOR ZERO... | Elevator floor zero | - | not planned, scary and old voice (011-floor) |
 | - | - | Roblox-style | NEVER Count The STAIRS Twice... | Counting stairs twice | - | not planned, scary and old voice (014-stairs) |
-| 2027-01-12 | 10:00 | Roblox-style | At NOON, GRAVITY Turns OFF... | Gravity turns off every noon / the boy in the wheelchair is the best flyer | - | waiting for the new voice (057-gravity) |
-| 2027-01-12 | 13:00 | Roblox-style | EVERYBODY Here Is Named BOB... | Everybody has the same name / a girl called Emma moves in | - | waiting for the new voice (058-bob) |
-| 2027-01-12 | 17:00 | Roblox-style | The EMPTY CHAIR Gave It BACK... | The empty chair in class / a boy nobody ever greeted | - | waiting for the new voice (059-chair) |
-| 2027-01-13 | 10:00 | Roblox-style | You Can Only Own TEN Things... | You may own only ten things / a dog is a friend, not a thing | - | waiting for the new voice (060-things) |
-| 2027-01-13 | 13:00 | Roblox-style | He Built A ROCKET Out Of BOXES... | A rocket made of boxes / the whole street carries it | - | waiting for the new voice (061-rocket) |
-| 2027-01-13 | 17:00 | Roblox-style | My Neighbors Live On The CEILING... | Neighbors live on the ceiling / the street gets a ceiling for their son | - | waiting for the new voice (062-ceiling) |
-| 2027-01-14 | 10:00 | Roblox-style | I Can STOP TIME For TEN Seconds... | Stops time ten seconds a day to help / others do it too | - | waiting for the new voice (063-seconds) |
-| 2027-01-14 | 13:00 | Roblox-style | This STATUE Moves Every NIGHT... | A statue walks one step a night / a truck brings him to his love | - | waiting for the new voice (064-statue) |
-| 2027-01-14 | 17:00 | Roblox-style | This Machine Knows What You NEED... | A machine gives what you need / it needed a friend | - | waiting for the new voice (065-machine) |
-| 2027-01-15 | 10:00 | Roblox-style | You Only Get ONE WISH... | One wish per life / Grandma spent hers on the sick boy, he gives her a dragon | - | waiting for the new voice (066-wish) |
-| 2027-01-15 | 13:00 | Roblox-style | In This Town, SNEEZING Is Dangerous... | Sneeze and you switch bodies / nobody knows who is who, Grandma barks | - | waiting for the new voice (067-sneeze) |
-| 2027-01-15 | 17:00 | Roblox-style | There's A LADDER To The SKY... | A ladder to the sky / an old man fishes for lost balloons and gives him his back | - | waiting for the new voice (068-ladder) |
-| 2027-01-16 | 10:00 | Roblox-style | NEVER Tell Grandma You're HUNGRY... | Never tell Grandma you are hungry / nobody ever gets to leave, they are too full | - | waiting for the new voice (069-hungry) |
-| 2027-01-16 | 13:00 | Roblox-style | Everyone Has A NUMBER Over Their HEAD... | A number over every head / it counts hugs | - | waiting for the new voice (070-number) |
-| 2027-01-16 | 17:00 | Roblox-style | My HOMEWORK Ate My DOG... | The homework ate the dog / they solve it all, the dog comes out knowing fractions | - | waiting for the new voice (071-homework) |
-| 2027-01-17 | 10:00 | Roblox-style | In This Town, Nobody Says GOODBYE... | Nobody says goodbye / they play tag instead, years later the friend tags him back | - | waiting for the new voice (072-goodbye) |
-| 2027-01-17 | 13:00 | Roblox-style | A PENGUIN Lives In My FRIDGE... | A penguin in the fridge / it became a hotel, then a flamingo asks for the oven | - | waiting for the new voice (073-penguin) |
-| 2027-01-17 | 17:00 | Roblox-style | He Dug The Same HOLE For 20 YEARS... | The same hole for twenty years / a woman was digging from the other side | - | waiting for the new voice (074-hole) |
-| 2027-01-18 | 10:00 | Roblox-style | In This Town, YAWNING Is Dangerous... | One yawn puts everybody to sleep / the boring teacher gives them the best sleep ever | - | waiting for the new voice (075-yawn) |
-| 2027-01-18 | 13:00 | Roblox-style | This Man Buys BAD DAYS... | A man buys bad days / nobody ever bought his, so the boy does | - | waiting for the new voice (076-baddays) |
-| 2027-01-18 | 17:00 | Roblox-style | NEVER Follow The DUCK... | Never follow the duck / she leads the whole town to her ducklings in the drain | - | waiting for the new voice (077-duck) |
-| 2027-01-19 | 10:00 | Roblox-style | Every Night, Our HOUSES Walk... | The houses walk at night / they carry the one with the bad leg to the sea | - | waiting for the new voice (078-houses) |
-| 2027-01-19 | 13:00 | Roblox-style | Our New Teacher Is A GOLDFISH... | The new teacher is a goldfish / he forgets his birthday, so they sing it again and again | - | waiting for the new voice (079-goldfish) |
-| 2027-01-19 | 17:00 | Roblox-style | In This World, SECRETS Are HEAVY... | Every secret is a stone / Mom had one about the vase too | - | waiting for the new voice (080-secret) |
-| 2027-01-20 | 10:00 | Roblox-style | My Game Character Said NO... | The game character says no / the last boss makes them tea, score zero, best game ever | - | waiting for the new voice (081-jump) |
-| 2027-01-20 | 13:00 | Roblox-style | He RENTED A FRIEND For One Hour... | Rent a friend for an hour / the old man stays a friend for three years | - | waiting for the new voice (082-rent) |
-| 2027-01-20 | 17:00 | Roblox-style | My Brother Only Says POTATO... | The brother only says potato / the word in the spelling contest is potato | - | waiting for the new voice (083-potato) |
-| 2027-01-21 | 10:00 | Roblox-style | My Grandpa Keeps The SEA In A BOTTLE... | The sea in a bottle / opened, they sail to the bakery and put it back with spoons | - | waiting for the new voice (084-bottle) |
-| 2027-01-21 | 13:00 | Roblox-style | At 3 O'CLOCK, The Floor Is LAVA... | At three o'clock the floor is lava / the new boy says it is a carpet, next day he climbs too | - | waiting for the new voice (085-lava) |
-| 2027-01-21 | 17:00 | Roblox-style | He Was Too LOUD For Our Town... | The loudest boy went quiet / his shout brings the boats home in the fog | - | waiting for the new voice (086-loud) |
-| 2027-01-22 | 10:00 | Roblox-style | In This Town, Nobody Can Say NO... | Nobody can say no / a baby can, and teaches the whole town | - | waiting for the new voice (087-no) |
-| 2027-01-22 | 13:00 | Roblox-style | Our HILL Is BREATHING... | The hill is a sleeping giant / his blanket was their park | - | waiting for the new voice (088-giant) |
-| 2027-01-22 | 17:00 | Roblox-style | The New Kid Is An ALIEN. Don't TELL Him... | The new boy is an alien and nobody tells him / so is the teacher | - | waiting for the new voice (089-alien) |
-| 2027-01-23 | 10:00 | Roblox-style | There Are NO MIRRORS In This Town... | No mirrors, you ask people instead / mirrors make everybody sad, now they are sleds | - | waiting for the new voice (090-mirror) |
-| 2027-01-23 | 13:00 | Roblox-style | Mom Said My FULL NAME... | Mom said the full name / a surprise party, and then she saw the room | - | waiting for the new voice (091-fullname) |
-| 2027-01-23 | 17:00 | Roblox-style | My PET Is A CLOUD... | A pet cloud / he puts out the fire, the town brings him back with tea steam | - | waiting for the new voice (092-cloud) |
-| 2027-01-24 | 10:00 | Roblox-style | Everyone Here Has A TWIN. Except ME... | Everybody has a twin except him / the new girl has nothing the same but the hat | - | waiting for the new voice (093-twin) |
-| 2027-01-24 | 13:00 | Roblox-style | I RESPAWNED In The WRONG House... | Respawned in the wrong house / two families share Fridays now | - | waiting for the new voice (094-respawn) |
-| 2027-01-24 | 17:00 | Roblox-style | In This Shop, The DOGS Choose YOU... | In this shop dogs choose the humans / an old dog was looking for the boy | - | waiting for the new voice (095-dogs) |
-| 2027-01-25 | 10:00 | Roblox-style | In This Town, Everything Is CANDY... | A town made of candy / a carrot makes everybody cry | - | waiting for the new voice (096-candy) |
-| 2027-01-25 | 13:00 | Roblox-style | He Carries An UMBRELLA. It NEVER Rains... | An umbrella where it never rains / she said yes, when it rains | - | waiting for the new voice (097-umbrella) |
-| 2027-01-25 | 17:00 | Roblox-style | NEVER Wake The BABY... | Never wake the baby / she smiles, and then somebody claps | - | waiting for the new voice (098-baby) |
-| 2027-01-26 | 10:00 | Roblox-style | My ECHO Talked BACK... | The echo talks back / the bored mountain is called Dave and tells knock knock jokes | - | waiting for the new voice (099-echo) |
-| 2027-01-26 | 13:00 | Roblox-style | Nobody Has Ever SEEN Our KING... | Nobody has seen the king / the hand is a glove on a broom, the cleaning lady runs the town | - | waiting for the new voice (100-king) |
-| 2027-01-26 | 17:00 | Roblox-style | When She CRIES, It RAINS... | When she cries it rains / nobody let her, until the town needed the rain | - | waiting for the new voice (101-cry) |
-| 2027-01-27 | 10:00 | Roblox-style | At Night, PARENTS Go To Our SCHOOL... | Parents go to school at night / dad has to learn to do nothing | - | waiting for the new voice (102-parents) |
-| 2027-01-27 | 13:00 | Roblox-style | My TEDDY BEAR Has A SECRET... | The teddy is more broken every morning / he is the wrestling champion under the bed | - | waiting for the new voice (103-teddy) |
-| 2027-01-27 | 17:00 | Roblox-style | These DOORS Only Open If You DANCE... | Doors only open if you dance / the shy boy dances alone and everybody saw it | - | waiting for the new voice (104-dance) |
-| 2027-01-28 | 10:00 | Roblox-style | The SLOWEST Superhero EVER... | The slowest superhero / the fast ones saved the day, he saved the week | - | waiting for the new voice (105-late) |
-| 2027-01-28 | 13:00 | Roblox-style | This BOOK Knows EVERYTHING I Do... | A book that writes his life / the next page is empty, so he writes pizza | - | waiting for the new voice (106-book) |
-| 2027-01-28 | 17:00 | Roblox-style | Our MAYOR Is A DOG... | The mayor is a dog / even the man in the suit votes for him | - | waiting for the new voice (107-mayor) |
-| 2027-01-29 | 10:00 | Roblox-style | The GHOST In My House Is Scared Of ME... | A ghost who is scared of him / notes and cookies make them friends | - | waiting for the new voice (108-ghost) |
-| 2027-01-29 | 13:00 | Roblox-style | In This Town, It's Always MONDAY... | It is always Monday / he hangs up Tuesday, on Saturday they go to school | - | waiting for the new voice (109-monday) |
-| 2027-01-29 | 17:00 | Roblox-style | The BIGGEST SNOWBALL EVER... | The biggest snowball ever / it rolls into the next town and makes friends | - | waiting for the new voice (110-snowball) |
-| 2027-01-30 | 10:00 | Roblox-style | In This School, LAUGHING Is FORBIDDEN... | Laughing is forbidden / the principal laughs until Thursday | - | waiting for the new voice (111-laugh) |
-| 2027-01-30 | 13:00 | Roblox-style | The WIND Steals Our HATS... | The wind steals hats / with a hat on, somebody can finally see it | - | waiting for the new voice (112-wind) |
-| 2027-01-30 | 17:00 | Roblox-style | In This Town, Everybody Walks BACKWARDS... | Everybody walks backwards / the ice cream truck was behind them the whole time | - | waiting for the new voice (113-backwards) |
-| 2027-01-31 | 10:00 | Roblox-style | My DINOSAUR Thinks I'm His MOM... | A dinosaur thinks he is his mom / he draws him green for school | - | waiting for the new voice (114-dino) |
-| 2027-01-31 | 13:00 | Roblox-style | In This Town, Everything Comes BACK... | Everything comes back / he gives away his coat and gets two hundred | - | waiting for the new voice (115-back) |
-| 2027-01-31 | 17:00 | Roblox-style | I Found A ZIPPER In The SKY... | A zipper in the sky / a giant boy built the town in his bedroom | - | waiting for the new voice (116-zipper) |
-| 2027-02-12 | 10:00 | Roblox-style | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | - | waiting for the new voice (117-true) |
-| 2027-02-12 | 13:00 | Roblox-style | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | - | waiting for the new voice (118-trade) |
-| 2027-02-12 | 17:00 | Roblox-style | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | - | waiting for the new voice (119-lag) |
-| 2027-02-13 | 10:00 | Roblox-style | In This Town, Every SAYING Is REAL... | In this town, every saying is real. Word for word. | - | waiting for the new voice (120-sayings) |
-| 2027-02-13 | 13:00 | Roblox-style | This ELEVATOR Goes To Any AGE... | In this elevator, the floors are ages. | - | waiting for the new voice (121-elevator) |
-| 2027-02-13 | 17:00 | Roblox-style | I WAVED At The WRONG Person... | He waved at me. So I waved back. | - | waiting for the new voice (122-wave) |
+| 2027-01-09 | 10:00 | Roblox-style | At NOON, GRAVITY Turns OFF... | Gravity turns off every noon / the boy in the wheelchair is the best flyer | - | waiting for the new voice (057-gravity) |
+| 2027-01-09 | 13:00 | Roblox-style | EVERYBODY Here Is Named BOB... | Everybody has the same name / a girl called Emma moves in | - | waiting for the new voice (058-bob) |
+| 2027-01-09 | 17:00 | Roblox-style | The EMPTY CHAIR Gave It BACK... | The empty chair in class / a boy nobody ever greeted | - | waiting for the new voice (059-chair) |
+| 2027-01-10 | 10:00 | Roblox-style | You Can Only Own TEN Things... | You may own only ten things / a dog is a friend, not a thing | - | waiting for the new voice (060-things) |
+| 2027-01-10 | 13:00 | Roblox-style | He Built A ROCKET Out Of BOXES... | A rocket made of boxes / the whole street carries it | - | waiting for the new voice (061-rocket) |
+| 2027-01-10 | 17:00 | Roblox-style | My Neighbors Live On The CEILING... | Neighbors live on the ceiling / the street gets a ceiling for their son | - | waiting for the new voice (062-ceiling) |
+| 2027-01-11 | 10:00 | Roblox-style | I Can STOP TIME For TEN Seconds... | Stops time ten seconds a day to help / others do it too | - | waiting for the new voice (063-seconds) |
+| 2027-01-11 | 13:00 | Roblox-style | This STATUE Moves Every NIGHT... | A statue walks one step a night / a truck brings him to his love | - | waiting for the new voice (064-statue) |
+| 2027-01-11 | 17:00 | Roblox-style | This Machine Knows What You NEED... | A machine gives what you need / it needed a friend | - | waiting for the new voice (065-machine) |
+| 2027-01-12 | 10:00 | Roblox-style | You Only Get ONE WISH... | One wish per life / Grandma spent hers on the sick boy, he gives her a dragon | - | waiting for the new voice (066-wish) |
+| 2027-01-12 | 13:00 | Roblox-style | In This Town, SNEEZING Is Dangerous... | Sneeze and you switch bodies / nobody knows who is who, Grandma barks | - | waiting for the new voice (067-sneeze) |
+| 2027-01-12 | 17:00 | Roblox-style | There's A LADDER To The SKY... | A ladder to the sky / an old man fishes for lost balloons and gives him his back | - | waiting for the new voice (068-ladder) |
+| 2027-01-13 | 10:00 | Roblox-style | NEVER Tell Grandma You're HUNGRY... | Never tell Grandma you are hungry / nobody ever gets to leave, they are too full | - | waiting for the new voice (069-hungry) |
+| 2027-01-13 | 13:00 | Roblox-style | Everyone Has A NUMBER Over Their HEAD... | A number over every head / it counts hugs | - | waiting for the new voice (070-number) |
+| 2027-01-13 | 17:00 | Roblox-style | My HOMEWORK Ate My DOG... | The homework ate the dog / they solve it all, the dog comes out knowing fractions | - | waiting for the new voice (071-homework) |
+| 2027-01-14 | 10:00 | Roblox-style | In This Town, Nobody Says GOODBYE... | Nobody says goodbye / they play tag instead, years later the friend tags him back | - | waiting for the new voice (072-goodbye) |
+| 2027-01-14 | 13:00 | Roblox-style | A PENGUIN Lives In My FRIDGE... | A penguin in the fridge / it became a hotel, then a flamingo asks for the oven | - | waiting for the new voice (073-penguin) |
+| 2027-01-14 | 17:00 | Roblox-style | He Dug The Same HOLE For 20 YEARS... | The same hole for twenty years / a woman was digging from the other side | - | waiting for the new voice (074-hole) |
+| 2027-01-15 | 10:00 | Roblox-style | In This Town, YAWNING Is Dangerous... | One yawn puts everybody to sleep / the boring teacher gives them the best sleep ever | - | waiting for the new voice (075-yawn) |
+| 2027-01-15 | 13:00 | Roblox-style | This Man Buys BAD DAYS... | A man buys bad days / nobody ever bought his, so the boy does | - | waiting for the new voice (076-baddays) |
+| 2027-01-15 | 17:00 | Roblox-style | NEVER Follow The DUCK... | Never follow the duck / she leads the whole town to her ducklings in the drain | - | waiting for the new voice (077-duck) |
+| 2027-01-16 | 10:00 | Roblox-style | Every Night, Our HOUSES Walk... | The houses walk at night / they carry the one with the bad leg to the sea | - | waiting for the new voice (078-houses) |
+| 2027-01-16 | 13:00 | Roblox-style | Our New Teacher Is A GOLDFISH... | The new teacher is a goldfish / he forgets his birthday, so they sing it again and again | - | waiting for the new voice (079-goldfish) |
+| 2027-01-16 | 17:00 | Roblox-style | In This World, SECRETS Are HEAVY... | Every secret is a stone / Mom had one about the vase too | - | waiting for the new voice (080-secret) |
+| 2027-01-17 | 10:00 | Roblox-style | My Game Character Said NO... | The game character says no / the last boss makes them tea, score zero, best game ever | - | waiting for the new voice (081-jump) |
+| 2027-01-17 | 13:00 | Roblox-style | He RENTED A FRIEND For One Hour... | Rent a friend for an hour / the old man stays a friend for three years | - | waiting for the new voice (082-rent) |
+| 2027-01-17 | 17:00 | Roblox-style | My Brother Only Says POTATO... | The brother only says potato / the word in the spelling contest is potato | - | waiting for the new voice (083-potato) |
+| 2027-01-18 | 10:00 | Roblox-style | My Grandpa Keeps The SEA In A BOTTLE... | The sea in a bottle / opened, they sail to the bakery and put it back with spoons | - | waiting for the new voice (084-bottle) |
+| 2027-01-18 | 13:00 | Roblox-style | At 3 O'CLOCK, The Floor Is LAVA... | At three o'clock the floor is lava / the new boy says it is a carpet, next day he climbs too | - | waiting for the new voice (085-lava) |
+| 2027-01-18 | 17:00 | Roblox-style | He Was Too LOUD For Our Town... | The loudest boy went quiet / his shout brings the boats home in the fog | - | waiting for the new voice (086-loud) |
+| 2027-01-19 | 10:00 | Roblox-style | In This Town, Nobody Can Say NO... | Nobody can say no / a baby can, and teaches the whole town | - | waiting for the new voice (087-no) |
+| 2027-01-19 | 13:00 | Roblox-style | Our HILL Is BREATHING... | The hill is a sleeping giant / his blanket was their park | - | waiting for the new voice (088-giant) |
+| 2027-01-19 | 17:00 | Roblox-style | The New Kid Is An ALIEN. Don't TELL Him... | The new boy is an alien and nobody tells him / so is the teacher | - | waiting for the new voice (089-alien) |
+| 2027-01-20 | 10:00 | Roblox-style | There Are NO MIRRORS In This Town... | No mirrors, you ask people instead / mirrors make everybody sad, now they are sleds | - | waiting for the new voice (090-mirror) |
+| 2027-01-20 | 13:00 | Roblox-style | Mom Said My FULL NAME... | Mom said the full name / a surprise party, and then she saw the room | - | waiting for the new voice (091-fullname) |
+| 2027-01-20 | 17:00 | Roblox-style | My PET Is A CLOUD... | A pet cloud / he puts out the fire, the town brings him back with tea steam | - | waiting for the new voice (092-cloud) |
+| 2027-01-21 | 10:00 | Roblox-style | Everyone Here Has A TWIN. Except ME... | Everybody has a twin except him / the new girl has nothing the same but the hat | - | waiting for the new voice (093-twin) |
+| 2027-01-21 | 13:00 | Roblox-style | I RESPAWNED In The WRONG House... | Respawned in the wrong house / two families share Fridays now | - | waiting for the new voice (094-respawn) |
+| 2027-01-21 | 17:00 | Roblox-style | In This Shop, The DOGS Choose YOU... | In this shop dogs choose the humans / an old dog was looking for the boy | - | waiting for the new voice (095-dogs) |
+| 2027-01-22 | 10:00 | Roblox-style | In This Town, Everything Is CANDY... | A town made of candy / a carrot makes everybody cry | - | waiting for the new voice (096-candy) |
+| 2027-01-22 | 13:00 | Roblox-style | He Carries An UMBRELLA. It NEVER Rains... | An umbrella where it never rains / she said yes, when it rains | - | waiting for the new voice (097-umbrella) |
+| 2027-01-22 | 17:00 | Roblox-style | NEVER Wake The BABY... | Never wake the baby / she smiles, and then somebody claps | - | waiting for the new voice (098-baby) |
+| 2027-01-23 | 10:00 | Roblox-style | My ECHO Talked BACK... | The echo talks back / the bored mountain is called Dave and tells knock knock jokes | - | waiting for the new voice (099-echo) |
+| 2027-01-23 | 13:00 | Roblox-style | Nobody Has Ever SEEN Our KING... | Nobody has seen the king / the hand is a glove on a broom, the cleaning lady runs the town | - | waiting for the new voice (100-king) |
+| 2027-01-23 | 17:00 | Roblox-style | When She CRIES, It RAINS... | When she cries it rains / nobody let her, until the town needed the rain | - | waiting for the new voice (101-cry) |
+| 2027-01-24 | 10:00 | Roblox-style | At Night, PARENTS Go To Our SCHOOL... | Parents go to school at night / dad has to learn to do nothing | - | waiting for the new voice (102-parents) |
+| 2027-01-24 | 13:00 | Roblox-style | My TEDDY BEAR Has A SECRET... | The teddy is more broken every morning / he is the wrestling champion under the bed | - | waiting for the new voice (103-teddy) |
+| 2027-01-24 | 17:00 | Roblox-style | These DOORS Only Open If You DANCE... | Doors only open if you dance / the shy boy dances alone and everybody saw it | - | waiting for the new voice (104-dance) |
+| 2027-01-25 | 10:00 | Roblox-style | The SLOWEST Superhero EVER... | The slowest superhero / the fast ones saved the day, he saved the week | - | waiting for the new voice (105-late) |
+| 2027-01-25 | 13:00 | Roblox-style | This BOOK Knows EVERYTHING I Do... | A book that writes his life / the next page is empty, so he writes pizza | - | waiting for the new voice (106-book) |
+| 2027-01-25 | 17:00 | Roblox-style | Our MAYOR Is A DOG... | The mayor is a dog / even the man in the suit votes for him | - | waiting for the new voice (107-mayor) |
+| 2027-01-26 | 10:00 | Roblox-style | The GHOST In My House Is Scared Of ME... | A ghost who is scared of him / notes and cookies make them friends | - | waiting for the new voice (108-ghost) |
+| 2027-01-26 | 13:00 | Roblox-style | In This Town, It's Always MONDAY... | It is always Monday / he hangs up Tuesday, on Saturday they go to school | - | waiting for the new voice (109-monday) |
+| 2027-01-26 | 17:00 | Roblox-style | The BIGGEST SNOWBALL EVER... | The biggest snowball ever / it rolls into the next town and makes friends | - | waiting for the new voice (110-snowball) |
+| 2027-01-27 | 10:00 | Roblox-style | In This School, LAUGHING Is FORBIDDEN... | Laughing is forbidden / the principal laughs until Thursday | - | waiting for the new voice (111-laugh) |
+| 2027-01-27 | 13:00 | Roblox-style | The WIND Steals Our HATS... | The wind steals hats / with a hat on, somebody can finally see it | - | waiting for the new voice (112-wind) |
+| 2027-01-27 | 17:00 | Roblox-style | In This Town, Everybody Walks BACKWARDS... | Everybody walks backwards / the ice cream truck was behind them the whole time | - | waiting for the new voice (113-backwards) |
+| 2027-01-28 | 10:00 | Roblox-style | My DINOSAUR Thinks I'm His MOM... | A dinosaur thinks he is his mom / he draws him green for school | - | waiting for the new voice (114-dino) |
+| 2027-01-28 | 13:00 | Roblox-style | In This Town, Everything Comes BACK... | Everything comes back / he gives away his coat and gets two hundred | - | waiting for the new voice (115-back) |
+| 2027-01-28 | 17:00 | Roblox-style | I Found A ZIPPER In The SKY... | A zipper in the sky / a giant boy built the town in his bedroom | - | waiting for the new voice (116-zipper) |
+| 2027-01-29 | 10:00 | Roblox-style | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | - | waiting for the new voice (117-true) |
+| 2027-01-29 | 13:00 | Roblox-style | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | - | waiting for the new voice (118-trade) |
+| 2027-01-29 | 17:00 | Roblox-style | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | - | waiting for the new voice (119-lag) |
+| 2027-01-30 | 10:00 | Roblox-style | In This Town, Every SAYING Is REAL... | In this town, every saying is real. Word for word. | - | waiting for the new voice (120-sayings) |
+| 2027-01-30 | 13:00 | Roblox-style | This ELEVATOR Goes To Any AGE... | In this elevator, the floors are ages. | - | waiting for the new voice (121-elevator) |
+| 2027-01-30 | 17:00 | Roblox-style | I WAVED At The WRONG Person... | He waved at me. So I waved back. | - | waiting for the new voice (122-wave) |
+| 2027-01-31 | 10:00 | Roblox-style | NOBODY Came To His BIRTHDAY... | Nobody came to his birthday. Then the pizza man made one call. | - | waiting for the new voice (165-party) |
+| 2027-01-31 | 13:00 | Roblox-style | In This Town, HICCUPS Are Dangerous... | If you get hiccups here, you teleport. | - | waiting for the new voice (124-hiccups) |
+| 2027-01-31 | 17:00 | Roblox-style | My LEFT HAND Does What It WANTS... | My left hand does what it wants. | - | waiting for the new voice (125-hand) |
+| 2027-02-01 | 10:00 | Roblox-style | NEVER Press SNOOZE... | I pressed snooze. And somebody else got up. | - | waiting for the new voice (126-snooze) |
+| 2027-02-01 | 13:00 | Roblox-style | There's An ELEPHANT In Our ROOM. Nobody TALKS About It... | There is an elephant in our living room, and nobody talks about it. | - | waiting for the new voice (127-elephant) |
+| 2027-02-01 | 17:00 | Roblox-style | My MOM Sat Down. Everybody PANICKED... | My mom sat down. Nobody has ever seen that before. | - | waiting for the new voice (128-sat) |
+| 2027-02-02 | 10:00 | Roblox-style | This WISHING WELL Talks BACK... | I threw a coin into the wishing well. It said ouch. | - | waiting for the new voice (129-well) |
+| 2027-02-02 | 13:00 | Roblox-style | NEVER Whistle At NIGHT... | Never whistle at night. Something will whistle back. | - | waiting for the new voice (130-whistle) |
+| 2027-02-02 | 17:00 | Roblox-style | He Said BE RIGHT BACK. 5 YEARS Ago... | Be right back, he said. That was five years ago. | - | waiting for the new voice (131-brb) |
+| 2027-02-03 | 10:00 | Roblox-style | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | - | waiting for the new voice (132-words) |
+| 2027-02-03 | 13:00 | Roblox-style | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | - | waiting for the new voice (133-unlucky) |
+| 2027-02-03 | 17:00 | Roblox-style | My TOASTER Can See The FUTURE... | My toaster can see the future. | - | waiting for the new voice (134-toaster) |
+| 2027-02-04 | 10:00 | Roblox-style | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | - | waiting for the new voice (135-cracks) |
+| 2027-02-04 | 13:00 | Roblox-style | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | - | waiting for the new voice (136-future) |
+| 2027-02-04 | 17:00 | Roblox-style | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | - | waiting for the new voice (137-spoon) |
+| 2027-02-05 | 10:00 | Roblox-style | In This World, PEOPLE Run On BATTERIES... | In this world, everybody has a battery. | - | waiting for the new voice (138-battery) |
+| 2027-02-05 | 13:00 | Roblox-style | NEVER Click I AGREE... | I clicked I agree. Nobody ever reads it. | - | waiting for the new voice (139-agree) |
+| 2027-02-05 | 17:00 | Roblox-style | The NEW KID In My Class Is EIGHTY... | The new kid in my class is eighty years old. | - | waiting for the new voice (140-eighty) |
+| 2027-02-06 | 10:00 | Roblox-style | There's A MONSTER In Our LAKE... | There is a monster in our lake, and it throws a ball. | - | waiting for the new voice (141-lake) |
+| 2027-02-06 | 13:00 | Roblox-style | Somebody STOLE The Number SEVEN... | Somebody stole the number seven. | - | waiting for the new voice (142-seven) |
+| 2027-02-06 | 17:00 | Roblox-style | My DAD Joined My GAME. He Is TERRIBLE... | My dad joined my game. He walked into a wall for ten minutes. | - | waiting for the new voice (143-dad) |
+| 2027-02-07 | 10:00 | Roblox-style | An Old Lady Calls The WRONG NUMBER Every SUNDAY... | Every Sunday, an old lady calls the wrong number. | - | waiting for the new voice (144-wrong) |
+| 2027-02-07 | 13:00 | Roblox-style | He Held The DOOR For 3 YEARS... | He held the door for a lady. Then there was one more. | - | waiting for the new voice (145-hold) |
+| 2027-02-07 | 17:00 | Roblox-style | We Bought A HOUSE With A GRANDPA In It... | Our new house was very cheap. It came with a grandpa. | - | waiting for the new voice (146-included) |
+| 2027-02-08 | 10:00 | Roblox-style | If You Make A FACE Here, It STAYS FOREVER... | If you make a face here, it stays. | - | waiting for the new voice (147-face) |
+| 2027-02-08 | 13:00 | Roblox-style | Nobody BOUGHT This TOY For 50 YEARS... | Nobody wants this bear. He has been here for fifty years. | - | waiting for the new voice (148-bear) |
+| 2027-02-08 | 17:00 | Roblox-style | Somebody LIVES In Our ATTIC... | Somebody lives in our attic. Every night, I hear steps. | - | waiting for the new voice (149-attic) |
+| 2027-02-09 | 10:00 | Roblox-style | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | - | waiting for the new voice (150-sunboy) |
+| 2027-02-09 | 13:00 | Roblox-style | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | - | waiting for the new voice (151-jokes) |
+| 2027-02-09 | 17:00 | Roblox-style | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | - | waiting for the new voice (152-vacuum) |
+| 2027-02-10 | 10:00 | Roblox-style | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | - | waiting for the new voice (153-blanket) |
+| 2027-02-10 | 13:00 | Roblox-style | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | - | waiting for the new voice (154-hide) |
+| 2027-02-10 | 17:00 | Roblox-style | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | - | waiting for the new voice (155-feelings) |
+| 2027-02-11 | 10:00 | Roblox-style | I Swallowed A SEED. Now I Have A TREE... | I swallowed an apple seed. On Friday, I had a tree. | - | waiting for the new voice (156-tree) |
+| 2027-02-11 | 13:00 | Roblox-style | This TAXI Takes You Where You Were HAPPY... | This taxi never asks where you want to go. | - | waiting for the new voice (157-taxi) |
+| 2027-02-11 | 17:00 | Roblox-style | I Can Finally UNDERSTAND My DOG... | One morning, I could understand my dog. | - | waiting for the new voice (158-woof) |
+| 2027-02-12 | 10:00 | Roblox-style | This HOTEL Has Only ONE STAR... | This hotel has only one star. | - | waiting for the new voice (159-hotel) |
+| 2027-02-12 | 13:00 | Roblox-style | She Can't SING If Anybody LOOKS... | Lily sings like an angel. But only if nobody looks. | - | waiting for the new voice (160-sing) |
+| 2027-02-12 | 17:00 | Roblox-style | This PUZZLE Is Missing ONE PIECE... | This puzzle took our town twenty years. One piece is missing. | - | waiting for the new voice (161-puzzle) |
+| 2027-02-13 | 10:00 | Roblox-style | Once A Year, A WHALE Flies Over Our TOWN... | Once a year, a whale flies over our town. He sings, and he waits. | - | waiting for the new voice (162-whale) |
+| 2027-02-13 | 13:00 | Roblox-style | In This Town, FOOTPRINTS Never Disappear... | In this town, footprints never disappear. | - | waiting for the new voice (163-prints) |
+| 2027-02-13 | 17:00 | Roblox-style | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | - | waiting for the new voice (164-pip) |
 | 2027-02-14 | 10:00 | Roblox-style | 30 KIDS. 29 VALENTINES... | Every Valentine's Day, there is a card on every desk. Almost. | - | waiting for the new voice (123-valentine) |
-| 2027-02-14 | 13:00 | Roblox-style | In This Town, HICCUPS Are Dangerous... | If you get hiccups here, you teleport. | - | waiting for the new voice (124-hiccups) |
-| 2027-02-14 | 17:00 | Roblox-style | My LEFT HAND Does What It WANTS... | My left hand does what it wants. | - | waiting for the new voice (125-hand) |
-| 2027-02-15 | 10:00 | Roblox-style | NEVER Press SNOOZE... | I pressed snooze. And somebody else got up. | - | waiting for the new voice (126-snooze) |
-| 2027-02-15 | 13:00 | Roblox-style | There's An ELEPHANT In Our ROOM. Nobody TALKS About It... | There is an elephant in our living room, and nobody talks about it. | - | waiting for the new voice (127-elephant) |
-| 2027-02-15 | 17:00 | Roblox-style | My MOM Sat Down. Everybody PANICKED... | My mom sat down. Nobody has ever seen that before. | - | waiting for the new voice (128-sat) |
-| 2027-02-16 | 10:00 | Roblox-style | This WISHING WELL Talks BACK... | I threw a coin into the wishing well. It said ouch. | - | waiting for the new voice (129-well) |
-| 2027-02-16 | 13:00 | Roblox-style | NEVER Whistle At NIGHT... | Never whistle at night. Something will whistle back. | - | waiting for the new voice (130-whistle) |
-| 2027-02-16 | 17:00 | Roblox-style | He Said BE RIGHT BACK. 5 YEARS Ago... | Be right back, he said. That was five years ago. | - | waiting for the new voice (131-brb) |
-| 2027-02-17 | 10:00 | Roblox-style | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | - | waiting for the new voice (132-words) |
-| 2027-02-17 | 13:00 | Roblox-style | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | - | waiting for the new voice (133-unlucky) |
-| 2027-02-17 | 17:00 | Roblox-style | My TOASTER Can See The FUTURE... | My toaster can see the future. | - | waiting for the new voice (134-toaster) |
-| 2027-02-18 | 10:00 | Roblox-style | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | - | waiting for the new voice (135-cracks) |
-| 2027-02-18 | 13:00 | Roblox-style | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | - | waiting for the new voice (136-future) |
-| 2027-02-18 | 17:00 | Roblox-style | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | - | waiting for the new voice (137-spoon) |
-| 2027-02-19 | 10:00 | Roblox-style | In This World, PEOPLE Run On BATTERIES... | In this world, everybody has a battery. | - | waiting for the new voice (138-battery) |
-| 2027-02-19 | 13:00 | Roblox-style | NEVER Click I AGREE... | I clicked I agree. Nobody ever reads it. | - | waiting for the new voice (139-agree) |
-| 2027-02-19 | 17:00 | Roblox-style | The NEW KID In My Class Is EIGHTY... | The new kid in my class is eighty years old. | - | waiting for the new voice (140-eighty) |
-| 2027-02-20 | 10:00 | Roblox-style | There's A MONSTER In Our LAKE... | There is a monster in our lake, and it throws a ball. | - | waiting for the new voice (141-lake) |
-| 2027-02-20 | 13:00 | Roblox-style | Somebody STOLE The Number SEVEN... | Somebody stole the number seven. | - | waiting for the new voice (142-seven) |
-| 2027-02-20 | 17:00 | Roblox-style | My DAD Joined My GAME. He Is TERRIBLE... | My dad joined my game. He walked into a wall for ten minutes. | - | waiting for the new voice (143-dad) |
-| 2027-02-21 | 10:00 | Roblox-style | An Old Lady Calls The WRONG NUMBER Every SUNDAY... | Every Sunday, an old lady calls the wrong number. | - | waiting for the new voice (144-wrong) |
-| 2027-02-21 | 13:00 | Roblox-style | He Held The DOOR For 3 YEARS... | He held the door for a lady. Then there was one more. | - | waiting for the new voice (145-hold) |
-| 2027-02-21 | 17:00 | Roblox-style | We Bought A HOUSE With A GRANDPA In It... | Our new house was very cheap. It came with a grandpa. | - | waiting for the new voice (146-included) |
-| 2027-02-22 | 10:00 | Roblox-style | If You Make A FACE Here, It STAYS FOREVER... | If you make a face here, it stays. | - | waiting for the new voice (147-face) |
-| 2027-02-22 | 13:00 | Roblox-style | Nobody BOUGHT This TOY For 50 YEARS... | Nobody wants this bear. He has been here for fifty years. | - | waiting for the new voice (148-bear) |
-| 2027-02-22 | 17:00 | Roblox-style | Somebody LIVES In Our ATTIC... | Somebody lives in our attic. Every night, I hear steps. | - | waiting for the new voice (149-attic) |
-| 2027-02-23 | 10:00 | Roblox-style | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | - | waiting for the new voice (150-sunboy) |
-| 2027-02-23 | 13:00 | Roblox-style | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | - | waiting for the new voice (151-jokes) |
-| 2027-02-23 | 17:00 | Roblox-style | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | - | waiting for the new voice (152-vacuum) |
-| 2027-02-24 | 10:00 | Roblox-style | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | - | waiting for the new voice (153-blanket) |
-| 2027-02-24 | 13:00 | Roblox-style | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | - | waiting for the new voice (154-hide) |
-| 2027-02-24 | 17:00 | Roblox-style | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | - | waiting for the new voice (155-feelings) |
-| 2027-02-25 | 10:00 | Roblox-style | I Swallowed A SEED. Now I Have A TREE... | I swallowed an apple seed. On Friday, I had a tree. | - | waiting for the new voice (156-tree) |
-| 2027-02-25 | 13:00 | Roblox-style | This TAXI Takes You Where You Were HAPPY... | This taxi never asks where you want to go. | - | waiting for the new voice (157-taxi) |
-| 2027-02-25 | 17:00 | Roblox-style | I Can Finally UNDERSTAND My DOG... | One morning, I could understand my dog. | - | waiting for the new voice (158-woof) |
-| 2027-02-26 | 10:00 | Roblox-style | This HOTEL Has Only ONE STAR... | This hotel has only one star. | - | waiting for the new voice (159-hotel) |
-| 2027-02-26 | 13:00 | Roblox-style | She Can't SING If Anybody LOOKS... | Lily sings like an angel. But only if nobody looks. | - | waiting for the new voice (160-sing) |
-| 2027-02-26 | 17:00 | Roblox-style | This PUZZLE Is Missing ONE PIECE... | This puzzle took our town twenty years. One piece is missing. | - | waiting for the new voice (161-puzzle) |
-| 2027-02-27 | 10:00 | Roblox-style | Once A Year, A WHALE Flies Over Our TOWN... | Once a year, a whale flies over our town. He sings, and he waits. | - | waiting for the new voice (162-whale) |
-| 2027-02-27 | 13:00 | Roblox-style | In This Town, FOOTPRINTS Never Disappear... | In this town, footprints never disappear. | - | waiting for the new voice (163-prints) |
-| 2027-02-27 | 17:00 | Roblox-style | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | - | waiting for the new voice (164-pip) |
-| 2027-02-28 | 10:00 | Roblox-style | NOBODY Came To His BIRTHDAY... | Nobody came to his birthday. Then the pizza man made one call. | - | waiting for the new voice (165-party) |
-| 2027-02-28 | 13:00 | Roblox-style | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | - | waiting for the new voice (166-swipe) |
+| 2027-02-14 | 13:00 | Roblox-style | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | - | waiting for the new voice (166-swipe) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.

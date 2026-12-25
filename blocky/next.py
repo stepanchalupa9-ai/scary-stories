@@ -5,7 +5,7 @@ from plan import plan, slot, voiced, CREDIT, order, SKIP
 from zoneinfo import ZoneInfo
 H = os.path.dirname(os.path.abspath(__file__)); log = open(H + '/../LOG.md').read(); posted = set(re.findall(r'\| posted [^|]*\((\d{3}-\w+)\) \|$', log, re.M)); left = [n for n in plan if n not in posted]
 today = d.datetime.now(ZoneInfo('Europe/Prague')).date().isoformat(); due = [n for n in left if n in voiced]; pick = [n for n in due if len(sys.argv) > 1 and slot[n] == (today, sys.argv[1])] or due[:1]
-assert pick, 'nothing left to post'; n = pick[0]; assert n not in SKIP and re.search(r'new voice ready[^|]*\(' + n + r'\)', log); e = json.load(open(f'{H}/episodes/{n}.json')); assert e['title'].endswith(CREDIT) and len(e['title']) <= 100
+assert pick, 'nothing left to post'; n = pick[0]; assert n not in SKIP and re.search(r'new voice ready[^|]*\(' + n + r'\)', log); e = json.load(open(f'{H}/episodes/{n}.json')); free = json.load(open(f'{H}/voices/{n}.json'))['voice'].startswith('kokoro:'); assert e['title'].endswith('#shorts' if free else CREDIT) and len(e['title']) <= 100
 url = f'https://raw.githubusercontent.com/stepanchalupa9-ai/scary-stories/media/rbx-{n}.mp4'; run = lambda *a: sp.run(a, check=True, capture_output=True, text=True, cwd=H).stdout.strip()
 with tempfile.TemporaryDirectory() as t:
     f = t + '/v.mp4'; run('curl', '-sSf', '-m', '60', '-o', f, url); run('git', 'fetch', '-q', 'origin', 'media'); assert run('git', 'hash-object', f) == run('git', 'rev-parse', f'FETCH_HEAD:rbx-{n}.mp4'), 'public link differs from the media branch'

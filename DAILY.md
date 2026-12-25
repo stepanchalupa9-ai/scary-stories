@@ -23,11 +23,12 @@ The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `sho
 ## From recordings to planned videos (blocky)
 Works on a fresh machine with only python3, node and ffmpeg. WORK is any empty folder outside the repository.
 1. Check the ElevenLabs credits first (0.5 credit per character). `python3 blocky/say.py` prints the text and the voice for every planned video that has no recording yet. Record in small batches (about four at a time), never repeat a paid call as a retry, then `python3 blocky/clips.py`.
+   Since 25 Dec 2026 the owner wants the free narrators for all new videos (057 and later): `WORK/venv/bin/python blocky/freevoice.py WORK NAME...` (Kokoro, Apache 2.0, runs here without credits; `am_michael` and `am_fenrir` alternate in posting order). These titles carry no ElevenLabs credit and the description says "synthetic voice (Kokoro)". Step 1 with ElevenLabs is only needed if the owner asks for it again.
 2. `python3 blocky/produce.py make WORK NAME...` makes the sound, compares the spoken words with the script, renders (5 to 6 minutes per video on 4 cores), checks size, length and loudness, and makes a small copy for the viewing page. Run it in the background; finished parts are skipped when it is started again.
 3. LOOK at every `WORK/c-NAME.jpg`. Lines get longer or shorter with a real voice, so check that moves timed in seconds still fit (first shots of 062, 064 and 065). `python3 blocky/preview.py WORK NAME...` makes two pictures of every line in a few seconds, without a full render, also before a voice exists.
 4. `python3 blocky/produce.py host WORK NAME...` puts the videos on the media branch, marks them as voiced and updates the plan. Commit and push `main`, then copy the AB and F columns from `WORK/plan.json` to the sheet (video link in G, never touch H) and rebuild the viewing page.
 5. The viewing page holds at most 256 files and 256 MiB (64 MiB per upload). Posted videos are only links on it, so remove their `videos/` and `posters/` files when new ones are added.
-The start date of a batch that has to wait is in `LATE` in `plan.py`: 057 to 116 from 12 Jan 2027, 117 to 166 from 12 Feb 2027 (one month of free ElevenLabs credits each). Remove an entry when the voices are recorded sooner.
+A batch that cannot start right after the one before gets its start date in `LATE` in `plan.py` (empty now).
 
 ## Blocky look (the owner wants it to look recorded inside the game)
 - Classic figures with printed faces, smooth roads, clean bright light. NO overlay: no player list, chat, buttons, joystick, name tags or bubbles; the owner rejected them. Only the captions are on screen. All art is self-drawn: no Roblox logo, files or claim of being official.
@@ -45,7 +46,7 @@ Sheet "Shorts log", id `1FJ7PxV8v9dUJZk0cmFq3gZdlJvAlvd1X-fgxMXMStI8`, columns D
 1. `./publish-file.sh FILE.mp4` prints the link. Use a new, unique file name. Keep files under 45 MB.
 2. `python3 blocky/next.py HH:MM` picks the video for that slot, checks its hosted file and prints the exact upload values. Look at its "OK?" cell in the sheet (column H, same row) and at the channel's newest videos first.
    At the post time, use Zapier YouTube `upload_video`: public, made_for_kids false, language en. The description says it is original, narrated with a synthetic voice and, for blocky episodes, not affiliated with Roblox.
-   ElevenLabs credit: the voices were made on the free plan, so every title must end with `(voice: elevenlabs.io)` (already in the episode JSON; the sheet shows titles without it) and the videos may not be used commercially. Upgrading later does not change that for these recordings: they would have to be recorded again on the paid plan.
+   ElevenLabs credit: the voices were made on the free plan, so the title of every video read by Mike or Dan (001 to 056) must end with `(voice: elevenlabs.io)` (already in the episode JSON; the sheet shows titles without it) and the videos may not be used commercially. Upgrading later does not change that for these recordings: they would have to be recorded again on the paid plan.
 3. Confirm `uploadStatus` and `privacyStatus` in the result. Never upload the same file twice: check `LOG.md` first.
 4. `python3 blocky/posted.py NAME VIDEO_ID HH:MM` writes the link and "posted" into `LOG.md` (it refuses a second post of the same video) and prints the range and values for the video's row in the Google Sheet "Shorts log". Commit and push `main`.
 5. If a video is not good enough or a step fails, do not post it. Tell the owner what happened.
