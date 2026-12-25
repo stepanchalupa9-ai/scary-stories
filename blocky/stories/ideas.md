@@ -1,0 +1,53 @@
+# Reserve ideas for the next batch
+
+Not used yet. Rule from the channel statistics: a strong hook in the first two seconds, action from the first frame, fast escalation in ten seconds, one warm or funny twist at the end.
+
+- my dad is the villain (home at six; the hero's son eats with us)
+- dad fixes everything with tape (and tapes himself to me)
+- grandpa's car with no engine (the neighbours carry the scenery past)
+- plane ticket for one coin (nobody paid for the pilot)
+- everything I touch turns to pizza (a hug in oven gloves)
+- my life has background music
+- the ice cream truck comes once every 100 years ("too cold")
+- pizza to the moon, always one minute late
+- the aliens were only lost on vacation
+- the worst scarecrow
+- the cat with nine homes
+- grandma is banned from my game
+- a thief at grandma's
+- my sister sold me for five coins
+- a line through the house
+- summer lasts one day
+- on Fridays everybody swaps jobs ("Every day?")
+- dreams are on TV
+- the teacher's drawer
+- scrolled to the end of the internet
+- picked last
+- one "why" ends a war
+- the end of the rainbow ("hold this a minute")
+- the man who paints the sky
+- a bathtub with an octopus
+- the popcorn machine that will not stop
+- the worst superpower (warm hands)
+- grandpa forgets me every day
+- a door locked for 1000 years ("please", "thank you")
+- complain and it gets worse
+- the mute button
+- glasses that show everyone as a kid
+- a lamp post follows me home
+- the boss is five
+- the princess who will not be saved
+- the shark lifeguard
+- three kids in a coat as principal
+- the man who is never wrong
+- the parrot that tells secrets
+- the worst magician
+- the museum of ordinary things
+- the dragon with a toothache
+- ten fast robots and one slow cashier
+- a button on my back
+- the glass town
+- the treasure map that leads home
+- 300 lost games
+- the eight-armed mom
+- the 3 AM train

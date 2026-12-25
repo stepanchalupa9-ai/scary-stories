@@ -2,9 +2,10 @@ import { A } from '../all.js';
 const { T, HERO, LOOKS, M, box, lerp, ease, act, troupe, grp, orb, hop, wob, say, arm, arms, reel16, on, pop, quake, line, den, cookroom, park, front, headtree, leaves, screenText, bird, nest, mirror, fedora, sofa, dust, burstlines, c01, hand, sunset, lights, spot, setSky, glow, floorlamp, table, book } = A;
 export const KEY = new Set(['SEED', 'LEAF', 'TREE', 'DOORS', 'BIRDS', 'ME', 'APPLES', 'AUTUMN', 'MIRROR', 'HAT', 'ALL']), UI = {};
 const PI = Math.PI, H = { ...HERO, s: .85 }, DA = { skin: 0xf5cd30, shirt: 0x3f7a4a, pants: 0x4a4038, hair: 0x4a2a17, style: 5, art: 6 };
+const keep = s => { const h = s.children.find(o => o.isHemisphereLight), v = [h.intensity, h.color.getHex(), s.sun.intensity, s.sun.position.clone()]; return () => { h.intensity = v[0]; h.color.setHex(v[1]); s.sun.intensity = v[2]; s.sun.position.copy(v[3]); }; };
 export default L => {
   const { S, X, f, at, cut } = reel16(L), who = { h: H, d: DA, a: { ...LOOKS[0], s: .8 }, b: { ...LOOKS[1], s: .8 }, e: { ...LOOKS[3], s: .8 }, g: { ...LOOKS[4], s: .8 }, j: { ...LOOKS[5], s: .8 }, n: { ...LOOKS[6], s: .8 } };
-  const mk = s => { const c = troupe(s, who); c.t = headtree(c.h); const b0 = c.base; c.base = t => { b0(t); c.t.season('summer'); c.t.fruit(0); c.t.grow(1); c.t.shake(Math.sin(t * 2.2) * .025); }; return c; };
+  const mk = s => { const c = troupe(s, who), kp = keep(s); c.t = headtree(c.h); const b0 = c.base; c.base = t => { b0(t); kp(); c.t.season('summer'); c.t.fruit(0); c.t.grow(1); c.t.shake(Math.sin(t * 2.2) * .025); }; return c; };
   const apple = () => { const g = grp(orb(.34, 0xe0322a, -.1, 0, 0), orb(.34, 0xe0322a, .1, 0, 0), cyl2(), box(.2, .05, .1, 0x57b34f, .12, .42, 0, .02)); return g; }, cyl2 = () => A.cyl(.03, .03, .26, 0x4a3220, 0, .4, 0);
   const k = cookroom(0xbfe0d2, { cur: 0xffc21f }), K = mk(k), ap = K.add(apple()), bt = K.add(orb(.2, 0xfff3d8, 0, 0, 0)), sd = K.add(orb(.085, 0x5a3420, 0, 0, 0)), bl = K.add(burstlines(0xffffff, 12, .7)); sd.scale.y = 1.5;
   // the seed goes down
