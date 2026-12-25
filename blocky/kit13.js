@@ -22,7 +22,7 @@ export const troupe = (s, looks) => { const c = cast(s, looks); const B = {}, re
 export const hop = (t, sp = 9, h = .3) => Math.abs(Math.sin(t * sp)) * h;
 export const wob = (t, sp = 9, k = .3, q = 0) => Math.sin(t * sp + q) * k;
 // big outlined words; signs() keeps several and shows one: g.show('TEXT', colour)
-export const words = (txt, w = 1.6, h = .62, c = '#ffffff', px = 150) => card(w, h, (g, W, H) => { g.font = px + 'px Cap'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = px * .2; g.strokeStyle = '#15161a'; g.strokeText(txt, W / 2, H / 2 + px * .05); g.fillStyle = c; g.fillText(txt, W / 2, H / 2 + px * .05); });
+export const words = (txt, w = 1.6, h = .62, c = '#ffffff', px = 150) => card(w, h, (g, W, H) => { g.font = px + 'px Cap'; const mw = g.measureText(txt).width * 1.0 + px * .2; if (mw > W * .97) { px *= W * .97 / mw; g.font = px + 'px Cap'; } g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = px * .2; g.strokeStyle = '#15161a'; g.strokeText(txt, W / 2, H / 2 + px * .05); g.fillStyle = c; g.fillText(txt, W / 2, H / 2 + px * .05); });
 export const signs = (w = 1.6, h = .62, px = 150) => { const g = grp(), P = {}; g.show = (txt, c = '#ffffff') => { const k = txt + c; for (const q in P) P[q].visible = false; if (txt === '') return g; (P[k] ??= (() => { const m = words(txt, w, h, c, px); g.add(m); return m; })()).visible = true; return g; }; return g; };
 const eyes = (g, x, y, z, r = .06, c = 0x15161a) => { for (const q of [-1, 1]) g.add(orb(r, M(c, { roughness: .2 }), q * x, y, z), orb(r * .36, M(0xffffff, { emissive: 0xffffff, emissiveIntensity: .6 }), q * x + r * .3, y + r * .35, z + r * .75)); };
 // --- animals
