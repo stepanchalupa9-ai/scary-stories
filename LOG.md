@@ -9,7 +9,7 @@
 | 2026-12-24 | 10:00 | Roblox-style | In This Town, LYING Is Dangerous... | Lies make you grow / the liar's shadow grew | https://youtube.com/shorts/oc6TCjKYe7o | posted 10:00 (004-lie) |
 | 2026-12-24 | 13:00 | Roblox-style | In This Town, LOOKING UP Is Dangerous... | Look up and fall into the sky / lands where he started | https://youtube.com/shorts/s9Kr25YqyO0 | posted 13:00 (006-sky) |
 | 2026-12-24 | 17:00 | Roblox-style | In This World, Turning TEN Is Dangerous... | Turning ten / everyone gets a second self | https://youtube.com/shorts/svJ3vbig938 | posted 17:00 (009-ten) |
-| 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | - | new voice ready, posts automatically (010-jump) |
+| 2026-12-25 | 10:00 | Roblox-style | In This World, You Can Only JUMP ONCE... | One jump for life | https://youtube.com/shorts/bMt1FWK8UnA | posted 10:00 (010-jump) |
 | 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | - | new voice ready, posts automatically (012-shadow) |
 | 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | - | new voice ready, posts automatically (013-color) |
 | 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | - | new voice ready, posts automatically (015-freeze) |
