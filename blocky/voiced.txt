@@ -49,3 +49,9 @@
 054-villain
 055-line
 056-toy
+057-gravity
+058-bob
+059-chair
+060-things
+061-rocket
+062-ceiling
