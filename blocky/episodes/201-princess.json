@@ -1,0 +1,132 @@
+{
+ "title": "The PRINCESS Doesn't Want To Be SAVED... #shorts",
+ "mood": "blocky",
+ "description": "A knight came to save the princess.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "A knight came to save the princess.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A knight came to SAVE the princess.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "horse",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He crossed the lava.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "He crossed the LAVA.",
+   "sfx": [
+    [
+     "boom",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He climbed the tower.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "He climbed the TOWER.",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I'm here to save you!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I'm here to SAVE you!",
+   "pitch": -2.0
+  },
+  {
+   "t": "Shh. We're in the middle of a game.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "SHH. We're in the middle of a game.",
+   "pitch": 4.0,
+   "mus": "stop"
+  },
+  {
+   "t": "She was playing cards with the dragon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She was playing cards with the DRAGON.",
+   "mus": "play"
+  },
+  {
+   "t": "The dragon was cheating.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The dragon was CHEATING.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "You're the fourth knight today, she said.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "You're the FOURTH knight today, she said.",
+   "pitch": 4.0,
+   "mus": "fun"
+  },
+  {
+   "t": "The other three were in the kitchen.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The other THREE were in the kitchen.",
+   "sfx": [
+    [
+     "fry",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Who locked you in here?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Who locked you in HERE?",
+   "pitch": -2.0
+  },
+  {
+   "t": "Nobody. The rent is cheap.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Nobody. The rent is CHEAP.",
+   "pitch": 4.0
+  },
+  {
+   "t": "The knight thought about his cold castle.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The knight thought about his COLD castle.",
+   "mus": "sad"
+  },
+  {
+   "t": "Can I play too?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Can I play TOO?",
+   "pitch": -2.0,
+   "mus": "party"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "title": "The SLOWEST CASHIER In The World... #shorts",
+ "mood": "blocky",
+ "description": "This store has ten robots and one human.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This store has ten fast robots.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This store has ten fast ROBOTS.",
+   "mus": "party",
+   "sfx": [
+    [
+     "beep",
+     0.4
+    ],
+    [
+     "beep",
+     0.6
+    ],
+    [
+     "beep",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And one slow human.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And one slow HUMAN.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "beep",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Robots take four seconds.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Robots take four SECONDS.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "beep",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Rosa takes an hour.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rosa takes an HOUR.",
+   "mus": "play",
+   "sfx": [
+    [
+     "clock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "She asks about your cat.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "She asks about your CAT.",
+   "sfx": [
+    [
+     "meow",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "She knows your birthday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She knows your BIRTHDAY.",
+   "sfx": [
+    [
+     "shimmer",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The boss was angry. Too slow!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The boss was ANGRY. Too slow!",
+   "pitch": -3.0,
+   "mus": "tense"
+  },
+  {
+   "t": "Today is her last day.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Today is her last DAY.",
+   "mus": "sad"
+  },
+  {
+   "t": "But the robots had no line.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But the robots had no LINE.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Rosa's line went out the door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Rosa's line went out the DOOR.",
+   "mus": "magic"
+  },
+  {
+   "t": "Around the corner. To the next town.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Around the CORNER. To the next town."
+  },
+  {
+   "t": "At the end stood ten robots.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "At the end stood ten ROBOTS.",
+   "mus": "stop"
+  },
+  {
+   "t": "How is your day, Rosa?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "How is your DAY, Rosa?",
+   "pitch": 2.0,
+   "mus": "warm",
+   "sfx": [
+    [
+     "beep",
+     0.95
+    ]
+   ]
+  }
+ ]
+}

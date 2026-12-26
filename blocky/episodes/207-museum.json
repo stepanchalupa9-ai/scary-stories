@@ -1,0 +1,117 @@
+{
+ "title": "The Museum Of BORING Things... #shorts",
+ "mood": "blocky",
+ "description": "This is the museum of ordinary things.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This is the museum of boring things.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This is the museum of BORING things.",
+   "mus": "play"
+  },
+  {
+   "t": "One spoon. One sock. One bus ticket.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One SPOON. One sock. One bus ticket."
+  },
+  {
+   "t": "Nobody ever came.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody ever CAME.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "crickets",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then an old lady stopped at the ticket.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then an old lady stopped at the TICKET.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Number nine bus, she said.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Number NINE bus, she said.",
+   "pitch": 4.0
+  },
+  {
+   "t": "That's where I met him.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "That's where I MET him.",
+   "pitch": 4.0,
+   "mus": "song"
+  },
+  {
+   "t": "A man stood by the spoon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A man stood by the SPOON.",
+   "mus": "sad"
+  },
+  {
+   "t": "My mom had one like that.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "My MOM had one like that.",
+   "pitch": -3.0
+  },
+  {
+   "t": "Soon there was a line outside.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Soon there was a LINE outside.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bell",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Everybody brought one thing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody brought one THING."
+  },
+  {
+   "t": "A key. A button. A blue balloon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A KEY. A button. A blue balloon.",
+   "mus": "magic"
+  },
+  {
+   "t": "There are no boring things.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "There are no boring THINGS.",
+   "mus": "warm"
+  },
+  {
+   "t": "Please touch everything.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Please TOUCH everything."
+  }
+ ]
+}

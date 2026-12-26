@@ -1,0 +1,163 @@
+{
+ "title": "This ICE CREAM Truck Comes Every 100 YEARS... #shorts",
+ "mood": "blocky",
+ "description": "This ice cream truck comes once every hundred years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This truck comes once every hundred years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This truck comes once every HUNDRED years.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "bell",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "My great-grandma missed it.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "My great-grandma MISSED it.",
+   "mus": "sad"
+  },
+  {
+   "t": "By one minute.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "By one MINUTE.",
+   "sfx": [
+    [
+     "clock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So our family has waited ever since.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So our family has WAITED ever since.",
+   "mus": "play"
+  },
+  {
+   "t": "Grandma trained for it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Grandma TRAINED for it.",
+   "sfx": [
+    [
+     "whistlea",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Dad built an alarm.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad built an ALARM.",
+   "sfx": [
+    [
+     "alarmclock",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And today, the bell rang.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And today, the bell RANG.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "churchbell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Run!",
+   "shot": "-",
+   "gap": 0.2,
+   "cap": "RUN!",
+   "sfx": [
+    [
+     "run",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The whole town ran in pajamas.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The whole town ran in PAJAMAS.",
+   "sfx": [
+    [
+     "scramble",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "I was first. The window opened.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I was FIRST. The window opened.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "slide",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "One vanilla, please.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One VANILLA, please.",
+   "mus": "stop",
+   "pitch": 3.0
+  },
+  {
+   "t": "I tasted a hundred years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I tasted a hundred YEARS.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "slurp",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "It's a little too cold.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "It's a little too COLD.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "shutter",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

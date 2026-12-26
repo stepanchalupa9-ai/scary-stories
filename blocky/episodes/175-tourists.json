@@ -1,0 +1,141 @@
+{
+ "title": "ALIENS Landed In Our GARDEN... #shorts",
+ "mood": "blocky",
+ "description": "Aliens landed in our garden.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Aliens landed in our garden.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Aliens landed in our GARDEN.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "boomreal",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The army came.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "The ARMY came.",
+   "sfx": [
+    [
+     "heli",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The president came.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "The PRESIDENT came.",
+   "sfx": [
+    [
+     "camera",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The door opened.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The door OPENED.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "slide",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And out came a map.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And out came a MAP.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "page",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Excuse me. Where is the beach?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Excuse me. Where is the BEACH?",
+   "pitch": 5.0,
+   "mus": "island"
+  },
+  {
+   "t": "They were on vacation.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They were on VACATION.",
+   "mus": "fun"
+  },
+  {
+   "t": "Dad has been lost before. He understood.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad has been LOST before. He understood.",
+   "mus": "play"
+  },
+  {
+   "t": "Left at the moon, he said.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Left at the MOON, he said.",
+   "pitch": -3.0
+  },
+  {
+   "t": "They argued the whole way back.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They ARGUED the whole way back.",
+   "sfx": [
+    [
+     "babytalk",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I told you left!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I TOLD you left!",
+   "pitch": 5.0
+  },
+  {
+   "t": "Next summer, we got a postcard.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Next summer, we got a POSTCARD.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "shimmer",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "title": "A THIEF Broke Into GRANDMA'S House... #shorts",
+ "mood": "blocky",
+ "description": "A thief broke into grandma's house.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "A thief broke into grandma's house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A thief broke into GRANDMA'S house.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "glass",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He took one step.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He took one STEP.",
+   "sfx": [
+    [
+     "creak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Oh! You must be hungry.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Oh! You must be HUNGRY.",
+   "pitch": 4.0,
+   "mus": "stop"
+  },
+  {
+   "t": "No, I am a thief.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "No, I am a THIEF.",
+   "pitch": -3.0,
+   "mus": "play"
+  },
+  {
+   "t": "A thin one. Sit down.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "A THIN one. SIT down.",
+   "pitch": 4.0
+  },
+  {
+   "t": "She gave him soup. She gave him pie.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She gave him SOUP. She gave him pie.",
+   "sfx": [
+    [
+     "plate",
+     0.3
+    ],
+    [
+     "plate",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "She fixed the hole in his mask.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She fixed the HOLE in his mask.",
+   "sfx": [
+    [
+     "snip",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then she showed him nine hundred photos.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then she showed him nine HUNDRED photos.",
+   "mus": "dance"
+  },
+  {
+   "t": "He tried to leave. Three times.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He tried to LEAVE. Three times.",
+   "sfx": [
+    [
+     "run",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "At sunrise, he escaped.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "At sunrise, he ESCAPED.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "slam",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "With slippers. And a jar of jam.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "With SLIPPERS. And a jar of jam.",
+   "mus": "fun"
+  },
+  {
+   "t": "On Sunday, somebody knocked.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "On Sunday, somebody KNOCKED.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "knock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He brought back the jar.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "He brought back the JAR.",
+   "mus": "warm"
+  }
+ ]
+}

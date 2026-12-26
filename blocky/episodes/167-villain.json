@@ -1,0 +1,152 @@
+{
+ "title": "My DAD Is A SUPERVILLAIN... #shorts",
+ "mood": "blocky",
+ "description": "My dad is a supervillain.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My dad is a supervillain.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My dad is a SUPERVILLAIN.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "thunder",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "He robs banks.",
+   "shot": "-",
+   "gap": 0.2,
+   "cap": "He robs BANKS.",
+   "sfx": [
+    [
+     "alarm",
+     0.4,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He froze the mayor. Twice.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He FROZE the mayor. Twice.",
+   "sfx": [
+    [
+     "ice",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "But he's always home at six.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But he's always home at SIX.",
+   "mus": "play",
+   "sfx": [
+    [
+     "clock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Because dinner is the law.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Because dinner is the LAW.",
+   "sfx": [
+    [
+     "bell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "One night, the hero kicked down our door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One night, the HERO kicked down our door.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "breach",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "Give up! It's over!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Give UP! It's over!",
+   "pitch": 2.0
+  },
+  {
+   "t": "Dad looked up. Wipe your shoes.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Dad looked up. Wipe your SHOES.",
+   "mus": "stop",
+   "pitch": -3.0
+  },
+  {
+   "t": "The hero smelled the soup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The hero smelled the SOUP.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "growl",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "You know, nobody cooks for heroes.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "You know, nobody COOKS for heroes.",
+   "mus": "sad"
+  },
+  {
+   "t": "Now he eats with us every Tuesday.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now he eats with us every TUESDAY.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "clink",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On Wednesday, they fight.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "On Wednesday, they FIGHT.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "boom",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

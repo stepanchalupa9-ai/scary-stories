@@ -1,0 +1,115 @@
+{
+ "title": "My Grandpa FORGETS Me Every DAY... #shorts",
+ "mood": "blocky",
+ "description": "My grandpa forgets me every day.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My grandpa forgets me every day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My grandpa FORGETS me every day.",
+   "mus": "sad"
+  },
+  {
+   "t": "Every morning, he asks, who are you?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Every morning, he asks, who are YOU?"
+  },
+  {
+   "t": "So every morning, I'm somebody new.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So every morning, I'm somebody NEW.",
+   "mus": "play",
+   "sfx": [
+    [
+     "tada",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Monday, I'm a pirate.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "Monday, I'm a PIRATE.",
+   "mus": "march"
+  },
+  {
+   "t": "Tuesday, I'm the king.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "Tuesday, I'm the KING.",
+   "sfx": [
+    [
+     "fanfare",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Wednesday, I'm a very small doctor.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Wednesday, I'm a very SMALL doctor.",
+   "mus": "fun"
+  },
+  {
+   "t": "He laughs every time.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He laughs every TIME.",
+   "sfx": [
+    [
+     "laugh",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "One day, I was too sad to play.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "One day, I was too SAD to play.",
+   "mus": "sad"
+  },
+  {
+   "t": "I just sat down.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I just sat DOWN."
+  },
+  {
+   "t": "I don't know you, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I don't KNOW you, he said.",
+   "pitch": -3.0
+  },
+  {
+   "t": "But I think you're my favorite.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "But I think you're my FAVORITE.",
+   "pitch": -3.0,
+   "mus": "warm"
+  },
+  {
+   "t": "Tomorrow, we'll meet again.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Tomorrow, we'll MEET again."
+  }
+ ]
+}

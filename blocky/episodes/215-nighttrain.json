@@ -1,0 +1,151 @@
+{
+ "title": "The TRAIN That Only Comes At 3 AM... #shorts",
+ "mood": "blocky",
+ "description": "A train stops at our house at three in the morning.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "At 3 AM, a train stops at our house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At 3 AM, a TRAIN stops at our house.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "trainhorn",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "There are no rails.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "There are no RAILS.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Tickets, please.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Tickets, PLEASE.",
+   "pitch": -3.0,
+   "sfx": [
+    [
+     "bell",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I had only a teddy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I had only a TEDDY."
+  },
+  {
+   "t": "He punched the ear.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He PUNCHED the ear.",
+   "sfx": [
+    [
+     "snip",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It goes to everything you miss.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It goes to everything you MISS.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "train",
+     0.6,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "First stop. My old tree house.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "First stop. My old TREE house.",
+   "mus": "magic"
+  },
+  {
+   "t": "Second stop. Summer.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Second stop. SUMMER.",
+   "mus": "island",
+   "sfx": [
+    [
+     "gull",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Last stop. Grandpa.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Last stop. GRANDPA.",
+   "mus": "stop"
+  },
+  {
+   "t": "He had the chess board ready.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He had the chess board READY.",
+   "mus": "warm"
+  },
+  {
+   "t": "You're late, he said.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "You're LATE, he said.",
+   "pitch": -4.0
+  },
+  {
+   "t": "In the morning, it was only a dream.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "In the morning, it was only a DREAM.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "bird",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But teddy has a hole in his ear.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "But teddy has a hole in his EAR.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

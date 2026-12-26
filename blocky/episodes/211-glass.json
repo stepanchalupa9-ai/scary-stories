@@ -1,0 +1,152 @@
+{
+ "title": "In This Town, Everything Is GLASS... #shorts",
+ "mood": "blocky",
+ "description": "In this town, everything is glass.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, everything is glass.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, everything is GLASS.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "chime",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "So nobody runs.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So nobody RUNS.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Nobody jumps.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Nobody JUMPS."
+  },
+  {
+   "t": "Nobody laughs out loud.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody LAUGHS out loud.",
+   "sfx": [
+    [
+     "clink",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then Max moved in with his drum.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then Max moved in with his DRUM.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "drumroll",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Crack.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "CRACK.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "glass",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Everybody was angry.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody was ANGRY.",
+   "mus": "tense"
+  },
+  {
+   "t": "Max stopped. He put it away.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Max stopped. He put it AWAY.",
+   "mus": "sad"
+  },
+  {
+   "t": "But the sun came through the crack.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But the sun came through the CRACK.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And made a rainbow.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And made a RAINBOW."
+  },
+  {
+   "t": "Somebody laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody LAUGHED.",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.5,
+     0.6
+    ],
+    [
+     "glass",
+     0.95,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So we danced.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we DANCED.",
+   "mus": "party",
+   "sfx": [
+    [
+     "glass",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now it's the brightest town in the world.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Now it's the brightest TOWN in the world.",
+   "mus": "warm"
+  }
+ ]
+}

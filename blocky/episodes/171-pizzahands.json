@@ -1,0 +1,149 @@
+{
+ "title": "Everything I TOUCH Turns To PIZZA... #shorts",
+ "mood": "blocky",
+ "description": "Everything I touch turns to pizza.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Everything I touch turns to pizza.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everything I touch turns to PIZZA.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "magicwand",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "My homework.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "My HOMEWORK.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "poof",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My chair.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "My CHAIR.",
+   "sfx": [
+    [
+     "poof",
+     0.5
+    ],
+    [
+     "plop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The whole school loved me.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The whole SCHOOL loved me.",
+   "sfx": [
+    [
+     "cheer",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then I petted our dog.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I petted our DOG.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "poof",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He's fine. He's a pepperoni now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He's fine. He's a PEPPERONI now.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bark",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "But nobody wanted to shake my hand.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But nobody wanted to shake my HAND.",
+   "mus": "sad"
+  },
+  {
+   "t": "Nobody came close.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody came CLOSE."
+  },
+  {
+   "t": "At night, I ate my pillow.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "At night, I ate my PILLOW.",
+   "sfx": [
+    [
+     "crunch",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then Mom came in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then MOM came in.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "creak",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "She had her oven gloves on.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She had her OVEN gloves on."
+  },
+  {
+   "t": "And she hugged me anyway.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And she HUGGED me anyway.",
+   "mus": "warm"
+  }
+ ]
+}

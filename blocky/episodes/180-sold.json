@@ -1,0 +1,139 @@
+{
+ "title": "My SISTER Sold Me For FIVE COINS... #shorts",
+ "mood": "blocky",
+ "description": "My sister sold me for five coins.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My sister sold me for five coins.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My sister SOLD me for five coins.",
+   "mus": "play",
+   "sfx": [
+    [
+     "coins",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "To the neighbors.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "To the NEIGHBORS."
+  },
+  {
+   "t": "They have a pool.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "They have a POOL.",
+   "mus": "party",
+   "sfx": [
+    [
+     "splash",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "They have two dogs and no bedtime.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They have TWO dogs and no bedtime.",
+   "sfx": [
+    [
+     "bark",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Best day ever.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Best day EVER."
+  },
+  {
+   "t": "Meanwhile, my sister bought candy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Meanwhile, my sister bought CANDY.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "crunch",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "She had the whole sofa.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She had the WHOLE sofa."
+  },
+  {
+   "t": "She had the whole room.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She had the whole ROOM.",
+   "mus": "sad"
+  },
+  {
+   "t": "At night, nobody kicked the wall.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "At night, nobody KICKED the wall.",
+   "mus": "stop"
+  },
+  {
+   "t": "So she broke her piggy bank.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So she broke her PIGGY bank.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "glass",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I want him back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I want him BACK.",
+   "pitch": 4.0
+  },
+  {
+   "t": "That's six coins now.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "That's SIX coins now.",
+   "mus": "sneaky",
+   "pitch": -3.0
+  },
+  {
+   "t": "And she paid it.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And she PAID it.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "coins",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

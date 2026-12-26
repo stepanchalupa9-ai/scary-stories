@@ -1,0 +1,156 @@
+{
+ "title": "On FRIDAY, Everybody SWAPS JOBS... #shorts",
+ "mood": "blocky",
+ "description": "On Fridays, everybody swaps jobs.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "On Fridays, everybody swaps jobs.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On Fridays, everybody SWAPS jobs.",
+   "mus": "play",
+   "sfx": [
+    [
+     "whistlea",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The baker drives the bus.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "The BAKER drives the bus.",
+   "sfx": [
+    [
+     "hornreal",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The cop bakes the bread.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The COP bakes the bread.",
+   "sfx": [
+    [
+     "boom",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The dog is the doctor.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The DOG is the doctor.",
+   "sfx": [
+    [
+     "bark",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "My teacher got my seat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My teacher got my SEAT.",
+   "mus": "fun"
+  },
+  {
+   "t": "And I got the class.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I got the CLASS.",
+   "mus": "march",
+   "sfx": [
+    [
+     "tada",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then Dad picked a card.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then Dad picked a CARD.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "It said, Mom.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It said, MOM.",
+   "mus": "stop",
+   "hit": 1
+  },
+  {
+   "t": "He cooked. He cleaned. He drove.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He COOKED. He CLEANED. He DROVE.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "fry",
+     0.2
+    ],
+    [
+     "vacuum",
+     0.5,
+     0.5
+    ],
+    [
+     "skid",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "At nine, he fell on the floor.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "At nine, he fell on the FLOOR.",
+   "sfx": [
+    [
+     "thud",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "You do this on Fridays?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "You do this on FRIDAYS?",
+   "pitch": -3.0,
+   "mus": "sad"
+  },
+  {
+   "t": "Mom smiled. Every day.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Mom smiled. EVERY day.",
+   "mus": "warm"
+  },
+  {
+   "t": "On Saturday, he didn't swap back.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "On Saturday, he didn't SWAP back."
+  }
+ ]
+}

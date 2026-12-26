@@ -1,0 +1,161 @@
+{
+ "title": "The POPCORN Machine Won't STOP... #shorts",
+ "mood": "blocky",
+ "description": "The popcorn machine won't stop.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The popcorn machine won't stop.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The popcorn machine won't STOP.",
+   "mus": "tense"
+  },
+  {
+   "t": "I only pressed it once.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I only pressed it ONCE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "beep",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "First, it filled the kitchen.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "First, it filled the KITCHEN.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the street.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "Then the STREET.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "rumble",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the school. School is closed!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the SCHOOL. School is closed!",
+   "mus": "party",
+   "sfx": [
+    [
+     "kidscheer",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "People went to work by sled.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "People went to work by SLED.",
+   "sfx": [
+    [
+     "slide",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The firemen brought water. Bad idea.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The firemen brought WATER. Bad idea.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "splash",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The firemen brought butter. Good idea.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The firemen brought BUTTER. Good idea.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "plop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But how do we stop it?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "But how do we STOP it?",
+   "mus": "stop"
+  },
+  {
+   "t": "Then Grandpa looked behind it.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then Grandpa looked BEHIND it.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "And pulled the plug.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And pulled the PLUG.",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ],
+    [
+     "powerdown",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "The town looked at us, very quietly.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The town looked at us, very QUIETLY.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "crickets",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So we showed a movie.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "So we showed a MOVIE.",
+   "mus": "warm"
+  }
+ ]
+}

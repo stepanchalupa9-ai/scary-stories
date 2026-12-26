@@ -1,0 +1,140 @@
+{
+ "title": "He Found A MUTE Button... #shorts",
+ "mood": "blocky",
+ "description": "Leo found a mute button for real life.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Leo found a mute button.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Leo found a MUTE button.",
+   "mus": "play",
+   "sfx": [
+    [
+     "click",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He muted the dog.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "He muted the DOG.",
+   "sfx": [
+    [
+     "bark",
+     0.2
+    ],
+    [
+     "click",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He muted his little sister.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He muted his little SISTER.",
+   "sfx": [
+    [
+     "click",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He muted the teacher.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He muted the TEACHER.",
+   "sfx": [
+    [
+     "click",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He muted the whole world.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "He muted the whole WORLD.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "click",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Finally. Quiet.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Finally. QUIET."
+  },
+  {
+   "t": "He didn't hear the birds.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He didn't hear the BIRDS.",
+   "mus": "sad"
+  },
+  {
+   "t": "He didn't hear the ice cream truck.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He didn't hear the ice cream TRUCK."
+  },
+  {
+   "t": "And he didn't hear the joke.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And he didn't hear the JOKE."
+  },
+  {
+   "t": "Then he couldn't find the button.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then he couldn't find the BUTTON.",
+   "mus": "tense"
+  },
+  {
+   "t": "His sister had it. She pressed.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "His sister had it. She PRESSED.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "click",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I love you! I love you! I love you!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I love YOU! I love you! I love you!",
+   "pitch": 5.0,
+   "mus": "warm"
+  },
+  {
+   "t": "She'd been saying it all day.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "She'd been saying it all DAY."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "title": "NEVER COMPLAIN In This Town... #shorts",
+ "mood": "blocky",
+ "description": "Never complain in this town.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never complain in this town.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "NEVER complain in this town.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "thunder",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Or it gets worse.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Or it gets WORSE."
+  },
+  {
+   "t": "My soup is too cold!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My soup is too COLD!",
+   "pitch": 3.0,
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "ice",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "My bag is so heavy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My bag is so HEAVY.",
+   "sfx": [
+    [
+     "thud",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Our bus is always late.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our bus is always LATE.",
+   "mus": "fun"
+  },
+  {
+   "t": "It is still not here.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It is still not HERE.",
+   "sfx": [
+    [
+     "crickets",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So nobody said a word.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So nobody said a WORD.",
+   "mus": "stop"
+  },
+  {
+   "t": "Then a new boy moved in.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a new boy moved IN.",
+   "mus": "play"
+  },
+  {
+   "t": "What a nice street, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "What a NICE street, he said.",
+   "pitch": 3.0,
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And a tree bloomed.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "And a TREE bloomed.",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nice shoes! Nice hat! Nice dog!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Nice SHOES! Nice hat! Nice dog!",
+   "pitch": 3.0,
+   "mus": "party",
+   "sfx": [
+    [
+     "bark",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It works the other way, too.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It works the OTHER way, too.",
+   "mus": "warm"
+  },
+  {
+   "t": "And the bus came.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And the BUS came.",
+   "sfx": [
+    [
+     "bus",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

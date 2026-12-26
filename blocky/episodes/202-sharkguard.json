@@ -1,0 +1,146 @@
+{
+ "title": "Our New LIFEGUARD Is A SHARK... #shorts",
+ "mood": "blocky",
+ "description": "Our new lifeguard is a shark.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our new lifeguard is a shark.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our new lifeguard is a SHARK.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "splash",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "On day one, everybody left.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "On day one, EVERYBODY left.",
+   "sfx": [
+    [
+     "scream",
+     0.3,
+     0.4
+    ],
+    [
+     "run",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He sat there alone. With his whistle.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He sat there ALONE. With his whistle.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "whistleb",
+     0.8,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "No running by the pool, he told a chair.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "No running by the POOL, he told a chair.",
+   "pitch": -4.0
+  },
+  {
+   "t": "Then a big wave took a little boy.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a big WAVE took a little boy.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "waves",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The strong men looked at the water.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The strong men LOOKED at the water."
+  },
+  {
+   "t": "The shark didn't look.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The shark didn't LOOK.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "splash",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He was back in four seconds.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was back in four SECONDS.",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The whole beach was silent.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The whole beach was SILENT.",
+   "mus": "stop"
+  },
+  {
+   "t": "Did you eat him? asked the mom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Did you EAT him? asked the mom.",
+   "pitch": 4.0
+  },
+  {
+   "t": "I'm a vegetarian.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I'm a VEGETARIAN.",
+   "pitch": -4.0,
+   "mus": "fun"
+  },
+  {
+   "t": "The next day, there was a line.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The next day, there was a LINE.",
+   "mus": "island"
+  },
+  {
+   "t": "For shark rides.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "For SHARK rides.",
+   "mus": "party"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "This Man PAINTS The SKY... #shorts",
+ "mood": "blocky",
+ "description": "Somebody has to paint the sky.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Somebody has to paint the sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Somebody has to PAINT the sky.",
+   "mus": "magic"
+  },
+  {
+   "t": "Blue at seven. Orange at eight.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Blue at SEVEN. Orange at eight."
+  },
+  {
+   "t": "Black takes the longest.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Black takes the LONGEST.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "Old Sam did it for sixty years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Old Sam did it for sixty YEARS.",
+   "mus": "warm"
+  },
+  {
+   "t": "One day, he fell off the ladder.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One day, he fell off the LADDER.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "faller",
+     0.6,
+     0.6
+    ],
+    [
+     "thud",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "The next morning, there was no sky.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The next morning, there was NO sky.",
+   "mus": "stop"
+  },
+  {
+   "t": "Just white.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Just WHITE."
+  },
+  {
+   "t": "So his granddaughter took the brush.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So his granddaughter took the BRUSH.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "But she had only pink.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But she had only PINK.",
+   "mus": "play",
+   "sfx": [
+    [
+     "plop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "She painted cats. She painted a whale.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "She painted CATS. She painted a whale.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "meow",
+     0.4
+    ],
+    [
+     "whalesong",
+     0.8,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "She spelled her name wrong.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "She spelled her NAME wrong."
+  },
+  {
+   "t": "Sam looked out of his window.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Sam looked out of his WINDOW.",
+   "mus": "warm"
+  },
+  {
+   "t": "Best sky in sixty years.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Best sky in sixty YEARS.",
+   "pitch": -3.0
+  }
+ ]
+}

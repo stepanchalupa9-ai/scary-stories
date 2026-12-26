@@ -1,0 +1,131 @@
+{
+ "title": "One WORD Stopped A WAR... #shorts",
+ "mood": "blocky",
+ "description": "Two kings had a war for a hundred years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Two kings had a war for a hundred years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Two kings had a war for a hundred YEARS.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "metal",
+     0.05
+    ]
+   ]
+  },
+  {
+   "t": "Red side. Blue side.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Red SIDE. Blue side."
+  },
+  {
+   "t": "Today was the biggest battle ever.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Today was the BIGGEST battle ever.",
+   "mus": "march",
+   "sfx": [
+    [
+     "horse",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then a little girl walked in the middle.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then a little girl walked in the MIDDLE.",
+   "mus": "stop"
+  },
+  {
+   "t": "She asked, why?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "She asked, WHY?",
+   "pitch": 5.0
+  },
+  {
+   "t": "Because they are blue!",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Because they are BLUE!",
+   "pitch": -3.0,
+   "mus": "play"
+  },
+  {
+   "t": "Why?",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "WHY?",
+   "pitch": 5.0
+  },
+  {
+   "t": "Because they stole our thing!",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Because they STOLE our thing!",
+   "pitch": -4.0
+  },
+  {
+   "t": "What thing?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "What THING?",
+   "pitch": 5.0,
+   "mus": "stop"
+  },
+  {
+   "t": "The kings looked in the old book.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The kings looked in the old BOOK.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "page",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It was a sandwich.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It was a SANDWICH.",
+   "hit": 1
+  },
+  {
+   "t": "So she cut one in half.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So she cut one in HALF.",
+   "mus": "warm"
+  },
+  {
+   "t": "The war was over by lunch.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "The war was over by LUNCH.",
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

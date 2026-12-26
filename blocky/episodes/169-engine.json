@@ -1,0 +1,157 @@
+{
+ "title": "Grandpa's CAR Has No ENGINE... #shorts",
+ "mood": "blocky",
+ "description": "Grandpa's car has no engine.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Grandpa's car has no engine.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Grandpa's car has no ENGINE.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "creak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "But every Sunday, we go for a drive.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "But every Sunday, we go for a DRIVE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "carpass",
+     0.7,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He says, hold on tight!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He says, hold on TIGHT!",
+   "pitch": -3.0,
+   "sfx": [
+    [
+     "ratchet",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And the trees start moving.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And the trees start MOVING.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We drove past the mountains.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "We drove past the MOUNTAINS."
+  },
+  {
+   "t": "We drove past the sea. A gull stole my lunch.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We drove past the SEA. A gull stole my lunch.",
+   "sfx": [
+    [
+     "gull",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then I looked behind the car.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then I looked BEHIND the car.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "It was the whole street.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was the whole STREET.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "tada",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "They carried the trees.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They CARRIED the trees.",
+   "sfx": [
+    [
+     "run",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The baker was the mountain.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The baker was the MOUNTAIN.",
+   "sfx": [
+    [
+     "boing",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Grandpa can't see very well anymore.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Grandpa can't SEE very well anymore.",
+   "mus": "sad"
+  },
+  {
+   "t": "Where to next? He asked.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Where to NEXT? He asked.",
+   "mus": "warm"
+  },
+  {
+   "t": "And the whole street ran.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And the whole street RAN.",
+   "mus": "party",
+   "sfx": [
+    [
+     "run",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

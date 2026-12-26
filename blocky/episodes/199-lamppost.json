@@ -1,0 +1,147 @@
+{
+ "title": "A LAMP POST Follows Me HOME... #shorts",
+ "mood": "blocky",
+ "description": "A lamp post follows me home.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "A lamp post follows me home.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A lamp post follows me HOME.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "clunk",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "When I stop, it stops.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "When I STOP, it stops.",
+   "sfx": [
+    [
+     "clunk",
+     0.05
+    ]
+   ]
+  },
+  {
+   "t": "When I look, it whistles.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "When I look, it WHISTLES.",
+   "sfx": [
+    [
+     "whistlea",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I ran.",
+   "shot": "-",
+   "gap": 0.2,
+   "cap": "I RAN.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "run",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "It ran faster.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It ran FASTER.",
+   "sfx": [
+    [
+     "clunk",
+     0.3
+    ],
+    [
+     "clunk",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I screamed. What do you want?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "I screamed. WHAT do you want?",
+   "mus": "stop"
+  },
+  {
+   "t": "It turned its light on.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "It turned its light ON.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Right over a big hole.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Right over a big HOLE."
+  },
+  {
+   "t": "My street has no lights.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My street has no LIGHTS.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "Somebody had noticed.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Somebody had NOTICED."
+  },
+  {
+   "t": "Now it stands at my window.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now it stands at my WINDOW.",
+   "mus": "warm"
+  },
+  {
+   "t": "And I leave it a scarf.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And I leave it a SCARF."
+  },
+  {
+   "t": "Moths are invited.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Moths are INVITED.",
+   "sfx": [
+    [
+     "wings",
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

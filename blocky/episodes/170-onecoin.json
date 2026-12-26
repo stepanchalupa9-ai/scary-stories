@@ -1,0 +1,166 @@
+{
+ "title": "This PLANE TICKET Costs ONE COIN... #shorts",
+ "mood": "blocky",
+ "description": "This plane ticket costs one coin.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This plane ticket costs one coin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This plane ticket costs one COIN.",
+   "mus": "play",
+   "sfx": [
+    [
+     "coin",
+     0.75
+    ]
+   ]
+  },
+  {
+   "t": "So I flew to the island.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I flew to the ISLAND.",
+   "sfx": [
+    [
+     "plane",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "A seat costs one more coin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A seat costs one more COIN.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "coin",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The window is two.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The WINDOW is two.",
+   "sfx": [
+    [
+     "coins",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Breathing is three.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "BREATHING is three.",
+   "sfx": [
+    [
+     "gasp",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then the plane went very quiet.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the plane went very QUIET.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "powerdown",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Nobody had paid for the pilot.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody had paid for the PILOT.",
+   "hit": 1
+  },
+  {
+   "t": "He was waiting. With a little jar.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He was WAITING. With a little jar.",
+   "mus": "stop"
+  },
+  {
+   "t": "Everybody searched their pockets!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody searched their POCKETS!",
+   "mus": "tense",
+   "sfx": [
+    [
+     "run",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "One button. One sock. One tooth.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One BUTTON. One sock. One tooth.",
+   "sfx": [
+    [
+     "clink",
+     0.15
+    ],
+    [
+     "pop",
+     0.5
+    ],
+    [
+     "ding",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The old lady had one last coin.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The old lady had one last COIN.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "coin",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Landing is extra.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "LANDING is extra.",
+   "pitch": -3.0,
+   "mus": "fun",
+   "sfx": [
+    [
+     "wah",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

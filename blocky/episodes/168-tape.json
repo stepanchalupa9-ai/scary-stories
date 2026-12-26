@@ -1,0 +1,159 @@
+{
+ "title": "My Dad Fixes EVERYTHING With TAPE... #shorts",
+ "mood": "blocky",
+ "description": "My dad fixes everything with tape.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My dad fixes everything with tape.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My dad fixes everything with TAPE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "tape",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The chair. The window. The cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The CHAIR. The WINDOW. The CAT.",
+   "sfx": [
+    [
+     "tape",
+     0.15
+    ],
+    [
+     "tape",
+     0.45
+    ],
+    [
+     "meow",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Our car is only tape now.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our car is only TAPE now.",
+   "sfx": [
+    [
+     "hornreal",
+     0.7,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "It even drives.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It even DRIVES.",
+   "sfx": [
+    [
+     "engine",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "When it rains, he tapes the sky.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When it rains, he tapes the SKY.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "tape",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "One day, I broke my favorite cup.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, I broke my favorite CUP.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "glass",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Dad worked on it all night.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad worked on it all NIGHT.",
+   "sfx": [
+    [
+     "tape",
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then his new job was far away.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then his new job was FAR away.",
+   "mus": "sad"
+  },
+  {
+   "t": "I didn't want him to go.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I didn't want him to GO."
+  },
+  {
+   "t": "So I got the tape.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I got the TAPE.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "tape",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He missed his bus.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He missed his BUS.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "bus",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Some things you should tape together.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Some things you should tape TOGETHER.",
+   "mus": "warm"
+  }
+ ]
+}

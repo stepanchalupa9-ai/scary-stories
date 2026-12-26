@@ -1,0 +1,138 @@
+{
+ "title": "Our PARROT Tells Every SECRET... #shorts",
+ "mood": "blocky",
+ "description": "Our parrot tells every secret.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our parrot tells every secret.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our parrot tells every SECRET.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "parrot",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Dad ate the cake!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad ate the CAKE!",
+   "pitch": 7.0,
+   "mus": "fun",
+   "sfx": [
+    [
+     "parrot",
+     0.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Mom hates the lamp!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Mom hates the LAMP!",
+   "pitch": 7.0
+  },
+  {
+   "t": "Grandpa's teeth are in the fridge!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Grandpa's teeth are in the FRIDGE!",
+   "pitch": 7.0,
+   "sfx": [
+    [
+     "parrot",
+     0.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So we stopped talking.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So we stopped TALKING.",
+   "mus": "stop"
+  },
+  {
+   "t": "We wrote little notes.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We wrote little NOTES.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "write",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He can read.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He can READ.",
+   "hit": 1
+  },
+  {
+   "t": "Then one night, he was quiet.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then one night, he was QUIET.",
+   "mus": "sad"
+  },
+  {
+   "t": "He looked at me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He looked at ME."
+  },
+  {
+   "t": "He cries in his room.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He cries in his ROOM.",
+   "pitch": 6.0
+  },
+  {
+   "t": "Nobody had known.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Nobody had KNOWN."
+  },
+  {
+   "t": "Then the whole family came in.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then the whole family CAME in.",
+   "mus": "warm"
+  },
+  {
+   "t": "Good bird, said the bird.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Good BIRD, said the bird.",
+   "pitch": 7.0,
+   "sfx": [
+    [
+     "parrot",
+     0.9,
+     0.4
+    ]
+   ]
+  }
+ ]
+}

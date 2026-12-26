@@ -1,0 +1,154 @@
+{
+ "title": "This TREASURE MAP Leads To My HOUSE... #shorts",
+ "mood": "blocky",
+ "description": "We found an old treasure map.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "We found an old treasure map.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We found an old TREASURE map.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "paper",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "A hundred steps north.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "A hundred steps NORTH.",
+   "mus": "march",
+   "sfx": [
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Across the river.",
+   "shot": "-",
+   "gap": 0.25,
+   "cap": "Across the RIVER.",
+   "sfx": [
+    [
+     "splash",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Past the angry goose.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Past the ANGRY goose.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "quack",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Up the hill, and down the hill.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Up the hill, and DOWN the hill.",
+   "mus": "play",
+   "sfx": [
+    [
+     "slide",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And there it was. The red X.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And there it WAS. The red X.",
+   "mus": "magic"
+  },
+  {
+   "t": "On my own doormat.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "On my own DOORMAT.",
+   "mus": "stop",
+   "hit": 1
+  },
+  {
+   "t": "We dug anyway.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We DUG anyway.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "dig",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "We found a box. And a letter.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We found a box. And a LETTER.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "creak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "I looked everywhere for gold.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I looked everywhere for GOLD.",
+   "pitch": -4.0
+  },
+  {
+   "t": "Then I built this house.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then I built this HOUSE.",
+   "pitch": -4.0,
+   "mus": "warm"
+  },
+  {
+   "t": "Dinner! yelled Mom.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dinner! yelled MOM.",
+   "pitch": 4.0,
+   "sfx": [
+    [
+     "bell",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "We left the box open.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "We left the box OPEN."
+  }
+ ]
+}

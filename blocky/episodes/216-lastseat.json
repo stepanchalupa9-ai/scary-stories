@@ -1,0 +1,163 @@
+{
+ "title": "There's ONE EMPTY SEAT On This ROCKET... #shorts",
+ "mood": "blocky",
+ "description": "The last rocket has one empty seat.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "The last rocket has one empty seat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The last rocket has one empty SEAT.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "alarm",
+     0.6,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Everybody wanted it.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Everybody WANTED it.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "chatter",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I'm the richest!",
+   "shot": "-",
+   "gap": 0.2,
+   "cap": "I'm the RICHEST!",
+   "pitch": -2.0,
+   "sfx": [
+    [
+     "coins",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I'm the strongest!",
+   "shot": "-",
+   "gap": 0.2,
+   "cap": "I'm the STRONGEST!",
+   "pitch": -4.0,
+   "sfx": [
+    [
+     "thud",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "I'm a genius!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I'm a GENIUS!",
+   "pitch": 3.0
+  },
+  {
+   "t": "Ten minutes. Nine. Eight.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Ten minutes. NINE. Eight.",
+   "sfx": [
+    [
+     "countdown",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then a boy asked, who is staying here?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then a boy asked, who is staying HERE?",
+   "pitch": 4.0,
+   "mus": "stop"
+  },
+  {
+   "t": "Only old Ben. He waters the trees.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Only old BEN. He waters the trees.",
+   "mus": "sad"
+  },
+  {
+   "t": "So the boy stayed, too.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So the boy STAYED, too.",
+   "mus": "warm"
+  },
+  {
+   "t": "Then the genius. Then the strongest.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then the GENIUS. Then the strongest.",
+   "sfx": [
+    [
+     "step",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The rocket left empty.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The rocket left EMPTY.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "jet",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And we planted trees.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And we planted TREES.",
+   "mus": "play",
+   "sfx": [
+    [
+     "dig",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One day, the rocket came back.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One day, the rocket came BACK.",
+   "mus": "magic"
+  },
+  {
+   "t": "It wanted a seat.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "It wanted a SEAT.",
+   "mus": "warm"
+  }
+ ]
+}

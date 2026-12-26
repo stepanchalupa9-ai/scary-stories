@@ -1,0 +1,135 @@
+{
+ "title": "My LIFE Has BACKGROUND MUSIC... #shorts",
+ "mood": "blocky",
+ "description": "My life has background music.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My life has background music.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My life has BACKGROUND music.",
+   "mus": "play",
+   "sfx": [
+    [
+     "notes",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "When I win, there are trumpets.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "When I WIN, there are trumpets.",
+   "mus": "march",
+   "sfx": [
+    [
+     "fanfare",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "When I fall, there's this.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "When I FALL, there's this.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "slip",
+     0.5
+    ],
+    [
+     "tubabad",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "I can never play hide and seek.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I can never play hide and SEEK.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "At night, it's a problem.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At night, it's a PROBLEM.",
+   "mus": "lullaby",
+   "sfx": [
+    [
+     "cymbal",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "One day, a new girl sat next to me.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "One day, a new girl sat next to ME.",
+   "mus": "play"
+  },
+  {
+   "t": "And the music got romantic.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "And the music got ROMANTIC.",
+   "mus": "song"
+  },
+  {
+   "t": "Everybody heard it.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "EVERYBODY heard it.",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.6,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I wanted to disappear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I wanted to DISAPPEAR.",
+   "mus": "stop"
+  },
+  {
+   "t": "But then I heard a second tune.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "But then I heard a SECOND tune.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "It came from her.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It came from HER.",
+   "mus": "magic"
+  },
+  {
+   "t": "And they fit together.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And they fit TOGETHER.",
+   "mus": "dance"
+  }
+ ]
+}

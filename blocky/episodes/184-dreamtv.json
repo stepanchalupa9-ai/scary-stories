@@ -1,0 +1,130 @@
+{
+ "title": "In This Town, Your DREAMS Are On TV... #shorts",
+ "mood": "blocky",
+ "description": "In this town, your dreams are on TV.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, your dreams are on TV.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, your DREAMS are on TV.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "static",
+     0.6,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Every night. Every channel.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Every NIGHT. Every channel."
+  },
+  {
+   "t": "The mayor dances with a banana.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The mayor DANCES with a banana.",
+   "mus": "dance"
+  },
+  {
+   "t": "The cop is a ballerina.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The cop is a BALLERINA.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So I tried to stay awake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So I tried to stay AWAKE.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "clock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Because I dream about Emma.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Because I dream about EMMA.",
+   "mus": "song"
+  },
+  {
+   "t": "I drank nine cups of cocoa.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I drank NINE cups of cocoa.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "slurp",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I fell asleep on the tenth.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I fell asleep on the TENTH.",
+   "sfx": [
+    [
+     "snore",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The whole town watched.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The whole town WATCHED.",
+   "mus": "stop"
+  },
+  {
+   "t": "It was only us. On a swing.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was only US. On a swing.",
+   "mus": "lullaby"
+  },
+  {
+   "t": "In the morning, I hid under my bag.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In the morning, I hid under my BAG.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Emma said, same channel tonight?",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "Emma said, SAME channel tonight?",
+   "pitch": 4.0,
+   "mus": "warm"
+  }
+ ]
+}

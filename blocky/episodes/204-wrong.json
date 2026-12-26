@@ -1,0 +1,148 @@
+{
+ "title": "This Man Has NEVER Been WRONG... #shorts",
+ "mood": "blocky",
+ "description": "This man has never been wrong.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This man has never been wrong.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This man has never been WRONG.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "ding",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He said it would rain. It rained.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "He said it would RAIN. It rained.",
+   "sfx": [
+    [
+     "rain",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He said the red horse would win.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He said the red horse would WIN.",
+   "sfx": [
+    [
+     "horse",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Everybody asked him everything.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody asked him EVERYTHING.",
+   "mus": "play",
+   "sfx": [
+    [
+     "chatter",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "But nobody asked how he was.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "But nobody asked how he WAS.",
+   "mus": "sad"
+  },
+  {
+   "t": "Being right is lonely.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Being right is LONELY."
+  },
+  {
+   "t": "One day, a girl sat down.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One day, a girl sat DOWN.",
+   "mus": "play"
+  },
+  {
+   "t": "I bet you can't make a friend.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I bet you can't make a FRIEND.",
+   "pitch": 5.0
+  },
+  {
+   "t": "You're right, he said. I can't.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "You're right, he said. I CAN'T.",
+   "pitch": -3.0,
+   "mus": "stop"
+  },
+  {
+   "t": "She gave him half her cookie.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "She gave him half her COOKIE.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "snap",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He thought about it for a long time.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He thought about it for a long TIME.",
+   "sfx": [
+    [
+     "clock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I was wrong.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "I was WRONG.",
+   "pitch": -3.0,
+   "mus": "warm"
+  },
+  {
+   "t": "And he laughed all the way home.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "And he LAUGHED all the way home.",
+   "sfx": [
+    [
+     "laugh",
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

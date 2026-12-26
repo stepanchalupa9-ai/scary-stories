@@ -1,0 +1,154 @@
+{
+ "title": "This DOOR Was Locked For 1000 YEARS... #shorts",
+ "mood": "blocky",
+ "description": "This door was locked for a thousand years.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "This door was locked for a thousand years.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "This door was locked for a thousand YEARS.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "lock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "The strongest man pushed.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "The strongest man PUSHED.",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "The army brought a cannon.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The army brought a CANNON.",
+   "sfx": [
+    [
+     "boomreal",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Nothing. Not even a scratch.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nothing. Not even a SCRATCH.",
+   "mus": "stop"
+  },
+  {
+   "t": "The smartest man tried nine million words.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The smartest man tried nine million WORDS.",
+   "mus": "play",
+   "sfx": [
+    [
+     "typing",
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Open! Unlock! Banana!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "OPEN! UNLOCK! BANANA!",
+   "mus": "fun"
+  },
+  {
+   "t": "Then a small boy came with his ball.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a small boy came with his BALL.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "bounceball",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "It rolled against the door.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It ROLLED against the door.",
+   "sfx": [
+    [
+     "knock",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Can I come in, please?",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Can I come in, PLEASE?",
+   "pitch": 4.0,
+   "mus": "stop"
+  },
+  {
+   "t": "And it opened.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And it OPENED.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "creak",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Inside, there was only one line.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Inside, there was only ONE line."
+  },
+  {
+   "t": "Finally.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "FINALLY.",
+   "mus": "stop",
+   "pitch": -5.0
+  },
+  {
+   "t": "Thank you, he said. And the next door opened.",
+   "shot": "-",
+   "gap": 0.9,
+   "cap": "THANK you, he said. And the next door opened.",
+   "pitch": 0.0,
+   "mus": "warm",
+   "sfx": [
+    [
+     "chime",
+     0.9
+    ]
+   ]
+  }
+ ]
+}
