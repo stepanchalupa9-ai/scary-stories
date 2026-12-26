@@ -82,24 +82,24 @@
 | 2027-01-16 | 10:00 | Roblox-style | Every Night, Our HOUSES Walk... | The houses walk at night / they carry the one with the bad leg to the sea | - | new voice ready, posts automatically (078-houses) |
 | 2027-01-16 | 13:00 | Roblox-style | Our New Teacher Is A GOLDFISH... | The new teacher is a goldfish / he forgets his birthday, so they sing it again and again | - | new voice ready, posts automatically (079-goldfish) |
 | 2027-01-16 | 17:00 | Roblox-style | In This World, SECRETS Are HEAVY... | Every secret is a stone / Mom had one about the vase too | - | new voice ready, posts automatically (080-secret) |
-| 2027-01-17 | 10:00 | Roblox-style | My Game Character Said NO... | The game character says no / the last boss makes them tea, score zero, best game ever | - | waiting for the new voice (081-jump) |
-| 2027-01-17 | 13:00 | Roblox-style | He RENTED A FRIEND For One Hour... | Rent a friend for an hour / the old man stays a friend for three years | - | waiting for the new voice (082-rent) |
-| 2027-01-17 | 17:00 | Roblox-style | My Brother Only Says POTATO... | The brother only says potato / the word in the spelling contest is potato | - | waiting for the new voice (083-potato) |
-| 2027-01-18 | 10:00 | Roblox-style | My Grandpa Keeps The SEA In A BOTTLE... | The sea in a bottle / opened, they sail to the bakery and put it back with spoons | - | waiting for the new voice (084-bottle) |
-| 2027-01-18 | 13:00 | Roblox-style | At 3 O'CLOCK, The Floor Is LAVA... | At three o'clock the floor is lava / the new boy says it is a carpet, next day he climbs too | - | waiting for the new voice (085-lava) |
-| 2027-01-18 | 17:00 | Roblox-style | He Was Too LOUD For Our Town... | The loudest boy went quiet / his shout brings the boats home in the fog | - | waiting for the new voice (086-loud) |
-| 2027-01-19 | 10:00 | Roblox-style | In This Town, Nobody Can Say NO... | Nobody can say no / a baby can, and teaches the whole town | - | waiting for the new voice (087-no) |
-| 2027-01-19 | 13:00 | Roblox-style | Our HILL Is BREATHING... | The hill is a sleeping giant / his blanket was their park | - | waiting for the new voice (088-giant) |
-| 2027-01-19 | 17:00 | Roblox-style | The New Kid Is An ALIEN. Don't TELL Him... | The new boy is an alien and nobody tells him / so is the teacher | - | waiting for the new voice (089-alien) |
-| 2027-01-20 | 10:00 | Roblox-style | There Are NO MIRRORS In This Town... | No mirrors, you ask people instead / mirrors make everybody sad, now they are sleds | - | waiting for the new voice (090-mirror) |
-| 2027-01-20 | 13:00 | Roblox-style | Mom Said My FULL NAME... | Mom said the full name / a surprise party, and then she saw the room | - | waiting for the new voice (091-fullname) |
-| 2027-01-20 | 17:00 | Roblox-style | My PET Is A CLOUD... | A pet cloud / he puts out the fire, the town brings him back with tea steam | - | waiting for the new voice (092-cloud) |
-| 2027-01-21 | 10:00 | Roblox-style | Everyone Here Has A TWIN. Except ME... | Everybody has a twin except him / the new girl has nothing the same but the hat | - | waiting for the new voice (093-twin) |
-| 2027-01-21 | 13:00 | Roblox-style | I RESPAWNED In The WRONG House... | Respawned in the wrong house / two families share Fridays now | - | waiting for the new voice (094-respawn) |
-| 2027-01-21 | 17:00 | Roblox-style | In This Shop, The DOGS Choose YOU... | In this shop dogs choose the humans / an old dog was looking for the boy | - | waiting for the new voice (095-dogs) |
-| 2027-01-22 | 10:00 | Roblox-style | In This Town, Everything Is CANDY... | A town made of candy / a carrot makes everybody cry | - | waiting for the new voice (096-candy) |
-| 2027-01-22 | 13:00 | Roblox-style | He Carries An UMBRELLA. It NEVER Rains... | An umbrella where it never rains / she said yes, when it rains | - | waiting for the new voice (097-umbrella) |
-| 2027-01-22 | 17:00 | Roblox-style | NEVER Wake The BABY... | Never wake the baby / she smiles, and then somebody claps | - | waiting for the new voice (098-baby) |
+| 2027-01-17 | 10:00 | Roblox-style | My Game Character Said NO... | The game character says no / the last boss makes them tea, score zero, best game ever | - | new voice ready, posts automatically (081-jump) |
+| 2027-01-17 | 13:00 | Roblox-style | He RENTED A FRIEND For One Hour... | Rent a friend for an hour / the old man stays a friend for three years | - | new voice ready, posts automatically (082-rent) |
+| 2027-01-17 | 17:00 | Roblox-style | My Brother Only Says POTATO... | The brother only says potato / the word in the spelling contest is potato | - | new voice ready, posts automatically (083-potato) |
+| 2027-01-18 | 10:00 | Roblox-style | My Grandpa Keeps The SEA In A BOTTLE... | The sea in a bottle / opened, they sail to the bakery and put it back with spoons | - | new voice ready, posts automatically (084-bottle) |
+| 2027-01-18 | 13:00 | Roblox-style | At 3 O'CLOCK, The Floor Is LAVA... | At three o'clock the floor is lava / the new boy says it is a carpet, next day he climbs too | - | new voice ready, posts automatically (085-lava) |
+| 2027-01-18 | 17:00 | Roblox-style | He Was Too LOUD For Our Town... | The loudest boy went quiet / his shout brings the boats home in the fog | - | new voice ready, posts automatically (086-loud) |
+| 2027-01-19 | 10:00 | Roblox-style | In This Town, Nobody Can Say NO... | Nobody can say no / a baby can, and teaches the whole town | - | new voice ready, posts automatically (087-no) |
+| 2027-01-19 | 13:00 | Roblox-style | Our HILL Is BREATHING... | The hill is a sleeping giant / his blanket was their park | - | new voice ready, posts automatically (088-giant) |
+| 2027-01-19 | 17:00 | Roblox-style | The New Kid Is An ALIEN. Don't TELL Him... | The new boy is an alien and nobody tells him / so is the teacher | - | new voice ready, posts automatically (089-alien) |
+| 2027-01-20 | 10:00 | Roblox-style | There Are NO MIRRORS In This Town... | No mirrors, you ask people instead / mirrors make everybody sad, now they are sleds | - | new voice ready, posts automatically (090-mirror) |
+| 2027-01-20 | 13:00 | Roblox-style | Mom Said My FULL NAME... | Mom said the full name / a surprise party, and then she saw the room | - | new voice ready, posts automatically (091-fullname) |
+| 2027-01-20 | 17:00 | Roblox-style | My PET Is A CLOUD... | A pet cloud / he puts out the fire, the town brings him back with tea steam | - | new voice ready, posts automatically (092-cloud) |
+| 2027-01-21 | 10:00 | Roblox-style | Everyone Here Has A TWIN. Except ME... | Everybody has a twin except him / the new girl has nothing the same but the hat | - | new voice ready, posts automatically (093-twin) |
+| 2027-01-21 | 13:00 | Roblox-style | I RESPAWNED In The WRONG House... | Respawned in the wrong house / two families share Fridays now | - | new voice ready, posts automatically (094-respawn) |
+| 2027-01-21 | 17:00 | Roblox-style | In This Shop, The DOGS Choose YOU... | In this shop dogs choose the humans / an old dog was looking for the boy | - | new voice ready, posts automatically (095-dogs) |
+| 2027-01-22 | 10:00 | Roblox-style | In This Town, Everything Is CANDY... | A town made of candy / a carrot makes everybody cry | - | new voice ready, posts automatically (096-candy) |
+| 2027-01-22 | 13:00 | Roblox-style | He Carries An UMBRELLA. It NEVER Rains... | An umbrella where it never rains / she said yes, when it rains | - | new voice ready, posts automatically (097-umbrella) |
+| 2027-01-22 | 17:00 | Roblox-style | NEVER Wake The BABY... | Never wake the baby / she smiles, and then somebody claps | - | new voice ready, posts automatically (098-baby) |
 | 2027-01-23 | 10:00 | Roblox-style | My ECHO Talked BACK... | The echo talks back / the bored mountain is called Dave and tells knock knock jokes | - | waiting for the new voice (099-echo) |
 | 2027-01-23 | 13:00 | Roblox-style | Nobody Has Ever SEEN Our KING... | Nobody has seen the king / the hand is a glove on a broom, the cleaning lady runs the town | - | waiting for the new voice (100-king) |
 | 2027-01-23 | 17:00 | Roblox-style | When She CRIES, It RAINS... | When she cries it rains / nobody let her, until the town needed the rain | - | waiting for the new voice (101-cry) |
