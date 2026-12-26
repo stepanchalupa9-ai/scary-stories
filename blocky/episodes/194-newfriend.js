@@ -1,0 +1,28 @@
+import { A } from '../all.js';
+const { M, box, lerp, ease, act, orb, hop, wob, say, arm, arms, on, pop, quake, dolly, line, den, grp, lights, dust, hand, spot, c01, director, crew, fam, armchair, patch, piratehat, labcoat, crown, cape, sword, hatOn, floorlamp, table, mug, picture, heart, photo, calendar, robe, tache, plant, clipboard, confetti, dayglass, sparkles } = A;
+export const KEY = A.CAPS, UI = {};
+const PI = Math.PI, W = fam({ h: { shirt: 0x4cc9f0, s: .8 }, g: { shirt: 0x8a5a44 } }, 'hg');
+export default L => {
+  const { S, X, f, sh, ct } = director(L);
+  const s = den(0xf2d9b6, { cur: 0x4f8a6a, rugc: '#b5566a', pics: 0 }), day = [...Array(5)].map((_, i) => A.board(['MONDAY', 'TUESDAY', 'WEDNESDAY'][i] || 'X', 2.0, .6, ['#e63946', '#2f7fd6', '#2fa35c'][i] || '#ffffff', '#ffffff'));
+  const c = crew(s, W, { ac: armchair(0x7a4a5a), lp: floorlamp(), tb: table(1.2, 1, 0x7a4a2b), mg: mug(0xffd61f), ph: photo([W.g, W.h], 0x8fd0ff), dy: day, sw: sword('steel', 1.4), cb: clipboard(), hh: [0, 1, 2, 3, 4].map(() => heart(0xff5b7f, 1)), pt: plant() }), cf = confetti(s, 60, [6, 9, 4]), sp = sparkles(c, 0xffe9a0, 12);
+  const co = { p: [patch(c.h), piratehat(c.h)], k: [hatOn(c.h, crown(), .62, 1.05)], d: [labcoat(c.h)] }; const kc = grp(box(1.15, 1.7, .08, 0xd3222e, 0, 1.2, -.36, .02), box(1.2, .2, .5, 0xffffff, 0, 1.95, -.1, .06)); c.h.rig.add(kc); co.k.push(kc); co.d.push(co.d[0].hd); const mu = tache(c.h, 0x6b3d1e); if (mu?.isObject3D) co.d.push(mu);
+  const b0 = c.base; c.base = t => { b0(t); cf(t, 0); for (const k in co) co[k].forEach(o => { o.visible = false; }); lights(s, 1.9, 1.9, 0xffe9c8); };
+  const wear = k => co[k].forEach(o => { o.visible = true; });
+  const old = (t, F, o = {}, x = .75) => { c.show(c.ac, x, -1.0, -.25); act(c.g, x - .06, -.65, -.25, F, { sit: 1, y: .36, a: [.9, -.15], ...o }); c.show(c.lp, 2.5, -2.0); c.show(c.ph, -1.7, -4.7, 0, 4.7, .42); c.show(c.pt, -2.7, -2.6, 0, 0, 1.2); };
+  sh(0, c, (t, u, m) => { old(t, u > .5 ? 'wonder' : 'think', { R: [2.1, -.4], L: [.9, -.1] }, .7); act(c.h, -.9, .6, .6, 'sad', {}); dolly(m, u, [0, 2.0, -.1], 7.2, 5.8, .3, .2); });
+  sh(1, c, (t, u, m) => { s.sun.position.x = -6; lights(s, 2.0, 2.3, 0xffe0b0); old(t, 'wonder', { R: [1.5, -.05], L: [.9, -.1] }, .2); say(c.g, t, 0, 'wonder'); dolly(m, u, [.1, 2.1, -.4], 5.8, 4.4, .3, .1); });
+  sh(2, c, (t, u, m) => { const T = f(2, .66), g = t > T; act(c.h, 0, .7, 0, g ? 'joy' : 'think', { a: g ? [2.6, .4] : [1.0, -.5], y: g ? hop(t, 8, .2) : 0 }); if (g) { wear('p'); sp(0, 2.2, .8, 1.5, 1, t); cf(t, 1); } dolly(m, u, [0, 2.0, .4], 6.2, 5.0, .3, .1); });
+  const show = (i, k, fn) => sh(i, c, (t, u, m) => { old(t, u > .45 ? 'joy' : 'wow', { a: [1.2, .3] }, .95); wear(k); c.show(c.dy[i - 3], 0, -1.6, 0, 4.6, pop(t, L[i].a + .1, .25)); fn(t, u, m); dolly(m, u, [0, 2.2, .1], 7.4, 6.0, .3, .1); });
+  show(3, 'p', (t, u) => { act(c.h, -.75, .8, .3, 'smirk', { R: [2.6 + wob(t, 8, .2), .3], L: [.2, .7], y: hop(t, 6, .1) }); const h = hand(c.h, 1); c.show(c.sw, h.x, h.z, 0, h.y, .8); c.sw.rotation.z = wob(t, 8, .3); void u; });
+  show(4, 'k', (t, u) => { act(c.h, -.75, .8, .3, 'proud', { R: [1.4, .7], L: [.2, .7] }); void u; });
+  show(5, 'd', (t, u) => { act(c.h, -.65, .8, .5, 'think', { R: [1.4, -.1], L: [1.2, -.3] }); const h = hand(c.h, 1); c.show(c.cb, h.x - .1, h.z + .2, .4, h.y + .1, .8); void u; });
+  sh(6, c, (t, u, m) => { old(t, 'laugh', { a: [.7, .5] }, .15); c.g.position.y += hop(t, 12, .05); c.g.part.head.rotation.x = -.15; c.show(c.mg, 1.4, .4, 0, 1.1, 1); c.mg.visible = false; dolly(m, u, [.1, 2.0, -.4], 5.6, 4.4, .3, .1); });
+  const grey = () => lights(s, 1.35, 1.0, 0xb8c4e8);
+  sh(7, c, (t, u, m) => { grey(); old(t, 'wonder', {}, .95); act(c.h, -.85, .8, .1, 'sad', { }); c.h.part.head.rotation.x = .28; dolly(m, u, [-.3, 1.9, .2], 6.8, 5.0, .3, .1); });
+  const low = (t, Fh, Fg, o = {}) => { old(t, Fg, o, .75); act(c.h, -.75, .3, .25, Fh, { sit: 1, y: -.62, a: [.7, -.2] }); };
+  sh(8, c, (t, u, m) => { grey(); low(t, 'sad', 'worry'); c.h.part.head.rotation.x = .25; dolly(m, u, [-.1, 1.5, -.1], 6.8, 5.6, .3, .4); });
+  sh(9, c, (t, u, m) => { grey(); low(t, 'sad', 'worry', { R: [1.3, -.1] }); say(c.g, t, 0, 'worry'); c.g.rotation.y = -.55; dolly(m, u, [.5, 1.9, -.4], 6.0, 4.8, .2, .1); });
+  sh(10, c, (t, u, m) => { lights(s, 1.6 + u * .3, 1.4 + u * .7, 0xffd8a8); low(t, u > .5 ? 'moved' : 'wow', 'smile', { R: [.9, .55], L: [.9, -.1] }); say(c.g, t, 0, 'smile'); c.g.rotation.y = -.6; c.h.rotation.y = .7; c.h.part.head.rotation.x = -.2; c.hh.forEach((o, i) => { const v = (t * .4 + i / 5) % 1; c.show(o, Math.sin(i * 2.4) * 1.1, 0, 0, 2.7 + v * 1.5, .28 * Math.sin(v * PI) * c01(u * 2 - .6) + .005); }); dolly(m, u, [0, 1.8, -.2], 6.2, 4.8, .3, .2); });
+  sh(11, c, (t, u, m) => { lights(s, 1.8, 2.0, 0xffc890); c.show(c.ac, .3, -1.0, 0); act(c.g, .3, -.65, 0, 'love', { sit: 1, y: .36, a: [.8, .15] }); act(c.h, -.5, .1, .2, 'joy', { y: .2, R: [.5, .2], L: [.6, .5] }); wear('p'); c.show(c.ph, -1.7, -4.7, 0, 4.7, .42); c.show(c.lp, 2.4, -1.8); c.hh.slice(0, 3).forEach((o, i) => { const v = (t * .35 + i / 3) % 1; c.show(o, Math.sin(i * 2.4) * .9, 0, 0, 3.0 + v * 1.4, .24 * Math.sin(v * PI) + .005); }); dolly(m, u, [0, 2.0, -.4], 6.4, 5.0, .3, .2); });
+  void M; void orb; void picture; void calendar; void robe; void cape; void dayglass; void spot; void dust; void ease; void lerp; void arm; void arms; void on; void quake; void line; void ct; return S; };
