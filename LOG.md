@@ -100,24 +100,24 @@
 | 2027-01-22 | 10:00 | Roblox-style | In This Town, Everything Is CANDY... | A town made of candy / a carrot makes everybody cry | - | new voice ready, posts automatically (096-candy) |
 | 2027-01-22 | 13:00 | Roblox-style | He Carries An UMBRELLA. It NEVER Rains... | An umbrella where it never rains / she said yes, when it rains | - | new voice ready, posts automatically (097-umbrella) |
 | 2027-01-22 | 17:00 | Roblox-style | NEVER Wake The BABY... | Never wake the baby / she smiles, and then somebody claps | - | new voice ready, posts automatically (098-baby) |
-| 2027-01-23 | 10:00 | Roblox-style | My ECHO Talked BACK... | The echo talks back / the bored mountain is called Dave and tells knock knock jokes | - | waiting for the new voice (099-echo) |
-| 2027-01-23 | 13:00 | Roblox-style | Nobody Has Ever SEEN Our KING... | Nobody has seen the king / the hand is a glove on a broom, the cleaning lady runs the town | - | waiting for the new voice (100-king) |
-| 2027-01-23 | 17:00 | Roblox-style | When She CRIES, It RAINS... | When she cries it rains / nobody let her, until the town needed the rain | - | waiting for the new voice (101-cry) |
-| 2027-01-24 | 10:00 | Roblox-style | At Night, PARENTS Go To Our SCHOOL... | Parents go to school at night / dad has to learn to do nothing | - | waiting for the new voice (102-parents) |
-| 2027-01-24 | 13:00 | Roblox-style | My TEDDY BEAR Has A SECRET... | The teddy is more broken every morning / he is the wrestling champion under the bed | - | waiting for the new voice (103-teddy) |
-| 2027-01-24 | 17:00 | Roblox-style | These DOORS Only Open If You DANCE... | Doors only open if you dance / the shy boy dances alone and everybody saw it | - | waiting for the new voice (104-dance) |
-| 2027-01-25 | 10:00 | Roblox-style | The SLOWEST Superhero EVER... | The slowest superhero / the fast ones saved the day, he saved the week | - | waiting for the new voice (105-late) |
-| 2027-01-25 | 13:00 | Roblox-style | This BOOK Knows EVERYTHING I Do... | A book that writes his life / the next page is empty, so he writes pizza | - | waiting for the new voice (106-book) |
-| 2027-01-25 | 17:00 | Roblox-style | Our MAYOR Is A DOG... | The mayor is a dog / even the man in the suit votes for him | - | waiting for the new voice (107-mayor) |
-| 2027-01-26 | 10:00 | Roblox-style | The GHOST In My House Is Scared Of ME... | A ghost who is scared of him / notes and cookies make them friends | - | waiting for the new voice (108-ghost) |
-| 2027-01-26 | 13:00 | Roblox-style | In This Town, It's Always MONDAY... | It is always Monday / he hangs up Tuesday, on Saturday they go to school | - | waiting for the new voice (109-monday) |
-| 2027-01-26 | 17:00 | Roblox-style | The BIGGEST SNOWBALL EVER... | The biggest snowball ever / it rolls into the next town and makes friends | - | waiting for the new voice (110-snowball) |
-| 2027-01-27 | 10:00 | Roblox-style | In This School, LAUGHING Is FORBIDDEN... | Laughing is forbidden / the principal laughs until Thursday | - | waiting for the new voice (111-laugh) |
-| 2027-01-27 | 13:00 | Roblox-style | The WIND Steals Our HATS... | The wind steals hats / with a hat on, somebody can finally see it | - | waiting for the new voice (112-wind) |
-| 2027-01-27 | 17:00 | Roblox-style | In This Town, Everybody Walks BACKWARDS... | Everybody walks backwards / the ice cream truck was behind them the whole time | - | waiting for the new voice (113-backwards) |
-| 2027-01-28 | 10:00 | Roblox-style | My DINOSAUR Thinks I'm His MOM... | A dinosaur thinks he is his mom / he draws him green for school | - | waiting for the new voice (114-dino) |
-| 2027-01-28 | 13:00 | Roblox-style | In This Town, Everything Comes BACK... | Everything comes back / he gives away his coat and gets two hundred | - | waiting for the new voice (115-back) |
-| 2027-01-28 | 17:00 | Roblox-style | I Found A ZIPPER In The SKY... | A zipper in the sky / a giant boy built the town in his bedroom | - | waiting for the new voice (116-zipper) |
+| 2027-01-23 | 10:00 | Roblox-style | My ECHO Talked BACK... | The echo talks back / the bored mountain is called Dave and tells knock knock jokes | - | new voice ready, posts automatically (099-echo) |
+| 2027-01-23 | 13:00 | Roblox-style | Nobody Has Ever SEEN Our KING... | Nobody has seen the king / the hand is a glove on a broom, the cleaning lady runs the town | - | new voice ready, posts automatically (100-king) |
+| 2027-01-23 | 17:00 | Roblox-style | When She CRIES, It RAINS... | When she cries it rains / nobody let her, until the town needed the rain | - | new voice ready, posts automatically (101-cry) |
+| 2027-01-24 | 10:00 | Roblox-style | At Night, PARENTS Go To Our SCHOOL... | Parents go to school at night / dad has to learn to do nothing | - | new voice ready, posts automatically (102-parents) |
+| 2027-01-24 | 13:00 | Roblox-style | My TEDDY BEAR Has A SECRET... | The teddy is more broken every morning / he is the wrestling champion under the bed | - | new voice ready, posts automatically (103-teddy) |
+| 2027-01-24 | 17:00 | Roblox-style | These DOORS Only Open If You DANCE... | Doors only open if you dance / the shy boy dances alone and everybody saw it | - | new voice ready, posts automatically (104-dance) |
+| 2027-01-25 | 10:00 | Roblox-style | The SLOWEST Superhero EVER... | The slowest superhero / the fast ones saved the day, he saved the week | - | new voice ready, posts automatically (105-late) |
+| 2027-01-25 | 13:00 | Roblox-style | This BOOK Knows EVERYTHING I Do... | A book that writes his life / the next page is empty, so he writes pizza | - | new voice ready, posts automatically (106-book) |
+| 2027-01-25 | 17:00 | Roblox-style | Our MAYOR Is A DOG... | The mayor is a dog / even the man in the suit votes for him | - | new voice ready, posts automatically (107-mayor) |
+| 2027-01-26 | 10:00 | Roblox-style | The GHOST In My House Is Scared Of ME... | A ghost who is scared of him / notes and cookies make them friends | - | new voice ready, posts automatically (108-ghost) |
+| 2027-01-26 | 13:00 | Roblox-style | In This Town, It's Always MONDAY... | It is always Monday / he hangs up Tuesday, on Saturday they go to school | - | new voice ready, posts automatically (109-monday) |
+| 2027-01-26 | 17:00 | Roblox-style | The BIGGEST SNOWBALL EVER... | The biggest snowball ever / it rolls into the next town and makes friends | - | new voice ready, posts automatically (110-snowball) |
+| 2027-01-27 | 10:00 | Roblox-style | In This School, LAUGHING Is FORBIDDEN... | Laughing is forbidden / the principal laughs until Thursday | - | new voice ready, posts automatically (111-laugh) |
+| 2027-01-27 | 13:00 | Roblox-style | The WIND Steals Our HATS... | The wind steals hats / with a hat on, somebody can finally see it | - | new voice ready, posts automatically (112-wind) |
+| 2027-01-27 | 17:00 | Roblox-style | In This Town, Everybody Walks BACKWARDS... | Everybody walks backwards / the ice cream truck was behind them the whole time | - | new voice ready, posts automatically (113-backwards) |
+| 2027-01-28 | 10:00 | Roblox-style | My DINOSAUR Thinks I'm His MOM... | A dinosaur thinks he is his mom / he draws him green for school | - | new voice ready, posts automatically (114-dino) |
+| 2027-01-28 | 13:00 | Roblox-style | In This Town, Everything Comes BACK... | Everything comes back / he gives away his coat and gets two hundred | - | new voice ready, posts automatically (115-back) |
+| 2027-01-28 | 17:00 | Roblox-style | I Found A ZIPPER In The SKY... | A zipper in the sky / a giant boy built the town in his bedroom | - | new voice ready, posts automatically (116-zipper) |
 | 2027-01-29 | 10:00 | Roblox-style | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | - | waiting for the new voice (117-true) |
 | 2027-01-29 | 13:00 | Roblox-style | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | - | waiting for the new voice (118-trade) |
 | 2027-01-29 | 17:00 | Roblox-style | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | - | waiting for the new voice (119-lag) |
