@@ -136,24 +136,24 @@
 | 2027-02-03 | 10:00 | Roblox-style | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | - | new voice ready, posts automatically (132-words) |
 | 2027-02-03 | 13:00 | Roblox-style | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | - | new voice ready, posts automatically (133-unlucky) |
 | 2027-02-03 | 17:00 | Roblox-style | My TOASTER Can See The FUTURE... | My toaster can see the future. | - | new voice ready, posts automatically (134-toaster) |
-| 2027-02-04 | 10:00 | Roblox-style | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | - | waiting for the new voice (135-cracks) |
-| 2027-02-04 | 13:00 | Roblox-style | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | - | waiting for the new voice (136-future) |
-| 2027-02-04 | 17:00 | Roblox-style | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | - | waiting for the new voice (137-spoon) |
-| 2027-02-05 | 10:00 | Roblox-style | In This World, PEOPLE Run On BATTERIES... | In this world, everybody has a battery. | - | waiting for the new voice (138-battery) |
-| 2027-02-05 | 13:00 | Roblox-style | NEVER Click I AGREE... | I clicked I agree. Nobody ever reads it. | - | waiting for the new voice (139-agree) |
-| 2027-02-05 | 17:00 | Roblox-style | The NEW KID In My Class Is EIGHTY... | The new kid in my class is eighty years old. | - | waiting for the new voice (140-eighty) |
-| 2027-02-06 | 10:00 | Roblox-style | There's A MONSTER In Our LAKE... | There is a monster in our lake, and it throws a ball. | - | waiting for the new voice (141-lake) |
-| 2027-02-06 | 13:00 | Roblox-style | Somebody STOLE The Number SEVEN... | Somebody stole the number seven. | - | waiting for the new voice (142-seven) |
-| 2027-02-06 | 17:00 | Roblox-style | My DAD Joined My GAME. He Is TERRIBLE... | My dad joined my game. He walked into a wall for ten minutes. | - | waiting for the new voice (143-dad) |
-| 2027-02-07 | 10:00 | Roblox-style | An Old Lady Calls The WRONG NUMBER Every SUNDAY... | Every Sunday, an old lady calls the wrong number. | - | waiting for the new voice (144-wrong) |
-| 2027-02-07 | 13:00 | Roblox-style | He Held The DOOR For 3 YEARS... | He held the door for a lady. Then there was one more. | - | waiting for the new voice (145-hold) |
-| 2027-02-07 | 17:00 | Roblox-style | We Bought A HOUSE With A GRANDPA In It... | Our new house was very cheap. It came with a grandpa. | - | waiting for the new voice (146-included) |
-| 2027-02-08 | 10:00 | Roblox-style | If You Make A FACE Here, It STAYS FOREVER... | If you make a face here, it stays. | - | waiting for the new voice (147-face) |
-| 2027-02-08 | 13:00 | Roblox-style | Nobody BOUGHT This TOY For 50 YEARS... | Nobody wants this bear. He has been here for fifty years. | - | waiting for the new voice (148-bear) |
-| 2027-02-08 | 17:00 | Roblox-style | Somebody LIVES In Our ATTIC... | Somebody lives in our attic. Every night, I hear steps. | - | waiting for the new voice (149-attic) |
-| 2027-02-09 | 10:00 | Roblox-style | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | - | waiting for the new voice (150-sunboy) |
-| 2027-02-09 | 13:00 | Roblox-style | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | - | waiting for the new voice (151-jokes) |
-| 2027-02-09 | 17:00 | Roblox-style | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | - | waiting for the new voice (152-vacuum) |
+| 2027-02-04 | 10:00 | Roblox-style | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | - | new voice ready, posts automatically (135-cracks) |
+| 2027-02-04 | 13:00 | Roblox-style | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | - | new voice ready, posts automatically (136-future) |
+| 2027-02-04 | 17:00 | Roblox-style | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | - | new voice ready, posts automatically (137-spoon) |
+| 2027-02-05 | 10:00 | Roblox-style | In This World, PEOPLE Run On BATTERIES... | In this world, everybody has a battery. | - | new voice ready, posts automatically (138-battery) |
+| 2027-02-05 | 13:00 | Roblox-style | NEVER Click I AGREE... | I clicked I agree. Nobody ever reads it. | - | new voice ready, posts automatically (139-agree) |
+| 2027-02-05 | 17:00 | Roblox-style | The NEW KID In My Class Is EIGHTY... | The new kid in my class is eighty years old. | - | new voice ready, posts automatically (140-eighty) |
+| 2027-02-06 | 10:00 | Roblox-style | There's A MONSTER In Our LAKE... | There is a monster in our lake, and it throws a ball. | - | new voice ready, posts automatically (141-lake) |
+| 2027-02-06 | 13:00 | Roblox-style | Somebody STOLE The Number SEVEN... | Somebody stole the number seven. | - | new voice ready, posts automatically (142-seven) |
+| 2027-02-06 | 17:00 | Roblox-style | My DAD Joined My GAME. He Is TERRIBLE... | My dad joined my game. He walked into a wall for ten minutes. | - | new voice ready, posts automatically (143-dad) |
+| 2027-02-07 | 10:00 | Roblox-style | An Old Lady Calls The WRONG NUMBER Every SUNDAY... | Every Sunday, an old lady calls the wrong number. | - | new voice ready, posts automatically (144-wrong) |
+| 2027-02-07 | 13:00 | Roblox-style | He Held The DOOR For 3 YEARS... | He held the door for a lady. Then there was one more. | - | new voice ready, posts automatically (145-hold) |
+| 2027-02-07 | 17:00 | Roblox-style | We Bought A HOUSE With A GRANDPA In It... | Our new house was very cheap. It came with a grandpa. | - | new voice ready, posts automatically (146-included) |
+| 2027-02-08 | 10:00 | Roblox-style | If You Make A FACE Here, It STAYS FOREVER... | If you make a face here, it stays. | - | new voice ready, posts automatically (147-face) |
+| 2027-02-08 | 13:00 | Roblox-style | Nobody BOUGHT This TOY For 50 YEARS... | Nobody wants this bear. He has been here for fifty years. | - | new voice ready, posts automatically (148-bear) |
+| 2027-02-08 | 17:00 | Roblox-style | Somebody LIVES In Our ATTIC... | Somebody lives in our attic. Every night, I hear steps. | - | new voice ready, posts automatically (149-attic) |
+| 2027-02-09 | 10:00 | Roblox-style | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | - | new voice ready, posts automatically (150-sunboy) |
+| 2027-02-09 | 13:00 | Roblox-style | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | - | new voice ready, posts automatically (151-jokes) |
+| 2027-02-09 | 17:00 | Roblox-style | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | - | new voice ready, posts automatically (152-vacuum) |
 | 2027-02-10 | 10:00 | Roblox-style | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | - | waiting for the new voice (153-blanket) |
 | 2027-02-10 | 13:00 | Roblox-style | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | - | waiting for the new voice (154-hide) |
 | 2027-02-10 | 17:00 | Roblox-style | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | - | waiting for the new voice (155-feelings) |
