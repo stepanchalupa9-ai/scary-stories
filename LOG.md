@@ -180,18 +180,18 @@
 | 2027-02-17 | 17:00 | Roblox-style | The WORST SCARECROW Ever... | He is the worst scarecrow ever. Birds sit on him. | - | new voice ready, posts automatically (176-scarecrow) |
 | 2027-02-18 | 10:00 | Roblox-style | Our CAT Has A SECRET... | Our cat goes out every night. And he gets fatter. | - | new voice ready, posts automatically (177-ninehomes) |
 | 2027-02-18 | 13:00 | Roblox-style | My GRANDMA Got BANNED... | My grandma is banned from my game. She only wanted to help. | - | new voice ready, posts automatically (178-banned) |
-| 2027-02-18 | 17:00 | Roblox-style | A THIEF Broke Into GRANDMA'S House... | A thief broke into grandma's house. He took one step. | - | waiting for the new voice (179-burglar) |
-| 2027-02-19 | 10:00 | Roblox-style | My SISTER Sold Me For FIVE COINS... | My sister sold me for five coins. To the neighbors. | - | waiting for the new voice (180-sold) |
-| 2027-02-19 | 13:00 | Roblox-style | My BROTHER Drew A LINE Through Our HOUSE... | My brother drew a line through our house. This side is mine. That side is his. | - | waiting for the new voice (181-line) |
-| 2027-02-19 | 17:00 | Roblox-style | Here, SUMMER Lasts ONE DAY... | Here, summer lasts one day. At six, the sun comes out. | - | waiting for the new voice (182-summer) |
-| 2027-02-20 | 10:00 | Roblox-style | On FRIDAY, Everybody SWAPS JOBS... | On Fridays, everybody swaps jobs. The baker drives the bus. | - | waiting for the new voice (183-swap) |
-| 2027-02-20 | 13:00 | Roblox-style | In This Town, Your DREAMS Are On TV... | In this town, your dreams are on TV. Every night. Every channel. | - | waiting for the new voice (184-dreamtv) |
-| 2027-02-20 | 17:00 | Roblox-style | NEVER Open The Teacher's DRAWER... | Never open the teacher's drawer. Everything she takes goes in. | - | waiting for the new voice (185-drawer) |
-| 2027-02-21 | 10:00 | Roblox-style | He Reached The END Of The INTERNET... | Timmy scrolled to the end of the internet. It took nine days. | - | waiting for the new voice (186-scroll) |
-| 2027-02-21 | 13:00 | Roblox-style | He Was Always Picked LAST... | Ollie was always picked last. After the kid with one leg in a cast. | - | waiting for the new voice (187-picked) |
-| 2027-02-21 | 17:00 | Roblox-style | One WORD Stopped A WAR... | Two kings had a war for a hundred years. Red side. Blue side. | - | waiting for the new voice (188-why) |
-| 2027-02-22 | 10:00 | Roblox-style | I Found The END Of The RAINBOW... | I found the end of the rainbow. There was no gold. | - | waiting for the new voice (189-rainbow) |
-| 2027-02-22 | 13:00 | Roblox-style | This Man PAINTS The SKY... | Somebody has to paint the sky. Blue at seven. Orange at eight. | - | waiting for the new voice (190-sky) |
+| 2027-02-18 | 17:00 | Roblox-style | A THIEF Broke Into GRANDMA'S House... | A thief broke into grandma's house. He took one step. | - | new voice ready, posts automatically (179-burglar) |
+| 2027-02-19 | 10:00 | Roblox-style | My SISTER Sold Me For FIVE COINS... | My sister sold me for five coins. To the neighbors. | - | new voice ready, posts automatically (180-sold) |
+| 2027-02-19 | 13:00 | Roblox-style | My BROTHER Drew A LINE Through Our HOUSE... | My brother drew a line through our house. This side is mine. That side is his. | - | new voice ready, posts automatically (181-line) |
+| 2027-02-19 | 17:00 | Roblox-style | Here, SUMMER Lasts ONE DAY... | Here, summer lasts one day. At six, the sun comes out. | - | new voice ready, posts automatically (182-summer) |
+| 2027-02-20 | 10:00 | Roblox-style | On FRIDAY, Everybody SWAPS JOBS... | On Fridays, everybody swaps jobs. The baker drives the bus. | - | new voice ready, posts automatically (183-swap) |
+| 2027-02-20 | 13:00 | Roblox-style | In This Town, Your DREAMS Are On TV... | In this town, your dreams are on TV. Every night. Every channel. | - | new voice ready, posts automatically (184-dreamtv) |
+| 2027-02-20 | 17:00 | Roblox-style | NEVER Open The Teacher's DRAWER... | Never open the teacher's drawer. Everything she takes goes in. | - | new voice ready, posts automatically (185-drawer) |
+| 2027-02-21 | 10:00 | Roblox-style | He Reached The END Of The INTERNET... | Timmy scrolled to the end of the internet. It took nine days. | - | new voice ready, posts automatically (186-scroll) |
+| 2027-02-21 | 13:00 | Roblox-style | He Was Always Picked LAST... | Ollie was always picked last. After the kid with one leg in a cast. | - | new voice ready, posts automatically (187-picked) |
+| 2027-02-21 | 17:00 | Roblox-style | One WORD Stopped A WAR... | Two kings had a war for a hundred years. Red side. Blue side. | - | new voice ready, posts automatically (188-why) |
+| 2027-02-22 | 10:00 | Roblox-style | I Found The END Of The RAINBOW... | I found the end of the rainbow. There was no gold. | - | new voice ready, posts automatically (189-rainbow) |
+| 2027-02-22 | 13:00 | Roblox-style | This Man PAINTS The SKY... | Somebody has to paint the sky. Blue at seven. Orange at eight. | - | new voice ready, posts automatically (190-sky) |
 | 2027-02-22 | 17:00 | Roblox-style | There's An OCTOPUS In Our BATHTUB... | There's an octopus in our bathtub. Nobody invited him. | - | waiting for the new voice (191-octopus) |
 | 2027-02-23 | 10:00 | Roblox-style | The POPCORN Machine Won't STOP... | The popcorn machine won't stop. I only pressed it once. | - | waiting for the new voice (192-popcorn) |
 | 2027-02-23 | 13:00 | Roblox-style | He Has The WORST Superpower... | Everybody in my class has a superpower. Zed can fly. | - | waiting for the new voice (193-warm) |
