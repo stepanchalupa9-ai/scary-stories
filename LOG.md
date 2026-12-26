@@ -174,12 +174,12 @@
 | 2027-02-15 | 17:00 | Roblox-style | This PLANE TICKET Costs ONE COIN... | This plane ticket costs one coin. So I flew to the island. | - | new voice ready, posts automatically (170-onecoin) |
 | 2027-02-16 | 10:00 | Roblox-style | Everything I TOUCH Turns To PIZZA... | Everything I touch turns to pizza. My homework. | - | new voice ready, posts automatically (171-pizzahands) |
 | 2027-02-16 | 13:00 | Roblox-style | My LIFE Has BACKGROUND MUSIC... | My life has background music. When I win, there are trumpets. | - | new voice ready, posts automatically (172-soundtrack) |
-| 2027-02-16 | 17:00 | Roblox-style | This ICE CREAM Truck Comes Every 100 YEARS... | This truck comes once every hundred years. My great-grandma missed it. | - | waiting for the new voice (173-icetruck) |
-| 2027-02-17 | 10:00 | Roblox-style | He Delivers PIZZA To The MOON... | Rick delivers pizza to the moon. Thirty minutes, or it's free. | - | waiting for the new voice (174-moonpizza) |
-| 2027-02-17 | 13:00 | Roblox-style | ALIENS Landed In Our GARDEN... | Aliens landed in our garden. The army came. | - | waiting for the new voice (175-tourists) |
-| 2027-02-17 | 17:00 | Roblox-style | The WORST SCARECROW Ever... | He is the worst scarecrow ever. Birds sit on him. | - | waiting for the new voice (176-scarecrow) |
-| 2027-02-18 | 10:00 | Roblox-style | Our CAT Has A SECRET... | Our cat goes out every night. And he gets fatter. | - | waiting for the new voice (177-ninehomes) |
-| 2027-02-18 | 13:00 | Roblox-style | My GRANDMA Got BANNED... | My grandma is banned from my game. She only wanted to help. | - | waiting for the new voice (178-banned) |
+| 2027-02-16 | 17:00 | Roblox-style | This ICE CREAM Truck Comes Every 100 YEARS... | This truck comes once every hundred years. My great-grandma missed it. | - | new voice ready, posts automatically (173-icetruck) |
+| 2027-02-17 | 10:00 | Roblox-style | He Delivers PIZZA To The MOON... | Rick delivers pizza to the moon. Thirty minutes, or it's free. | - | new voice ready, posts automatically (174-moonpizza) |
+| 2027-02-17 | 13:00 | Roblox-style | ALIENS Landed In Our GARDEN... | Aliens landed in our garden. The army came. | - | new voice ready, posts automatically (175-tourists) |
+| 2027-02-17 | 17:00 | Roblox-style | The WORST SCARECROW Ever... | He is the worst scarecrow ever. Birds sit on him. | - | new voice ready, posts automatically (176-scarecrow) |
+| 2027-02-18 | 10:00 | Roblox-style | Our CAT Has A SECRET... | Our cat goes out every night. And he gets fatter. | - | new voice ready, posts automatically (177-ninehomes) |
+| 2027-02-18 | 13:00 | Roblox-style | My GRANDMA Got BANNED... | My grandma is banned from my game. She only wanted to help. | - | new voice ready, posts automatically (178-banned) |
 | 2027-02-18 | 17:00 | Roblox-style | A THIEF Broke Into GRANDMA'S House... | A thief broke into grandma's house. He took one step. | - | waiting for the new voice (179-burglar) |
 | 2027-02-19 | 10:00 | Roblox-style | My SISTER Sold Me For FIVE COINS... | My sister sold me for five coins. To the neighbors. | - | waiting for the new voice (180-sold) |
 | 2027-02-19 | 13:00 | Roblox-style | My BROTHER Drew A LINE Through Our HOUSE... | My brother drew a line through our house. This side is mine. That side is his. | - | waiting for the new voice (181-line) |
