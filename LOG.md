@@ -118,24 +118,24 @@
 | 2027-01-28 | 10:00 | Roblox-style | My DINOSAUR Thinks I'm His MOM... | A dinosaur thinks he is his mom / he draws him green for school | - | new voice ready, posts automatically (114-dino) |
 | 2027-01-28 | 13:00 | Roblox-style | In This Town, Everything Comes BACK... | Everything comes back / he gives away his coat and gets two hundred | - | new voice ready, posts automatically (115-back) |
 | 2027-01-28 | 17:00 | Roblox-style | I Found A ZIPPER In The SKY... | A zipper in the sky / a giant boy built the town in his bedroom | - | new voice ready, posts automatically (116-zipper) |
-| 2027-01-29 | 10:00 | Roblox-style | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | - | waiting for the new voice (117-true) |
-| 2027-01-29 | 13:00 | Roblox-style | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | - | waiting for the new voice (118-trade) |
-| 2027-01-29 | 17:00 | Roblox-style | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | - | waiting for the new voice (119-lag) |
-| 2027-01-30 | 10:00 | Roblox-style | In This Town, Every SAYING Is REAL... | In this town, every saying is real. Word for word. | - | waiting for the new voice (120-sayings) |
-| 2027-01-30 | 13:00 | Roblox-style | This ELEVATOR Goes To Any AGE... | In this elevator, the floors are ages. | - | waiting for the new voice (121-elevator) |
-| 2027-01-30 | 17:00 | Roblox-style | I WAVED At The WRONG Person... | He waved at me. So I waved back. | - | waiting for the new voice (122-wave) |
-| 2027-01-31 | 10:00 | Roblox-style | NOBODY Came To His BIRTHDAY... | Nobody came to his birthday. Then the pizza man made one call. | - | waiting for the new voice (165-party) |
-| 2027-01-31 | 13:00 | Roblox-style | In This Town, HICCUPS Are Dangerous... | If you get hiccups here, you teleport. | - | waiting for the new voice (124-hiccups) |
-| 2027-01-31 | 17:00 | Roblox-style | My LEFT HAND Does What It WANTS... | My left hand does what it wants. | - | waiting for the new voice (125-hand) |
-| 2027-02-01 | 10:00 | Roblox-style | NEVER Press SNOOZE... | I pressed snooze. And somebody else got up. | - | waiting for the new voice (126-snooze) |
-| 2027-02-01 | 13:00 | Roblox-style | There's An ELEPHANT In Our ROOM. Nobody TALKS About It... | There is an elephant in our living room, and nobody talks about it. | - | waiting for the new voice (127-elephant) |
-| 2027-02-01 | 17:00 | Roblox-style | My MOM Sat Down. Everybody PANICKED... | My mom sat down. Nobody has ever seen that before. | - | waiting for the new voice (128-sat) |
-| 2027-02-02 | 10:00 | Roblox-style | This WISHING WELL Talks BACK... | I threw a coin into the wishing well. It said ouch. | - | waiting for the new voice (129-well) |
-| 2027-02-02 | 13:00 | Roblox-style | NEVER Whistle At NIGHT... | Never whistle at night. Something will whistle back. | - | waiting for the new voice (130-whistle) |
-| 2027-02-02 | 17:00 | Roblox-style | He Said BE RIGHT BACK. 5 YEARS Ago... | Be right back, he said. That was five years ago. | - | waiting for the new voice (131-brb) |
-| 2027-02-03 | 10:00 | Roblox-style | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | - | waiting for the new voice (132-words) |
-| 2027-02-03 | 13:00 | Roblox-style | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | - | waiting for the new voice (133-unlucky) |
-| 2027-02-03 | 17:00 | Roblox-style | My TOASTER Can See The FUTURE... | My toaster can see the future. | - | waiting for the new voice (134-toaster) |
+| 2027-01-29 | 10:00 | Roblox-style | In This Town, Everything PARENTS Say Is TRUE... | In this town, everything your parents tell you is true. | - | new voice ready, posts automatically (117-true) |
+| 2027-01-29 | 13:00 | Roblox-style | In This Shop, You Can TRADE Your MOM... | In this shop, you can trade your mom for a new one. | - | new voice ready, posts automatically (118-trade) |
+| 2027-01-29 | 17:00 | Roblox-style | My Best Friend LAGS In REAL LIFE... | My best friend lags. Not online. In real life. | - | new voice ready, posts automatically (119-lag) |
+| 2027-01-30 | 10:00 | Roblox-style | In This Town, Every SAYING Is REAL... | In this town, every saying is real. Word for word. | - | new voice ready, posts automatically (120-sayings) |
+| 2027-01-30 | 13:00 | Roblox-style | This ELEVATOR Goes To Any AGE... | In this elevator, the floors are ages. | - | new voice ready, posts automatically (121-elevator) |
+| 2027-01-30 | 17:00 | Roblox-style | I WAVED At The WRONG Person... | He waved at me. So I waved back. | - | new voice ready, posts automatically (122-wave) |
+| 2027-01-31 | 10:00 | Roblox-style | NOBODY Came To His BIRTHDAY... | Nobody came to his birthday. Then the pizza man made one call. | - | new voice ready, posts automatically (165-party) |
+| 2027-01-31 | 13:00 | Roblox-style | In This Town, HICCUPS Are Dangerous... | If you get hiccups here, you teleport. | - | new voice ready, posts automatically (124-hiccups) |
+| 2027-01-31 | 17:00 | Roblox-style | My LEFT HAND Does What It WANTS... | My left hand does what it wants. | - | new voice ready, posts automatically (125-hand) |
+| 2027-02-01 | 10:00 | Roblox-style | NEVER Press SNOOZE... | I pressed snooze. And somebody else got up. | - | new voice ready, posts automatically (126-snooze) |
+| 2027-02-01 | 13:00 | Roblox-style | There's An ELEPHANT In Our ROOM. Nobody TALKS About It... | There is an elephant in our living room, and nobody talks about it. | - | new voice ready, posts automatically (127-elephant) |
+| 2027-02-01 | 17:00 | Roblox-style | My MOM Sat Down. Everybody PANICKED... | My mom sat down. Nobody has ever seen that before. | - | new voice ready, posts automatically (128-sat) |
+| 2027-02-02 | 10:00 | Roblox-style | This WISHING WELL Talks BACK... | I threw a coin into the wishing well. It said ouch. | - | new voice ready, posts automatically (129-well) |
+| 2027-02-02 | 13:00 | Roblox-style | NEVER Whistle At NIGHT... | Never whistle at night. Something will whistle back. | - | new voice ready, posts automatically (130-whistle) |
+| 2027-02-02 | 17:00 | Roblox-style | He Said BE RIGHT BACK. 5 YEARS Ago... | Be right back, he said. That was five years ago. | - | new voice ready, posts automatically (131-brb) |
+| 2027-02-03 | 10:00 | Roblox-style | In This Town, Every WORD Becomes REAL... | In this town, every word you say becomes real. | - | new voice ready, posts automatically (132-words) |
+| 2027-02-03 | 13:00 | Roblox-style | The UNLUCKIEST Boy In The WORLD... | Everything falls on this boy. Every single day. | - | new voice ready, posts automatically (133-unlucky) |
+| 2027-02-03 | 17:00 | Roblox-style | My TOASTER Can See The FUTURE... | My toaster can see the future. | - | new voice ready, posts automatically (134-toaster) |
 | 2027-02-04 | 10:00 | Roblox-style | NEVER Step On The CRACKS... | Never step on a crack. Somebody lives there. | - | waiting for the new voice (135-cracks) |
 | 2027-02-04 | 13:00 | Roblox-style | My FUTURE Self Came To WARN Me... | An old man fell out of my closet. He said he was me. | - | waiting for the new voice (136-future) |
 | 2027-02-04 | 17:00 | Roblox-style | My Only WEAPON Is A SPOON... | Everybody got a sword. I got a spoon. | - | waiting for the new voice (137-spoon) |
