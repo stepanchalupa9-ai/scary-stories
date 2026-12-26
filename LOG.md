@@ -154,19 +154,19 @@
 | 2027-02-09 | 10:00 | Roblox-style | The SUN Follows This BOY Everywhere... | The sun follows this boy everywhere he goes. | - | new voice ready, posts automatically (150-sunboy) |
 | 2027-02-09 | 13:00 | Roblox-style | In This Town, You Pay With JOKES... | In this town, you pay with jokes. | - | new voice ready, posts automatically (151-jokes) |
 | 2027-02-09 | 17:00 | Roblox-style | Our ROBOT VACUUM Ran AWAY... | Our robot vacuum ran away. Somebody left the door open. | - | new voice ready, posts automatically (152-vacuum) |
-| 2027-02-10 | 10:00 | Roblox-style | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | - | waiting for the new voice (153-blanket) |
-| 2027-02-10 | 13:00 | Roblox-style | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | - | waiting for the new voice (154-hide) |
-| 2027-02-10 | 17:00 | Roblox-style | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | - | waiting for the new voice (155-feelings) |
-| 2027-02-11 | 10:00 | Roblox-style | I Swallowed A SEED. Now I Have A TREE... | I swallowed an apple seed. On Friday, I had a tree. | - | waiting for the new voice (156-tree) |
-| 2027-02-11 | 13:00 | Roblox-style | This TAXI Takes You Where You Were HAPPY... | This taxi never asks where you want to go. | - | waiting for the new voice (157-taxi) |
-| 2027-02-11 | 17:00 | Roblox-style | I Can Finally UNDERSTAND My DOG... | One morning, I could understand my dog. | - | waiting for the new voice (158-woof) |
-| 2027-02-12 | 10:00 | Roblox-style | This HOTEL Has Only ONE STAR... | This hotel has only one star. | - | waiting for the new voice (159-hotel) |
-| 2027-02-12 | 13:00 | Roblox-style | She Can't SING If Anybody LOOKS... | Lily sings like an angel. But only if nobody looks. | - | waiting for the new voice (160-sing) |
-| 2027-02-12 | 17:00 | Roblox-style | This PUZZLE Is Missing ONE PIECE... | This puzzle took our town twenty years. One piece is missing. | - | waiting for the new voice (161-puzzle) |
-| 2027-02-13 | 10:00 | Roblox-style | Once A Year, A WHALE Flies Over Our TOWN... | Once a year, a whale flies over our town. He sings, and he waits. | - | waiting for the new voice (162-whale) |
-| 2027-02-13 | 13:00 | Roblox-style | In This Town, FOOTPRINTS Never Disappear... | In this town, footprints never disappear. | - | waiting for the new voice (163-prints) |
-| 2027-02-13 | 17:00 | Roblox-style | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | - | waiting for the new voice (164-pip) |
-| 2027-02-14 | 10:00 | Roblox-style | 30 KIDS. 29 VALENTINES... | Every Valentine's Day, there is a card on every desk. Almost. | - | waiting for the new voice (123-valentine) |
-| 2027-02-14 | 13:00 | Roblox-style | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | - | waiting for the new voice (166-swipe) |
+| 2027-02-10 | 10:00 | Roblox-style | My Brother Thinks He Is INVISIBLE... | My little brother has a magic blanket. It makes him invisible. | - | new voice ready, posts automatically (153-blanket) |
+| 2027-02-10 | 13:00 | Roblox-style | He Won HIDE AND SEEK For 30 YEARS... | We played hide and seek. Nobody could find Ben. | - | new voice ready, posts automatically (154-hide) |
+| 2027-02-10 | 17:00 | Roblox-style | This Store Sells FEELINGS... | This store sells feelings. Joy is sold out. | - | new voice ready, posts automatically (155-feelings) |
+| 2027-02-11 | 10:00 | Roblox-style | I Swallowed A SEED. Now I Have A TREE... | I swallowed an apple seed. On Friday, I had a tree. | - | new voice ready, posts automatically (156-tree) |
+| 2027-02-11 | 13:00 | Roblox-style | This TAXI Takes You Where You Were HAPPY... | This taxi never asks where you want to go. | - | new voice ready, posts automatically (157-taxi) |
+| 2027-02-11 | 17:00 | Roblox-style | I Can Finally UNDERSTAND My DOG... | One morning, I could understand my dog. | - | new voice ready, posts automatically (158-woof) |
+| 2027-02-12 | 10:00 | Roblox-style | This HOTEL Has Only ONE STAR... | This hotel has only one star. | - | new voice ready, posts automatically (159-hotel) |
+| 2027-02-12 | 13:00 | Roblox-style | She Can't SING If Anybody LOOKS... | Lily sings like an angel. But only if nobody looks. | - | new voice ready, posts automatically (160-sing) |
+| 2027-02-12 | 17:00 | Roblox-style | This PUZZLE Is Missing ONE PIECE... | This puzzle took our town twenty years. One piece is missing. | - | new voice ready, posts automatically (161-puzzle) |
+| 2027-02-13 | 10:00 | Roblox-style | Once A Year, A WHALE Flies Over Our TOWN... | Once a year, a whale flies over our town. He sings, and he waits. | - | new voice ready, posts automatically (162-whale) |
+| 2027-02-13 | 13:00 | Roblox-style | In This Town, FOOTPRINTS Never Disappear... | In this town, footprints never disappear. | - | new voice ready, posts automatically (163-prints) |
+| 2027-02-13 | 17:00 | Roblox-style | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | - | new voice ready, posts automatically (164-pip) |
+| 2027-02-14 | 10:00 | Roblox-style | 30 KIDS. 29 VALENTINES... | Every Valentine's Day, there is a card on every desk. Almost. | - | new voice ready, posts automatically (123-valentine) |
+| 2027-02-14 | 13:00 | Roblox-style | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | - | new voice ready, posts automatically (166-swipe) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.

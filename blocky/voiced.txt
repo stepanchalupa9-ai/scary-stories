@@ -145,3 +145,17 @@
 150-sunboy
 151-jokes
 152-vacuum
+153-blanket
+154-hide
+155-feelings
+156-tree
+157-taxi
+158-woof
+159-hotel
+160-sing
+161-puzzle
+162-whale
+163-prints
+164-pip
+166-swipe
+123-valentine
