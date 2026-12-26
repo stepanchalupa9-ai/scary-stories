@@ -13,7 +13,7 @@
 | 2026-12-25 | 13:00 | Roblox-style | NEVER Lose Your SHADOW... | Lost shadow | https://youtube.com/shorts/2_3SJbXauWg | posted 13:00 (012-shadow) |
 | 2026-12-25 | 17:00 | Roblox-style | In This World, COLOR Is Running Out... | Colour is running out | https://youtube.com/shorts/TFEN9aAHi3E | posted 17:00 (013-color) |
 | 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | https://youtube.com/shorts/sr1kGY0H1Co | posted 10:00 (015-freeze) |
-| 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | - | new voice ready, posts automatically (016-photo) |
+| 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | https://youtube.com/shorts/wTWr0Wnly5I | posted 13:00 (016-photo) |
 | 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | - | new voice ready, posts automatically (017-music) |
 | 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | new voice ready, posts automatically (018-rain) |
 | 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | new voice ready, posts automatically (019-edge) |
