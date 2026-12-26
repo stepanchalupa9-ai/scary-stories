@@ -64,24 +64,24 @@
 | 2027-01-10 | 10:00 | Roblox-style | You Can Only Own TEN Things... | You may own only ten things / a dog is a friend, not a thing | - | new voice ready, posts automatically (060-things) |
 | 2027-01-10 | 13:00 | Roblox-style | He Built A ROCKET Out Of BOXES... | A rocket made of boxes / the whole street carries it | - | new voice ready, posts automatically (061-rocket) |
 | 2027-01-10 | 17:00 | Roblox-style | My Neighbors Live On The CEILING... | Neighbors live on the ceiling / the street gets a ceiling for their son | - | new voice ready, posts automatically (062-ceiling) |
-| 2027-01-11 | 10:00 | Roblox-style | I Can STOP TIME For TEN Seconds... | Stops time ten seconds a day to help / others do it too | - | waiting for the new voice (063-seconds) |
-| 2027-01-11 | 13:00 | Roblox-style | This STATUE Moves Every NIGHT... | A statue walks one step a night / a truck brings him to his love | - | waiting for the new voice (064-statue) |
-| 2027-01-11 | 17:00 | Roblox-style | This Machine Knows What You NEED... | A machine gives what you need / it needed a friend | - | waiting for the new voice (065-machine) |
-| 2027-01-12 | 10:00 | Roblox-style | You Only Get ONE WISH... | One wish per life / Grandma spent hers on the sick boy, he gives her a dragon | - | waiting for the new voice (066-wish) |
-| 2027-01-12 | 13:00 | Roblox-style | In This Town, SNEEZING Is Dangerous... | Sneeze and you switch bodies / nobody knows who is who, Grandma barks | - | waiting for the new voice (067-sneeze) |
-| 2027-01-12 | 17:00 | Roblox-style | There's A LADDER To The SKY... | A ladder to the sky / an old man fishes for lost balloons and gives him his back | - | waiting for the new voice (068-ladder) |
-| 2027-01-13 | 10:00 | Roblox-style | NEVER Tell Grandma You're HUNGRY... | Never tell Grandma you are hungry / nobody ever gets to leave, they are too full | - | waiting for the new voice (069-hungry) |
-| 2027-01-13 | 13:00 | Roblox-style | Everyone Has A NUMBER Over Their HEAD... | A number over every head / it counts hugs | - | waiting for the new voice (070-number) |
-| 2027-01-13 | 17:00 | Roblox-style | My HOMEWORK Ate My DOG... | The homework ate the dog / they solve it all, the dog comes out knowing fractions | - | waiting for the new voice (071-homework) |
-| 2027-01-14 | 10:00 | Roblox-style | In This Town, Nobody Says GOODBYE... | Nobody says goodbye / they play tag instead, years later the friend tags him back | - | waiting for the new voice (072-goodbye) |
-| 2027-01-14 | 13:00 | Roblox-style | A PENGUIN Lives In My FRIDGE... | A penguin in the fridge / it became a hotel, then a flamingo asks for the oven | - | waiting for the new voice (073-penguin) |
-| 2027-01-14 | 17:00 | Roblox-style | He Dug The Same HOLE For 20 YEARS... | The same hole for twenty years / a woman was digging from the other side | - | waiting for the new voice (074-hole) |
-| 2027-01-15 | 10:00 | Roblox-style | In This Town, YAWNING Is Dangerous... | One yawn puts everybody to sleep / the boring teacher gives them the best sleep ever | - | waiting for the new voice (075-yawn) |
-| 2027-01-15 | 13:00 | Roblox-style | This Man Buys BAD DAYS... | A man buys bad days / nobody ever bought his, so the boy does | - | waiting for the new voice (076-baddays) |
-| 2027-01-15 | 17:00 | Roblox-style | NEVER Follow The DUCK... | Never follow the duck / she leads the whole town to her ducklings in the drain | - | waiting for the new voice (077-duck) |
-| 2027-01-16 | 10:00 | Roblox-style | Every Night, Our HOUSES Walk... | The houses walk at night / they carry the one with the bad leg to the sea | - | waiting for the new voice (078-houses) |
-| 2027-01-16 | 13:00 | Roblox-style | Our New Teacher Is A GOLDFISH... | The new teacher is a goldfish / he forgets his birthday, so they sing it again and again | - | waiting for the new voice (079-goldfish) |
-| 2027-01-16 | 17:00 | Roblox-style | In This World, SECRETS Are HEAVY... | Every secret is a stone / Mom had one about the vase too | - | waiting for the new voice (080-secret) |
+| 2027-01-11 | 10:00 | Roblox-style | I Can STOP TIME For TEN Seconds... | Stops time ten seconds a day to help / others do it too | - | new voice ready, posts automatically (063-seconds) |
+| 2027-01-11 | 13:00 | Roblox-style | This STATUE Moves Every NIGHT... | A statue walks one step a night / a truck brings him to his love | - | new voice ready, posts automatically (064-statue) |
+| 2027-01-11 | 17:00 | Roblox-style | This Machine Knows What You NEED... | A machine gives what you need / it needed a friend | - | new voice ready, posts automatically (065-machine) |
+| 2027-01-12 | 10:00 | Roblox-style | You Only Get ONE WISH... | One wish per life / Grandma spent hers on the sick boy, he gives her a dragon | - | new voice ready, posts automatically (066-wish) |
+| 2027-01-12 | 13:00 | Roblox-style | In This Town, SNEEZING Is Dangerous... | Sneeze and you switch bodies / nobody knows who is who, Grandma barks | - | new voice ready, posts automatically (067-sneeze) |
+| 2027-01-12 | 17:00 | Roblox-style | There's A LADDER To The SKY... | A ladder to the sky / an old man fishes for lost balloons and gives him his back | - | new voice ready, posts automatically (068-ladder) |
+| 2027-01-13 | 10:00 | Roblox-style | NEVER Tell Grandma You're HUNGRY... | Never tell Grandma you are hungry / nobody ever gets to leave, they are too full | - | new voice ready, posts automatically (069-hungry) |
+| 2027-01-13 | 13:00 | Roblox-style | Everyone Has A NUMBER Over Their HEAD... | A number over every head / it counts hugs | - | new voice ready, posts automatically (070-number) |
+| 2027-01-13 | 17:00 | Roblox-style | My HOMEWORK Ate My DOG... | The homework ate the dog / they solve it all, the dog comes out knowing fractions | - | new voice ready, posts automatically (071-homework) |
+| 2027-01-14 | 10:00 | Roblox-style | In This Town, Nobody Says GOODBYE... | Nobody says goodbye / they play tag instead, years later the friend tags him back | - | new voice ready, posts automatically (072-goodbye) |
+| 2027-01-14 | 13:00 | Roblox-style | A PENGUIN Lives In My FRIDGE... | A penguin in the fridge / it became a hotel, then a flamingo asks for the oven | - | new voice ready, posts automatically (073-penguin) |
+| 2027-01-14 | 17:00 | Roblox-style | He Dug The Same HOLE For 20 YEARS... | The same hole for twenty years / a woman was digging from the other side | - | new voice ready, posts automatically (074-hole) |
+| 2027-01-15 | 10:00 | Roblox-style | In This Town, YAWNING Is Dangerous... | One yawn puts everybody to sleep / the boring teacher gives them the best sleep ever | - | new voice ready, posts automatically (075-yawn) |
+| 2027-01-15 | 13:00 | Roblox-style | This Man Buys BAD DAYS... | A man buys bad days / nobody ever bought his, so the boy does | - | new voice ready, posts automatically (076-baddays) |
+| 2027-01-15 | 17:00 | Roblox-style | NEVER Follow The DUCK... | Never follow the duck / she leads the whole town to her ducklings in the drain | - | new voice ready, posts automatically (077-duck) |
+| 2027-01-16 | 10:00 | Roblox-style | Every Night, Our HOUSES Walk... | The houses walk at night / they carry the one with the bad leg to the sea | - | new voice ready, posts automatically (078-houses) |
+| 2027-01-16 | 13:00 | Roblox-style | Our New Teacher Is A GOLDFISH... | The new teacher is a goldfish / he forgets his birthday, so they sing it again and again | - | new voice ready, posts automatically (079-goldfish) |
+| 2027-01-16 | 17:00 | Roblox-style | In This World, SECRETS Are HEAVY... | Every secret is a stone / Mom had one about the vase too | - | new voice ready, posts automatically (080-secret) |
 | 2027-01-17 | 10:00 | Roblox-style | My Game Character Said NO... | The game character says no / the last boss makes them tea, score zero, best game ever | - | waiting for the new voice (081-jump) |
 | 2027-01-17 | 13:00 | Roblox-style | He RENTED A FRIEND For One Hour... | Rent a friend for an hour / the old man stays a friend for three years | - | waiting for the new voice (082-rent) |
 | 2027-01-17 | 17:00 | Roblox-style | My Brother Only Says POTATO... | The brother only says potato / the word in the spelling contest is potato | - | waiting for the new voice (083-potato) |
