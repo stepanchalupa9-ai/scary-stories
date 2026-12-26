@@ -168,12 +168,12 @@
 | 2027-02-13 | 17:00 | Roblox-style | I FORGOT My Imaginary FRIEND... | When I was six, my best friend had three eyes. | - | new voice ready, posts automatically (164-pip) |
 | 2027-02-14 | 10:00 | Roblox-style | 30 KIDS. 29 VALENTINES... | Every Valentine's Day, there is a card on every desk. Almost. | - | new voice ready, posts automatically (123-valentine) |
 | 2027-02-14 | 13:00 | Roblox-style | DON'T SWIPE. It Gets DARK Here... | When you swipe, it gets dark here. Please stay. | - | new voice ready, posts automatically (166-swipe) |
-| 2027-02-14 | 17:00 | Roblox-style | My DAD Is A SUPERVILLAIN... | My dad is a supervillain. He robs banks. | - | waiting for the new voice (167-villain) |
-| 2027-02-15 | 10:00 | Roblox-style | My Dad Fixes EVERYTHING With TAPE... | My dad fixes everything with tape. The chair. The window. The cat. | - | waiting for the new voice (168-tape) |
-| 2027-02-15 | 13:00 | Roblox-style | Grandpa's CAR Has No ENGINE... | Grandpa's car has no engine. But every Sunday, we go for a drive. | - | waiting for the new voice (169-engine) |
-| 2027-02-15 | 17:00 | Roblox-style | This PLANE TICKET Costs ONE COIN... | This plane ticket costs one coin. So I flew to the island. | - | waiting for the new voice (170-onecoin) |
-| 2027-02-16 | 10:00 | Roblox-style | Everything I TOUCH Turns To PIZZA... | Everything I touch turns to pizza. My homework. | - | waiting for the new voice (171-pizzahands) |
-| 2027-02-16 | 13:00 | Roblox-style | My LIFE Has BACKGROUND MUSIC... | My life has background music. When I win, there are trumpets. | - | waiting for the new voice (172-soundtrack) |
+| 2027-02-14 | 17:00 | Roblox-style | My DAD Is A SUPERVILLAIN... | My dad is a supervillain. He robs banks. | - | new voice ready, posts automatically (167-villain) |
+| 2027-02-15 | 10:00 | Roblox-style | My Dad Fixes EVERYTHING With TAPE... | My dad fixes everything with tape. The chair. The window. The cat. | - | new voice ready, posts automatically (168-tape) |
+| 2027-02-15 | 13:00 | Roblox-style | Grandpa's CAR Has No ENGINE... | Grandpa's car has no engine. But every Sunday, we go for a drive. | - | new voice ready, posts automatically (169-engine) |
+| 2027-02-15 | 17:00 | Roblox-style | This PLANE TICKET Costs ONE COIN... | This plane ticket costs one coin. So I flew to the island. | - | new voice ready, posts automatically (170-onecoin) |
+| 2027-02-16 | 10:00 | Roblox-style | Everything I TOUCH Turns To PIZZA... | Everything I touch turns to pizza. My homework. | - | new voice ready, posts automatically (171-pizzahands) |
+| 2027-02-16 | 13:00 | Roblox-style | My LIFE Has BACKGROUND MUSIC... | My life has background music. When I win, there are trumpets. | - | new voice ready, posts automatically (172-soundtrack) |
 | 2027-02-16 | 17:00 | Roblox-style | This ICE CREAM Truck Comes Every 100 YEARS... | This truck comes once every hundred years. My great-grandma missed it. | - | waiting for the new voice (173-icetruck) |
 | 2027-02-17 | 10:00 | Roblox-style | He Delivers PIZZA To The MOON... | Rick delivers pizza to the moon. Thirty minutes, or it's free. | - | waiting for the new voice (174-moonpizza) |
 | 2027-02-17 | 13:00 | Roblox-style | ALIENS Landed In Our GARDEN... | Aliens landed in our garden. The army came. | - | waiting for the new voice (175-tourists) |
