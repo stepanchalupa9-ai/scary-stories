@@ -1,0 +1,145 @@
+{
+ "title": "The RUDEST SNOWMAN In The WORLD... #shorts",
+ "mood": "blocky",
+ "description": "I built a snowman. He said, ugly scarf.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I built a snowman. He said, ugly scarf.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I built a snowman. He said, UGLY scarf.",
+   "mus": "play",
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "He yelled at the mailman. Move, slow butt!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He yelled at the mailman. Move, slow BUTT!",
+   "mus": "fun",
+   "sfx": [
+    [
+     "bighit",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "He told grandma she looks like a raisin.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He told grandma she looks like a RAISIN.",
+   "sfx": [
+    [
+     "crowdgasp",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Then he yelled at the dog.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then he yelled at the DOG.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "bark",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The dog lifted his leg.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "The dog lifted his LEG.",
+   "mus": "stop"
+  },
+  {
+   "t": "Oh, crap, said the snowman.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Oh, CRAP, said the snowman.",
+   "sfx": [
+    [
+     "splash",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now he is yellow, and very quiet.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now he is yellow, and very QUIET.",
+   "mus": "party",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But the sun came out, and he got small.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But the sun came out, and he got SMALL.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "shrink",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "So I put him in the freezer.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I put him in the FREEZER.",
+   "mus": "warm",
+   "sfx": [
+    [
+     "ice",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Thank you, he said.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Thank you, he SAID."
+  },
+  {
+   "t": "Still an ugly scarf.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Still an UGLY scarf.",
+   "pitch": -3.0,
+   "mus": "fun",
+   "sfx": [
+    [
+     "boing",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

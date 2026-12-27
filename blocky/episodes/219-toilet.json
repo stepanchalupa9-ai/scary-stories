@@ -1,0 +1,133 @@
+{
+ "title": "Our TOILET Started To TALK... #shorts",
+ "mood": "blocky",
+ "description": "Our toilet started to talk.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Our toilet started to talk.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Our toilet started to TALK.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Oh no. You again.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Oh no. YOU again.",
+   "pitch": -5.0
+  },
+  {
+   "t": "What did you eat?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "What did you EAT?",
+   "pitch": -5.0
+  },
+  {
+   "t": "Beans, I whispered.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "BEANS, I whispered.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "fart",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "And the toilet ran.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "And the toilet RAN.",
+   "mus": "party",
+   "sfx": [
+    [
+     "run",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Down the street. Past the school.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Down the street. Past the SCHOOL.",
+   "sfx": [
+    [
+     "run",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "We caught it by the lake.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "We caught it by the LAKE.",
+   "sfx": [
+    [
+     "thud",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Please. Send the dog next time.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Please. Send the DOG next time.",
+   "pitch": -5.0,
+   "mus": "sad"
+  },
+  {
+   "t": "The dog sniffed my butt.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "The dog sniffed my BUTT.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "And the dog ran, too.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And the dog ran, TOO.",
+   "mus": "party",
+   "sfx": [
+    [
+     "run",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "So now I poop at my neighbor's.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "So now I poop at my NEIGHBOR'S.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "flush",
+     0.85
+    ]
+   ]
+  }
+ ]
+}

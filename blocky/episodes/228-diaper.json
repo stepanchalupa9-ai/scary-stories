@@ -1,0 +1,154 @@
+{
+ "title": "This DIAPER Is A BOMB... #shorts",
+ "mood": "blocky",
+ "description": "Attention. The baby has pooped.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Attention. The baby has pooped.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Attention. The baby has POOPED.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "alarm",
+     0.3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "They sent the best man. Dad.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "They sent the BEST man. Dad.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "fanfare",
+     0.8,
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Left tape, or right tape?",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Left tape, or RIGHT tape?",
+   "mus": "tense",
+   "sfx": [
+    [
+     "clock",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "His hands were shaking.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "His hands were SHAKING.",
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "Three. Two. One.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Three. Two. ONE.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "countdown",
+     0.2,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Oh, crap.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Oh, CRAP.",
+   "sfx": [
+    [
+     "fartlong",
+     0.2
+    ],
+    [
+     "boom",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "It was on the wall. It was on the cat.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was on the WALL. It was on the cat.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "splash",
+     0.4
+    ],
+    [
+     "meow",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "It was on dad.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "It was on DAD.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "plop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "The baby laughed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The baby LAUGHED.",
+   "mus": "play",
+   "sfx": [
+    [
+     "babylaugh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Good job, said mom. That was the small one.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Good job, said mom. That was the SMALL one.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "rumble",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

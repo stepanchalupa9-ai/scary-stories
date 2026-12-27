@@ -1,0 +1,270 @@
+# 217-lift | Somebody FARTED In The ELEVATOR... | Somebody farted in the elevator. | free
+Somebody *farted* in the elevator. ~ mus=sneaky fartlong@0.45
+Eight floors. No *window*. ~ gap=0.35
+Everybody looked at *Kevin*. ~ gap=0.3 mus=tense
+It wasn't *me*! ~ gap=0.35 pitch=3
+The plant *died*. ~ gap=0.45 mus=stop wah@0.7
+Then the elevator got *stuck*. Of course. ~ gap=0.35 mus=tense clunk@0.55
+The air turned *green*. ~ gap=0.4 mus=spooky hiccup@0.7*0.5
+Finally, the doors *opened*. ~ gap=0.35 mus=epic bell@0.6
+We all fell *out*. ~ gap=0.35 thud@0.6
+Only grandma *stayed*. ~ gap=0.45 mus=stop
+Finally alone, she said. And did it *again*. ~ gap=1.0 mus=fun fartlong@0.9
+
+# 218-burp | My GRANDMA Can BURP The ALPHABET... | My grandma can burp the alphabet. | free
+My grandma can *burp* the alphabet. ~ mus=fun burp@0.4
+At A, the *windows* shook. ~ gap=0.3 burp@0.1 rumble@0.5
+At F, grandpa lost his *hair*. ~ gap=0.35 burp@0.1 whoosh@0.5
+At M, the neighbor called the *police*. ~ gap=0.35 mus=tense siren@0.6*0.5
+Ma'am, that is *disgusting*. ~ gap=0.45 pitch=-3 mus=stop
+Do it *again*. ~ gap=0.35 pitch=-3 mus=party
+So she drank one more *soda*. ~ gap=0.35 slurp@0.5
+And then came the *Z*. ~ gap=0.4 mus=epic riser@0.1*0.6
+There goes the *roof*. ~ gap=0.5 burp@0.0 boom@0.2
+And from space, somebody burped *back*. ~ gap=0.45 mus=space burp@0.85
+Oh, it is *on*, said grandma. ~ gap=1.0 mus=epic
+
+# 219-toilet | Our TOILET Started To TALK... | Our toilet started to talk. | free
+Our toilet started to *talk*. ~ mus=sneaky pop@0.7
+Oh no. *You* again. ~ gap=0.45 pitch=-5
+What did you *eat*? ~ gap=0.35 pitch=-5
+*Beans*, I whispered. ~ gap=0.45 mus=stop fart@0.8
+And the toilet *ran*. ~ gap=0.35 mus=party run@0.4
+Down the street. Past the *school*. ~ gap=0.3 run@0.2
+We caught it by the *lake*. ~ gap=0.35 thud@0.6
+Please. Send the *dog* next time. ~ gap=0.4 pitch=-5 mus=sad
+The dog sniffed my *butt*. ~ gap=0.3 mus=sneaky
+And the dog ran, *too*. ~ gap=0.4 mus=party run@0.4
+So now I poop at my *neighbor's*. ~ gap=1.0 mus=fun flush@0.85
+
+# 220-pigeon | A PIGEON POOPED On The KING... | A pigeon pooped on the king. | free
+A pigeon *pooped* on the king. ~ mus=march plop@0.5
+Arrest that *bird*! ~ gap=0.35 pitch=-3 fanfare@0.7*0.4
+The guard ran after it. *Plop*. ~ gap=0.3 mus=party run@0.2 plop@0.95
+The wizard raised his wand. *Plop*. ~ gap=0.35 magicwand@0.4 plop@0.95
+The king hid under a *bucket*. ~ gap=0.35 mus=sneaky clunk@0.7
+Then the enemy *army* came. ~ gap=0.4 mus=epic march@0.4
+And the pigeon called his *friends*. ~ gap=0.45 mus=tense
+All *five* hundred. ~ gap=0.6 mus=epic plop@0.4 splash@0.8
+The army went home to *shower*. ~ gap=0.4 mus=fun run@0.4
+Now the pigeon wears the *crown*. ~ gap=0.4 mus=march fanfare@0.6*0.5
+And the king has to clean up the *crap*. ~ gap=1.0 mus=play plop@0.95
+
+# 221-roast | This School Fights With INSULTS... | At our school, you only fight with words. | free
+At our school, you only fight with *words*. ~ mus=west bell@0.6
+Your face looks like a broken *toaster*! ~ gap=0.3 pitch=-3 bighit@0.9
+Your breath killed my *goldfish*! ~ gap=0.35 pitch=-3 bighit@0.9
+Big Rick beat *everybody*. ~ gap=0.35 mus=epic crowdgasp@0.7
+Then came little *Tim*. ~ gap=0.45 mus=stop crickets@0.5*0.5
+Your socks smell like *butt*! ~ gap=0.4 pitch=-3 mus=tense hit@0.9
+I know, said Tim. They are *yours*. ~ gap=0.5 pitch=4 mus=stop bighit@0.95
+The school went *wild*. ~ gap=0.4 mus=party cheer@0.4
+Rick got red. Your, your, your *mom*! ~ gap=0.45 mus=tense
+And his mom was right *behind* him. ~ gap=0.6 mus=stop
+She won the *trophy*. ~ gap=1.0 mus=epic cheer@0.5
+
+# 222-nose | He Picked His NOSE And Found A COIN... | Max picks his nose. All day. | free
+Max picks his *nose*. All day. ~ mus=play squeak@0.5
+Then he found a *coin*. ~ gap=0.35 coin@0.7
+Then a *key*. Then a sock. ~ gap=0.35 pop@0.35 popout@0.9
+The doctor looked *inside*. ~ gap=0.45 mus=sneaky click@0.6
+There was a little *man* in there. ~ gap=0.4 mus=magic pop@0.6
+Hey! Ever heard of *knocking*? ~ gap=0.35 pitch=6 mus=fun knock@0.8
+He had a sofa, a TV, and so much *snot*. ~ gap=0.4 mus=dance plop@0.9
+And he paid *rent*. One coin a day. ~ gap=0.4 mus=fun coins@0.6
+So now Max picks his nose for *money*. ~ gap=0.4 coin@0.8
+Gross, said mom. Is the other side still *free*? ~ gap=1.0 mus=dance ding@0.9
+
+# 223-pants | These UNDERPANTS Can FLY... | I found magic underpants. | free
+I found magic *underpants*. ~ mus=magic shimmer@0.6
+I put them on, and I could *fly*. ~ gap=0.35 mus=epic bigwhoosh@0.7
+I saved a *cat*. ~ gap=0.3 meow@0.6
+They called me Captain *Butt*. ~ gap=0.45 mus=march fanfare@0.6*0.5
+Then a villain came. Nice *diaper*, loser! ~ gap=0.45 pitch=-3 mus=tense madlaugh@0.9*0.5
+So I turned *around*. ~ gap=0.4 mus=stop
+And I used my *super* power. ~ gap=0.6 mus=epic fartlong@0.6
+We never saw him *again*. ~ gap=0.4 mus=fun whistleb@0.3*0.6
+But the pants said, do not get *wet*. ~ gap=0.4 mus=sneaky thunder@0.8*0.5
+Then I fell on the *school*. ~ gap=0.4 mus=stop whistlea@0.2*0.6 boom@0.9
+And grandpa said, hey. Those are *mine*. ~ gap=1.0 pitch=-3 mus=fun
+
+# 224-chili | NEVER Eat GRANDPA'S CHILI... | Never eat my grandpa's chili. | free
+Never eat my grandpa's *chili*. ~ mus=west fire@0.6*0.5
+One spoon. My ears *smoked*. ~ gap=0.35 kettle@0.6*0.6
+Two spoons. I could smell *colors*. ~ gap=0.35 mus=space shimmer@0.7
+Three spoons. My butt said *hello*. ~ gap=0.5 mus=stop fart@0.95
+Everybody, *run*! ~ gap=0.35 pitch=-3 mus=tense alarm@0.4*0.5
+Too *late*. ~ gap=0.6 fartlong@0.4 boom@0.9
+I flew over the *school*. ~ gap=0.3 mus=epic jet@0.3
+I flew past an *airplane*. ~ gap=0.35 jet@0.3*0.7
+And I landed on the *moon*. ~ gap=0.45 mus=space thud@0.8
+A man was already sitting there. *Chili*? he asked. ~ gap=0.5
+*Chili*, I said. ~ gap=1.0 mus=west fart@0.95
+
+# 225-dogboss | My DOG Got A JOB... | My dog got a job at the office. | free
+My dog got a job at the *office*. ~ mus=play bark@0.7
+Day one. He sniffed the boss's *butt*. ~ gap=0.35 mus=sneaky boing@0.9
+Day two. He ate the *money*. ~ gap=0.35 mus=fun crunch@0.7
+Day three. He peed on the *printer*. ~ gap=0.45 glitch@0.8
+You are *fired*! ~ gap=0.4 pitch=-4 mus=tense bighit@0.7
+Then he made *this* face. ~ gap=0.7 mus=sad whine@0.7
+Oh, crap. You are *promoted*. ~ gap=0.4 pitch=-4 mus=stop
+Now he is the *boss*. ~ gap=0.35 mus=epic bark@0.8
+Everybody gets a *nap*. And a snack. ~ gap=0.4 mus=island snore@0.4*0.6
+Best job *ever*. ~ gap=0.4 mus=party cheer@0.4*0.6
+But the butt sniffing is now a *rule*. ~ gap=1.0 mus=sneaky boing@0.9
+
+# 226-stinky | The STINKIEST Boy In The WORLD... | Leo did not shower for a year. | free
+Leo did not shower for a *year*. ~ mus=play bee@0.6
+The flies made him their *king*. ~ gap=0.35 mus=march bee@0.3
+Flowers *fainted*. ~ gap=0.35 mus=sad thud@0.7
+His desk is on the *street*. ~ gap=0.4 mus=fun carpass@0.6
+Then a *monster* came to town. ~ gap=0.4 mus=epic roar@0.6
+Water did not stop it. *Hammers* did not stop it. ~ gap=0.4 mus=tense clunk@0.8
+So Leo lifted one *arm*. ~ gap=0.7 mus=stop creak@0.7
+The monster cried for its *mommy*. ~ gap=0.4 mus=party babycry@0.7
+You are a hero! Let me *hug* you! ~ gap=0.35 pitch=3 mus=fun cheer@0.6*0.5
+Oh, *crap*. Never mind. ~ gap=0.45 pitch=3 mus=stop gulp@0.8
+First, a *shower*. ~ gap=1.0 mus=island shower@0.4
+
+# 227-gps | This CAR Is Very RUDE... | Dad's new car can talk. | free
+Dad's new car can *talk*. ~ mus=fun powerup@0.5
+Turn left, potato *head*. ~ gap=0.4 pitch=-4 mus=stop beep@0.1
+Dad turned *right*. ~ gap=0.3 mus=play skid@0.7
+Wow. My *butt* drives better. ~ gap=0.45 pitch=-4 beep@0.1
+Shut *up*, said dad. ~ gap=0.4 mus=stop
+Fine. Find it *yourself*, genius. ~ gap=0.4 pitch=-4 mus=tense powerdown@0.9
+So now we live in the *desert*. ~ gap=0.45 mus=west wind@0.5
+Say sorry, said the car. *Never*, said dad. ~ gap=0.4 mus=sneaky
+Three *days* later. ~ gap=0.4 mus=sad crow@0.6
+Sorry, said *dad*. ~ gap=0.5 mus=stop
+You are standing on my *foot*, said the car. ~ gap=1.0 mus=fun hornreal@0.95*0.7
+
+# 228-diaper | This DIAPER Is A BOMB... | Attention. The baby has pooped. | free
+Attention. The baby has *pooped*. ~ mus=tense alarm@0.3*0.5
+They sent the *best* man. Dad. ~ gap=0.35 mus=epic fanfare@0.8*0.4
+Left tape, or *right* tape? ~ gap=0.4 mus=tense clock@0.5
+His hands were *shaking*. ~ gap=0.35 heartbeat@0.3
+Three. Two. *One*. ~ gap=0.5 mus=stop countdown@0.2*0.5
+Oh, *crap*. ~ gap=0.6 fartlong@0.2 boom@0.7
+It was on the *wall*. It was on the cat. ~ gap=0.35 mus=fun splash@0.4 meow@0.9
+It was on *dad*. ~ gap=0.45 mus=stop plop@0.8
+The baby *laughed*. ~ gap=0.35 mus=play babylaugh@0.5
+Good job, said mom. That was the *small* one. ~ gap=1.0 mus=tense rumble@0.9
+
+# 229-underbed | The MONSTER Under My BED FARTS... | There is a monster under my bed. | free
+There is a *monster* under my bed. ~ mus=spooky growl@0.7*0.6
+He does not roar. He *farts*. ~ gap=0.45 mus=stop fartlong@0.85
+Dude! I can't *sleep* like this! ~ gap=0.35 pitch=3 mus=fun
+Sorry. I ate a *sock*. ~ gap=0.4 pitch=-6 burp@0.95
+I opened the *window*. A bird fell down. ~ gap=0.4 mus=play thud@0.85
+Then a burglar *climbed* in. ~ gap=0.45 mus=sneaky creak@0.6
+Now, I *whispered*. ~ gap=0.5 mus=stop
+And the monster gave him *everything*. ~ gap=0.6 mus=epic fartlong@0.5 boom@0.9
+The burglar called the police *himself*. ~ gap=0.4 mus=tense siren@0.6*0.5
+Good *monster*. ~ gap=0.4 mus=warm
+Here. Have another *sock*. ~ gap=1.0 mus=fun fart@0.95
+
+# 230-chair | It Was The CHAIR, I SWEAR... | My chair made a sound in class. | free
+My chair made a *sound* in class. ~ mus=stop fart@0.4
+It was the *chair*, I said. ~ gap=0.35 mus=sneaky
+*Sure*, said everybody. ~ gap=0.4 kidlaugh@0.6*0.6
+So I tried to make it do it *again*. ~ gap=0.3 mus=play squeak@0.6
+I moved left. I *jumped*. Nothing. ~ gap=0.4 bounce@0.55
+So I pushed. *Hard*. ~ gap=0.5 mus=tense riser@0.2*0.6
+That was *not* the chair. ~ gap=0.6 mus=stop fartlong@0.1
+Now my name is *Thunder* Butt. ~ gap=0.4 mus=epic thunder@0.6*0.6
+Then the *principal* sat down. ~ gap=0.5 mus=sneaky fart@0.95
+It was the *chair*, he said. ~ gap=0.4 mus=stop
+*Sure*, said everybody. ~ gap=1.0 mus=party crowdlaugh@0.6
+
+# 231-witch | He Called A WITCH UGLY... | Ben told a witch, you are ugly. | free
+Ben told a witch, you are *ugly*. ~ mus=spooky crow@0.8*0.6
+She turned his nose into a *carrot*. ~ gap=0.35 magicwand@0.4 pop@0.9
+Is that *all*, stinky? ~ gap=0.35 pitch=3 mus=stop
+She turned his hair into a *chicken*. ~ gap=0.35 mus=tense magicwand@0.4 chicken@0.9
+Your hat is dumb, *too*. ~ gap=0.4 pitch=3 mus=stop
+So she turned his butt into a *trumpet*. ~ gap=0.45 mus=epic magicwand@0.4 poof@0.8
+Ben sat *down*. ~ gap=0.7 mus=stop toyhorn@0.8
+And the witch *laughed*. ~ gap=0.4 mus=fun madlaugh@0.5*0.7
+For the first time in a hundred *years*. ~ gap=0.4 mus=warm
+Now they have a *band*. ~ gap=0.4 mus=dance
+It's called the *Butt* Trumpets. ~ gap=1.0 toyhorn@0.95
+
+# 232-snowman | The RUDEST SNOWMAN In The WORLD... | I built a snowman. He said, ugly scarf. | free
+I built a snowman. He said, *ugly* scarf. ~ mus=play pop@0.4
+He yelled at the mailman. Move, slow *butt*! ~ gap=0.35 mus=fun bighit@0.9
+He told grandma she looks like a *raisin*. ~ gap=0.4 crowdgasp@0.8
+Then he yelled at the *dog*. ~ gap=0.45 mus=tense bark@0.8
+The dog lifted his *leg*. ~ gap=0.5 mus=stop
+Oh, *crap*, said the snowman. ~ gap=0.5 splash@0.8*0.6
+Now he is yellow, and very *quiet*. ~ gap=0.4 mus=party kidlaugh@0.6
+But the sun came out, and he got *small*. ~ gap=0.4 mus=sad shrink@0.7
+So I put him in the *freezer*. ~ gap=0.4 mus=warm ice@0.7
+Thank you, he *said*. ~ gap=0.5
+Still an *ugly* scarf. ~ gap=1.0 pitch=-3 mus=fun boing@0.9
+
+# 233-pirates | The DUMBEST PIRATES In The WORLD... | Meet the dumbest pirates in the world. | free
+Meet the *dumbest* pirates in the world. ~ mus=west whip@0.5
+They made a hole in the boat, to let the water *out*. ~ gap=0.4 drill@0.4*0.5 splash@0.9
+Even their parrot *quit*. ~ gap=0.35 mus=fun parrot@0.6
+Their map was upside *down*. ~ gap=0.35 mus=sneaky paper@0.6
+But they found the *X*. ~ gap=0.3 mus=epic ding@0.7
+They dug for three *days*. ~ gap=0.35 mus=west dig@0.4
+It was brown. It was *not* gold. ~ gap=0.5 mus=stop plop@0.9
+Then a real pirate came. Give me the *treasure*! ~ gap=0.35 pitch=-4 mus=tense
+So they gave him the *box*. ~ gap=0.4 mus=sneaky
+He opened it. Oh, *crap*. ~ gap=0.45 pitch=-4 mus=stop fart@0.95
+*Exactly*, said the captain. ~ gap=1.0 mus=party
+
+# 234-badword | My ROBOT Learned A BAD WORD... | My robot learned a bad word. | free
+My robot learned a *bad* word. ~ mus=play compute@0.6*0.6
+He said it to *grandma*. ~ gap=0.45 beep@0.9
+He said it in *school*. ~ gap=0.45 mus=fun beep@0.85 beep@0.98
+He said it to the *mayor*. Twice. ~ gap=0.5 mus=tense beep@0.6 beep@0.95
+Mom washed his mouth with *soap*. ~ gap=0.4 mus=fun bubbles@0.6
+Now he burps *bubbles*. ~ gap=0.4 mus=dance burp@0.5 bubbles@0.8
+Who *taught* you that word? ~ gap=0.45 pitch=2 mus=stop
+He played a *video*. ~ gap=0.4 mus=sneaky click@0.7
+It was mom. And her little *toe*. ~ gap=0.4 mus=tense clunk@0.9
+And a very long *beep*. ~ gap=0.6 mus=stop beep@0.7 beep@0.85 beep@1.0
+Oh, *crap*, said mom. ~ gap=1.0 mus=fun
+
+# 235-fartlaw | In This Town, FARTS Cost MONEY... | In this town, every fart costs one coin. | free
+In this town, every *fart* costs one coin. ~ mus=march fart@0.45 coin@0.9
+The fart police have very big *noses*. ~ gap=0.35 mus=tense siren@0.5*0.5
+Grandpa is *broke*. ~ gap=0.4 mus=fun fart@0.7
+But Bob held it in for a *year*. ~ gap=0.4 mus=sneaky squeak@0.7
+He got round. Then he got *rounder*. ~ gap=0.4 mus=tense grow@0.4 grow@0.85
+Nobody *touch* Bob! ~ gap=0.4 pitch=-3 alarm@0.4*0.5
+Then came a *butterfly*. ~ gap=0.7 mus=stop
+That was a nice *town*. ~ gap=0.6 fartlong@0.0 boom@0.4
+The mayor looked for his *pants*. ~ gap=0.4 mus=sad wind@0.4
+Okay, he said. Farts are *free*. ~ gap=0.4 pitch=-3 mus=party cheer@0.8*0.6
+And Bob is still *flying*. ~ gap=1.0 mus=fun
+
+# 236-zombie | A ZOMBIE Wants My BROTHER'S BRAIN... | A zombie knocked on our door. | free
+A *zombie* knocked on our door. ~ mus=spooky knock@0.5
+*Brains*, he said. ~ gap=0.4 zombie@0.7
+I pointed at my *brother*. ~ gap=0.4 mus=stop
+He knocked on his *head*. ~ gap=0.35 mus=sneaky knock@0.6
+He looked in his *ear*. ~ gap=0.35 squeak@0.6
+*Empty*. ~ gap=0.5 pitch=-6 mus=stop crickets@0.8*0.5
+The zombie looked so *sad*. ~ gap=0.35 mus=sad
+So we gave him *pizza*. ~ gap=0.35 mus=fun ding@0.7
+He burped, and his arm fell *off*. ~ gap=0.4 burp@0.2 plop@0.9
+Now he uses it to scratch his *butt*. ~ gap=0.4 mus=dance
+And my brother still can't do *math*. ~ gap=1.0 mus=play wah@0.9
+
+# 237-moonbutt | The MOON Turned AROUND... | One night, the moon turned around. | free
+One night, the moon turned *around*. ~ mus=magic stone@0.6*0.6
+It had a *butt*. ~ gap=0.5 mus=stop pop@0.7
+A scientist looked very *closely*. ~ gap=0.35 mus=sneaky click@0.6
+Yes. That is a *butt*. ~ gap=0.4 pitch=-3 mus=fun ding@0.8
+Everybody *laughed* for a week. ~ gap=0.35 mus=party crowdlaugh@0.4
+Put some *pants* on! ~ gap=0.35 pitch=3
+So we made the biggest pants in the *world*. ~ gap=0.35 mus=epic sewing@0.4*0.6
+Three, two, one. *Boom*. ~ gap=0.4 boom@0.85
+They were too *small*. ~ gap=0.45 mus=stop tear@0.7
+The moon got really *mad*. ~ gap=0.7 mus=tense rumble@0.5
+And that is where *clouds* come from. ~ gap=1.0 mus=fun fartlong@0.1

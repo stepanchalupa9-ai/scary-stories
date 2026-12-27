@@ -1,0 +1,156 @@
+{
+ "title": "These UNDERPANTS Can FLY... #shorts",
+ "mood": "blocky",
+ "description": "I found magic underpants.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "I found magic underpants.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I found magic UNDERPANTS.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "shimmer",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I put them on, and I could fly.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I put them on, and I could FLY.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "bigwhoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I saved a cat.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "I saved a CAT.",
+   "sfx": [
+    [
+     "meow",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "They called me Captain Butt.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "They called me Captain BUTT.",
+   "mus": "march",
+   "sfx": [
+    [
+     "fanfare",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then a villain came. Nice diaper, loser!",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then a villain came. Nice DIAPER, loser!",
+   "pitch": -3.0,
+   "mus": "tense",
+   "sfx": [
+    [
+     "madlaugh",
+     0.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "So I turned around.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So I turned AROUND.",
+   "mus": "stop"
+  },
+  {
+   "t": "And I used my super power.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And I used my SUPER power.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "fartlong",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "We never saw him again.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "We never saw him AGAIN.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "whistleb",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But the pants said, do not get wet.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But the pants said, do not get WET.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "thunder",
+     0.8,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then I fell on the school.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Then I fell on the SCHOOL.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "whistlea",
+     0.2,
+     0.6
+    ],
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "And grandpa said, hey. Those are mine.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And grandpa said, hey. Those are MINE.",
+   "pitch": -3.0,
+   "mus": "fun"
+  }
+ ]
+}

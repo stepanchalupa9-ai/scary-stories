@@ -2272,5 +2272,33 @@
 "f": "walk.ogg"
 }
 ]
+},
+"fart": {
+"g": 0.5,
+"files": [
+{
+"f": "fart.ogg"
+},
+{
+"f": "fart1.ogg"
+},
+{
+"f": "fart2.ogg"
+}
+]
+},
+"fartlong": {
+"g": 0.6,
+"files": [
+{
+"f": "fartlong.ogg"
+},
+{
+"f": "fartlong1.ogg"
+},
+{
+"f": "fartlong2.ogg"
+}
+]
 }
 }

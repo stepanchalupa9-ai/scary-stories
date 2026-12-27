@@ -1,0 +1,161 @@
+{
+ "title": "In This Town, FARTS Cost MONEY... #shorts",
+ "mood": "blocky",
+ "description": "In this town, every fart costs one coin.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "In this town, every fart costs one coin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "In this town, every FART costs one coin.",
+   "mus": "march",
+   "sfx": [
+    [
+     "fart",
+     0.45
+    ],
+    [
+     "coin",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "The fart police have very big noses.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The fart police have very big NOSES.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "siren",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Grandpa is broke.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Grandpa is BROKE.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "fart",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "But Bob held it in for a year.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "But Bob held it in for a YEAR.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "squeak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He got round. Then he got rounder.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He got round. Then he got ROUNDER.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "grow",
+     0.4
+    ],
+    [
+     "grow",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Nobody touch Bob!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Nobody TOUCH Bob!",
+   "pitch": -3.0,
+   "sfx": [
+    [
+     "alarm",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then came a butterfly.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "Then came a BUTTERFLY.",
+   "mus": "stop"
+  },
+  {
+   "t": "That was a nice town.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "That was a nice TOWN.",
+   "sfx": [
+    [
+     "fartlong",
+     0.0
+    ],
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "The mayor looked for his pants.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The mayor looked for his PANTS.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "wind",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "Okay, he said. Farts are free.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Okay, he said. Farts are FREE.",
+   "pitch": -3.0,
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.8,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "And Bob is still flying.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And Bob is still FLYING.",
+   "mus": "fun"
+  }
+ ]
+}

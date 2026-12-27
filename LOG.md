@@ -218,5 +218,26 @@
 | 2027-03-02 | 13:00 | Roblox-style | My MOM Has EIGHT ARMS... | My mom has eight arms. One cooks. One drives. One finds my socks. | - | new voice ready, posts automatically (214-eightarms) |
 | 2027-03-02 | 17:00 | Roblox-style | The TRAIN That Only Comes At 3 AM... | At 3 AM, a train stops at our house. There are no rails. | - | new voice ready, posts automatically (215-nighttrain) |
 | 2027-03-03 | 10:00 | Roblox-style | There's ONE EMPTY SEAT On This ROCKET... | The last rocket has one empty seat. Everybody wanted it. | - | new voice ready, posts automatically (216-lastseat) |
+| 2027-03-03 | 13:00 | Roblox-style | Somebody FARTED In The ELEVATOR... | Somebody farted in the elevator. | - | waiting for the new voice (217-lift) |
+| 2027-03-03 | 17:00 | Roblox-style | My GRANDMA Can BURP The ALPHABET... | My grandma can burp the alphabet. | - | waiting for the new voice (218-burp) |
+| 2027-03-04 | 10:00 | Roblox-style | Our TOILET Started To TALK... | Our toilet started to talk. | - | waiting for the new voice (219-toilet) |
+| 2027-03-04 | 13:00 | Roblox-style | A PIGEON POOPED On The KING... | A pigeon pooped on the king. | - | waiting for the new voice (220-pigeon) |
+| 2027-03-04 | 17:00 | Roblox-style | This School Fights With INSULTS... | At our school, you only fight with words. | - | waiting for the new voice (221-roast) |
+| 2027-03-05 | 10:00 | Roblox-style | He Picked His NOSE And Found A COIN... | Max picks his nose. All day. | - | waiting for the new voice (222-nose) |
+| 2027-03-05 | 13:00 | Roblox-style | These UNDERPANTS Can FLY... | I found magic underpants. | - | waiting for the new voice (223-pants) |
+| 2027-03-05 | 17:00 | Roblox-style | NEVER Eat GRANDPA'S CHILI... | Never eat my grandpa's chili. | - | waiting for the new voice (224-chili) |
+| 2027-03-06 | 10:00 | Roblox-style | My DOG Got A JOB... | My dog got a job at the office. | - | waiting for the new voice (225-dogboss) |
+| 2027-03-06 | 13:00 | Roblox-style | The STINKIEST Boy In The WORLD... | Leo did not shower for a year. | - | waiting for the new voice (226-stinky) |
+| 2027-03-06 | 17:00 | Roblox-style | This CAR Is Very RUDE... | Dad's new car can talk. | - | waiting for the new voice (227-gps) |
+| 2027-03-07 | 10:00 | Roblox-style | This DIAPER Is A BOMB... | Attention. The baby has pooped. | - | waiting for the new voice (228-diaper) |
+| 2027-03-07 | 13:00 | Roblox-style | The MONSTER Under My BED FARTS... | There is a monster under my bed. | - | waiting for the new voice (229-underbed) |
+| 2027-03-07 | 17:00 | Roblox-style | It Was The CHAIR, I SWEAR... | My chair made a sound in class. | - | waiting for the new voice (230-chair) |
+| 2027-03-08 | 10:00 | Roblox-style | He Called A WITCH UGLY... | Ben told a witch, you are ugly. | - | waiting for the new voice (231-witch) |
+| 2027-03-08 | 13:00 | Roblox-style | The RUDEST SNOWMAN In The WORLD... | I built a snowman. He said, ugly scarf. | - | waiting for the new voice (232-snowman) |
+| 2027-03-08 | 17:00 | Roblox-style | The DUMBEST PIRATES In The WORLD... | Meet the dumbest pirates in the world. | - | waiting for the new voice (233-pirates) |
+| 2027-03-09 | 10:00 | Roblox-style | My ROBOT Learned A BAD WORD... | My robot learned a bad word. | - | waiting for the new voice (234-badword) |
+| 2027-03-09 | 13:00 | Roblox-style | In This Town, FARTS Cost MONEY... | In this town, every fart costs one coin. | - | waiting for the new voice (235-fartlaw) |
+| 2027-03-09 | 17:00 | Roblox-style | A ZOMBIE Wants My BROTHER'S BRAIN... | A zombie knocked on our door. | - | waiting for the new voice (236-zombie) |
+| 2027-03-10 | 10:00 | Roblox-style | The MOON Turned AROUND... | One night, the moon turned around. | - | waiting for the new voice (237-moonbutt) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.

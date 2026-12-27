@@ -1,0 +1,147 @@
+{
+ "title": "It Was The CHAIR, I SWEAR... #shorts",
+ "mood": "blocky",
+ "description": "My chair made a sound in class.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My chair made a sound in class.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My chair made a SOUND in class.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "fart",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "It was the chair, I said.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "It was the CHAIR, I said.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Sure, said everybody.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "SURE, said everybody.",
+   "sfx": [
+    [
+     "kidlaugh",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So I tried to make it do it again.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "So I tried to make it do it AGAIN.",
+   "mus": "play",
+   "sfx": [
+    [
+     "squeak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "I moved left. I jumped. Nothing.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I moved left. I JUMPED. Nothing.",
+   "sfx": [
+    [
+     "bounce",
+     0.55
+    ]
+   ]
+  },
+  {
+   "t": "So I pushed. Hard.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "So I pushed. HARD.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "That was not the chair.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "That was NOT the chair.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "fartlong",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Now my name is Thunder Butt.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now my name is THUNDER Butt.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "thunder",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Then the principal sat down.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Then the PRINCIPAL sat down.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "fart",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "It was the chair, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was the CHAIR, he said.",
+   "mus": "stop"
+  },
+  {
+   "t": "Sure, said everybody.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "SURE, said everybody.",
+   "mus": "party",
+   "sfx": [
+    [
+     "crowdlaugh",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "title": "NEVER Eat GRANDPA'S CHILI... #shorts",
+ "mood": "blocky",
+ "description": "Never eat my grandpa's chili.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Never eat my grandpa's chili.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Never eat my grandpa's CHILI.",
+   "mus": "west",
+   "sfx": [
+    [
+     "fire",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "One spoon. My ears smoked.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "One spoon. My ears SMOKED.",
+   "sfx": [
+    [
+     "kettle",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Two spoons. I could smell colors.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Two spoons. I could smell COLORS.",
+   "mus": "space",
+   "sfx": [
+    [
+     "shimmer",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Three spoons. My butt said hello.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Three spoons. My butt said HELLO.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "fart",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Everybody, run!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Everybody, RUN!",
+   "pitch": -3.0,
+   "mus": "tense",
+   "sfx": [
+    [
+     "alarm",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Too late.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "Too LATE.",
+   "sfx": [
+    [
+     "fartlong",
+     0.4
+    ],
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "I flew over the school.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "I flew over the SCHOOL.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "jet",
+     0.3
+    ]
+   ]
+  },
+  {
+   "t": "I flew past an airplane.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "I flew past an AIRPLANE.",
+   "sfx": [
+    [
+     "jet",
+     0.3,
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "And I landed on the moon.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And I landed on the MOON.",
+   "mus": "space",
+   "sfx": [
+    [
+     "thud",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "A man was already sitting there. Chili? he asked.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "A man was already sitting there. CHILI? he asked."
+  },
+  {
+   "t": "Chili, I said.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "CHILI, I said.",
+   "mus": "west",
+   "sfx": [
+    [
+     "fart",
+     0.95
+    ]
+   ]
+  }
+ ]
+}

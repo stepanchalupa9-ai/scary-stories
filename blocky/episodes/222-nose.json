@@ -1,0 +1,147 @@
+{
+ "title": "He Picked His NOSE And Found A COIN... #shorts",
+ "mood": "blocky",
+ "description": "Max picks his nose. All day.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Max picks his nose. All day.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Max picks his NOSE. All day.",
+   "mus": "play",
+   "sfx": [
+    [
+     "squeak",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Then he found a coin.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then he found a COIN.",
+   "sfx": [
+    [
+     "coin",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then a key. Then a sock.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Then a KEY. Then a sock.",
+   "sfx": [
+    [
+     "pop",
+     0.35
+    ],
+    [
+     "popout",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "The doctor looked inside.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "The doctor looked INSIDE.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "click",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "There was a little man in there.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "There was a little MAN in there.",
+   "mus": "magic",
+   "sfx": [
+    [
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Hey! Ever heard of knocking?",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Hey! Ever heard of KNOCKING?",
+   "pitch": 6.0,
+   "mus": "fun",
+   "sfx": [
+    [
+     "knock",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "He had a sofa, a TV, and so much snot.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He had a sofa, a TV, and so much SNOT.",
+   "mus": "dance",
+   "sfx": [
+    [
+     "plop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "And he paid rent. One coin a day.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And he paid RENT. One coin a day.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "coins",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "So now Max picks his nose for money.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "So now Max picks his nose for MONEY.",
+   "sfx": [
+    [
+     "coin",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Gross, said mom. Is the other side still free?",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Gross, said mom. Is the other side still FREE?",
+   "mus": "dance",
+   "sfx": [
+    [
+     "ding",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

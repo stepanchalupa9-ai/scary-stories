@@ -1,0 +1,143 @@
+{
+ "title": "A ZOMBIE Wants My BROTHER'S BRAIN... #shorts",
+ "mood": "blocky",
+ "description": "A zombie knocked on our door.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "A zombie knocked on our door.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "A ZOMBIE knocked on our door.",
+   "mus": "spooky",
+   "sfx": [
+    [
+     "knock",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Brains, he said.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "BRAINS, he said.",
+   "sfx": [
+    [
+     "zombie",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "I pointed at my brother.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I pointed at my BROTHER.",
+   "mus": "stop"
+  },
+  {
+   "t": "He knocked on his head.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He knocked on his HEAD.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "knock",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He looked in his ear.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "He looked in his EAR.",
+   "sfx": [
+    [
+     "squeak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Empty.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "EMPTY.",
+   "pitch": -6.0,
+   "mus": "stop",
+   "sfx": [
+    [
+     "crickets",
+     0.8,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "The zombie looked so sad.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "The zombie looked so SAD.",
+   "mus": "sad"
+  },
+  {
+   "t": "So we gave him pizza.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So we gave him PIZZA.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "ding",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "He burped, and his arm fell off.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He burped, and his arm fell OFF.",
+   "sfx": [
+    [
+     "burp",
+     0.2
+    ],
+    [
+     "plop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Now he uses it to scratch his butt.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now he uses it to scratch his BUTT.",
+   "mus": "dance"
+  },
+  {
+   "t": "And my brother still can't do math.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "And my brother still can't do MATH.",
+   "mus": "play",
+   "sfx": [
+    [
+     "wah",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

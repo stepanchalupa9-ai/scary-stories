@@ -330,3 +330,4 @@ Everything here is CC0 (public domain dedication): free to use, no credit needed
 - `run1.ogg` made for this project
 - `march.ogg` made for this project
 - `walk.ogg` made for this project
+- fart*.ogg, fartlong*.ogg: made here with numpy, own work

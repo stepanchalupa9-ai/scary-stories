@@ -1,0 +1,25 @@
+import { A } from '../all.js';
+const { M, T, box, orb, cyl, grp, cone, lerp, ease, act, hop, wob, say, arm, on, pop, quake, dolly, line, V, gag, hand, c01, LOOKS, fam, row, hatOn, confetti, sparkles, words, setSky, lights, fly, ringm } = A;
+export const KEY = A.CAPS, UI = {};
+const PI = Math.PI, SK = 0xf5cd30;
+const W = { h: { ...fam({}, 'h').h, shirt: 0x3fa9ff, pants: 0x3fa9ff, art: 1 }, b: { skin: 0xffcc99, shirt: 0x23252b, pants: 0x23252b, hair: 0x23252b, style: 3, art: 1 }, c: A.COP };
+export default L => {
+  const D = gag(L), { S, X, f, sh, toot } = D;
+  const kit = () => ({ bd: A.bigbed(0x3f6fd0), mo: A.monster(0x5fb04a, 0), so: row(3, () => A.loosesock()), bi: A.bird(0x4cc9f0), sk: A.sack(), cc: A.copcar(), wn: A.casement ? A.casement(0) : grp() });
+  const Wd = { a: ['FRRRT!', '#eaff8a', 0x5c9a1f], b: ['BUURP!', '#ffd61f', 0xe0602a, 5], c: ['THUD!', '#ffffff', 0x2f7fd6, 6], d: ['FFFRRRRRT!', '#eaff8a', 0x5c9a1f, 7], e: ['HELP!', '#ffffff', 0xe63946, 8], f: ['PFFT.', '#eaff8a', 0x5c9a1f, 9] };
+  const s = A.den(0x8fa8d8, { cur: 0x3f5fd0, rugc: '#7a6ad0' }), c = D.mk(s, W, kit(), Wd, [1.7, 1.2, 0xc4ccff]); A.nightview(s); const dm = c.b; A.domino(dm);
+  const mon = (cc, t, x, z, r = 0, k = 1, q = 0, y = 0) => { const g = cc.show(cc.mo, x, z, r, y, k); g.go?.(t, q); return g; };
+  const under = (t, k = 1) => { c.show(c.bd, 0, -1.6, 0, 0, 1.0); };
+  sh(0, c, (t, u, m) => { c.show(c.bd, 0, -1.8, 0, .55, 1); act(c.h, 0, -3.1, 0, 'scared', { sit: 1, y: 1.0, a: [1.7, -.42] }); const k = ease(c01((u - .35) * 2)); mon(c, t, .0, lerp(-1.2, 1.1, k), 0, .85, 0, lerp(-1.2, -.35, k)); lights(s, 1.0, .7, 0x98a8ff); V(m, u, 8.2, 6.8, 2.2); });
+  sh(1, c, (t, u, m) => { const T0 = X(1, 0), g = t > T0; mon(c, t, 0, .2, g ? -.5 : 0, 1.05, g ? .8 : 0); act(c.h, -1.5, -.9, .6, g ? 'cringe' : 'gulp', { a: g ? [2.25, -.42] : [.5, -.1] }); toot(c, m, t, T0, [.5, .7, -.2], [.7, .4, .3], 'a', [0, 3.8, .68], 1.4); V(m, u, 7.2, 6.4, 2.2); });
+  sh(2, c, (t, u, m) => { mon(c, t, 1.0, -.4, -.4, .95); act(c.h, -.75, .5, .5, 'mad', { a: [1.2 + wob(t, 12, .3), .6] }); say(c.h, t, 1, 'mad'); c.e.haze(t, .6); V(m, u, 6.8, 5.8, 2.2); });
+  sh(3, c, (t, u, m) => { const T0 = X(3, 0); mon(c, t, .55, .2, -.2, 1.05).rotation.z = .06; act(c.h, -1.15, -.2, .7, 'blinkflat', { a: [.2, .1] }); c.show(c.so[0], .45, 1.5, wob(t, 3, .3), 2.5 + wob(t, 3, .08), .95); c.e.gas(t, T0, .5, 1.3, 1.1, { dir: [0, .4, .8], p: .7, r: .6 }); c.e.word('b', t, T0, 0, 3.8, 1.4, .58); V(m, u, 6.8, 5.6, 2.1); });
+  sh(4, c, (t, u, m) => { const T0 = X(4, 0), k = c01((t - T0 + .4) / .4); act(c.h, -1.0, -.7, .6, u > .5 ? 'wow' : 'cringe', { a: [1.6, .2] }); c.e.gas(t, f(4, 0), -.9, 1.8, -.3, { dir: [.6, .6, -.8], p: 1.3, r: .8 }); if (u > .4) { const b = c.show(c.bi, .8, .9, .5, lerp(4.6, .25, k * k), 2.2); b.rotation.z = k < 1 ? t * 9 : PI; } c.e.word('c', t, T0, .4, 2.6, 1.5, .5); if (t > T0) c.e.stars(t, .8, 1.0, .9, .45); V(m, u, 6.8, 6.0, 2.0); });
+  sh(5, c, (t, u, m) => { act(c.b, lerp(1.9, .4, ease(u)), lerp(-3.2, -.3, ease(u)), -.4, 'evil', { t, w: 6, g: .5, lean: .1 }); c.b.part.armR.rotation.x = -1.3; act(c.h, -1.2, .6, .9, 'gulp', { a: [2.0, -.42] }); lights(s, 1.0, .75, 0x90a0ff); V(m, u, 7.2, 6.0, 2.1); });
+  sh(6, c, (t, u, m) => { act(c.h, -.55, .7, .25, 'smirk', { R: [1.5, .25], L: [.1, .1] }); say(c.h, t, 0, 'smirk'); mon(c, t, .95, -.6, -.2, 1.1); c.e.speed(m, t, .7 * u); lights(s, 1.0, .75, 0x90a0ff); V(m, u, 6.4, 4.8, 2.1); });
+  sh(7, c, (t, u, m) => { const T0 = X(7, 0), g = t > T0, k = c01((t - T0) / 1.2); mon(c, t, -.9, .3, g ? -1.9 : 0, 1.1, 1); act(c.b, lerp(1.1, 1.7, k), lerp(-.2, -2.4, k), -.5, g ? 'shout' : 'evil', { a: g ? [2.6, .7] : [1.0, .4], y: g ? Math.sin(k * PI) * .9 : 0, tip: g ? -k * .6 : 0 }); toot(c, m, t, T0, [-.4, .9, .3], [1.3, .25, -.2], 'd', [0, 3.8, .76], 1.9); c.e.ring(t, T0, 0, 1.4, .8, 5); c.e.flash(m, t, X(7, 1)); c.e.speed(m, t, g ? 1 : 0); V(m, u, 7.4, 6.8, 2.2); if (g) quake(m, t, 2.2); });
+  const F = A.field(); setSky(F, 'night'); const n = D.mk(F, W, kit(), Wd, [1.5, 1.2, 0xb8c8ff]); A.domino(n.b);
+  sh(8, n, (t, u, m) => { n.show(n.cc, 1.3, -2.2, -.6, 0, .95).go?.(t); act(n.c, .85, .3, -.4, 'cringe', { a: [2.2, -.42] }); act(n.b, -.75, .6, .4, 'cry', { a: [2.2 + wob(t, 9, .2), .1] }); n.b.position.y = -.7; n.e.stink(t, -.75, 2.2, .5, .7, .3); n.e.word('e', t, f(8, .3), 0, 3.9, 1, .58); lights(F, 1.5, 1.2, Math.sin(t * 9) > 0 ? 0xff8a8a : 0x8aa0ff); V(m, u, 7.4, 6.4, 2.1); });
+  sh(9, c, (t, u, m) => { mon(c, t, .55, -.1, -.25, 1.1, .3); act(c.h, -.8, .3, .7, 'love', { R: [1.9 + wob(t, 6, .15), -.1], L: [.4, .3] }); lights(s, 1.6, 1.4, 0xffe0c0); V(m, u, 6.8, 5.6, 2.1); });
+  sh(10, c, (t, u, m) => { const T0 = X(10, 0); mon(c, t, .6, -.1, -.25, 1.1, t > T0 ? 1 : .2); act(c.h, -.8, .5, .6, t > T0 ? 'cringe' : 'smile', { R: [1.5, .0], L: [.2, .2] }); const h = hand(c.h, 1); c.show(c.so[1], h.x + .1, h.z + .15, 0, h.y, .9); lights(s, 1.6, 1.4, 0xffe0c0); c.e.gas(t, T0, .9, .6, -.5, { dir: [.5, .6, .3], p: 1.0, r: .7 }); c.e.word('f', t, T0, .2, 3.7, 1.4, .56); V(m, u, 6.8, 5.8, 2.1); });
+  void under; return S; };

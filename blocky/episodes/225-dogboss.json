@@ -1,0 +1,155 @@
+{
+ "title": "My DOG Got A JOB... #shorts",
+ "mood": "blocky",
+ "description": "My dog got a job at the office.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My dog got a job at the office.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My dog got a job at the OFFICE.",
+   "mus": "play",
+   "sfx": [
+    [
+     "bark",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Day one. He sniffed the boss's butt.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Day one. He sniffed the boss's BUTT.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "boing",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "Day two. He ate the money.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Day two. He ate the MONEY.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "crunch",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Day three. He peed on the printer.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Day three. He peed on the PRINTER.",
+   "sfx": [
+    [
+     "glitch",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "You are fired!",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "You are FIRED!",
+   "pitch": -4.0,
+   "mus": "tense",
+   "sfx": [
+    [
+     "bighit",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Then he made this face.",
+   "shot": "-",
+   "gap": 0.7,
+   "cap": "Then he made THIS face.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "whine",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Oh, crap. You are promoted.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Oh, crap. You are PROMOTED.",
+   "pitch": -4.0,
+   "mus": "stop"
+  },
+  {
+   "t": "Now he is the boss.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Now he is the BOSS.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "bark",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Everybody gets a nap. And a snack.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Everybody gets a NAP. And a snack.",
+   "mus": "island",
+   "sfx": [
+    [
+     "snore",
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Best job ever.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Best job EVER.",
+   "mus": "party",
+   "sfx": [
+    [
+     "cheer",
+     0.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "But the butt sniffing is now a rule.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "But the butt sniffing is now a RULE.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "boing",
+     0.9
+    ]
+   ]
+  }
+ ]
+}

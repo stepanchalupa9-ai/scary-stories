@@ -1,0 +1,152 @@
+{
+ "title": "My GRANDMA Can BURP The ALPHABET... #shorts",
+ "mood": "blocky",
+ "description": "My grandma can burp the alphabet.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My grandma can burp the alphabet.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My grandma can BURP the alphabet.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "burp",
+     0.4
+    ]
+   ]
+  },
+  {
+   "t": "At A, the windows shook.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "At A, the WINDOWS shook.",
+   "sfx": [
+    [
+     "burp",
+     0.1
+    ],
+    [
+     "rumble",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "At F, grandpa lost his hair.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At F, grandpa lost his HAIR.",
+   "sfx": [
+    [
+     "burp",
+     0.1
+    ],
+    [
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "At M, the neighbor called the police.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "At M, the neighbor called the POLICE.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "siren",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Ma'am, that is disgusting.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Ma'am, that is DISGUSTING.",
+   "pitch": -3.0,
+   "mus": "stop"
+  },
+  {
+   "t": "Do it again.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Do it AGAIN.",
+   "pitch": -3.0,
+   "mus": "party"
+  },
+  {
+   "t": "So she drank one more soda.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "So she drank one more SODA.",
+   "sfx": [
+    [
+     "slurp",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "And then came the Z.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "And then came the Z.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "riser",
+     0.1,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "There goes the roof.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "There goes the ROOF.",
+   "sfx": [
+    [
+     "burp",
+     0.0
+    ],
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "t": "And from space, somebody burped back.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "And from space, somebody burped BACK.",
+   "mus": "space",
+   "sfx": [
+    [
+     "burp",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Oh, it is on, said grandma.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Oh, it is ON, said grandma.",
+   "mus": "epic"
+  }
+ ]
+}

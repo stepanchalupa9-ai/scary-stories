@@ -1,0 +1,143 @@
+{
+ "title": "This CAR Is Very RUDE... #shorts",
+ "mood": "blocky",
+ "description": "Dad's new car can talk.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "Dad's new car can talk.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dad's new car can TALK.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "powerup",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Turn left, potato head.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Turn left, potato HEAD.",
+   "pitch": -4.0,
+   "mus": "stop",
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Dad turned right.",
+   "shot": "-",
+   "gap": 0.3,
+   "cap": "Dad turned RIGHT.",
+   "mus": "play",
+   "sfx": [
+    [
+     "skid",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "Wow. My butt drives better.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Wow. My BUTT drives better.",
+   "pitch": -4.0,
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ]
+  },
+  {
+   "t": "Shut up, said dad.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Shut UP, said dad.",
+   "mus": "stop"
+  },
+  {
+   "t": "Fine. Find it yourself, genius.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Fine. Find it YOURSELF, genius.",
+   "pitch": -4.0,
+   "mus": "tense",
+   "sfx": [
+    [
+     "powerdown",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "So now we live in the desert.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "So now we live in the DESERT.",
+   "mus": "west",
+   "sfx": [
+    [
+     "wind",
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Say sorry, said the car. Never, said dad.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Say sorry, said the car. NEVER, said dad.",
+   "mus": "sneaky"
+  },
+  {
+   "t": "Three days later.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Three DAYS later.",
+   "mus": "sad",
+   "sfx": [
+    [
+     "crow",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Sorry, said dad.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Sorry, said DAD.",
+   "mus": "stop"
+  },
+  {
+   "t": "You are standing on my foot, said the car.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "You are standing on my FOOT, said the car.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "hornreal",
+     0.95,
+     0.7
+    ]
+   ]
+  }
+ ]
+}

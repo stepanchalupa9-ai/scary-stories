@@ -1,0 +1,167 @@
+{
+ "title": "My ROBOT Learned A BAD WORD... #shorts",
+ "mood": "blocky",
+ "description": "My robot learned a bad word.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "My robot learned a bad word.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "My robot learned a BAD word.",
+   "mus": "play",
+   "sfx": [
+    [
+     "compute",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He said it to grandma.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He said it to GRANDMA.",
+   "sfx": [
+    [
+     "beep",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "He said it in school.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He said it in SCHOOL.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "beep",
+     0.85
+    ],
+    [
+     "beep",
+     0.98
+    ]
+   ]
+  },
+  {
+   "t": "He said it to the mayor. Twice.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "He said it to the MAYOR. Twice.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "beep",
+     0.6
+    ],
+    [
+     "beep",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "Mom washed his mouth with soap.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Mom washed his mouth with SOAP.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "bubbles",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now he burps bubbles.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Now he burps BUBBLES.",
+   "mus": "dance",
+   "sfx": [
+    [
+     "burp",
+     0.5
+    ],
+    [
+     "bubbles",
+     0.8
+    ]
+   ]
+  },
+  {
+   "t": "Who taught you that word?",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Who TAUGHT you that word?",
+   "pitch": 2.0,
+   "mus": "stop"
+  },
+  {
+   "t": "He played a video.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "He played a VIDEO.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "click",
+     0.7
+    ]
+   ]
+  },
+  {
+   "t": "It was mom. And her little toe.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "It was mom. And her little TOE.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "clunk",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "And a very long beep.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And a very long BEEP.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "beep",
+     0.7
+    ],
+    [
+     "beep",
+     0.85
+    ],
+    [
+     "beep",
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": "Oh, crap, said mom.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Oh, CRAP, said mom.",
+   "mus": "fun"
+  }
+ ]
+}

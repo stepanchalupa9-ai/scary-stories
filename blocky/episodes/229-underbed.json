@@ -1,0 +1,147 @@
+{
+ "title": "The MONSTER Under My BED FARTS... #shorts",
+ "mood": "blocky",
+ "description": "There is a monster under my bed.\n\nAn original animated short story in a blocky game style. Narrated with a synthetic voice (Kokoro). Fan-style animation, not affiliated with Roblox.\n\n#roblox #robloxstories #shorts",
+ "tags": [
+  "roblox",
+  "roblox stories",
+  "roblox story",
+  "blocky animation",
+  "storytime",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "t": "There is a monster under my bed.",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "There is a MONSTER under my bed.",
+   "mus": "spooky",
+   "sfx": [
+    [
+     "growl",
+     0.7,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "He does not roar. He farts.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "He does not roar. He FARTS.",
+   "mus": "stop",
+   "sfx": [
+    [
+     "fartlong",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Dude! I can't sleep like this!",
+   "shot": "-",
+   "gap": 0.35,
+   "cap": "Dude! I can't SLEEP like this!",
+   "pitch": 3.0,
+   "mus": "fun"
+  },
+  {
+   "t": "Sorry. I ate a sock.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Sorry. I ate a SOCK.",
+   "pitch": -6.0,
+   "sfx": [
+    [
+     "burp",
+     0.95
+    ]
+   ]
+  },
+  {
+   "t": "I opened the window. A bird fell down.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "I opened the WINDOW. A bird fell down.",
+   "mus": "play",
+   "sfx": [
+    [
+     "thud",
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": "Then a burglar climbed in.",
+   "shot": "-",
+   "gap": 0.45,
+   "cap": "Then a burglar CLIMBED in.",
+   "mus": "sneaky",
+   "sfx": [
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": "Now, I whispered.",
+   "shot": "-",
+   "gap": 0.5,
+   "cap": "Now, I WHISPERED.",
+   "mus": "stop"
+  },
+  {
+   "t": "And the monster gave him everything.",
+   "shot": "-",
+   "gap": 0.6,
+   "cap": "And the monster gave him EVERYTHING.",
+   "mus": "epic",
+   "sfx": [
+    [
+     "fartlong",
+     0.5
+    ],
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "t": "The burglar called the police himself.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "The burglar called the police HIMSELF.",
+   "mus": "tense",
+   "sfx": [
+    [
+     "siren",
+     0.6,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t": "Good monster.",
+   "shot": "-",
+   "gap": 0.4,
+   "cap": "Good MONSTER.",
+   "mus": "warm"
+  },
+  {
+   "t": "Here. Have another sock.",
+   "shot": "-",
+   "gap": 1.0,
+   "cap": "Here. Have another SOCK.",
+   "mus": "fun",
+   "sfx": [
+    [
+     "fart",
+     0.95
+    ]
+   ]
+  }
+ ]
+}
