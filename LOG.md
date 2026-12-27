@@ -15,7 +15,7 @@
 | 2026-12-26 | 10:00 | Roblox-style | When The BELL Rings, DON'T MOVE... | Freeze when the bell rings | https://youtube.com/shorts/sr1kGY0H1Co | posted 10:00 (015-freeze) |
 | 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | https://youtube.com/shorts/wTWr0Wnly5I | posted 13:00 (016-photo) |
 | 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | https://youtube.com/shorts/_kIyFR8TRbE | posted 17:00 (017-music) |
-| 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | - | new voice ready, posts automatically (018-rain) |
+| 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | https://youtube.com/shorts/ZffT1wPzTkE | posted 10:00 (018-rain) |
 | 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | new voice ready, posts automatically (019-edge) |
 | 2026-12-27 | 17:00 | Roblox-style | NEVER Open A GIFT With NO NAME... | Gift with no name / a tiny copy of the room, and he is in one too | - | new voice ready, posts automatically (020-gift) |
 | 2026-12-28 | 10:00 | Roblox-style | NEVER Build A SNOWMAN After Dark... | Snowman moves closer / he was guarding the house | - | new voice ready, posts automatically (021-snowman) |
