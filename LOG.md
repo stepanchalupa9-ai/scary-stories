@@ -236,7 +236,7 @@
 | 2027-03-08 | 13:00 | Roblox-style | The RUDEST SNOWMAN In The WORLD... | I built a snowman. He said, ugly scarf. | - | new voice ready, posts automatically (232-snowman) |
 | 2027-03-08 | 17:00 | Roblox-style | The DUMBEST PIRATES In The WORLD... | Meet the dumbest pirates in the world. | - | new voice ready, posts automatically (233-pirates) |
 | 2027-03-09 | 10:00 | Roblox-style | My ROBOT Learned A BAD WORD... | My robot learned a bad word. | - | new voice ready, posts automatically (234-badword) |
-| 2027-03-09 | 13:00 | Roblox-style | In This Town, FARTS Cost MONEY... | In this town, every fart costs one coin. | - | waiting for the new voice (235-fartlaw) |
+| 2027-03-09 | 13:00 | Roblox-style | In This Town, FARTS Cost MONEY... | In this town, every fart costs one coin. | - | new voice ready, posts automatically (235-fartlaw) |
 | 2027-03-09 | 17:00 | Roblox-style | A ZOMBIE Wants My BROTHER'S BRAIN... | A zombie knocked on our door. | - | new voice ready, posts automatically (236-zombie) |
 | 2027-03-10 | 10:00 | Roblox-style | The MOON Turned AROUND... | One night, the moon turned around. | - | new voice ready, posts automatically (237-moonbutt) |
 
