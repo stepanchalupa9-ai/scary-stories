@@ -194,3 +194,4 @@
 200-tinyboss
 201-princess
 202-sharkguard
+199-lamppost
