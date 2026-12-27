@@ -210,13 +210,13 @@
 | 2027-02-27 | 17:00 | Roblox-style | The WORST MAGICIAN In The World... | Marvin is the worst magician in the world. Is this your card? No. | - | new voice ready, posts automatically (206-magician) |
 | 2027-02-28 | 10:00 | Roblox-style | The Museum Of BORING Things... | This is the museum of boring things. One spoon. One sock. One bus ticket. | - | new voice ready, posts automatically (207-museum) |
 | 2027-02-28 | 13:00 | Roblox-style | The DRAGON Has A TOOTHACHE... | The dragon has a toothache. Every time he cries, a house burns down. | - | new voice ready, posts automatically (208-toothache) |
-| 2027-02-28 | 17:00 | Roblox-style | The SLOWEST CASHIER In The World... | This store has ten fast robots. And one slow human. | - | waiting for the new voice (209-cashier) |
-| 2027-03-01 | 10:00 | Roblox-style | There's A BUTTON On My BACK... | There's a button on my back. I can't reach it. | - | waiting for the new voice (210-backbutton) |
-| 2027-03-01 | 13:00 | Roblox-style | In This Town, Everything Is GLASS... | In this town, everything is glass. So nobody runs. | - | waiting for the new voice (211-glass) |
-| 2027-03-01 | 17:00 | Roblox-style | This TREASURE MAP Leads To My HOUSE... | We found an old treasure map. A hundred steps north. | - | waiting for the new voice (212-treasuremap) |
-| 2027-03-02 | 10:00 | Roblox-style | They Lost 300 GAMES In A Row... | Our team lost 300 games in a row. Once, we lost to an empty field. | - | waiting for the new voice (213-threehundred) |
-| 2027-03-02 | 13:00 | Roblox-style | My MOM Has EIGHT ARMS... | My mom has eight arms. One cooks. One drives. One finds my socks. | - | waiting for the new voice (214-eightarms) |
-| 2027-03-02 | 17:00 | Roblox-style | The TRAIN That Only Comes At 3 AM... | At 3 AM, a train stops at our house. There are no rails. | - | waiting for the new voice (215-nighttrain) |
-| 2027-03-03 | 10:00 | Roblox-style | There's ONE EMPTY SEAT On This ROCKET... | The last rocket has one empty seat. Everybody wanted it. | - | waiting for the new voice (216-lastseat) |
+| 2027-02-28 | 17:00 | Roblox-style | The SLOWEST CASHIER In The World... | This store has ten fast robots. And one slow human. | - | new voice ready, posts automatically (209-cashier) |
+| 2027-03-01 | 10:00 | Roblox-style | There's A BUTTON On My BACK... | There's a button on my back. I can't reach it. | - | new voice ready, posts automatically (210-backbutton) |
+| 2027-03-01 | 13:00 | Roblox-style | In This Town, Everything Is GLASS... | In this town, everything is glass. So nobody runs. | - | new voice ready, posts automatically (211-glass) |
+| 2027-03-01 | 17:00 | Roblox-style | This TREASURE MAP Leads To My HOUSE... | We found an old treasure map. A hundred steps north. | - | new voice ready, posts automatically (212-treasuremap) |
+| 2027-03-02 | 10:00 | Roblox-style | They Lost 300 GAMES In A Row... | Our team lost 300 games in a row. Once, we lost to an empty field. | - | new voice ready, posts automatically (213-threehundred) |
+| 2027-03-02 | 13:00 | Roblox-style | My MOM Has EIGHT ARMS... | My mom has eight arms. One cooks. One drives. One finds my socks. | - | new voice ready, posts automatically (214-eightarms) |
+| 2027-03-02 | 17:00 | Roblox-style | The TRAIN That Only Comes At 3 AM... | At 3 AM, a train stops at our house. There are no rails. | - | new voice ready, posts automatically (215-nighttrain) |
+| 2027-03-03 | 10:00 | Roblox-style | There's ONE EMPTY SEAT On This ROCKET... | The last rocket has one empty seat. Everybody wanted it. | - | new voice ready, posts automatically (216-lastseat) |
 
 Not for posting: "My Baby Monitor Whispered In MY Voice" (93JHky-kfEA) stays private; the owner wants Roblox-style only. `blocky-001-blink.mp4` on the media branch is the old, rejected look: never post it.
