@@ -204,12 +204,12 @@
 | 2027-02-25 | 17:00 | Roblox-style | My Dad's BOSS Is FIVE... | My dad's boss is five years old. She has a big chair. | - | new voice ready, posts automatically (200-tinyboss) |
 | 2027-02-26 | 10:00 | Roblox-style | The PRINCESS Doesn't Want To Be SAVED... | A knight came to save the princess. He crossed the lava. | - | new voice ready, posts automatically (201-princess) |
 | 2027-02-26 | 13:00 | Roblox-style | Our New LIFEGUARD Is A SHARK... | Our new lifeguard is a shark. On day one, everybody left. | - | new voice ready, posts automatically (202-sharkguard) |
-| 2027-02-26 | 17:00 | Roblox-style | Our PRINCIPAL Is Three KIDS In A COAT... | Our principal is three kids in a coat. Only I know. | - | waiting for the new voice (203-coat) |
-| 2027-02-27 | 10:00 | Roblox-style | This Man Has NEVER Been WRONG... | This man has never been wrong. He said it would rain. It rained. | - | waiting for the new voice (204-wrong) |
-| 2027-02-27 | 13:00 | Roblox-style | Our PARROT Tells Every SECRET... | Our parrot tells every secret. Dad ate the cake! | - | waiting for the new voice (205-parrot) |
-| 2027-02-27 | 17:00 | Roblox-style | The WORST MAGICIAN In The World... | Marvin is the worst magician in the world. Is this your card? No. | - | waiting for the new voice (206-magician) |
-| 2027-02-28 | 10:00 | Roblox-style | The Museum Of BORING Things... | This is the museum of boring things. One spoon. One sock. One bus ticket. | - | waiting for the new voice (207-museum) |
-| 2027-02-28 | 13:00 | Roblox-style | The DRAGON Has A TOOTHACHE... | The dragon has a toothache. Every time he cries, a house burns down. | - | waiting for the new voice (208-toothache) |
+| 2027-02-26 | 17:00 | Roblox-style | Our PRINCIPAL Is Three KIDS In A COAT... | Our principal is three kids in a coat. Only I know. | - | new voice ready, posts automatically (203-coat) |
+| 2027-02-27 | 10:00 | Roblox-style | This Man Has NEVER Been WRONG... | This man has never been wrong. He said it would rain. It rained. | - | new voice ready, posts automatically (204-wrong) |
+| 2027-02-27 | 13:00 | Roblox-style | Our PARROT Tells Every SECRET... | Our parrot tells every secret. Dad ate the cake! | - | new voice ready, posts automatically (205-parrot) |
+| 2027-02-27 | 17:00 | Roblox-style | The WORST MAGICIAN In The World... | Marvin is the worst magician in the world. Is this your card? No. | - | new voice ready, posts automatically (206-magician) |
+| 2027-02-28 | 10:00 | Roblox-style | The Museum Of BORING Things... | This is the museum of boring things. One spoon. One sock. One bus ticket. | - | new voice ready, posts automatically (207-museum) |
+| 2027-02-28 | 13:00 | Roblox-style | The DRAGON Has A TOOTHACHE... | The dragon has a toothache. Every time he cries, a house burns down. | - | new voice ready, posts automatically (208-toothache) |
 | 2027-02-28 | 17:00 | Roblox-style | The SLOWEST CASHIER In The World... | This store has ten fast robots. And one slow human. | - | waiting for the new voice (209-cashier) |
 | 2027-03-01 | 10:00 | Roblox-style | There's A BUTTON On My BACK... | There's a button on my back. I can't reach it. | - | waiting for the new voice (210-backbutton) |
 | 2027-03-01 | 13:00 | Roblox-style | In This Town, Everything Is GLASS... | In this town, everything is glass. So nobody runs. | - | waiting for the new voice (211-glass) |
