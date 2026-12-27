@@ -10,6 +10,14 @@ Channel: Cartoon_miniMovies. Times are Europe/Prague. On 22 Dec 2026 the owner a
 
 The owner wants ONLY Roblox-style videos (22 Dec 2026). Do not make or post `short/` (Blender) stories.
 
+## Uploading ahead of time (since 27 Dec 2026, wish of the owner)
+Videos go to YouTube early as private with a publishing time, and YouTube makes them public by itself, so posting goes on without Claude.
+At each daily job (10:00, 13:00, 17:00):
+1. Check the video of this slot without Zapier: `curl -s -o /dev/null -w '%{http_code}' 'https://www.youtube.com/oembed?url=https://youtube.com/shorts/ID'` is 200 when it is public, 403 while it is private. If it is "scheduled on YouTube" in `LOG.md` and still private 5 minutes after its time, make it public (`videos?part=status`, PUT). NEVER upload a video again that is posted or scheduled in `LOG.md`.
+2. `python3 blocky/ahead.py 5` prints the next uploads. Read column H of their sheet rows first and skip "no" / "ne". Upload them with Zapier one after another, never in parallel, and stop at the first "throttled": trial and free Zapier accounts may upload about 5 videos a day.
+3. `python3 blocky/scheduled.py NAME=ID ...` after each round, commit and push at once, then write all changed E:F cells in one sheet request.
+From 5 Jan 2027 every Zapier call costs a task, and the free plan has 100 a month: then spend them on uploads first (from then on at most 3 uploads a day, one sheet read and write a week).
+
 ## Make an episode
 1. If the work folder is missing: `blocky/setup.sh WORK`. Read `LOG.md` and never repeat a premise, twist or title.
 2. Write an ORIGINAL story: hook in the first 2 seconds, 25-45 seconds, short spoken sentences, one twist, last line leads back to the first. No gore, no sexual content, no real people, no copied stories, no Roblox logos or assets.
