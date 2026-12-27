@@ -198,12 +198,12 @@
 | 2027-02-23 | 17:00 | Roblox-style | My Grandpa FORGETS Me Every DAY... | My grandpa forgets me every day. Every morning, he asks, who are you? | - | new voice ready, posts automatically (194-newfriend) |
 | 2027-02-24 | 10:00 | Roblox-style | This DOOR Was Locked For 1000 YEARS... | This door was locked for a thousand years. The strongest man pushed. | - | new voice ready, posts automatically (195-please) |
 | 2027-02-24 | 13:00 | Roblox-style | NEVER COMPLAIN In This Town... | Never complain in this town. Or it gets worse. | - | new voice ready, posts automatically (196-complain) |
-| 2027-02-24 | 17:00 | Roblox-style | He Found A MUTE Button... | Leo found a mute button. He muted the dog. | - | waiting for the new voice (197-mute) |
-| 2027-02-25 | 10:00 | Roblox-style | These GLASSES Show You As A KID... | These glasses show everyone as a kid. The big cop? He sucks his thumb. | - | waiting for the new voice (198-kidglasses) |
+| 2027-02-24 | 17:00 | Roblox-style | He Found A MUTE Button... | Leo found a mute button. He muted the dog. | - | new voice ready, posts automatically (197-mute) |
+| 2027-02-25 | 10:00 | Roblox-style | These GLASSES Show You As A KID... | These glasses show everyone as a kid. The big cop? He sucks his thumb. | - | new voice ready, posts automatically (198-kidglasses) |
 | 2027-02-25 | 13:00 | Roblox-style | A LAMP POST Follows Me HOME... | A lamp post follows me home. When I stop, it stops. | - | waiting for the new voice (199-lamppost) |
-| 2027-02-25 | 17:00 | Roblox-style | My Dad's BOSS Is FIVE... | My dad's boss is five years old. She has a big chair. | - | waiting for the new voice (200-tinyboss) |
-| 2027-02-26 | 10:00 | Roblox-style | The PRINCESS Doesn't Want To Be SAVED... | A knight came to save the princess. He crossed the lava. | - | waiting for the new voice (201-princess) |
-| 2027-02-26 | 13:00 | Roblox-style | Our New LIFEGUARD Is A SHARK... | Our new lifeguard is a shark. On day one, everybody left. | - | waiting for the new voice (202-sharkguard) |
+| 2027-02-25 | 17:00 | Roblox-style | My Dad's BOSS Is FIVE... | My dad's boss is five years old. She has a big chair. | - | new voice ready, posts automatically (200-tinyboss) |
+| 2027-02-26 | 10:00 | Roblox-style | The PRINCESS Doesn't Want To Be SAVED... | A knight came to save the princess. He crossed the lava. | - | new voice ready, posts automatically (201-princess) |
+| 2027-02-26 | 13:00 | Roblox-style | Our New LIFEGUARD Is A SHARK... | Our new lifeguard is a shark. On day one, everybody left. | - | new voice ready, posts automatically (202-sharkguard) |
 | 2027-02-26 | 17:00 | Roblox-style | Our PRINCIPAL Is Three KIDS In A COAT... | Our principal is three kids in a coat. Only I know. | - | waiting for the new voice (203-coat) |
 | 2027-02-27 | 10:00 | Roblox-style | This Man Has NEVER Been WRONG... | This man has never been wrong. He said it would rain. It rained. | - | waiting for the new voice (204-wrong) |
 | 2027-02-27 | 13:00 | Roblox-style | Our PARROT Tells Every SECRET... | Our parrot tells every secret. Dad ate the cake! | - | waiting for the new voice (205-parrot) |
