@@ -16,9 +16,9 @@
 | 2026-12-26 | 13:00 | Roblox-style | NEVER Be The One Taking The PHOTO... | The one taking the photo disappears | https://youtube.com/shorts/wTWr0Wnly5I | posted 13:00 (016-photo) |
 | 2026-12-26 | 17:00 | Roblox-style | When The MUSIC Stops, SIT DOWN... | Musical chairs / the friend becomes a chair | https://youtube.com/shorts/_kIyFR8TRbE | posted 17:00 (017-music) |
 | 2026-12-27 | 10:00 | Roblox-style | In This Town, RAIN Is Dangerous... | Rain washes you away / he draws his mom's face back on | https://youtube.com/shorts/ZffT1wPzTkE | posted 10:00 (018-rain) |
-| 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | - | new voice ready, posts automatically (019-edge) |
-| 2026-12-27 | 17:00 | Roblox-style | NEVER Open A GIFT With NO NAME... | Gift with no name / a tiny copy of the room, and he is in one too | - | new voice ready, posts automatically (020-gift) |
-| 2026-12-28 | 10:00 | Roblox-style | NEVER Build A SNOWMAN After Dark... | Snowman moves closer / he was guarding the house | - | new voice ready, posts automatically (021-snowman) |
+| 2026-12-27 | 13:00 | Roblox-style | NEVER Walk To The EDGE Of The MAP... | Edge of the map / a giant player is watching | https://youtube.com/shorts/LUosfw58gtM | scheduled on YouTube (019-edge) |
+| 2026-12-27 | 17:00 | Roblox-style | NEVER Open A GIFT With NO NAME... | Gift with no name / a tiny copy of the room, and he is in one too | https://youtube.com/shorts/7Fxw_niWNN8 | scheduled on YouTube (020-gift) |
+| 2026-12-28 | 10:00 | Roblox-style | NEVER Build A SNOWMAN After Dark... | Snowman moves closer / he was guarding the house | https://youtube.com/shorts/s89EhbX4lF0 | scheduled on YouTube (021-snowman) |
 | 2026-12-28 | 13:00 | Roblox-style | In This World, A SMILE Costs ONE COIN... | Smiles cost a coin / they were always free | - | new voice ready, posts automatically (022-coin) |
 | 2026-12-28 | 17:00 | Roblox-style | He Waited At A RED LIGHT For 10 YEARS... | Ten years at a red light / nobody pressed the button | - | new voice ready, posts automatically (026-red) |
 | 2026-12-29 | 10:00 | Roblox-style | My TEACHER Never Goes HOME... | Robot teacher never goes home / misses his first class | - | new voice ready, posts automatically (024-robot) |

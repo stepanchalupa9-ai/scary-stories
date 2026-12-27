@@ -16,6 +16,6 @@ if __name__ == '__main__':
     assert len(idx) == len(order)
     for n, i in zip(order, idx):
         c = [x.strip() for x in s[i].split('|')[1:-1]]; assert f'({n})' in c[-1], (n, c[-1]); c[0], c[1] = row(n)
-        if not c[-1].startswith('posted'): c[-1] = (f'not planned, scary and old voice ({n})' if n in SKIP else f'new voice ready, posts automatically ({n})' if n in voiced else f'waiting for the new voice ({n})')
-        s[i] = '| ' + ' | '.join(c) + ' |'; st.append('posted' if c[-1].startswith('posted') else c[-1].rsplit(' (', 1)[0])
+        if not c[-1].startswith(('posted', 'scheduled')): c[-1] = (f'not planned, scary and old voice ({n})' if n in SKIP else f'new voice ready, posts automatically ({n})' if n in voiced else f'waiting for the new voice ({n})')
+        s[i] = '| ' + ' | '.join(c) + ' |'; st.append('posted' if c[-1].startswith('posted') else 'waits on YouTube, goes public by itself' if c[-1].startswith('scheduled') else c[-1].rsplit(' (', 1)[0])
     open(L, 'w').write('\n'.join(s)); print(json.dumps({'AB': [list(row(n)) for n in order], 'F': [[x] for x in st]}, separators=(',', ':')))
