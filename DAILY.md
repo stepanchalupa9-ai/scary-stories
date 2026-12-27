@@ -72,3 +72,12 @@ Stories for `tools-story.py` start with `# NAME | Title | first description line
 - Check a new batch: `preview.py`, then `leak.mjs`, then `sound.py` with `-`, then one full render.
 - Review page: videos from 167 on are a plain list with links until they are among the next 90. When one enters the 90, upload its `posters/NAME.jpg` together with `videos/NAME.mp4`.
 - Ideas that are not used yet: `blocky/stories/ideas.md`.
+
+## Zapier uploads by itself (since 27 Dec 2026, replaces every upload step above)
+The owner's Claude subscription ends on 27 Dec 2026, so the uploads run without Claude: Zapier workflow `01a2b71e-da4d-727a-97d8-915d0acbbebb` ("Cartoon_miniMovies: 3 Shorts a day", https://zapier.com/workflow/01a2b71e-da4d-727a-97d8-915d0acbbebb).
+- It wakes every hour and does something only at 10, 13 and 17 Prague time: it uploads ONE video, private, with publish_at exactly one day later. The first run is 27 Dec 13:00 (022-coin), the last one 2 Mar 2027 10:00 (216-lastseat, public 3 Mar 10:00).
+- The list of the 195 videos (order, titles, voices) is inside the workflow. The video is chosen by the date alone, so plan.py, order.txt and the sheet no longer change what goes out.
+- When Zapier says "throttled" it waits an hour and tries again, up to 20 times.
+- NEVER upload a video by hand while the workflow is on, it would go out twice. Do not use ahead.py.
+- "no" in the sheet is not read any more: to stop a video, delete it on YouTube during the day it waits there as private.
+- The files `rbx-*.mp4` on the `media` branch must stay where they are, and the repository public.
