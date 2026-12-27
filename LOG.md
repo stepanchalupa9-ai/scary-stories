@@ -192,12 +192,12 @@
 | 2027-02-21 | 17:00 | Roblox-style | One WORD Stopped A WAR... | Two kings had a war for a hundred years. Red side. Blue side. | - | new voice ready, posts automatically (188-why) |
 | 2027-02-22 | 10:00 | Roblox-style | I Found The END Of The RAINBOW... | I found the end of the rainbow. There was no gold. | - | new voice ready, posts automatically (189-rainbow) |
 | 2027-02-22 | 13:00 | Roblox-style | This Man PAINTS The SKY... | Somebody has to paint the sky. Blue at seven. Orange at eight. | - | new voice ready, posts automatically (190-sky) |
-| 2027-02-22 | 17:00 | Roblox-style | There's An OCTOPUS In Our BATHTUB... | There's an octopus in our bathtub. Nobody invited him. | - | waiting for the new voice (191-octopus) |
-| 2027-02-23 | 10:00 | Roblox-style | The POPCORN Machine Won't STOP... | The popcorn machine won't stop. I only pressed it once. | - | waiting for the new voice (192-popcorn) |
-| 2027-02-23 | 13:00 | Roblox-style | He Has The WORST Superpower... | Everybody in my class has a superpower. Zed can fly. | - | waiting for the new voice (193-warm) |
-| 2027-02-23 | 17:00 | Roblox-style | My Grandpa FORGETS Me Every DAY... | My grandpa forgets me every day. Every morning, he asks, who are you? | - | waiting for the new voice (194-newfriend) |
-| 2027-02-24 | 10:00 | Roblox-style | This DOOR Was Locked For 1000 YEARS... | This door was locked for a thousand years. The strongest man pushed. | - | waiting for the new voice (195-please) |
-| 2027-02-24 | 13:00 | Roblox-style | NEVER COMPLAIN In This Town... | Never complain in this town. Or it gets worse. | - | waiting for the new voice (196-complain) |
+| 2027-02-22 | 17:00 | Roblox-style | There's An OCTOPUS In Our BATHTUB... | There's an octopus in our bathtub. Nobody invited him. | - | new voice ready, posts automatically (191-octopus) |
+| 2027-02-23 | 10:00 | Roblox-style | The POPCORN Machine Won't STOP... | The popcorn machine won't stop. I only pressed it once. | - | new voice ready, posts automatically (192-popcorn) |
+| 2027-02-23 | 13:00 | Roblox-style | He Has The WORST Superpower... | Everybody in my class has a superpower. Zed can fly. | - | new voice ready, posts automatically (193-warm) |
+| 2027-02-23 | 17:00 | Roblox-style | My Grandpa FORGETS Me Every DAY... | My grandpa forgets me every day. Every morning, he asks, who are you? | - | new voice ready, posts automatically (194-newfriend) |
+| 2027-02-24 | 10:00 | Roblox-style | This DOOR Was Locked For 1000 YEARS... | This door was locked for a thousand years. The strongest man pushed. | - | new voice ready, posts automatically (195-please) |
+| 2027-02-24 | 13:00 | Roblox-style | NEVER COMPLAIN In This Town... | Never complain in this town. Or it gets worse. | - | new voice ready, posts automatically (196-complain) |
 | 2027-02-24 | 17:00 | Roblox-style | He Found A MUTE Button... | Leo found a mute button. He muted the dog. | - | waiting for the new voice (197-mute) |
 | 2027-02-25 | 10:00 | Roblox-style | These GLASSES Show You As A KID... | These glasses show everyone as a kid. The big cop? He sucks his thumb. | - | waiting for the new voice (198-kidglasses) |
 | 2027-02-25 | 13:00 | Roblox-style | A LAMP POST Follows Me HOME... | A lamp post follows me home. When I stop, it stops. | - | waiting for the new voice (199-lamppost) |

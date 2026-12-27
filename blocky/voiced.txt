@@ -183,3 +183,9 @@
 188-why
 189-rainbow
 190-sky
+191-octopus
+192-popcorn
+193-warm
+194-newfriend
+195-please
+196-complain
